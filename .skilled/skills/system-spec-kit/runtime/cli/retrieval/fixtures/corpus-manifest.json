@@ -1,5 +1,5 @@
 {
-  "corpusHash": "6f608ebcdb59ebeb9db32b29f475005677135ac28c0d621439d3198444ee5c12",
+  "corpusHash": "d08d64c0a3c8a79a9685a46d82be8c20ea9ecf30ddf4d5170defbcd2c968f16c",
   "corpusHashRecipe": "sha256 over, for each included path in code-unit order: utf8(path) + 0x00 + file bytes + 0x0a",
   "exclusions": [
     "**/z_archive/**",
@@ -20,7 +20,7 @@
       "reason": "captured model transcript whose leading rule pair is not frontmatter"
     }
   ],
-  "includedPathCount": 30879,
+  "includedPathCount": 30896,
   "includedPaths": [
     ".skilled/changelog/skilled/README.md",
     ".skilled/changelog/skilled/v1+/v1.0.0.0.md",
@@ -896,6 +896,7 @@
     ".skilled/skills/mcp-tooling/mcp-figma/changelog/v1.2.3.0.md",
     ".skilled/skills/mcp-tooling/mcp-figma/changelog/v1.2.4.0.md",
     ".skilled/skills/mcp-tooling/mcp-figma/changelog/v1.2.5.0.md",
+    ".skilled/skills/mcp-tooling/mcp-figma/changelog/v1.3.0.0.md",
     ".skilled/skills/mcp-tooling/mcp-figma/examples/README.md",
     ".skilled/skills/mcp-tooling/mcp-figma/examples/optional-mcp-context.md",
     ".skilled/skills/mcp-tooling/mcp-figma/feature-catalog/a11y-and-analysis/a11y-and-analysis.md",
@@ -6860,6 +6861,7 @@
     ".skilled/skills/system-cli-orchestration/cli-devin/changelog/v1.4.7.0.md",
     ".skilled/skills/system-cli-orchestration/cli-devin/changelog/v1.4.8.0.md",
     ".skilled/skills/system-cli-orchestration/cli-devin/changelog/v1.4.9.0.md",
+    ".skilled/skills/system-cli-orchestration/cli-devin/changelog/v1.5.0.0.md",
     ".skilled/skills/system-cli-orchestration/cli-devin/manual-testing-playbook/cli-invocation/availability-probe.md",
     ".skilled/skills/system-cli-orchestration/cli-devin/manual-testing-playbook/cli-invocation/default-invocation.md",
     ".skilled/skills/system-cli-orchestration/cli-devin/manual-testing-playbook/cli-invocation/hallucination-fixture-fabricated-flag.md",
@@ -7275,6 +7277,7 @@
     ".skilled/skills/system-cli-orchestration/cli-opencode/changelog/v2.0.2.0.md",
     ".skilled/skills/system-cli-orchestration/cli-opencode/changelog/v2.0.3.0.md",
     ".skilled/skills/system-cli-orchestration/cli-opencode/changelog/v2.0.4.0.md",
+    ".skilled/skills/system-cli-orchestration/cli-opencode/changelog/v2.0.5.0.md",
     ".skilled/skills/system-cli-orchestration/cli-opencode/manual-testing-playbook/agent-routing/context-leaf-agent.md",
     ".skilled/skills/system-cli-orchestration/cli-opencode/manual-testing-playbook/agent-routing/deep-research-agent-iterations.md",
     ".skilled/skills/system-cli-orchestration/cli-opencode/manual-testing-playbook/agent-routing/deep-review-agent-audit.md",
@@ -12595,6 +12598,13 @@
     "specs/mcp/mcp-tooling/clickup-figma/003-clickup-doc-divider-spacing/plan.md",
     "specs/mcp/mcp-tooling/clickup-figma/003-clickup-doc-divider-spacing/spec.md",
     "specs/mcp/mcp-tooling/clickup-figma/003-clickup-doc-divider-spacing/tasks.md",
+    "specs/mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode/acceptance-criteria.md",
+    "specs/mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode/decision-record.md",
+    "specs/mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode/goal.md",
+    "specs/mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode/implementation-summary.md",
+    "specs/mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode/plan.md",
+    "specs/mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode/spec.md",
+    "specs/mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode/tasks.md",
     "specs/mcp/mcp-tooling/mcp-obsidian/001-official-obsidian-cli/001-cli-versus-mcp/acceptance-criteria.md",
     "specs/mcp/mcp-tooling/mcp-obsidian/001-official-obsidian-cli/001-cli-versus-mcp/goal.md",
     "specs/mcp/mcp-tooling/mcp-obsidian/001-official-obsidian-cli/001-cli-versus-mcp/implementation-summary.md",
@@ -16671,6 +16681,13 @@
     "specs/system-cli-orchestration/model-rosters/010-openscale-concurrency-limit/plan.md",
     "specs/system-cli-orchestration/model-rosters/010-openscale-concurrency-limit/spec.md",
     "specs/system-cli-orchestration/model-rosters/010-openscale-concurrency-limit/tasks.md",
+    "specs/system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster/acceptance-criteria.md",
+    "specs/system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster/decision-record.md",
+    "specs/system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster/goal.md",
+    "specs/system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster/implementation-summary.md",
+    "specs/system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster/plan.md",
+    "specs/system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster/spec.md",
+    "specs/system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster/tasks.md",
     "specs/system-cli-orchestration/opencode-platform/001-layer-3-own-paths-baseline/implementation-summary.md",
     "specs/system-cli-orchestration/opencode-platform/001-layer-3-own-paths-baseline/plan.md",
     "specs/system-cli-orchestration/opencode-platform/001-layer-3-own-paths-baseline/spec.md",
@@ -30903,7 +30920,7 @@
     "specs/system-speckit/spec-folder-tooling/007-nested-subtracks/tasks.md"
   ],
   "indexSchemaVersion": 2,
-  "manifestHash": "adf6d8bdf3b36c219b031bcbefec0dced9b77b11a98de747704814806d2499a3",
+  "manifestHash": "d1682f34c1defb675f6434dbe6406fab0acec90e811b05db2ed7c691b04374c0",
   "parserVersion": "1.0.0",
   "promptSetHash": null,
   "roots": [
@@ -34063,6 +34080,10 @@
     },
     {
       "path": "specs/mcp/mcp-tooling/clickup-figma/003-clickup-doc-divider-spacing/scratch",
+      "reason": "excluded directory"
+    },
+    {
+      "path": "specs/mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode/scratch",
       "reason": "excluded directory"
     },
     {
@@ -37247,6 +37268,10 @@
     },
     {
       "path": "specs/system-cli-orchestration/model-rosters/010-openscale-concurrency-limit/scratch",
+      "reason": "excluded directory"
+    },
+    {
+      "path": "specs/system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster/scratch",
       "reason": "excluded directory"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "manifestHash": "adf6d8bdf3b36c219b031bcbefec0dced9b77b11a98de747704814806d2499a3",
+  "manifestHash": "d1682f34c1defb675f6434dbe6406fab0acec90e811b05db2ed7c691b04374c0",
   "parserVersion": "1.0.0",
   "variants": {
     "0 05 ambiguity window": [
@@ -1164,6 +1164,9 @@
     ],
     "004 feature catalogs implementation summary": [
       "004-feature-catalogs implementation summary"
+    ],
+    "004 figma console mcp code mode operator decisions": [
+      "004-figma-console-mcp-code-mode operator decisions"
     ],
     "004 fix claude freshness schema harness": [
       "004-fix-claude-freshness-schema-harness"
@@ -2980,6 +2983,9 @@
     ],
     "011 deep review f 001 f 002 f 004 f 006": [
       "011 deep-review F-001 F-002 F-004 F-006"
+    ],
+    "011 devin swe 2 1 only roster operator decisions": [
+      "011-devin-swe-2-1-only-roster operator decisions"
     ],
     "011 embedding stack hardening changelog index": [
       "011-embedding-stack-hardening changelog index"
@@ -24932,6 +24938,9 @@
     "cli devin 1 4 9 0": [
       "cli-devin 1.4.9.0"
     ],
+    "cli devin 1 5 0 0": [
+      "cli-devin 1.5.0.0"
+    ],
     "cli devin 17 skill audit": [
       "cli-devin 17-skill audit"
     ],
@@ -25099,6 +25108,9 @@
     ],
     "cli devin v1 4 9 0": [
       "cli-devin v1.4.9.0"
+    ],
+    "cli devin v1 5 0 0": [
+      "cli-devin v1.5.0.0"
     ],
     "cli devin wiring plan": [
       "cli-devin wiring plan"
@@ -25673,6 +25685,9 @@
     "cli opencode 2 0 4 0": [
       "cli-opencode 2.0.4.0"
     ],
+    "cli opencode 2 0 5 0": [
+      "cli-opencode 2.0.5.0"
+    ],
     "cli opencode authoring complete": [
       "cli-opencode authoring complete"
     ],
@@ -25954,6 +25969,9 @@
     ],
     "cli opencode v2 0 4 0": [
       "cli-opencode v2.0.4.0"
+    ],
+    "cli opencode v2 0 5 0": [
+      "cli-opencode v2.0.5.0"
     ],
     "cli opencode version detection": [
       "cli-opencode version detection"
@@ -35824,6 +35842,9 @@
     "cut 2 retake acceptance": [
       "cut 2 retake acceptance"
     ],
+    "cut the cli devin roster to swe 2": [
+      "cut the cli devin roster to swe 2"
+    ],
     "cutoff calendar date check": [
       "cutoff calendar date check"
     ],
@@ -43213,9 +43234,6 @@
     "devin git hooks check": [
       "devin git hooks check"
     ],
-    "devin glm swe grok deepseek dispatch": [
-      "devin glm swe grok deepseek dispatch"
-    ],
     "devin goal adapter implementation": [
       "devin goal adapter implementation"
     ],
@@ -43470,6 +43488,27 @@
     ],
     "devin supported models runtime": [
       "devin supported models runtime"
+    ],
+    "devin swe 2 1 effort tiers": [
+      "devin swe 2.1 effort tiers"
+    ],
+    "devin swe 2 1 only roster": [
+      "devin swe 2 1 only roster"
+    ],
+    "devin swe 2 1 only roster acceptance criteria": [
+      "devin swe 2 1 only roster acceptance criteria"
+    ],
+    "devin swe 2 1 only roster goal": [
+      "devin swe 2 1 only roster goal"
+    ],
+    "devin swe 2 1 only roster implementation summary": [
+      "devin swe 2 1 only roster implementation summary"
+    ],
+    "devin swe 2 1 only roster plan": [
+      "devin swe 2 1 only roster plan"
+    ],
+    "devin swe 2 1 only roster tasks": [
+      "devin swe 2 1 only roster tasks"
     ],
     "devin swe default model": [
       "devin swe default model"
@@ -53516,14 +53555,14 @@
     "figma a11y audit": [
       "figma a11y audit"
     ],
+    "figma access token prefixed": [
+      "figma access token prefixed"
+    ],
     "figma analyze": [
       "figma analyze"
     ],
     "figma analyze url": [
       "figma analyze-url"
-    ],
-    "figma api key prefixed": [
-      "figma api key prefixed"
     ],
     "figma authoring": [
       "figma authoring"
@@ -53574,6 +53613,37 @@
     "figma connect safe mode": [
       "figma connect safe mode"
     ],
+    "figma console mcp": [
+      "figma-console-mcp"
+    ],
+    "figma console mcp code mode": [
+      "figma console mcp code mode",
+      "figma-console-mcp code mode"
+    ],
+    "figma console mcp code mode acceptance criteria": [
+      "figma console mcp code mode acceptance criteria"
+    ],
+    "figma console mcp code mode goal": [
+      "figma console mcp code mode goal"
+    ],
+    "figma console mcp code mode implementation summary": [
+      "figma console mcp code mode implementation summary"
+    ],
+    "figma console mcp code mode plan": [
+      "figma console mcp code mode plan"
+    ],
+    "figma console mcp code mode tasks": [
+      "figma console mcp code mode tasks"
+    ],
+    "figma console mcp discovery walkthrough": [
+      "figma console mcp discovery walkthrough"
+    ],
+    "figma console mcp snippet": [
+      "figma console mcp snippet"
+    ],
+    "figma console mcp utcp config": [
+      "figma-console-mcp utcp config"
+    ],
     "figma create frame": [
       "figma create frame"
     ],
@@ -53589,14 +53659,11 @@
     "figma desktop": [
       "figma desktop"
     ],
+    "figma desktop bridge plugin": [
+      "figma desktop bridge plugin"
+    ],
     "figma destructive commands": [
       "figma destructive commands"
-    ],
-    "figma developer mcp": [
-      "figma-developer-mcp"
-    ],
-    "figma developer mcp snippet": [
-      "figma developer mcp snippet"
     ],
     "figma ds cli": [
       "figma-ds-cli"
@@ -53649,11 +53716,11 @@
     "figma extract design system": [
       "figma extract design system"
     ],
-    "figma figma api key": [
-      "figma_FIGMA_API_KEY"
+    "figma figma access token": [
+      "figma_FIGMA_ACCESS_TOKEN"
     ],
-    "figma figma api key env": [
-      "figma_figma_api_key env"
+    "figma figma access token env": [
+      "figma_figma_access_token env"
     ],
     "figma find nodes": [
       "figma find nodes"
@@ -55999,18 +56066,6 @@
     ],
     "frame test mockups": [
       "frame test mockups"
-    ],
-    "framelink discovery walkthrough": [
-      "framelink discovery walkthrough"
-    ],
-    "framelink figma": [
-      "framelink figma"
-    ],
-    "framelink figma mcp": [
-      "framelink figma mcp"
-    ],
-    "framelink figma utcp config": [
-      "framelink figma utcp config"
     ],
     "framework": [
       "framework"
@@ -63859,6 +63914,9 @@
     ],
     "hy4 flash free opencode roster tasks": [
       "hy4 flash free opencode roster tasks"
+    ],
+    "hy4 flash free removed": [
+      "hy4 flash free removed"
     ],
     "hybrid boost rrf scaling": [
       "hybrid boost RRF scaling"
@@ -72050,6 +72108,9 @@
     "mcp figma 1 2 5 0": [
       "mcp-figma 1.2.5.0"
     ],
+    "mcp figma 1 3 0 0": [
+      "mcp-figma 1.3.0.0"
+    ],
     "mcp figma browser hub pointer": [
       "mcp-figma browser hub pointer"
     ],
@@ -72127,6 +72188,9 @@
     ],
     "mcp figma v1 2 5 0": [
       "mcp-figma v1.2.5.0"
+    ],
+    "mcp figma v1 3 0 0": [
+      "mcp-figma v1.3.0.0"
     ],
     "mcp front proxy": [
       "mcp front proxy"
@@ -101700,6 +101764,9 @@
     "replace spec kit classifier shim": [
       "replace spec-kit classifier shim"
     ],
+    "replace the read only framelink figma manual": [
+      "replace the read only framelink figma manual"
+    ],
     "replaced folder re pin block": [
       "replaced folder re-pin block"
     ],
@@ -129566,6 +129633,9 @@
     ],
     "swe 1 6 static infra scenarios": [
       "SWE-1.6 static infra scenarios"
+    ],
+    "swe 2 1 only roster": [
+      "swe-2.1 only roster"
     ],
     "swe 2 deep research decommission": [
       "swe-2 deep research decommission"

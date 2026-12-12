@@ -2,10 +2,10 @@
   "counts": {
     "duplicate-phrase": 50,
     "missing-frontmatter": 7836,
-    "ok": 21411,
+    "ok": 21428,
     "valid-empty-list": 1582
   },
-  "documentsScanned": 30879,
+  "documentsScanned": 30896,
   "ignoredMalformedDocuments": 0,
   "ignoredPaths": [
     {
@@ -17,7 +17,7 @@
     "specs/sk-doc/016-create-diff-mode/014-skill-readme-standardization/012-mcp-chrome-devtools-readme/context/seats/iter-002/deepseek.extracted.md"
   ],
   "malformedDocuments": 0,
-  "manifestHash": "adf6d8bdf3b36c219b031bcbefec0dced9b77b11a98de747704814806d2499a3",
+  "manifestHash": "d1682f34c1defb675f6434dbe6406fab0acec90e811b05db2ed7c691b04374c0",
   "parserVersion": "1.0.0",
   "phraseQuality": {
     "documents": {
@@ -35,7 +35,7 @@
       "folder-token-fallback": 31,
       "generic-workflow-word": 3,
       "numeric-only": 27,
-      "ok": 47454,
+      "ok": 47477,
       "prose-sentence": 23,
       "single-token": 154,
       "stop-word-only": 1,
@@ -61638,6 +61638,10 @@
       "reason": "excluded directory"
     },
     {
+      "path": "specs/mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode/scratch",
+      "reason": "excluded directory"
+    },
+    {
       "path": "specs/mcp/mcp-tooling/clickup-figma/z_archive",
       "reason": "excluded directory"
     },
@@ -64819,6 +64823,10 @@
     },
     {
       "path": "specs/system-cli-orchestration/model-rosters/010-openscale-concurrency-limit/scratch",
+      "reason": "excluded directory"
+    },
+    {
+      "path": "specs/system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster/scratch",
       "reason": "excluded directory"
     },
     {
