@@ -70,6 +70,15 @@ const DEFAULT_QUESTION_DELAY_MS = 1000;
 
 const DEFAULT_WATCH = 'decision-capture';
 const SCRATCH_MARKER = '.conversation-scratch';
+// Every scratch project holds this folder, so a setup command, the subject and a check all share
+// one temporary area the run owns and the operator's disk keeps nothing from.
+const SCRATCH_TMP_DIR = '.conversation-tmp';
+// A scratch copy must not keep the material that grades it. A subject that reads its own scenario
+// can work out the expected answer instead of performing the task.
+const SCRATCH_GRADER_PATHS = [
+  path.join('.skilled', 'skills', 'system-deep-loop', 'deep-loop', 'manual-testing-playbook'),
+  path.join('.skilled', 'skills', 'system-deep-loop', 'benchmark', 'reports'),
+];
 const FAKE_ENV = 'CONVERSATION_RUNNER_FAKE';
 const WATCH_ENV = 'CONVERSATION_WATCH';
 const CHECK_TIMEOUT_ENV = 'CONVERSATION_CHECK_TIMEOUT_MS';
@@ -1666,6 +1675,15 @@ const ADAPTERS = {
     // Vibe draws its busy line above the prompt, so the whole screen is tested.
     busyAnywhere: true,
     echoGlyph: '>',
+    // Vibe checks for a newer release on start and after an exit, so a resumed session can open on
+    // its release dialog instead of the prompt. "Update now" is drawn selected and an update would
+    // replace the binary under the run, so the cursor moves once and selects the row beside it.
+    startupScreens: [
+      {
+        detect: /A new Vibe release is available[\s\S]*Continue with current version/,
+        keys: [keyStep('Right'), keyStep('Enter')],
+      },
+    ],
     parseQuestion: parseVibeQuestion,
     answerKeys: vibeAnswerKeys,
   }),
@@ -2071,6 +2089,44 @@ function checkScratch(options) {
 }
 
 /**
+ * Remove the material a scratch copy may carry that grades the scenario it runs.
+ *
+ * Setup copies the repository skills, so the scenario package and the saved reports land in the
+ * project unless they are taken out. A subject that reads its own scenario can satisfy the check
+ * without doing the work the check exists to observe. A link is unlinked rather than followed,
+ * because the folder behind it is the repository's own.
+ *
+ * @param {string} project - Scratch project folder owned by this run.
+ * @param {string} projectReal - Resolved project path.
+ * @returns {Object|null} Refusal when a path resolves outside the project, otherwise null.
+ */
+function hideGraderMaterial(project, projectReal) {
+  for (const relative of SCRATCH_GRADER_PATHS) {
+    const target = path.join(project, relative);
+    let stats;
+    try {
+      stats = fs.lstatSync(target);
+    } catch (error) {
+      if (error.code === 'ENOENT' || error.code === 'ENOTDIR') continue;
+      throw error;
+    }
+    if (stats.isSymbolicLink()) {
+      fs.unlinkSync(target);
+      continue;
+    }
+    const resolved = fs.realpathSync(target);
+    if (!isInside(resolved, projectReal)) {
+      return refuse(
+        'GRADER_ESCAPED',
+        `${relative} resolves outside the scratch project: ${resolved}`,
+      );
+    }
+    fs.rmSync(target, { recursive: true, force: true });
+  }
+  return null;
+}
+
+/**
  * Prepare a guarded scratch project: markers, setup commands and post-setup containment check.
  *
  * The scratch root is checked before its marker is written, so an early scratch refusal leaves no
@@ -2137,6 +2193,19 @@ async function prepareScratch(options) {
   }
   fs.writeFileSync(path.join(project, SCRATCH_MARKER), markerBody);
 
+  // Setup, the subject and every check inherit this folder as TMPDIR, so a tool that writes a
+  // temporary file leaves it in the project this run owns. It is created before setup, because a
+  // setup command can need it too.
+  const tmpDir = path.join(project, SCRATCH_TMP_DIR);
+  mkdirp(tmpDir);
+  const scratchTmp = fs.realpathSync(tmpDir);
+  if (!isInside(scratchTmp, resolvedProject)) {
+    return refuse(
+      'TMP_ESCAPED',
+      `scratch temp folder resolves outside the scratch project: ${scratchTmp}`,
+    );
+  }
+
   const log = [];
   const commands = Array.isArray(setup) ? setup : [];
   let setupBlocker = null;
@@ -2151,6 +2220,7 @@ async function prepareScratch(options) {
         CONVERSATION_REPO_ROOT: repoRoot,
         CONVERSATION_RUNTIME: runtime,
         CONVERSATION_SANDBOX: sandbox,
+        TMPDIR: scratchTmp,
       },
       timeoutMs: SETUP_TIMEOUT_MS,
       children: setupChildren,
@@ -2179,6 +2249,10 @@ async function prepareScratch(options) {
       `scratch project resolves to an unsafe path after setup: ${projectReal}`,
     );
   }
+  // Setup is what copies the repository skills in, so the grading material is removed afterwards.
+  const hiddenRefusal = hideGraderMaterial(project, projectReal);
+  if (hiddenRefusal) return hiddenRefusal;
+
   const leaves = ['specs', path.join('.skilled', 'skills', '.state')];
   for (const leaf of leaves) {
     const target = path.join(project, leaf);
@@ -2197,6 +2271,7 @@ async function prepareScratch(options) {
     code: null,
     message: null,
     project,
+    tmpDir: scratchTmp,
     setupOutput,
     skip: setupBlocker !== null,
     blocker: setupBlocker,
@@ -3149,6 +3224,7 @@ function writeMatrix(outDir, rows) {
 function createContext(options) {
   const outDir = path.join(options.out, options.runtime);
   mkdirp(outDir);
+  const tmpDir = options.tmpDir || path.join(options.project, SCRATCH_TMP_DIR);
   const ctx = {
     runtime: options.runtime,
     sandbox: sandboxMode(options.runtime, options.noSandbox),
@@ -3157,11 +3233,15 @@ function createContext(options) {
     launchSetup: options.script && Array.isArray(options.script.launch_setup) ? options.script.launch_setup : [],
     removeHome: Boolean(options.removeHome),
     project: options.project,
+    tmpDir,
     outDir,
     outRoot: options.out,
     repoRoot: options.repoRoot,
     watched: options.watched,
-    scriptEnv: options.scriptEnv,
+    // The subject and every check inherit the scratch temp folder, so a tool's temporary file
+    // lands in the project this run owns. The runner owns the value, so a scenario's own env
+    // cannot move it back to the operator's disk.
+    scriptEnv: { ...options.scriptEnv, TMPDIR: tmpDir },
     rng: options.rng,
     seed: options.seed,
     socket: socketName(options.runtime),
@@ -3374,6 +3454,7 @@ async function runRuntime(options) {
     socket: ctx.socket,
     session_id: ctx.sessionId,
     project: ctx.project,
+    tmpdir: ctx.tmpDir,
     vibe_home: vibeHome,
     vibe_model: vibeModel,
     vibe_home_removed: vibeHomeRemoved,
@@ -3762,6 +3843,7 @@ async function main(argv) {
       continue;
     }
     entry.project = guard.project;
+    entry.tmpDir = guard.tmpDir;
   }
 
   if (setupRepoBefore !== null) {
@@ -3802,6 +3884,7 @@ async function main(argv) {
       repoRoot,
       watched,
       project: entry.project,
+      tmpDir: entry.tmpDir,
       scriptEnv: script.env || {},
       rng,
       seed,
@@ -3847,6 +3930,8 @@ module.exports = {
   pinVibeModel,
   vibeSessionModels,
   VIBE_DEFAULT_MODEL,
+  SCRATCH_TMP_DIR,
+  SCRATCH_GRADER_PATHS,
 };
 
 if (require.main === module) {

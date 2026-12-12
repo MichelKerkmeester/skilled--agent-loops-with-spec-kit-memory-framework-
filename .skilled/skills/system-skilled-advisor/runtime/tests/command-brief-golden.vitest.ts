@@ -4,10 +4,13 @@
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { renderAdvisorBrief } from '../lib/render.js';
+import { buildAdvisorHookResultFromRecommendations } from '../lib/skill-advisor-brief.js';
+import type { AdvisorFreshnessResult } from '../lib/freshness.js';
 import { degradedRecommendations } from '../skill-advisor-cli.js';
 import { resultFromCliData } from '../../hooks/lib/skill-advisor-cli-fallback.js';
 
 const DIRECTIVES_LABEL = '\nDirectives:';
+const ASK_POLICY_LINE = 'Ask: offer the command, wait for the answer, never start it.';
 // The advisor portion is capped at 80 tokens and the renderer estimates four
 // characters per token, so a longer head has already lost the command it offered.
 const HEAD_CHARACTER_CAP = 320;
@@ -390,5 +393,134 @@ describe('command brief golden heads', () => {
 
       expect(head).toContain('/deep:review (ask: A /deep:review:auto (Recommended), B /deep:review:confirm, C no loop)');
     });
+  });
+});
+
+// The producer is the path every hook hands to the model, so the ask policy is
+// pinned there and not on the renderer alone: the bare word ask was read as a
+// start signal by a live run, which then drafted work nobody had asked for.
+describe('ask policy in the produced brief', () => {
+  const LIVE_FRESHNESS: AdvisorFreshnessResult = {
+    state: 'live',
+    generation: 1,
+    sourceSignature: 'sig-live',
+    skillFingerprints: new Map([['sk-code', {
+      skillMdMtime: 1,
+      skillMdSize: 10,
+      skillMdHash: 'hash-code',
+      graphMetaMtime: 1,
+      graphMetaHash: 'graph-code',
+    }]]),
+    fallbackMode: 'sqlite',
+    probedAt: '2026-12-12T10:00:00.000Z',
+    diagnostics: null,
+  };
+
+  function producedBrief(recommendation: RecommendationInput): string {
+    const produced = buildAdvisorHookResultFromRecommendations({
+      freshnessResult: LIVE_FRESHNESS,
+      recommendations: [{ ...recommendation, passes_threshold: true }],
+    });
+    if (produced.brief === null) {
+      throw new Error('expected a produced brief');
+    }
+    return produced.brief;
+  }
+
+  beforeEach(() => {
+    vi.stubEnv('AI_SESSION_CHILD', '');
+  });
+
+  afterEach(() => {
+    vi.unstubAllEnvs();
+  });
+
+  it('says what ask asks for when the brief offers the deep loop', () => {
+    const brief = producedBrief({
+      skill: 'system-deep-loop',
+      kind: 'command',
+      command: '/deep:loop',
+      policy: 'ask',
+      ownerSkillId: 'system-deep-loop',
+      confidence: 0.82,
+      uncertainty: 0.12,
+    });
+    const askIndex = brief.indexOf(ASK_POLICY_LINE);
+
+    expect(brief).toContain('system-deep-loop → /deep:loop (ask)');
+    expect(askIndex).toBeGreaterThan(brief.indexOf('(ask)'));
+    // The sentence sits ahead of the directive capsule, beside the word it
+    // explains, and the whole head with it stays inside the default budget.
+    expect(askIndex).toBeLessThan(brief.indexOf(DIRECTIVES_LABEL));
+    expect(headOf(brief).length).toBeLessThanOrEqual(HEAD_CHARACTER_CAP);
+    expect(brief.slice(askIndex + ASK_POLICY_LINE.length).startsWith(DIRECTIVES_LABEL)).toBe(true);
+  });
+
+  it('reads the ask policy from the command row when the row arrives as an id', () => {
+    const brief = producedBrief({
+      skill: 'command-doctor-git-hooks',
+      kind: 'command',
+      confidence: 0.82,
+      uncertainty: 0.12,
+    });
+
+    expect(brief).toContain('/doctor:git hooks (ask)');
+    expect(brief).toContain(ASK_POLICY_LINE);
+  });
+
+  // The offer options are the longest label the renderer prints, so the sentence
+  // must fit beside them at the same cap rather than under it.
+  it('keeps the sentence inside the cap beside the deep-loop offer options', () => {
+    const brief = producedBrief(HEAD_CASES[1].recommendation);
+
+    expect(brief).toContain(ASK_POLICY_LINE);
+    expect(headOf(brief).length).toBeLessThanOrEqual(HEAD_CHARACTER_CAP);
+  });
+
+  it('says nothing about ask for a command it may start', () => {
+    const brief = producedBrief({
+      skill: 'sk-doc',
+      kind: 'command',
+      command: '/create:readme',
+      policy: 'start',
+      ownerSkillId: 'sk-doc',
+      confidence: 0.95,
+      uncertainty: 0.12,
+    });
+
+    expect(brief).toContain('/create:readme (start)');
+    expect(brief).not.toContain(ASK_POLICY_LINE);
+  });
+
+  // A hub that withheld its command prints no policy word, so there is no word to
+  // explain and the sentence would describe a label the reader never got.
+  it('says nothing when the hub withheld its mode', () => {
+    const brief = producedBrief({
+      skill: 'system-deep-loop',
+      needsMode: true,
+      confidence: 0.82,
+      uncertainty: 0.2,
+    });
+
+    expect(brief).toContain('(needs a mode)');
+    expect(brief).not.toContain(ASK_POLICY_LINE);
+  });
+
+  // A dispatched child reads the parent-named marker instead of the ask word, so
+  // the sentence would explain a policy the child was never offered.
+  it('says nothing in a child session that prints the parent-named marker', () => {
+    vi.stubEnv('AI_SESSION_CHILD', '1');
+    const brief = producedBrief({
+      skill: 'system-deep-loop',
+      kind: 'command',
+      command: '/deep:loop',
+      policy: 'ask',
+      ownerSkillId: 'system-deep-loop',
+      confidence: 0.82,
+      uncertainty: 0.12,
+    });
+
+    expect(brief).toContain('(parent-named only)');
+    expect(brief).not.toContain(ASK_POLICY_LINE);
   });
 });

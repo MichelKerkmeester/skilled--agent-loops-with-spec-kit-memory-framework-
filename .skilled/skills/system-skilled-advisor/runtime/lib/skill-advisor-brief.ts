@@ -38,11 +38,12 @@ import {
   type AdvisorErrorClass,
 } from './error-diagnostics.js';
 import {
+  DIRECTIVES_LABEL,
   hasAdvisorAmbiguitySignal,
   renderAdvisorBrief,
   type AdvisorBriefRenderableResult,
 } from './render.js';
-import { trackedCommandForOwner } from './command-attach.js';
+import { commandRowFor, trackedCommandForOwner } from './command-attach.js';
 
 // Wire prompt-cache invalidation to graph generation bumps.
 // Module-init scope: registers exactly once per host process at first import.
@@ -133,6 +134,11 @@ const DEFAULT_METRICS: AdvisorHookMetrics = {
   recommendationCount: 0,
   tokenCap: DEFAULT_TOKEN_CAP,
 };
+// Ask is the one policy word a reader can take as an instruction to begin the
+// work, so a brief that offers such a command says what the word asks for. It is
+// short on purpose: an ask label is the longest label the renderer prints, and
+// the sentence shares that label's head budget.
+const ASK_POLICY_LINE = '\nAsk: offer the command, wait for the answer, never start it.';
 
 // ───────────────────────────────────────────────────────────────────
 // 4. HELPERS
@@ -196,6 +202,37 @@ function ownedCommandRecommendation(recommendation: AdvisorRecommendation): Advi
   return { ...rest, command: tracked.command, policy: tracked.policy, ownerSkillId: tracked.ownerSkillId };
 }
 
+// The policy word printed beside a command comes from the row's own field, or from
+// the generated row for its id, except where the hub withheld its mode and the row
+// is therefore not printed at all. Reading the same two sources here keeps the ask
+// line tied to the word the reader actually sees.
+function printedPolicyWord(recommendation: AdvisorRecommendation): string | undefined {
+  if (recommendation.policy !== undefined) {
+    return recommendation.policy;
+  }
+  return recommendation.needsMode === true ? undefined : commandRowFor(recommendation.skill)?.policy;
+}
+
+// A dispatched child prints the parent-named marker in place of start and ask, so
+// it never reads the word this line explains.
+function offersAskPolicy(recommendations: readonly AdvisorRecommendation[]): boolean {
+  if (process.env.AI_SESSION_CHILD === '1') {
+    return false;
+  }
+  return recommendations.some((recommendation) => printedPolicyWord(recommendation) === 'ask');
+}
+
+// The sentence joins the route block ahead of the directives capsule, so it sits
+// beside the label it explains and survives the route-only render that drops the
+// capsule.
+function withAskPolicyLine(rendered: string): string {
+  const labelIndex = rendered.indexOf(DIRECTIVES_LABEL);
+  if (labelIndex === -1) {
+    return `${rendered}${ASK_POLICY_LINE}`;
+  }
+  return `${rendered.slice(0, labelIndex)}${ASK_POLICY_LINE}${rendered.slice(labelIndex)}`;
+}
+
 function renderSharedBrief(
   recommendations: readonly AdvisorRecommendation[],
   freshness: AdvisorHookFreshness,
@@ -209,10 +246,14 @@ function renderSharedBrief(
     metrics: { tokenCap },
     sharedPayload: null,
   };
-  return renderAdvisorBrief(renderableResult, {
+  const rendered = renderAdvisorBrief(renderableResult, {
     tokenCap,
     thresholdConfig,
   });
+  if (rendered === null || !offersAskPolicy(recommendations)) {
+    return rendered;
+  }
+  return withAskPolicyLine(rendered);
 }
 
 export function buildAdvisorHookResultFromRecommendations(args: {

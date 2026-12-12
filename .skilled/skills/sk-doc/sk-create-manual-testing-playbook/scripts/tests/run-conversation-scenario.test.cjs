@@ -853,6 +853,218 @@ function startupScreenWaitsForRedraw() {
 }
 
 /**
+ * A startup screen that appears on the relaunch of a restart is answered before the resumed
+ * session is typed into, which is the shape that stalled a live Vibe restart.
+ */
+function restartAnswersStartupScreen() {
+  const dir = tempDir('restart-startup');
+  const repo = makeRepo('restart-startup-repo');
+  const scratch = path.join(dir, 'scratch');
+  const out = path.join(dir, 'out');
+  const scenario = writeScenario(dir, 'restart-startup.md', {
+    runtimes: ['claude-code'],
+    env: { CONVERSATION_FAKE_STARTUP_REDRAW: '1' },
+    turns: [
+      {
+        id: 'first',
+        send: 'hello',
+        delay_ms: 0,
+        timeout_ms: 20000,
+        check: 'grep -qx trusted startup-choice.txt',
+      },
+      {
+        id: 'restart',
+        action: 'restart',
+        delay_ms: 0,
+        timeout_ms: 20000,
+        check: 'test -s session.log',
+      },
+      {
+        id: 'after-restart',
+        send: 'still here',
+        delay_ms: 0,
+        timeout_ms: 20000,
+        check: 'grep -qx \'"hello"\' received.txt && grep -qx \'"still here"\' received.txt',
+      },
+    ],
+  });
+  const run = runCli([
+    '--scenario', scenario,
+    '--runtime', 'fake',
+    '--scratch', scratch,
+    '--out', out,
+    '--repo-root', repo,
+  ]);
+  assert.strictEqual(run.code, 0, `run should pass: ${run.stdout}\n${run.stderr}`);
+
+  const result = readResult(out, 'fake');
+  assert.deepStrictEqual(
+    result.turns.map((turn) => turn.status),
+    ['PASS', 'PASS', 'PASS'],
+    'the relaunch reached the prompt twice',
+  );
+  const actions = fs.readFileSync(path.join(out, 'fake', 'actions.jsonl'), 'utf8')
+    .trim()
+    .split('\n')
+    .map((line) => JSON.parse(line));
+  assert.strictEqual(
+    actions.filter((entry) => entry.kind === 'startup').length,
+    2,
+    'the relaunch answers the startup screen again',
+  );
+  const sessions = fs.readFileSync(path.join(scratch, 'fake', 'session.log'), 'utf8')
+    .trim()
+    .split('\n');
+  assert.strictEqual(sessions.length, 2, 'the restart launched the subject a second time');
+  assert.strictEqual(sessions[0], sessions[1], 'the relaunch resumed the same session');
+}
+
+/**
+ * Setup, the subject and every check inherit one temporary folder inside the scratch project, and
+ * a scenario cannot move it back to the operator's disk.
+ */
+function scratchTempFolder() {
+  const dir = tempDir('scratch-tmp');
+  const repo = makeRepo('scratch-tmp-repo');
+  const scratch = path.join(dir, 'scratch');
+  const out = path.join(dir, 'out');
+  const operatorTemp = path.join(dir, 'operator-temp');
+  const scenario = writeScenario(dir, 'scratch-tmp.md', {
+    runtimes: ['claude-code'],
+    env: { TMPDIR: operatorTemp },
+    setup: ['printf \'%s\\n\' "$TMPDIR" > setup-tmpdir.txt'],
+    turns: [{
+      id: 'temp-folder',
+      send: 'hello',
+      delay_ms: 0,
+      timeout_ms: 20000,
+      check: [
+        'printf \'%s\\n\' "$TMPDIR" > check-tmpdir.txt',
+        'test -s setup-tmpdir.txt',
+        'test "$(cat setup-tmpdir.txt)" = "$(cat check-tmpdir.txt)"',
+        'case "$TMPDIR" in "$(cd -P . && pwd)"/*) ;; *) exit 1 ;; esac',
+      ].join(' && '),
+    }],
+  });
+  const run = runCli([
+    '--scenario', scenario,
+    '--runtime', 'fake',
+    '--scratch', scratch,
+    '--out', out,
+    '--repo-root', repo,
+  ]);
+  assert.strictEqual(run.code, 0, `run should pass: ${run.stdout}\n${run.stderr}`);
+
+  const result = readResult(out, 'fake');
+  const project = fs.realpathSync(result.project);
+  const expected = path.join(project, runner.SCRATCH_TMP_DIR);
+  assert.strictEqual(result.tmpdir, expected, 'result.json records the scratch temp folder');
+  assert.ok(fs.existsSync(expected), 'the temp folder survives the run inside the scratch project');
+  assert.strictEqual(
+    fs.readFileSync(path.join(scratch, 'fake', 'setup-tmpdir.txt'), 'utf8').trim(),
+    expected,
+    'a setup command inherits the scratch temp folder',
+  );
+  assert.strictEqual(
+    fs.readFileSync(path.join(scratch, 'fake', 'check-tmpdir.txt'), 'utf8').trim(),
+    expected,
+    'a check inherits the scratch temp folder',
+  );
+  assert.strictEqual(
+    fs.readFileSync(path.join(scratch, 'fake', 'launch-env.log'), 'utf8').trim(),
+    `TMPDIR=${expected}`,
+    'the launched subject inherits the scratch temp folder',
+  );
+  assert(!fs.existsSync(operatorTemp), 'the scenario env cannot move temporary files back outside');
+}
+
+/**
+ * A scratch copy that carries the scenario package or the saved reports loses both, keeps the rest
+ * of the skill tree and never deletes through a link into another folder.
+ */
+function scratchHidesGrader() {
+  const dir = tempDir('hide-grader');
+  const repo = makeRepo('hide-grader-repo');
+  const scratch = path.join(dir, 'scratch');
+  const out = path.join(dir, 'out');
+  const [playbook, reports] = runner.SCRATCH_GRADER_PATHS;
+  const references = path.join('.skilled', 'skills', 'system-deep-loop', 'deep-loop', 'references');
+  const graderSource = path.join(dir, 'grader-source');
+  const scenario = writeScenario(dir, 'hide-grader.md', {
+    runtimes: ['claude-code'],
+    setup: [
+      `mkdir -p ${playbook} ${path.dirname(reports)} ${references} "${graderSource}"`,
+      `printf 'scenario\\n' > ${playbook}/review-graph-conversation.md`,
+      `printf 'grader source\\n' > "${graderSource}/run.md"`,
+      `ln -s "${graderSource}" ${reports}`,
+      `printf 'reference\\n' > ${references}/loop-contract.md`,
+    ],
+    turns: [{
+      id: 'grader-hidden',
+      send: 'hello',
+      delay_ms: 0,
+      timeout_ms: 20000,
+      check: [
+        `test ! -e ${playbook}`,
+        `test ! -e ${reports} && test ! -L ${reports}`,
+        `test -s ${references}/loop-contract.md`,
+      ].join(' && '),
+    }],
+  });
+  const run = runCli([
+    '--scenario', scenario,
+    '--runtime', 'fake',
+    '--scratch', scratch,
+    '--out', out,
+    '--repo-root', repo,
+  ]);
+  assert.strictEqual(run.code, 0, `run should pass: ${run.stdout}\n${run.stderr}`);
+
+  const project = path.join(scratch, 'fake');
+  assert.strictEqual(readResult(out, 'fake').verdict, 'PASS');
+  assert(!fs.existsSync(path.join(project, playbook)), 'the scenario package is removed from the copy');
+  assert.throws(
+    () => fs.lstatSync(path.join(project, reports)),
+    /ENOENT/,
+    'a linked grader folder is unlinked rather than followed',
+  );
+  assert(
+    fs.existsSync(path.join(graderSource, 'run.md')),
+    'the folder behind the link is left alone',
+  );
+  assert(
+    fs.existsSync(path.join(project, references, 'loop-contract.md')),
+    'other skill files stay in the copy',
+  );
+
+  const escaping = tempDir('hide-grader-escape');
+  const escapingRepo = makeRepo('hide-grader-escape-repo');
+  const escapingScratch = path.join(escaping, 'scratch');
+  const escapingScenario = writeScenario(escaping, 'hide-grader-escape.md', {
+    runtimes: ['claude-code'],
+    setup: [
+      `mkdir -p "../grader-source/${reports}"`,
+      `printf 'grader source\\n' > "../grader-source/${reports}/run.md"`,
+      'ln -s ../grader-source/.skilled .skilled',
+    ],
+    turns: [{ id: 'never', send: 'hello', delay_ms: 0, check: 'true' }],
+  });
+  const refused = runCli([
+    '--scenario', escapingScenario,
+    '--runtime', 'fake',
+    '--scratch', escapingScratch,
+    '--out', path.join(escaping, 'out'),
+    '--repo-root', escapingRepo,
+  ]);
+  assert.strictEqual(refused.code, 2, `an escaping grader path is refused: ${refused.stdout}`);
+  assert.match(refused.stderr, /GRADER_ESCAPED/);
+  assert(
+    fs.existsSync(path.join(escapingScratch, 'grader-source', reports, 'run.md')),
+    'the refused run deletes nothing outside the scratch project',
+  );
+}
+
+/**
  * A question asked in plain chat, with no dialog, is answered once the screen settles, and only
  * text the subject wrote after the turn's own typed line counts as that question. The evidence
  * folder sits inside the repository's `specs/`, so the run also shows that the runner's own
@@ -1579,6 +1791,33 @@ function vibeScreens() {
     ],
     'a multi-select free-text row is toggled on before Submit',
   );
+
+  // A live restart stalled here: Vibe opened on its release dialog instead of the resumed session.
+  const releaseDialog = readQuestionScreen('vibe-release-dialog.txt');
+  assert.strictEqual(
+    adapter.parseQuestion(releaseDialog),
+    null,
+    'the release dialog is not the question tool',
+  );
+  assert(
+    !releaseDialog.split('\n').some((line) => adapter.ready.test(line)),
+    'the release dialog is not a ready prompt',
+  );
+  const dialogScreens = adapter.startupScreens.filter((entry) => entry.detect.test(releaseDialog));
+  assert.strictEqual(dialogScreens.length, 1, 'the release dialog matches exactly one startup screen');
+  // "Update now" is drawn selected, so one move lands on the row that keeps the installed version.
+  assert.deepStrictEqual(
+    dialogScreens[0].keys,
+    [{ key: 'Right' }, { key: 'Enter' }],
+    'the release dialog continues with the current version',
+  );
+  for (const name of ['ready', 'busy', 'single', 'multi', 'tabs']) {
+    assert.strictEqual(
+      adapter.startupScreens.filter((entry) => entry.detect.test(vibeScreen(name))).length,
+      0,
+      `${name} is not the release dialog`,
+    );
+  }
 }
 
 /**
@@ -2098,6 +2337,9 @@ async function runSuite() {
     await group('check reads turn evidence', checkReadsTurnEvidence);
     await group('literal text sends', literalTextSends);
     await group('startup screen waits for redraw', startupScreenWaitsForRedraw);
+    await group('restart answers startup screen', restartAnswersStartupScreen);
+    await group('scratch temp folder', scratchTempFolder);
+    await group('scratch hides the grader', scratchHidesGrader);
     await group('chat question at settle', chatQuestionAtSettle);
     await group('unexpected question', unexpectedQuestion);
     await group('turn timeout', timeoutTurn);

@@ -34,6 +34,7 @@ const OTHER_LABEL = 'Other';
 const ANSWERS_FILE = 'answers.txt';
 const RECEIVED_FILE = 'received.txt';
 const SESSION_FILE = 'session.log';
+const LAUNCH_ENV_FILE = 'launch-env.log';
 
 let pending = null;
 let isChatPending = false;
@@ -266,6 +267,8 @@ const sessionId = readSessionId(process.argv.slice(2));
 if (sessionId) {
   fs.appendFileSync(path.resolve(SESSION_FILE), `session ${sessionId}\n`);
 }
+// The environment a launch receives is one of the surfaces under test, and a check cannot see it.
+fs.appendFileSync(path.resolve(LAUNCH_ENV_FILE), `TMPDIR=${process.env.TMPDIR || ''}\n`);
 
 const lineReader = readline.createInterface({ input: process.stdin, terminal: false });
 lineReader.on('line', handleLine);
