@@ -9,6 +9,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { execFileSync } from "node:child_process";
 
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 
@@ -269,5 +270,29 @@ describe("pi enforce", () => {
     expect(outcome).toBeUndefined();
     expect(notifications[0]).toContain("could not be bound");
     expect(readState(root).status).toBe("open");
+  });
+  it("announces a detected packet to the model instead of asking", async () => {
+    const git = (args: string[]) => execFileSync("git", args, { cwd: root, stdio: "ignore" });
+    git(["init", "-q", "-b", "main"]);
+    git(["add", "-f", "--", "src"]);
+    git(["-c", "user.name=Spec Gate Tests", "-c", "user.email=spec-gate-tests@example.invalid",
+      "-c", "commit.gpgsign=false", "commit", "-qm", "init"]);
+    git(["add", "-f", "--", ".opencode/specs"]);
+    await openGate();
+
+    const sent: Array<{ message: any; options: any }> = [];
+    const { api, handlers } = makeApi();
+    (api as any).sendMessage = (message: unknown, options: unknown) => { sent.push({ message, options }); };
+    specGateEnforce(api);
+    let asked = false;
+    const ctx = makeCtx(root, { select: async () => { asked = true; return undefined; } });
+
+    const outcome = await invoke(handlers, "tool_call", writeCall, ctx);
+    expect(outcome).toBeUndefined();
+    expect(asked).toBe(false);
+    expect(sent).toHaveLength(1);
+    expect(sent[0].message.content).toContain(`SPEC GATE: bound this session to ${FOLDER_REL}`);
+    expect(sent[0].options).toEqual({ deliverAs: "steer" });
+    expect(readState(root).status).toBe("satisfied");
   });
 });

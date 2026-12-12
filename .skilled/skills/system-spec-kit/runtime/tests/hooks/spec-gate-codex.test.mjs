@@ -311,12 +311,16 @@ test('Codex apply_patch still resolves a patch header for enforcement', () => {
   try {
     const sessionID = 'apply-patch-session';
     openGate(root, sessionID);
+    // Twelve changed lines keep this patch above the trivial-edit limit, so the
+    // header still has to resolve for the deny to fire.
+    const removed = Array.from({ length: 6 }, (_, i) => `-// test target ${i}`);
+    const added = Array.from({ length: 6 }, (_, i) => `+// changed target ${i}`);
     const patch = [
       '*** Begin Patch',
       '*** Update File: src/app.js',
       '@@',
-      '-// test target',
-      '+// changed target',
+      ...removed,
+      ...added,
       '*** End Patch',
     ].join('\n');
     assertDeny(runHook(ENFORCE_HOOK_PATH, root, enforcePayload(root, sessionID, 'apply_patch', {

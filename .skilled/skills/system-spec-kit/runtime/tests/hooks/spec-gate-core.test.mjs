@@ -7,9 +7,10 @@
 // via `t.mock.module()` and self-skip when the process was not started with
 // --experimental-test-module-mocks; run with that flag for full coverage:
 //   node --experimental-test-module-mocks --test spec-gate-core.test.mjs
+import { execFileSync } from 'node:child_process';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync, chmodSync, symlinkSync, realpathSync, existsSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync, chmodSync, symlinkSync, realpathSync, existsSync, utimesSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { readFileSync } from 'node:fs';
@@ -36,6 +37,68 @@ function makeWorkspace(base = tmpdir()) {
 
 function cleanup(root) {
   rmSync(root, { recursive: true, force: true });
+}
+
+function addUncommittedFile(root, relativePath, contents = 'changed\n') {
+  const absolutePath = join(root, relativePath);
+  mkdirSync(dirname(absolutePath), { recursive: true });
+  writeFileSync(absolutePath, contents);
+}
+
+function stageUncommittedFile(root, relativePath) {
+  execFileSync('git', ['add', '-f', '--', relativePath], {
+    cwd: root,
+    stdio: 'ignore',
+    timeout: 5000,
+  });
+}
+
+function makeGitWorktreeFixture(t) {
+  const temporaryRoot = mkdtempSync(join(tmpdir(), 'spec-gate-worktree-'));
+  t.after(() => cleanup(temporaryRoot));
+  const repoRoot = join(temporaryRoot, 'repo');
+  const worktreeRoot = join(temporaryRoot, 'wt');
+  const firstSpecFolderRel = 'specs/001-worktree-packet';
+  const secondSpecFolderRel = 'specs/002-rebound-packet';
+  const candidateSpecFolderRel = 'specs/track/001-a';
+  const archivedSpecFolderRel = 'specs/z_archive/003-archived-packet';
+  mkdirSync(repoRoot, { recursive: true });
+
+  for (const folderRel of [firstSpecFolderRel, secondSpecFolderRel, candidateSpecFolderRel, archivedSpecFolderRel]) {
+    const specFolder = join(repoRoot, folderRel);
+    mkdirSync(specFolder, { recursive: true });
+    writeFileSync(join(specFolder, 'spec.md'), '# Test Spec\n\n| **Status** | Active |\n');
+    writeFileSync(join(specFolder, 'description.json'), '{}\n');
+    writeFileSync(join(specFolder, 'graph-metadata.json'), '{}\n');
+  }
+  mkdirSync(join(repoRoot, 'src'), { recursive: true });
+  writeFileSync(join(repoRoot, 'src', 'login.ts'), '// placeholder\n');
+
+  const runGit = (args) => execFileSync('git', args, {
+    cwd: repoRoot,
+    stdio: 'ignore',
+    timeout: 5000,
+  });
+  runGit(['init']);
+  runGit(['add', '-f', '--', '.']);
+  runGit([
+    '-c', 'user.name=Spec Gate Tests',
+    '-c', 'user.email=spec-gate-tests@example.invalid',
+    '-c', 'commit.gpgsign=false',
+    'commit', '-m', 'Initial test fixture',
+  ]);
+  runGit(['branch', '-M', 'main']);
+  runGit(['worktree', 'add', worktreeRoot, '-b', 'test-wt']);
+
+  return {
+    repoRoot,
+    worktreeRoot,
+    firstSpecFolderRel,
+    secondSpecFolderRel,
+    candidateSpecFolderRel,
+    archivedSpecFolderRel,
+    runGit,
+  };
 }
 
 let sessionCounter = 0;
@@ -2684,6 +2747,850 @@ test('bindGate3Answer: refuses on a closed gate, a disabled hook, or a child ses
     assert.equal(core.bindGate3Answer({
       answer: { type: 'skip' }, sessionID: child, projectDir: root, env: { [core.CHILD_SESSION_ENV]: '1' },
     }).reason, 'child_session');
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('isLinkedWorktree fails open when Git metadata is unavailable', () => {
+  const { root } = makeWorkspace();
+  try {
+    assert.equal(core.isLinkedWorktree(root), false);
+    assert.equal(core.isLinkedWorktree(join(root, 'missing')), false);
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('Git command argument lists disable repository fsmonitor', () => {
+  assert.deepEqual(core.gitCommandArgs(['rev-parse', '--git-dir']), [
+    '-c', 'core.fsmonitor=false', 'rev-parse', '--git-dir',
+  ]);
+  assert.deepEqual(core.gitCommandArgs(['for-each-ref', '--format=%(refname:short)']), [
+    '-c', 'core.fsmonitor=false', 'for-each-ref', '--format=%(refname:short)',
+  ]);
+  const gitCalls = readFileSync(CORE_SOURCE_PATH, 'utf8').match(/execFileSync\('git', gitCommandArgs\(/g) || [];
+  assert.equal(gitCalls.length, 3);
+});
+
+test('linked worktree binding satisfies later sessions and survives state sweeps', (t) => {
+  const { worktreeRoot, firstSpecFolderRel } = makeGitWorktreeFixture(t);
+  assert.equal(core.isLinkedWorktree(worktreeRoot), true);
+
+  const sessionA = nextSessionID();
+  const opened = core.classifyIntent({
+    prompt: 'implement the first worktree change', sessionID: sessionA, projectDir: worktreeRoot,
+  });
+  assert.equal(opened.status, 'open');
+  const answered = core.classifyIntent({
+    prompt: `B, ${firstSpecFolderRel}`, sessionID: sessionA, projectDir: worktreeRoot,
+  });
+  assert.deepEqual(answered, { status: 'satisfied', question: null });
+
+  const stateDir = core.resolveGuardPaths(worktreeRoot).stateDir;
+  const bindingPath = join(stateDir, 'worktree-binding.json');
+  const binding = JSON.parse(readFileSync(bindingPath, 'utf8'));
+  assert.deepEqual(Object.keys(binding), ['path', 'validatedResolvedPath', 'boundAtMs', 'source']);
+  assert.equal(binding.path, firstSpecFolderRel);
+  assert.equal(binding.validatedResolvedPath, realpathSync(join(worktreeRoot, firstSpecFolderRel)));
+  assert.equal(typeof binding.boundAtMs, 'number');
+  assert.equal(binding.source, 'prior_answer');
+
+  const sessionB = nextSessionID();
+  const classified = core.classifyIntent({
+    prompt: 'implement a later worktree change', sessionID: sessionB, projectDir: worktreeRoot,
+  });
+  assert.deepEqual(classified, { status: 'satisfied', question: null });
+  assert.deepEqual(core.readGateState(stateDir, sessionB).boundSpecFolder, {
+    path: firstSpecFolderRel,
+    source: 'worktree_binding',
+  });
+  const firstWrite = core.evaluateMutation({
+    tool: 'write',
+    filePath: 'src/login.ts',
+    sessionID: sessionB,
+    projectDir: worktreeRoot,
+    env: { [core.ENFORCE_ENV]: '1' },
+  });
+  assert.equal(firstWrite.decision, 'advise');
+  assert.equal(firstWrite.detail, core.boundNotice(firstSpecFolderRel, "this worktree's earlier answer"));
+  assert.equal(firstWrite.autoBound, true);
+  assert.equal(core.readGateState(stateDir, sessionB).announcePending, false);
+
+  const secondWrite = core.evaluateMutation({
+    tool: 'write',
+    filePath: 'src/login.ts',
+    sessionID: sessionB,
+    projectDir: worktreeRoot,
+    env: { [core.ENFORCE_ENV]: '1' },
+  });
+  assert.equal(secondWrite.decision, 'allow');
+  assert.equal(secondWrite.detail, null);
+
+  const absentStateSession = nextSessionID();
+  const absentStateWrite = core.evaluateMutation({
+    tool: 'write',
+    filePath: 'src/login.ts',
+    sessionID: absentStateSession,
+    projectDir: worktreeRoot,
+    env: { [core.ENFORCE_ENV]: '1' },
+  });
+  assert.equal(absentStateWrite.decision, 'advise');
+  assert.equal(absentStateWrite.detail, core.boundNotice(firstSpecFolderRel, "this worktree's earlier answer"));
+  assert.equal(absentStateWrite.autoBound, true);
+  assert.equal(core.readGateState(stateDir, absentStateSession).status, 'satisfied');
+  assert.equal(core.readGateState(stateDir, absentStateSession).announcePending, false);
+
+  const openStateSession = nextSessionID();
+  assert.equal(core.writeGateStateAtomic(stateDir, openStateSession, { status: 'open' }), true);
+  const openStateWrite = core.evaluateMutation({
+    tool: 'write',
+    filePath: 'src/login.ts',
+    sessionID: openStateSession,
+    projectDir: worktreeRoot,
+    env: { [core.ENFORCE_ENV]: '1' },
+  });
+  assert.equal(openStateWrite.decision, 'advise');
+  assert.equal(openStateWrite.detail, core.boundNotice(firstSpecFolderRel, "this worktree's earlier answer"));
+  assert.equal(openStateWrite.autoBound, true);
+  assert.equal(core.readGateState(stateDir, openStateSession).status, 'satisfied');
+  assert.equal(core.readGateState(stateDir, openStateSession).announcePending, false);
+
+  const oldTime = new Date(Date.now() - 3 * 24 * 60 * 60 * 1000);
+  utimesSync(bindingPath, oldTime, oldTime);
+  core.sweepStaleGateStates(stateDir, { lastGateSweepAtMs: 0 });
+  assert.equal(existsSync(bindingPath), true);
+});
+
+test('primary checkout keeps the existing question and never writes a worktree binding', (t) => {
+  const { repoRoot, worktreeRoot, firstSpecFolderRel } = makeGitWorktreeFixture(t);
+  assert.equal(core.isLinkedWorktree(repoRoot), false);
+
+  const sessionA = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the first change', sessionID: sessionA, projectDir: repoRoot });
+  const answered = core.classifyIntent({
+    prompt: `B, ${firstSpecFolderRel}`, sessionID: sessionA, projectDir: repoRoot,
+  });
+  assert.equal(answered.status, 'satisfied');
+  const primaryBindingPath = join(core.resolveGuardPaths(repoRoot).stateDir, 'worktree-binding.json');
+  assert.equal(existsSync(primaryBindingPath), false);
+
+  const sessionB = nextSessionID();
+  const classified = core.classifyIntent({
+    prompt: 'implement a later change', sessionID: sessionB, projectDir: repoRoot,
+  });
+  assert.equal(classified.status, 'open');
+  assert.equal(classified.question, core.GATE_3_QUESTION);
+  const advised = core.evaluateMutation({
+    tool: 'write',
+    filePath: 'src/login.ts',
+    sessionID: sessionB,
+    projectDir: repoRoot,
+    env: {},
+  });
+  assert.equal(advised.decision, 'advise');
+  assert.equal(advised.detail, core.GATE_3_MUTATION_NOTICE);
+  assert.equal(existsSync(primaryBindingPath), false);
+  assert.equal(existsSync(join(core.resolveGuardPaths(worktreeRoot).stateDir, 'worktree-binding.json')), false);
+});
+
+test('deleted and out-of-spec worktree bindings are ignored', (t) => {
+  const { worktreeRoot, firstSpecFolderRel } = makeGitWorktreeFixture(t);
+  const stateDir = core.resolveGuardPaths(worktreeRoot).stateDir;
+  const bindingPath = join(stateDir, 'worktree-binding.json');
+
+  const sessionA = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the first change', sessionID: sessionA, projectDir: worktreeRoot });
+  core.classifyIntent({
+    prompt: `B, ${firstSpecFolderRel}`, sessionID: sessionA, projectDir: worktreeRoot,
+  });
+  rmSync(join(worktreeRoot, firstSpecFolderRel), { recursive: true, force: true });
+
+  const deletedSession = nextSessionID();
+  const deletedClassify = core.classifyIntent({
+    prompt: 'implement after packet deletion', sessionID: deletedSession, projectDir: worktreeRoot,
+  });
+  assert.equal(deletedClassify.status, 'open');
+  assert.equal(deletedClassify.question, core.GATE_3_QUESTION);
+  const deletedWrite = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID: deletedSession, projectDir: worktreeRoot, env: {},
+  });
+  assert.equal(deletedWrite.decision, 'advise');
+  assert.equal(deletedWrite.detail, core.GATE_3_MUTATION_NOTICE);
+
+  writeFileSync(bindingPath, `${JSON.stringify({
+    path: 'src/001-outside-packet',
+    validatedResolvedPath: join(worktreeRoot, 'src', '001-outside-packet'),
+    boundAtMs: Date.now(),
+    source: 'prior_answer',
+  }, null, 2)}\n`);
+  const outsideSession = nextSessionID();
+  const outsideClassify = core.classifyIntent({
+    prompt: 'implement after invalid binding', sessionID: outsideSession, projectDir: worktreeRoot,
+  });
+  assert.equal(outsideClassify.status, 'open');
+  assert.equal(outsideClassify.question, core.GATE_3_QUESTION);
+  const outsideWrite = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID: outsideSession, projectDir: worktreeRoot, env: {},
+  });
+  assert.equal(outsideWrite.decision, 'advise');
+  assert.equal(outsideWrite.detail, core.GATE_3_MUTATION_NOTICE);
+});
+
+test('a worktree binding whose spec marker links outside the spec roots is ignored', (t) => {
+  const { worktreeRoot, firstSpecFolderRel } = makeGitWorktreeFixture(t);
+  const sessionA = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the first change', sessionID: sessionA, projectDir: worktreeRoot });
+  core.classifyIntent({
+    prompt: `B, ${firstSpecFolderRel}`, sessionID: sessionA, projectDir: worktreeRoot,
+  });
+  mkdirSync(join(worktreeRoot, 'src'), { recursive: true });
+  writeFileSync(join(worktreeRoot, 'src', 'feature.md'), '# Not a spec\n');
+  const markerPath = join(worktreeRoot, firstSpecFolderRel, 'spec.md');
+  rmSync(markerPath, { force: true });
+  symlinkSync(join(worktreeRoot, 'src', 'feature.md'), markerPath);
+
+  const sessionB = nextSessionID();
+  const classify = core.classifyIntent({
+    prompt: 'implement with a relinked marker', sessionID: sessionB, projectDir: worktreeRoot,
+  });
+  assert.equal(classify.status, 'open');
+  assert.equal(classify.question, core.GATE_3_QUESTION);
+  const write = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID: sessionB, projectDir: worktreeRoot, env: {},
+  });
+  assert.equal(write.decision, 'advise');
+  assert.equal(write.detail, core.GATE_3_MUTATION_NOTICE);
+});
+
+test('a worktree binding through a symlinked specs root keeps today\'s notice', (t) => {
+  const { worktreeRoot, firstSpecFolderRel } = makeGitWorktreeFixture(t);
+  const sessionA = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the first change', sessionID: sessionA, projectDir: worktreeRoot });
+  const answered = core.classifyIntent({
+    prompt: `B, ${firstSpecFolderRel}`, sessionID: sessionA, projectDir: worktreeRoot,
+  });
+  assert.deepEqual(answered, { status: 'satisfied', question: null });
+
+  const externalRoot = mkdtempSync(join(tmpdir(), 'spec-gate-external-'));
+  t.after(() => cleanup(externalRoot));
+  const externalSpecsRoot = join(externalRoot, 'specs');
+  const externalPacket = join(externalSpecsRoot, firstSpecFolderRel.slice('specs/'.length));
+  mkdirSync(externalPacket, { recursive: true });
+  writeFileSync(join(externalPacket, 'spec.md'), '# External Spec\n\n| **Status** | Active |\n');
+  writeFileSync(join(externalPacket, 'description.json'), '{}\n');
+  writeFileSync(join(externalPacket, 'graph-metadata.json'), '{}\n');
+  rmSync(join(worktreeRoot, 'specs'), { recursive: true, force: true });
+  symlinkSync(externalSpecsRoot, join(worktreeRoot, 'specs'), 'dir');
+
+  const sessionB = nextSessionID();
+  const classified = core.classifyIntent({
+    prompt: 'implement a later worktree change', sessionID: sessionB, projectDir: worktreeRoot,
+  });
+  assert.equal(classified.status, 'open');
+  assert.equal(classified.question, core.GATE_3_QUESTION);
+  const mutation = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID: sessionB, projectDir: worktreeRoot, env: {},
+  });
+  assert.equal(mutation.decision, 'advise');
+  assert.equal(mutation.detail, core.GATE_3_MUTATION_NOTICE);
+  assert.equal(mutation.autoBound, undefined);
+});
+
+test('worktree path answers rebind while skip leaves the shared binding unchanged', (t) => {
+  const { worktreeRoot, firstSpecFolderRel, secondSpecFolderRel } = makeGitWorktreeFixture(t);
+  const stateDir = core.resolveGuardPaths(worktreeRoot).stateDir;
+  const bindingPath = join(stateDir, 'worktree-binding.json');
+
+  const sessionA = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the first change', sessionID: sessionA, projectDir: worktreeRoot });
+  core.classifyIntent({
+    prompt: `B, ${firstSpecFolderRel}`, sessionID: sessionA, projectDir: worktreeRoot,
+  });
+
+  const selfBindingSession = nextSessionID();
+  const selfBound = core.classifyIntent({
+    prompt: `implement work in ${firstSpecFolderRel}`,
+    sessionID: selfBindingSession,
+    projectDir: worktreeRoot,
+  });
+  assert.deepEqual(selfBound, { status: 'satisfied', question: null });
+  assert.equal(JSON.parse(readFileSync(bindingPath, 'utf8')).path, firstSpecFolderRel);
+
+  const dialogSession = nextSessionID();
+  assert.equal(core.writeGateStateAtomic(stateDir, dialogSession, { status: 'open' }), true);
+  const dialogBinding = core.bindGate3Answer({
+    answer: { type: 'binding', path: secondSpecFolderRel },
+    sessionID: dialogSession,
+    projectDir: worktreeRoot,
+    env: {},
+  });
+  assert.equal(dialogBinding.accepted, true);
+  assert.equal(JSON.parse(readFileSync(bindingPath, 'utf8')).path, secondSpecFolderRel);
+
+  const rebindSession = nextSessionID();
+  const inherited = core.classifyIntent({
+    prompt: 'implement another change', sessionID: rebindSession, projectDir: worktreeRoot,
+  });
+  assert.deepEqual(inherited, { status: 'satisfied', question: null });
+  assert.equal(core.readGateState(stateDir, rebindSession).boundSpecFolder.source, 'worktree_binding');
+  const rebound = core.classifyIntent({
+    prompt: `A, ${firstSpecFolderRel}`, sessionID: rebindSession, projectDir: worktreeRoot,
+  });
+  assert.deepEqual(rebound, { status: 'satisfied', question: null });
+  assert.deepEqual(core.readGateState(stateDir, rebindSession).boundSpecFolder, {
+    path: firstSpecFolderRel,
+    source: 'prior_answer',
+  });
+  assert.equal(JSON.parse(readFileSync(bindingPath, 'utf8')).path, firstSpecFolderRel);
+
+  const skipSession = nextSessionID();
+  const skipInherited = core.classifyIntent({
+    prompt: 'implement after rebind', sessionID: skipSession, projectDir: worktreeRoot,
+  });
+  assert.deepEqual(skipInherited, { status: 'satisfied', question: null });
+  const bindingBeforeSkip = readFileSync(bindingPath, 'utf8');
+  const skipped = core.classifyIntent({ prompt: 'skip', sessionID: skipSession, projectDir: worktreeRoot });
+  assert.equal(skipped.status, 'skipped');
+  assert.equal(core.readGateState(stateDir, skipSession).status, 'skipped');
+  assert.equal(readFileSync(bindingPath, 'utf8'), bindingBeforeSkip);
+
+  const programmaticSkipSession = nextSessionID();
+  assert.equal(core.writeGateStateAtomic(stateDir, programmaticSkipSession, { status: 'open' }), true);
+  const programmaticSkip = core.bindGate3Answer({
+    answer: { type: 'skip' },
+    sessionID: programmaticSkipSession,
+    projectDir: worktreeRoot,
+    env: {},
+  });
+  assert.equal(programmaticSkip.status, 'skipped');
+  assert.equal(readFileSync(bindingPath, 'utf8'), bindingBeforeSkip);
+
+  const detectedSession = nextSessionID();
+  assert.equal(core.writeGateStateAtomic(stateDir, detectedSession, {
+    status: 'satisfied',
+    boundSpecFolder: { path: secondSpecFolderRel, source: 'detected' },
+  }), true);
+  const detectedRebind = core.classifyIntent({
+    prompt: `C, ${firstSpecFolderRel}`, sessionID: detectedSession, projectDir: worktreeRoot,
+  });
+  assert.deepEqual(detectedRebind, { status: 'satisfied', question: null });
+  assert.deepEqual(core.readGateState(stateDir, detectedSession).boundSpecFolder, {
+    path: firstSpecFolderRel,
+    source: 'prior_answer',
+  });
+  assert.equal(JSON.parse(readFileSync(bindingPath, 'utf8')).path, firstSpecFolderRel);
+});
+
+test('one uncommitted changed packet auto-binds and announces once', (t) => {
+  const { repoRoot, candidateSpecFolderRel } = makeGitWorktreeFixture(t);
+  const changedPath = `${candidateSpecFolderRel}/uncommitted-change`;
+  addUncommittedFile(repoRoot, changedPath);
+  stageUncommittedFile(repoRoot, changedPath);
+  const sessionID = nextSessionID();
+  const opened = core.classifyIntent({
+    prompt: 'implement the changed packet', sessionID, projectDir: repoRoot,
+  });
+  assert.equal(opened.status, 'open');
+
+  const firstWrite = core.runEnforceGate({
+    tool: 'write',
+    filePath: 'src/login.ts',
+    sessionID,
+    projectDir: repoRoot,
+    env: {},
+    runtimeKey: 'test-runtime',
+  });
+  assert.equal(firstWrite.decision, 'advise');
+  assert.equal(firstWrite.detail, core.boundNotice(
+    candidateSpecFolderRel,
+    'the only spec folder changed on this branch',
+  ));
+  assert.ok(firstWrite.detail.startsWith(core.GATE_3_BOUND_NOTICE_PREFIX));
+  assert.equal(firstWrite.autoBound, true);
+  assert.equal(firstWrite.wouldDeny, false);
+
+  const stateDir = core.resolveGuardPaths(repoRoot).stateDir;
+  const state = core.readGateState(stateDir, sessionID);
+  assert.equal(state.status, 'satisfied');
+  assert.deepEqual(state.boundSpecFolder, { path: candidateSpecFolderRel, source: 'detected' });
+  assert.equal(state.validatedResolvedPath, realpathSync(join(repoRoot, candidateSpecFolderRel)));
+  assert.match(readFileSync(join(stateDir, 'spec-gate-warnings.log'), 'utf8'), / \| auto-bound$/m);
+
+  firstWrite.observe();
+  const secondWrite = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID, projectDir: repoRoot, env: {},
+  });
+  assert.equal(secondWrite.decision, 'allow');
+  assert.equal(secondWrite.detail, null);
+});
+
+test('a packet changed in the branch diff is detected without working-tree changes', (t) => {
+  const { repoRoot, candidateSpecFolderRel, runGit } = makeGitWorktreeFixture(t);
+  const changedPath = `${candidateSpecFolderRel}/branch-change`;
+  runGit(['checkout', '-b', 'feature-changes']);
+  addUncommittedFile(repoRoot, changedPath);
+  runGit(['add', '-f', '--', changedPath]);
+  runGit([
+    '-c', 'user.name=Spec Gate Tests',
+    '-c', 'user.email=spec-gate-tests@example.invalid',
+    '-c', 'commit.gpgsign=false',
+    'commit', '-m', 'Change one packet on the branch',
+  ]);
+
+  const sessionID = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the branch change', sessionID, projectDir: repoRoot });
+  const result = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID, projectDir: repoRoot, env: {},
+  });
+  assert.equal(result.decision, 'advise');
+  assert.equal(result.autoBound, true);
+  assert.equal(result.detail, core.boundNotice(
+    candidateSpecFolderRel,
+    'the only spec folder changed on this branch',
+  ));
+});
+
+test('two changed packets keep the spec-folder question', (t) => {
+  const { repoRoot, candidateSpecFolderRel, firstSpecFolderRel } = makeGitWorktreeFixture(t);
+  const candidateChange = `${candidateSpecFolderRel}/uncommitted-change`;
+  const firstPacketChange = `${firstSpecFolderRel}/uncommitted-change`;
+  addUncommittedFile(repoRoot, candidateChange);
+  addUncommittedFile(repoRoot, firstPacketChange);
+  stageUncommittedFile(repoRoot, candidateChange);
+  stageUncommittedFile(repoRoot, firstPacketChange);
+  const sessionID = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the changed packets', sessionID, projectDir: repoRoot });
+
+  const result = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID, projectDir: repoRoot, env: {},
+  });
+  assert.equal(result.decision, 'advise');
+  assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+  assert.equal(result.autoBound, undefined);
+  assert.equal(core.readGateState(core.resolveGuardPaths(repoRoot).stateDir, sessionID).status, 'open');
+});
+
+test('detection skips a packet whose spec marker is a symlink outside the repository', (t) => {
+  const { repoRoot, candidateSpecFolderRel, firstSpecFolderRel } = makeGitWorktreeFixture(t);
+  const externalRoot = mkdtempSync(join(tmpdir(), 'spec-gate-marker-'));
+  t.after(() => cleanup(externalRoot));
+  const externalSpec = join(externalRoot, 'spec.md');
+  writeFileSync(externalSpec, '# External Spec\n\n| **Status** | Active |\n');
+  rmSync(join(repoRoot, candidateSpecFolderRel, 'spec.md'));
+  symlinkSync(externalSpec, join(repoRoot, candidateSpecFolderRel, 'spec.md'), 'file');
+
+  const symlinkPacketChange = `${candidateSpecFolderRel}/uncommitted-change`;
+  const validPacketChange = `${firstSpecFolderRel}/uncommitted-change`;
+  addUncommittedFile(repoRoot, symlinkPacketChange);
+  addUncommittedFile(repoRoot, validPacketChange);
+  stageUncommittedFile(repoRoot, symlinkPacketChange);
+  stageUncommittedFile(repoRoot, validPacketChange);
+  const sessionID = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the changed packet', sessionID, projectDir: repoRoot });
+
+  const result = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID, projectDir: repoRoot, env: {},
+  });
+  assert.equal(result.autoBound, true);
+  assert.equal(result.detail, core.boundNotice(
+    firstSpecFolderRel,
+    'the only spec folder changed on this branch',
+  ));
+});
+
+test('zero changed packets keep the spec-folder question', (t) => {
+  const { repoRoot } = makeGitWorktreeFixture(t);
+  const sessionID = nextSessionID();
+  core.classifyIntent({ prompt: 'implement a change without packet edits', sessionID, projectDir: repoRoot });
+
+  const result = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID, projectDir: repoRoot, env: {},
+  });
+  assert.equal(result.decision, 'advise');
+  assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+  assert.equal(result.autoBound, undefined);
+});
+
+test('archived packet changes are ignored during candidate detection', (t) => {
+  const { repoRoot, archivedSpecFolderRel } = makeGitWorktreeFixture(t);
+  const changedPath = `${archivedSpecFolderRel}/uncommitted-change`;
+  addUncommittedFile(repoRoot, changedPath);
+  stageUncommittedFile(repoRoot, changedPath);
+  const sessionID = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the archive maintenance', sessionID, projectDir: repoRoot });
+
+  const result = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID, projectDir: repoRoot, env: {},
+  });
+  assert.equal(result.decision, 'advise');
+  assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+  assert.equal(result.autoBound, undefined);
+});
+
+test('a detected candidate is advised instead of denied when enforce is on', (t) => {
+  const { repoRoot, candidateSpecFolderRel } = makeGitWorktreeFixture(t);
+  const changedPath = `${candidateSpecFolderRel}/uncommitted-change`;
+  addUncommittedFile(repoRoot, changedPath);
+  stageUncommittedFile(repoRoot, changedPath);
+  const sessionID = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the changed packet', sessionID, projectDir: repoRoot });
+
+  const result = core.evaluateMutation({
+    tool: 'write',
+    filePath: 'src/login.ts',
+    sessionID,
+    projectDir: repoRoot,
+    env: { [core.ENFORCE_ENV]: '1' },
+  });
+  assert.equal(result.decision, 'advise');
+  assert.equal(result.detail, core.boundNotice(
+    candidateSpecFolderRel,
+    'the only spec folder changed on this branch',
+  ));
+  assert.equal(result.autoBound, true);
+  assert.equal(result.wouldDeny, false);
+});
+
+test('a non-Git project keeps the spec-folder question', () => {
+  const { root } = makeWorkspace();
+  try {
+    const sessionID = nextSessionID();
+    core.classifyIntent({ prompt: 'implement the login change', sessionID, projectDir: root });
+
+    const result = core.evaluateMutation({
+      tool: 'write', filePath: 'src/login.ts', sessionID, projectDir: root, env: {},
+    });
+    assert.equal(result.decision, 'advise');
+    assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+    assert.equal(result.autoBound, undefined);
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('a detected binding can be rebound to a different valid spec folder', (t) => {
+  const { repoRoot, candidateSpecFolderRel, secondSpecFolderRel } = makeGitWorktreeFixture(t);
+  const changedPath = `${candidateSpecFolderRel}/uncommitted-change`;
+  addUncommittedFile(repoRoot, changedPath);
+  stageUncommittedFile(repoRoot, changedPath);
+  const sessionID = nextSessionID();
+  core.classifyIntent({ prompt: 'implement the changed packet', sessionID, projectDir: repoRoot });
+  const firstWrite = core.evaluateMutation({
+    tool: 'write', filePath: 'src/login.ts', sessionID, projectDir: repoRoot, env: {},
+  });
+  assert.equal(firstWrite.autoBound, true);
+
+  const rebound = core.classifyIntent({
+    prompt: `C, ${secondSpecFolderRel}`, sessionID, projectDir: repoRoot,
+  });
+  assert.deepEqual(rebound, { status: 'satisfied', question: null });
+  assert.deepEqual(core.readGateState(core.resolveGuardPaths(repoRoot).stateDir, sessionID).boundSpecFolder, {
+    path: secondSpecFolderRel,
+    source: 'prior_answer',
+  });
+});
+
+test('measureEditLines covers string pairs, edit arrays and patch forms', () => {
+  assert.deepEqual(core.measureEditLines({ old_string: 'one\ntwo', new_string: 'replacement' }), {
+    lines: 3, files: 1, newFile: false,
+  });
+  assert.deepEqual(core.measureEditLines({ oldString: 'one', newString: 'replacement\nsecond' }), {
+    lines: 3, files: 1, newFile: false,
+  });
+  assert.deepEqual(core.measureEditLines({ edits: [
+    { old_string: 'one', new_string: 'replacement\nsecond' },
+    { oldString: 'first\nsecond', newString: 'replacement' },
+  ] }), { lines: 6, files: 1, newFile: false });
+  assert.deepEqual(core.measureEditLines({
+    old_string: 'before\nold\nafter one\nafter two',
+    new_string: 'before\nnew\nafter one\nafter two',
+  }), { lines: 2, files: 1, newFile: false });
+  assert.deepEqual(core.measureEditLines({
+    old_string: 'old one\nold two\nold three\nold four\nold five\nold six',
+    new_string: 'new one\nnew two\nnew three\nnew four\nnew five\nnew six',
+  }), { lines: 12, files: 1, newFile: false });
+  assert.deepEqual(core.measureEditLines({ old_string: 'same\ncontext', new_string: 'same\ncontext' }), {
+    lines: 0, files: 1, newFile: false,
+  });
+
+  assert.deepEqual(core.measureEditLines({ patch: [
+    '*** Begin Patch',
+    '*** Update File: src/one.js',
+    '@@',
+    '-old',
+    '+new',
+    '---',
+    '+++',
+    '*** End Patch',
+  ].join('\n') }), { lines: 2, files: 1, newFile: false });
+  assert.deepEqual(core.measureEditLines({ input: '*** Begin Patch\n*** Update File: src/one.js\n+one\n*** End Patch' }), {
+    lines: 1, files: 1, newFile: false,
+  });
+  assert.deepEqual(core.measureEditLines({ command: [
+    'diff --git a/src/one.js b/src/one.js',
+    '--- a/src/one.js',
+    '+++ b/src/one.js',
+    '@@',
+    '-old',
+    '+new',
+  ].join('\n') }), { lines: 2, files: 1, newFile: false });
+
+  assert.deepEqual(core.measureEditLines({ patch: [
+    'diff --git a/src/one.js b/src/one.js',
+    '-old one',
+    '+new one',
+    'diff --git a/src/two.js b/src/two.js',
+    '-old two',
+    '+new two',
+  ].join('\n') }), { lines: 4, files: 2, newFile: false });
+  assert.deepEqual(core.measureEditLines({ patch: '*** Begin Patch\n*** Add File: src/new.js\n+new file\n*** End Patch' }), {
+    lines: 1, files: 1, newFile: true,
+  });
+  assert.deepEqual(core.measureEditLines({ patch: 'diff --git a/src/new.js b/src/new.js\n--- /dev/null\n+++ b/src/new.js\n+new file' }), {
+    lines: 1, files: 1, newFile: true,
+  });
+  assert.equal(core.measureEditLines({ patch: '*** Begin Patch\n*** Delete File: src/old.js\n*** End Patch' }).newFile, true);
+  assert.equal(core.measureEditLines({ command: [
+    'diff --git a/src/old.js b/src/new.js',
+    'similarity index 100%',
+    'rename from src/old.js',
+    'rename to src/new.js',
+  ].join('\n') }).newFile, true);
+  assert.equal(core.measureEditLines({ content: 'whole file contents' }), null);
+  assert.equal(core.measureEditLines({}), null);
+});
+
+function runMeasuredMutation(root, sessionID, toolInput, overrides = {}) {
+  return core.runEnforceGate({
+    tool: 'edit',
+    filePath: 'src/login.ts',
+    toolInput,
+    sessionID,
+    projectDir: root,
+    env: {},
+    runtimeKey: 'test',
+    ...overrides,
+  });
+}
+
+test('trivial skip allows one small edit, logs it and leaves delivery untouched', () => {
+  const { root } = makeWorkspace();
+  try {
+    const sessionID = nextSessionID();
+    openGateOn(root, sessionID);
+
+    const result = runMeasuredMutation(root, sessionID, { old_string: 'old', new_string: 'new' });
+    assert.equal(result.decision, 'allow');
+    assert.equal(result.trivialSkip, true);
+    assert.equal(result.wouldDeny, false);
+    assert.equal(result.gateOpenUndelivered, false);
+
+    const { stateDir } = core.resolveGuardPaths(root);
+    const state = core.readGateState(stateDir, sessionID);
+    assert.equal(state.status, 'open');
+    assert.equal(state.trivialFile, realpathSync(join(root, 'src', 'login.ts')));
+    assert.equal(state.trivialLines, 2);
+    assert.equal(state.questionDeliveredAtMs, undefined);
+    assert.equal(state.questionDeliveredChannel, undefined);
+    assert.equal(state.questionDeliveredCount, undefined);
+    assert.match(readFileSync(join(stateDir, 'spec-gate-warnings.log'), 'utf8'), / \| trivial-skip$/m);
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('six replaced lines count as twelve and exceed the default trivial limit', () => {
+  const { root } = makeWorkspace();
+  try {
+    const sessionID = nextSessionID();
+    openGateOn(root, sessionID);
+    const result = runMeasuredMutation(root, sessionID, {
+      old_string: 'old one\nold two\nold three\nold four\nold five\nold six',
+      new_string: 'new one\nnew two\nnew three\nnew four\nnew five\nnew six',
+    });
+    assert.equal(result.decision, 'advise');
+    assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+    assert.equal(result.trivialSkip, undefined);
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('reordered lines count as changed and exceed the default trivial limit', () => {
+  const { root } = makeWorkspace();
+  try {
+    const sessionID = nextSessionID();
+    openGateOn(root, sessionID);
+    const original = 'ABCDEFGHIJKL'.split('');
+    const reordered = ['X', ...original.slice(1).reverse()];
+    const result = runMeasuredMutation(root, sessionID, {
+      old_string: original.join('\n'),
+      new_string: reordered.join('\n'),
+    });
+    assert.equal(result.decision, 'advise');
+    assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+    assert.equal(result.trivialSkip, undefined);
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('delete and rename patches are never trivial', () => {
+  const { root } = makeWorkspace();
+  try {
+    const sessionID = nextSessionID();
+    openGateOn(root, sessionID);
+    const patches = [
+      { patch: '*** Begin Patch\n*** Delete File: src/login.ts\n*** End Patch' },
+      { patch: '*** Begin Patch\n*** Update File: src/login.ts\n*** Move to: src/login-renamed.ts\n*** End Patch' },
+      { patch: [
+        'diff --git a/src/login.ts b/src/login.ts',
+        'deleted file mode 100644',
+        '--- a/src/login.ts',
+        '+++ /dev/null',
+      ].join('\n') },
+      { command: [
+        'diff --git a/src/login.ts b/src/login-renamed.ts',
+        'similarity index 100%',
+        'rename from src/login.ts',
+        'rename to src/login-renamed.ts',
+      ].join('\n') },
+    ];
+    for (const patch of patches) {
+      const measured = core.measureEditLines(patch);
+      assert.equal(measured.lines, 0);
+      assert.equal(measured.newFile, true);
+      const result = runMeasuredMutation(root, sessionID, patch);
+      assert.equal(result.decision, 'advise');
+      assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+      assert.equal(result.trivialSkip, undefined);
+    }
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('zero changed lines never qualify for a trivial skip', () => {
+  const { root } = makeWorkspace();
+  try {
+    const sessionID = nextSessionID();
+    openGateOn(root, sessionID);
+    const result = runMeasuredMutation(root, sessionID, {
+      old_string: 'same\ncontext',
+      new_string: 'same\ncontext',
+    });
+    assert.equal(result.decision, 'advise');
+    assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+    assert.equal(result.trivialSkip, undefined);
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('trivial skip total over the limit returns the existing notice', () => {
+  const { root } = makeWorkspace();
+  try {
+    const sessionID = nextSessionID();
+    openGateOn(root, sessionID);
+    assert.equal(runMeasuredMutation(root, sessionID, { old_string: 'old', new_string: 'new' }).trivialSkip, true);
+
+    const result = runMeasuredMutation(root, sessionID, {
+      old_string: 'one',
+      new_string: Array.from({ length: 10 }, (_, index) => `line ${index + 1}`).join('\n'),
+    });
+    assert.equal(result.decision, 'advise');
+    assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+    assert.equal(result.trivialSkip, undefined);
+    assert.equal(core.readGateState(core.resolveGuardPaths(root).stateDir, sessionID).trivialLines, 2);
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('trivial skip is limited to one resolved target file', () => {
+  const { root } = makeWorkspace();
+  writeFileSync(join(root, 'src', 'second.ts'), '// second file\n');
+  try {
+    const sessionID = nextSessionID();
+    openGateOn(root, sessionID);
+    assert.equal(runMeasuredMutation(root, sessionID, { old_string: 'old', new_string: 'new' }).trivialSkip, true);
+
+    const result = runMeasuredMutation(root, sessionID, { old_string: 'old', new_string: 'new' }, {
+      filePath: 'src/second.ts',
+    });
+    assert.equal(result.decision, 'advise');
+    assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('trivial skip requires the target file to exist', () => {
+  const { root } = makeWorkspace();
+  try {
+    const sessionID = nextSessionID();
+    openGateOn(root, sessionID);
+
+    const result = runMeasuredMutation(root, sessionID, { old_string: 'old', new_string: 'new' }, {
+      filePath: 'src/missing.ts',
+    });
+    assert.equal(result.decision, 'advise');
+    assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('trivial line limit zero disables the skip and non-integers use the default', () => {
+  const { root } = makeWorkspace();
+  try {
+    const disabledSession = nextSessionID();
+    openGateOn(root, disabledSession);
+    const disabled = runMeasuredMutation(root, disabledSession, { old_string: 'old', new_string: 'new' }, {
+      env: { SYSTEM_SPEC_GATE_TRIVIAL_MAX_LINES: '0' },
+    });
+    assert.equal(disabled.decision, 'advise');
+    assert.equal(disabled.detail, core.GATE_3_MUTATION_NOTICE);
+
+    const defaultSession = nextSessionID();
+    openGateOn(root, defaultSession);
+    const defaultLimit = runMeasuredMutation(root, defaultSession, { old_string: 'old', new_string: 'new' }, {
+      env: { SYSTEM_SPEC_GATE_TRIVIAL_MAX_LINES: 'invalid' },
+    });
+    assert.equal(defaultLimit.decision, 'allow');
+    assert.equal(defaultLimit.trivialSkip, true);
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('trivial skip stays allowed when enforcement is enabled', () => {
+  const { root } = makeWorkspace();
+  try {
+    const sessionID = nextSessionID();
+    openGateOn(root, sessionID);
+
+    const result = runMeasuredMutation(root, sessionID, { old_string: 'old', new_string: 'new' }, {
+      env: { [core.ENFORCE_ENV]: '1' },
+    });
+    assert.equal(result.decision, 'allow');
+    assert.equal(result.trivialSkip, true);
+    assert.notEqual(result.decision, 'deny');
+  } finally {
+    cleanup(root);
+  }
+});
+
+test('missing tool input keeps the existing notice', () => {
+  const { root } = makeWorkspace();
+  try {
+    const sessionID = nextSessionID();
+    openGateOn(root, sessionID);
+
+    const result = runMeasuredMutation(root, sessionID, undefined);
+    assert.equal(result.decision, 'advise');
+    assert.equal(result.detail, core.GATE_3_MUTATION_NOTICE);
   } finally {
     cleanup(root);
   }

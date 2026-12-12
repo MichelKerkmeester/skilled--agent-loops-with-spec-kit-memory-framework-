@@ -29,7 +29,7 @@ async function main() {
   const sessionID = payload?.session_id;
   const projectDir = payload?.cwd || process.env.CLAUDE_PROJECT_DIR || process.cwd();
   const filePath = filePathFrom(payload?.tool_input, projectDir);
-  const result = guardCore.runEnforceGate({ tool, filePath, sessionID, projectDir, env: process.env, runtimeKey: 'claude' });
+  const result = guardCore.runEnforceGate({ tool, filePath, toolInput: payload?.tool_input, sessionID, projectDir, env: process.env, runtimeKey: 'claude' });
   if (result.decision === 'deny') {
     process.stdout.write(JSON.stringify({
       hookSpecificOutput: {

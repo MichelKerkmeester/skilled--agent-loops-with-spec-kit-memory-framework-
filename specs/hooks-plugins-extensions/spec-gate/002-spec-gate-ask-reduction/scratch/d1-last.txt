@@ -1,0 +1,5 @@
+I couldn’t start the workspace command host. Each attempt timed out before opening a shell, and the computer interface denied access to Terminal and the code editor. No repository files were read or changed. The trigger lookup, system-spec-kit workflow, and requested verification could not run.
+
+Please restore the workspace command host and resend the task.
+
+FILES CHANGED: none, TESTS: 0/0 (not run), EXIT: unavailable

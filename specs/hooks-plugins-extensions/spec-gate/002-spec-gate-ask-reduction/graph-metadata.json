@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "packet_id": "hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction",
+  "spec_folder": "hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction",
+  "parent_id": "hooks-plugins-extensions/spec-gate",
+  "children_ids": [],
+  "manual": {
+    "depends_on": [],
+    "supersedes": [],
+    "related_to": []
+  },
+  "derived": {
+    "trigger_phrases": [
+      "spec gate ask reduction",
+      "gate 3 asks too often",
+      "spec folder question noise gpt",
+      "worktree spec folder binding",
+      "trivial edit gate skip",
+      "spec gate ask reduction plan",
+      "spec gate ask reduction tasks",
+      "spec gate ask reduction acceptance criteria",
+      "spec gate ask reduction decisions",
+      "hook as sole gate 3 asker",
+      "worktree binding decision",
+      "spec gate ask reduction implementation summary"
+    ],
+    "key_topics": [
+      "spec",
+      "gate",
+      "ask",
+      "reduction",
+      "asks",
+      "too",
+      "often",
+      "folder",
+      "question",
+      "noise",
+      "gpt",
+      "worktree"
+    ],
+    "importance_tier": "important",
+    "status": "draft",
+    "key_files": [
+      "spec.md",
+      "plan.md",
+      "tasks.md",
+      "acceptance-criteria.md",
+      "decision-record.md",
+      "implementation-summary.md",
+      ".skilled/commands/doctor/assets/agents-md-manifest.json",
+      ".skilled/skills/system-spec-kit/SKILL.md",
+      ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs",
+      ".skilled/skills/system-spec-kit/runtime/hooks/dsh/spec-gate-enforce.mjs",
+      ".skilled/skills/system-spec-kit/runtime/hooks/pi/spec-gate-enforce.ts",
+      ".opencode/plugins/system-spec-gate.js",
+      ".vibe/plugins/repo-guards/spec-gate.mjs",
+      ".skilled/hooks/spec-gate/tests/dsh-spec-gate.test.mjs",
+      ".opencode/plugins/tests/system-spec-gate.test.cjs",
+      ".vibe/plugins/repo-guards/tests/spec-gate.test.mjs",
+      "runtime/tests/spec-gate-pi-extension.vitest.ts",
+      ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs",
+      ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-codex.test.mjs",
+      ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/README.md"
+    ],
+    "entities": [
+      {
+        "name": "spec.md",
+        "kind": "doc",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "plan.md",
+        "kind": "doc",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "tasks.md",
+        "kind": "doc",
+        "path": "tasks.md",
+        "source": "derived"
+      },
+      {
+        "name": "acceptance-criteria.md",
+        "kind": "doc",
+        "path": "acceptance-criteria.md",
+        "source": "derived"
+      },
+      {
+        "name": "decision-record.md",
+        "kind": "doc",
+        "path": "decision-record.md",
+        "source": "derived"
+      },
+      {
+        "name": "implementation-summary.md",
+        "kind": "doc",
+        "path": "implementation-summary.md",
+        "source": "derived"
+      },
+      {
+        "name": "agents-md-manifest.json",
+        "kind": "config",
+        "path": ".skilled/commands/doctor/assets/agents-md-manifest.json",
+        "source": "derived"
+      },
+      {
+        "name": "SKILL.md",
+        "kind": "doc",
+        "path": ".skilled/skills/system-spec-kit/SKILL.md",
+        "source": "derived"
+      },
+      {
+        "name": "spec-gate-core.mjs",
+        "kind": "file",
+        "path": ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs",
+        "source": "derived"
+      },
+      {
+        "name": "spec-gate-enforce.mjs",
+        "kind": "file",
+        "path": ".skilled/skills/system-spec-kit/runtime/hooks/dsh/spec-gate-enforce.mjs",
+        "source": "derived"
+      },
+      {
+        "name": "spec-gate-enforce.ts",
+        "kind": "code",
+        "path": ".skilled/skills/system-spec-kit/runtime/hooks/pi/spec-gate-enforce.ts",
+        "source": "derived"
+      },
+      {
+        "name": "system-spec-gate.js",
+        "kind": "code",
+        "path": ".opencode/plugins/system-spec-gate.js",
+        "source": "derived"
+      },
+      {
+        "name": "spec-gate.mjs",
+        "kind": "file",
+        "path": ".vibe/plugins/repo-guards/spec-gate.mjs",
+        "source": "derived"
+      },
+      {
+        "name": "dsh-spec-gate.test.mjs",
+        "kind": "file",
+        "path": ".skilled/hooks/spec-gate/tests/dsh-spec-gate.test.mjs",
+        "source": "derived"
+      },
+      {
+        "name": "system-spec-gate.test.cjs",
+        "kind": "file",
+        "path": ".opencode/plugins/tests/system-spec-gate.test.cjs",
+        "source": "derived"
+      },
+      {
+        "name": "spec-gate.test.mjs",
+        "kind": "file",
+        "path": ".vibe/plugins/repo-guards/tests/spec-gate.test.mjs",
+        "source": "derived"
+      },
+      {
+        "name": "spec-gate-pi-extension.vitest.ts",
+        "kind": "test",
+        "path": "runtime/tests/spec-gate-pi-extension.vitest.ts",
+        "source": "derived"
+      },
+      {
+        "name": "spec-gate-core.test.mjs",
+        "kind": "file",
+        "path": ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs",
+        "source": "derived"
+      },
+      {
+        "name": "spec-gate-codex.test.mjs",
+        "kind": "file",
+        "path": ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-codex.test.mjs",
+        "source": "derived"
+      },
+      {
+        "name": "README.md",
+        "kind": "doc",
+        "path": ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/README.md",
+        "source": "derived"
+      },
+      {
+        "name": "Feature Specification",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Key Decisions",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Critical Dependencies",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Problem Statement The",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      }
+    ],
+    "causal_summary": "The AGENTS.md Gate 3 section tells the model to pass every gate \"BEFORE using ANY tool\" and to re-evaluate on each user message, and it lists four options, five exception classes and a classifier contract",
+    "created_at": "2026-12-12T07:52:56Z",
+    "last_save_at": "2026-12-12T13:22:21.548Z",
+    "save_lineage": "same_pass",
+    "last_accessed_at": null,
+    "source_docs": [
+      "spec.md",
+      "plan.md",
+      "tasks.md",
+      "acceptance-criteria.md",
+      "decision-record.md",
+      "implementation-summary.md"
+    ],
+    "source_fingerprint": "sha256:33564452b66402852f8554710d89977bc0e194a78071676d4d43f551e3052a46",
+    "source_fingerprint_docset": 3,
+    "source_doc_hashes": {
+      "spec.md": "a5350c7d9fef52d33637a311535332318bd3a55d83cb0e4338c509962279053c",
+      "plan.md": "afcab15bb3bc2598043b5f7c20f2db05c1d725a68183bcb102d0d8e148a5902a",
+      "tasks.md": "6223ab4c76bca17a62323e93d73fb4a84ed047f99ae0f6d084a1596ca74db7e5",
+      "decision-record.md": "f3b3b40980c655af18a87fd11cbf5e2eb433a3963145081f6e3800d1c448a3af",
+      "implementation-summary.md": "4d62c77d1e9332cf6d1ccd7350aa4e2870b3019a91299ef12eafa380541f7c20"
+    },
+    "last_active_at": null
+  }
+}

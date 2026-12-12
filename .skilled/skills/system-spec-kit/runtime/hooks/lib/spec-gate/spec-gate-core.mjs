@@ -22,9 +22,8 @@
 // ║          and returns allow/advise/deny -- deny only when the opt-in      ║
 // ║          enforce env is set. This module performs the atomic session-    ║
 // ║          state persistence and exposes an appendable warning log and a   ║
-// ║          throttled sweep, but it NEVER writes to stdout/stderr and NEVER ║
-// ║          appends its own log -- each runtime adapter owns transport and  ║
-// ║          decides whether/when to call the exported logging helpers.      ║
+// ║          throttled sweep, but it NEVER writes to stdout/stderr. Runtime  ║
+// ║          adapters own transport; the core records bounded trivial skips.║
 // ║          Every entrypoint fails OPEN: any unreadable/corrupt state, a    ║
 // ║          classifier throw, an unresolvable root, or an unexpected        ║
 // ║          argument shape resolves to allow/no-op with no side effects.    ║
@@ -34,6 +33,7 @@
 // 1. IMPORTS
 // ───────────────────────────────────────────────────────────────────
 
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import {
   buildDeliveryReceipt,
@@ -43,6 +43,7 @@ import {
 } from '../../../../../system-skilled-advisor/runtime/dist/runtime/lib/policy-plan.js';
 import {
   appendFileSync,
+  lstatSync,
   mkdirSync,
   readdirSync,
   readFileSync,
@@ -71,11 +72,13 @@ import { classifyPrompt, validateSpecFolderBinding } from '../../../../shared/di
 const RUNTIME_STATE_RELATIVE_PATH = '.skilled/skills/.state';
 const GATE_STATE_DIR_RELATIVE_PATH = `${RUNTIME_STATE_RELATIVE_PATH}/spec-gate`;
 const GATE_ARCHIVE_DIR_NAME = '.archive';
+const WORKTREE_BINDING_FILENAME = 'worktree-binding.json';
 const WARN_LOG_FILENAME = 'spec-gate-warnings.log';
 const WARN_LOG_BACKUP_SUFFIX = '.1';
 const WARN_LOG_MAX_BYTES_ENV = 'SYSTEM_SPEC_GATE_WARNING_LOG_MAX_BYTES';
+const TRIVIAL_MAX_LINES_ENV = 'SYSTEM_SPEC_GATE_TRIVIAL_MAX_LINES';
 const SWEEP_LOCK_DIR_NAME = '.sweep.lock';
-const STATE_TEMP_FILE_REGEX = /^[0-9a-f]+\.json\.\d+\.\d+\.tmp$/;
+const STATE_TEMP_FILE_REGEX = /^(?:[0-9a-f]+|worktree-binding)\.json\.\d+\.\d+\.tmp$/;
 
 /** Deny is opt-in: unset (default) means classify-and-advise only, never deny. */
 export const ENFORCE_ENV = 'SYSTEM_SPEC_GATE_ENFORCE';
@@ -161,6 +164,16 @@ export const GATE_3_QUESTION = [
   'C) Use a related spec folder, phase child or sub-track (new or existing), or a series parent for a different change to the same artifact as an existing packet in the same track (reply with its path, e.g. specs/<track>/<NNN-name> or specs/<parent>/<NNN-phase>)',
   'D) Skip (no spec folder needed for this change)',
 ].join('\n');
+
+export const GATE_3_BOUND_NOTICE_PREFIX = 'SPEC GATE: bound';
+
+export function boundNotice(path, reason) {
+  return [
+    `${GATE_3_BOUND_NOTICE_PREFIX} this session to ${path} (${reason}).`,
+    `Tell the operator in one line: "Using ${path}, say otherwise." Then continue.`,
+    'Do not ask the spec-folder question. A different spec path in a later message rebinds it.',
+  ].join('\n');
+}
 
 // The model-facing mutation-time notice. Deliberately NOT a bare question: a
 // question dropped into a turn reads as a blocking instruction to an
@@ -508,12 +521,22 @@ export function bindGate3Answer(request = {}) {
     if (!candidatePath) return reject('missing_path', 'open');
     const binding = acceptPriorAnswerBinding(candidatePath, projectDir);
     if (!binding.accepted) return reject('binding_rejected', 'open');
+    const answeredAtMs = Date.now();
     const wrote = writeGateStateAtomic(stateDir, safe.sessionID, {
       status: 'satisfied',
       boundSpecFolder: { path: candidatePath, source: 'prior_answer' },
       validatedResolvedPath: binding.resolvedAbsolutePath,
-      answeredAtMs: Date.now(),
+      answeredAtMs,
     });
+    if (wrote) {
+      writeWorktreeBindingIfLinked(
+        stateDir,
+        projectDir,
+        { path: candidatePath, source: 'prior_answer' },
+        binding.resolvedAbsolutePath,
+        answeredAtMs,
+      );
+    }
     return wrote
       ? { accepted: true, status: 'satisfied', resolvedPath: binding.resolvedAbsolutePath, reason: null }
       : reject('state_write_failed', 'open');
@@ -809,6 +832,42 @@ export function resolveGuardPaths(projectDir) {
   return { stateDir: join(dir, GATE_STATE_DIR_RELATIVE_PATH) };
 }
 
+/**
+ * Build Git arguments that suppress repository-configured fsmonitor hooks.
+ *
+ * @param {string[]} args
+ * @returns {string[]}
+ */
+export function gitCommandArgs(args) {
+  return ['-c', 'core.fsmonitor=false', ...args];
+}
+
+/**
+ * Return whether a repository path belongs to a linked Git worktree.
+ *
+ * @param {string} [projectDir]
+ * @returns {boolean}
+ */
+export function isLinkedWorktree(projectDir) {
+  try {
+    const workingDir = typeof projectDir === 'string' && projectDir.trim()
+      ? projectDir
+      : process.cwd();
+    const options = {
+      cwd: workingDir,
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+      timeout: 1000,
+    };
+    const gitDir = execFileSync('git', gitCommandArgs(['rev-parse', '--git-dir']), options).trim();
+    const commonDir = execFileSync('git', gitCommandArgs(['rev-parse', '--git-common-dir']), options).trim();
+    if (!gitDir || !commonDir) return false;
+    return resolve(workingDir, gitDir) !== resolve(workingDir, commonDir);
+  } catch (_) {
+    return false;
+  }
+}
+
 function gateStatePath(stateDir, sessionID) {
   return join(stateDir, `${sessionStateKey(sessionID)}.json`);
 }
@@ -859,6 +918,64 @@ export function writeGateStateAtomic(stateDir, sessionID, state) {
     // Fail open: a persistence error must never block the write it guards.
     return false;
   }
+}
+
+function readWorktreeBinding(stateDir) {
+  try {
+    const parsed = JSON.parse(readFileSync(join(stateDir, WORKTREE_BINDING_FILENAME), 'utf8'));
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+function writeWorktreeBindingAtomic(stateDir, binding) {
+  try {
+    mkdirSync(stateDir, { recursive: true });
+  } catch (_) {
+    return false;
+  }
+  const finalPath = join(stateDir, WORKTREE_BINDING_FILENAME);
+  const tempPath = `${finalPath}.${process.pid}.${Date.now()}.tmp`;
+  try {
+    writeFileSync(tempPath, `${JSON.stringify(binding, null, 2)}\n`, 'utf8');
+    renameSync(tempPath, finalPath);
+    return true;
+  } catch (_) {
+    try { unlinkSync(tempPath); } catch (_ignored) { /* best-effort cleanup */ }
+    return false;
+  }
+}
+
+function writeWorktreeBindingIfLinked(stateDir, projectDir, boundSpecFolder, validatedResolvedPath, boundAtMs) {
+  try {
+    if (!isLinkedWorktree(projectDir)) return false;
+    return writeWorktreeBindingAtomic(stateDir, {
+      path: boundSpecFolder.path,
+      validatedResolvedPath,
+      boundAtMs,
+      source: boundSpecFolder.source,
+    });
+  } catch (_) {
+    return false;
+  }
+}
+
+function readValidatedWorktreeBinding(stateDir, projectDir) {
+  if (!isLinkedWorktree(projectDir)) return null;
+  const stored = readWorktreeBinding(stateDir);
+  if (typeof stored?.path !== 'string') return null;
+  const requestedPacketPath = resolve(projectDir || process.cwd(), stored.path);
+  if (!packetAndSpecWithinSpecRoot(requestedPacketPath, projectDir)) return null;
+  const accepted = acceptPriorAnswerBinding(stored.path, projectDir);
+  if (
+    !accepted.accepted
+    || !accepted.resolvedAbsolutePath
+    || !packetAndSpecWithinSpecRoot(accepted.resolvedAbsolutePath, projectDir)
+  ) return null;
+  // Planned answers may be missing, but a reused binding must still name a live packet.
+  if (!directoryExists(accepted.resolvedAbsolutePath)) return null;
+  return { path: stored.path, validatedResolvedPath: accepted.resolvedAbsolutePath };
 }
 
 /**
@@ -968,11 +1085,10 @@ export function formatSpecGateEvent(event = {}) {
 
 /**
  * Append one advisory line to the bounded, rotated spec-gate warning log.
- * Adapter-invoked only -- classifyIntent/evaluateMutation never call this
- * themselves, so the core stays transport-free. `detail` is expected to
- * already be a composed, single-line payload (see formatSpecGateEvent
- * above); this still strips any stray newline so a careless caller can never
- * split one advisory into two log lines.
+ * Used by runtime adapters and by the core's bounded trivial-skip path.
+ * `detail` is expected to already be a composed, single-line payload (see
+ * formatSpecGateEvent above); this still strips any stray newline so a
+ * careless caller can never split one advisory into two log lines.
  */
 export function appendWarningLog(stateDir, detail) {
   const safeDetail = typeof detail === 'string' ? detail.replace(/[\r\n]+/g, ' ') : String(detail ?? '');
@@ -1088,7 +1204,7 @@ export function sweepStaleGateStates(stateDir, runtimeState) {
         continue;
       }
 
-      if (!entry.name.endsWith('.json')) continue;
+      if (!entry.name.endsWith('.json') || entry.name === WORKTREE_BINDING_FILENAME) continue;
       try {
         const fileStats = statSync(sourcePath);
         if (now - fileStats.mtimeMs <= activeRetentionMs) continue;
@@ -1186,24 +1302,19 @@ export function isAnswerAttempt(promptText) {
 }
 
 /**
- * Parse a candidate Gate-3 answer out of a user turn. The isOpen guard is
- * enforced HERE, not merely by convention at the call site, so a future
- * caller (or a refactor of classifyIntent) cannot accidentally treat an
- * ordinary prompt as a gate-closing answer just because it happens to start
- * with an A-D letter -- only a session whose persisted gate status is
- * literally 'open' may have its prompt read as an answer.
+ * Parse a candidate Gate-3 answer when the gate is open or the session has a
+ * reusable binding eligible for rebinding. The guard is enforced HERE, not
+ * merely by convention at the call site, so ordinary prompts cannot close a
+ * gate unless the caller explicitly marks the session answerable.
  *
  * Returns null immediately when isOpen is falsy, and also when the text does
- * not look like an answer at all, so the caller falls through to a normal
- * classify pass instead of guessing.
+ * not look like an answer at all, so the caller falls through instead of
+ * guessing.
  *
  * @param {string} promptText
- * @param {boolean} [isOpen=true] - true only when the session's persisted
- *   gate status is 'open'. Defaults to true so direct callers (e.g. the
- *   answerParse() corpus test below) can exercise the raw parser without
- *   threading gate state through every call.
+ * @param {boolean} [isOpen=true] - true for an open gate or a rebindable state
  * @returns {null | { type: 'skip' } | { type: 'binding', path: string }}
- */
+*/
 export function answerParse(promptText, isOpen = true) {
   if (!isOpen) return null;
   const text = typeof promptText === 'string' ? promptText.trim() : '';
@@ -1497,12 +1608,120 @@ function acceptPriorAnswerBinding(candidatePath, workspaceRoot) {
   return { accepted: false, resolvedAbsolutePath: null };
 }
 
+function detectCandidatePacket(projectDir) {
+  const startedAtMs = Date.now();
+  const budgetMs = 1500;
+  const workingDir = typeof projectDir === 'string' && projectDir.trim()
+    ? projectDir
+    : process.cwd();
+
+  const runGit = (args) => {
+    const remainingMs = budgetMs - (Date.now() - startedAtMs);
+    if (remainingMs <= 0) throw new Error('Git detection budget exhausted');
+    return execFileSync('git', gitCommandArgs(args), {
+      cwd: workingDir,
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+      timeout: Math.min(1000, remainingMs),
+    });
+  };
+
+  try {
+    const refs = runGit([
+      'for-each-ref',
+      '--format=%(refname:short)',
+      'refs/heads/main',
+      'refs/remotes/origin/main',
+    ]).split(/\r?\n/).filter(Boolean);
+    const baseRef = refs.includes('main') ? 'main' : refs.includes('origin/main') ? 'origin/main' : null;
+    const changedPaths = new Set();
+    const addPaths = (output) => {
+      for (const relativePath of output.split(/\r?\n/)) {
+        if (relativePath) changedPaths.add(relativePath);
+      }
+    };
+
+    if (baseRef) {
+      const base = runGit(['merge-base', 'HEAD', baseRef]).trim();
+      if (base) addPaths(runGit(['diff', '--name-only', `${base}...HEAD`]));
+    }
+
+    const status = runGit(['status', '--porcelain', '--untracked-files=all']);
+    for (const line of status.split(/\r?\n/)) {
+      if (line.length < 4) continue;
+      for (const relativePath of line.slice(3).split(' -> ')) {
+        if (relativePath) changedPaths.add(relativePath);
+      }
+    }
+
+    const candidates = new Set();
+    for (const relativePath of changedPaths) {
+      if (Date.now() - startedAtMs >= budgetMs) return null;
+      const segments = relativePath.split('/');
+      if (segments.includes('..') || segments.includes('z_archive')) continue;
+
+      const root = relativePath.startsWith('specs/')
+        ? 'specs'
+        : relativePath.startsWith('.opencode/specs/')
+          ? '.opencode/specs'
+          : null;
+      if (!root) continue;
+
+      let candidate = dirname(relativePath);
+      while (candidate === root || candidate.startsWith(`${root}/`)) {
+        if (Date.now() - startedAtMs >= budgetMs) return null;
+        try {
+          const candidateAbsolutePath = resolve(workingDir, candidate);
+          if (
+            // A marker symlink can point at an unrelated packet outside this project.
+            lstatSync(join(candidateAbsolutePath, 'spec.md')).isFile()
+            && packetAndSpecWithinSpecRoot(candidateAbsolutePath, workingDir)
+          ) {
+            candidates.add(candidate);
+            break;
+          }
+        } catch (error) {
+          if (error?.code !== 'ENOENT' && error?.code !== 'ENOTDIR') return null;
+        }
+        if (candidate === root) break;
+        candidate = dirname(candidate);
+      }
+    }
+
+    if (Date.now() - startedAtMs >= budgetMs || candidates.size !== 1) return null;
+    return candidates.values().next().value;
+  } catch (_) {
+    return null;
+  }
+}
+
 // ───────────────────────────────────────────────────────────────────
 // 7. HELPERS -- PATH-CLASS EXEMPTIONS
 // ───────────────────────────────────────────────────────────────────
 
 function isPathWithin(parentAbsolute, candidateAbsolute) {
   return candidateAbsolute === parentAbsolute || candidateAbsolute.startsWith(`${parentAbsolute}/`);
+}
+
+const SPEC_ROOT_RELATIVE_PATHS = ['specs', '.opencode/specs'];
+
+function packetAndSpecWithinSpecRoot(packetAbsolutePath, projectDir) {
+  try {
+    const projectRealPath = realpathOrNearestExisting(resolve(projectDir || process.cwd()));
+    const packetPath = resolve(packetAbsolutePath);
+    const packetRealPath = realpathOrNearestExisting(packetPath);
+    const specRealPath = realpathOrNearestExisting(join(packetPath, 'spec.md'));
+    // The packet folder and its spec.md marker can each escape through a
+    // symlink, so both real paths must land under the same project's spec roots.
+    return SPEC_ROOT_RELATIVE_PATHS.some((rootRelativePath) => {
+      const rootRealPath = realpathOrNearestExisting(join(projectRealPath, rootRelativePath));
+      return isPathWithin(projectRealPath, rootRealPath)
+        && isPathWithin(rootRealPath, packetRealPath)
+        && isPathWithin(rootRealPath, specRealPath);
+    });
+  } catch (_) {
+    return false;
+  }
 }
 
 /**
@@ -1543,9 +1762,7 @@ function realpathOrNearestExisting(absolutePath) {
  * Exempt path classes that must never be blocked: the spec tree itself
  * (writing it IS the Gate-3 workflow), dist output, node_modules, .git, and
  * anything outside the repo, which already covers /tmp scratch space. A repo
- * that itself lives under /tmp is gated like any other. Substitutes for the
- * framework's size-based tiny-edit exemption, which is undetectable at hook
- * time (no diff is available here).
+ * that itself lives under /tmp is gated like any other.
  */
 export function isExemptTargetPath(filePath, projectDir) {
   if (typeof filePath !== 'string' || filePath.trim().length === 0) return true;
@@ -1587,6 +1804,138 @@ export function isExemptTargetPath(filePath, projectDir) {
   return false;
 }
 
+function splitEditTextLines(text) {
+  if (text.length === 0) return [];
+  const lines = text.split(/\r\n|\n|\r/);
+  if (/(?:\r\n|\n|\r)$/.test(text)) lines.pop();
+  return lines;
+}
+
+function measureStringPair(pair) {
+  if (!pair || typeof pair !== 'object') return null;
+  const oldString = typeof pair.old_string === 'string' ? pair.old_string : pair.oldString;
+  const newString = typeof pair.new_string === 'string' ? pair.new_string : pair.newString;
+  if (typeof oldString !== 'string' || typeof newString !== 'string') return null;
+  return countChangedLines(splitEditTextLines(oldString), splitEditTextLines(newString));
+}
+
+// Above this many cells the diff table costs more than a hook should spend.
+const MAX_LINE_DIFF_CELLS = 250000;
+
+/**
+ * Count removed plus added lines the way a unified diff would: lines kept in
+ * order are unchanged, so reordering existing lines counts as change. An edit
+ * too large to diff is reported as every line changed, which is never trivial.
+ *
+ * @param {string[]} oldLines
+ * @param {string[]} newLines
+ * @returns {number}
+ */
+function countChangedLines(oldLines, newLines) {
+  let start = 0;
+  while (start < oldLines.length && start < newLines.length && oldLines[start] === newLines[start]) start += 1;
+  let oldEnd = oldLines.length;
+  let newEnd = newLines.length;
+  while (oldEnd > start && newEnd > start && oldLines[oldEnd - 1] === newLines[newEnd - 1]) {
+    oldEnd -= 1;
+    newEnd -= 1;
+  }
+  const oldMiddle = oldLines.slice(start, oldEnd);
+  const newMiddle = newLines.slice(start, newEnd);
+  if (oldMiddle.length === 0 || newMiddle.length === 0) return oldMiddle.length + newMiddle.length;
+  if (oldMiddle.length * newMiddle.length > MAX_LINE_DIFF_CELLS) return oldMiddle.length + newMiddle.length;
+
+  let previous = new Array(newMiddle.length + 1).fill(0);
+  for (let i = 1; i <= oldMiddle.length; i += 1) {
+    const current = new Array(newMiddle.length + 1).fill(0);
+    for (let j = 1; j <= newMiddle.length; j += 1) {
+      current[j] = oldMiddle[i - 1] === newMiddle[j - 1]
+        ? previous[j - 1] + 1
+        : Math.max(previous[j], current[j - 1]);
+    }
+    previous = current;
+  }
+  const keptLines = previous[newMiddle.length];
+  return oldMiddle.length + newMiddle.length - 2 * keptLines;
+}
+
+function measurePatchText(patch) {
+  const patchLines = patch.split(/\r\n|\n|\r/);
+  const fileMarkers = patchLines.filter((line) => /^\*\*\* (?:Update|Add|Delete) File:\s*\S/.test(line));
+  const gitHeaders = patchLines.filter((line) => /^diff --git\s+\S/.test(line));
+  const files = fileMarkers.length || gitHeaders.length;
+  if (files === 0) return null;
+
+  const lines = patchLines.reduce((count, line) => {
+    if (line.startsWith('+') && !line.startsWith('+++') && !line.startsWith('***')) return count + 1;
+    if (line.startsWith('-') && !line.startsWith('---') && !line.startsWith('***')) return count + 1;
+    return count;
+  }, 0);
+  const newFile = patchLines.some((line) => (
+    /^\*\*\* Add File:\s*\S/.test(line)
+    || /^\*\*\* Delete File:\s*\S/.test(line)
+    || /^\*\*\* Move to:\s*\S/.test(line)
+    || /^---\s+\/dev\/null(?:\s|$)/.test(line)
+    || /^\+\+\+\s+\/dev\/null(?:\s|$)/.test(line)
+    || /^deleted file mode\s+\d{6}$/.test(line)
+    || /^rename from\s+\S/.test(line)
+    || /^rename to\s+\S/.test(line)
+  ));
+  return { lines, files, newFile };
+}
+
+/**
+ * Measure only edit forms that expose a bounded line diff. Whole-file content
+ * does not reveal how much existing content it replaces.
+ *
+ * @param {unknown} toolInput
+ * @returns {{ lines: number, files: number, newFile: boolean }|null}
+ */
+export function measureEditLines(toolInput) {
+  if (!toolInput || typeof toolInput !== 'object' || Array.isArray(toolInput)) return null;
+
+  try {
+    const directPairLines = measureStringPair(toolInput);
+    if (directPairLines !== null) return { lines: directPairLines, files: 1, newFile: false };
+
+    if (Array.isArray(toolInput.edits) && toolInput.edits.length > 0) {
+      let totalLines = 0;
+      let validEdits = true;
+      for (const edit of toolInput.edits) {
+        const editLines = measureStringPair(edit);
+        if (editLines === null) {
+          validEdits = false;
+          break;
+        }
+        totalLines += editLines;
+      }
+      if (validEdits) return { lines: totalLines, files: 1, newFile: false };
+    }
+
+    for (const field of ['patch', 'input', 'command']) {
+      if (typeof toolInput[field] !== 'string') continue;
+      const measured = measurePatchText(toolInput[field]);
+      if (measured) return measured;
+    }
+  } catch (_) {
+    // Unknown or hostile tool-input shapes cannot qualify for a skip.
+  }
+
+  return null;
+}
+
+function existingMutationTargetPath(filePath, projectDir) {
+  try {
+    if (typeof filePath !== 'string' || !filePath.trim()) return null;
+    const projectPath = resolve(projectDir || process.cwd());
+    const absolutePath = resolve(filePath.startsWith('/') ? filePath : join(projectPath, filePath));
+    if (!statSync(absolutePath).isFile()) return null;
+    return realpathSync.native(absolutePath);
+  } catch (_) {
+    return null;
+  }
+}
+
 // ───────────────────────────────────────────────────────────────────
 // 8. RUNTIME-NEUTRAL ENTRYPOINTS
 // ───────────────────────────────────────────────────────────────────
@@ -1594,12 +1943,13 @@ export function isExemptTargetPath(filePath, projectDir) {
 /**
  * Classify one user turn against the session's Gate-3 state.
  *
- * When the gate is already open, an answer is parsed first: a validated
- * binding closes the gate as 'satisfied', a recognized skip closes it as
- * 'skipped'. Otherwise, when the turn triggers Gate-3 and the gate is not
- * already satisfied/skipped, the gate opens and the bounded question is
- * returned. Fails open: any internal error returns the current status with
- * no side effects.
+ * When the gate is open, an answer is parsed first: a validated binding
+ * closes the gate as 'satisfied', and a recognized skip closes it as 'skipped'.
+ * A valid worktree binding can satisfy a gate just before it opens. Otherwise,
+ * when the turn triggers Gate-3 and the gate is not already satisfied/skipped,
+ * the gate opens and the bounded question is returned. A path answer can rebind
+ * a session satisfied by a worktree or detected binding. Fails open: any
+ * internal error returns the current status with no side effects.
  *
  * A dispatched/child session is a complete Gate-3 no-op: it never reads or
  * writes gate state and never surfaces the question, because it has no user
@@ -1635,7 +1985,10 @@ export function classifyIntent(request) {
     ({ stateDir } = resolveGuardPaths(dir));
     const state = readGateState(stateDir, sessionID);
 
-    const answer = answerParse(prompt, state.status === 'open');
+    const boundSpecFolder = state.boundSpecFolder;
+    const canRebind = state.status === 'satisfied'
+      && (boundSpecFolder?.source === 'worktree_binding' || boundSpecFolder?.source === 'detected');
+    const answer = answerParse(prompt, state.status === 'open' || canRebind);
     if (answer?.type === 'skip') {
       writeGateStateAtomic(stateDir, sessionID, { status: 'skipped', answeredAtMs: Date.now() });
       return { status: 'skipped', question: null };
@@ -1643,16 +1996,25 @@ export function classifyIntent(request) {
     if (answer?.type === 'binding') {
       const accepted = acceptPriorAnswerBinding(answer.path, dir);
       if (accepted.accepted) {
+        const answeredAtMs = Date.now();
         writeGateStateAtomic(stateDir, sessionID, {
           status: 'satisfied',
           boundSpecFolder: { path: answer.path, source: 'prior_answer' },
           validatedResolvedPath: accepted.resolvedAbsolutePath,
-          answeredAtMs: Date.now(),
+          answeredAtMs,
         });
+        writeWorktreeBindingIfLinked(
+          stateDir,
+          dir,
+          { path: answer.path, source: 'prior_answer' },
+          accepted.resolvedAbsolutePath,
+          answeredAtMs,
+        );
         return { status: 'satisfied', question: null };
       }
       // Invalid candidate: fall through -- stays open, re-surfaces the question below.
     }
+
 
     if (state.status === 'satisfied' || state.status === 'skipped') {
       return { status: state.status, question: null };
@@ -1682,14 +2044,36 @@ export function classifyIntent(request) {
       if (candidatePath) {
         const accepted = acceptPriorAnswerBinding(candidatePath, dir);
         if (accepted.accepted) {
+          const answeredAtMs = Date.now();
           writeGateStateAtomic(stateDir, sessionID, {
             status: 'satisfied',
             boundSpecFolder: { path: candidatePath, source: 'prior_answer' },
             validatedResolvedPath: accepted.resolvedAbsolutePath,
-            answeredAtMs: Date.now(),
+            answeredAtMs,
           });
+          writeWorktreeBindingIfLinked(
+            stateDir,
+            dir,
+            { path: candidatePath, source: 'prior_answer' },
+            accepted.resolvedAbsolutePath,
+            answeredAtMs,
+          );
           return { status: 'satisfied', question: null };
         }
+
+      }
+
+      const worktreeBinding = readValidatedWorktreeBinding(stateDir, dir);
+      if (worktreeBinding) {
+        const answeredAtMs = Date.now();
+        writeGateStateAtomic(stateDir, sessionID, {
+          status: 'satisfied',
+          boundSpecFolder: { path: worktreeBinding.path, source: 'worktree_binding' },
+          validatedResolvedPath: worktreeBinding.validatedResolvedPath,
+          announcePending: true,
+          answeredAtMs,
+        });
+        return { status: 'satisfied', question: null };
       }
 
       const freshOpen = state.status !== 'open';
@@ -1732,8 +2116,8 @@ export function classifyIntent(request) {
 
 /**
  * Evaluate one Write/Edit-class mutation against the cached session gate
- * state. Never walks the specs tree -- only the classify path (above) ever
- * calls validateSpecFolderBinding; this reads the already-persisted status.
+ * state. An open or absent state in a linked worktree may be satisfied by one
+ * stored folder after the core revalidates that candidate.
  *
  * Deny is deterministic and opt-in: it fires only when the enforce env is
  * set, the session is not a dispatched/child session, the tool is Write or
@@ -1756,9 +2140,11 @@ export function classifyIntent(request) {
  * silent allow instead of repeating it, while enforcement itself is unchanged.
  * `gateOpenUndelivered` tells a dialog-capable runtime that this is the
  * mutation at which asking makes sense.
+ * A measured small edit to one existing file is recorded and allowed before
+ * packet detection, without changing the gate status or delivery marker.
  *
- * @param {{ tool?: string, filePath?: string, sessionID?: string, projectDir?: string, env?: NodeJS.ProcessEnv }} request
- * @returns {{ decision: 'allow'|'advise'|'deny', detail: string|null, wouldDeny: boolean, gateOpenUndelivered: boolean }}
+ * @param {{ tool?: string, filePath?: string, toolInput?: unknown, sessionID?: string, projectDir?: string, env?: NodeJS.ProcessEnv, runtimeKey?: string }} request
+ * @returns {{ decision: 'allow'|'advise'|'deny', detail: string|null, wouldDeny: boolean, gateOpenUndelivered: boolean, autoBound?: boolean, trivialSkip?: boolean }}
  */
 export function evaluateMutation(request) {
   // See classifyIntent()'s matching comment: normalization here is a
@@ -1779,8 +2165,39 @@ export function evaluateMutation(request) {
     const dir = projectDir || process.cwd();
     const { stateDir } = resolveGuardPaths(dir);
 
-    const state = readGateState(stateDir, sessionID);
-    if (state.status === 'satisfied' || state.status === 'skipped') {
+    let state = readGateState(stateDir, sessionID);
+    if (state.status === 'open' || state.status === undefined) {
+      const worktreeBinding = readValidatedWorktreeBinding(stateDir, dir);
+      if (worktreeBinding) {
+        state = {
+          status: 'satisfied',
+          boundSpecFolder: { path: worktreeBinding.path, source: 'worktree_binding' },
+          validatedResolvedPath: worktreeBinding.validatedResolvedPath,
+          announcePending: true,
+          answeredAtMs: Date.now(),
+        };
+        writeGateStateAtomic(stateDir, sessionID, state);
+      }
+    }
+    if (state.status === 'satisfied') {
+      if (
+        state.announcePending === true
+        && typeof state.boundSpecFolder?.path === 'string'
+        && tool !== 'bash'
+        && !isExemptTargetPath(filePath, dir)
+      ) {
+        writeGateStateAtomic(stateDir, sessionID, { ...state, announcePending: false });
+        return {
+          decision: 'advise',
+          detail: boundNotice(state.boundSpecFolder.path, "this worktree's earlier answer"),
+          wouldDeny: false,
+          gateOpenUndelivered: false,
+          autoBound: true,
+        };
+      }
+      return { decision: 'allow', detail: null, wouldDeny: false, gateOpenUndelivered: false };
+    }
+    if (state.status === 'skipped') {
       return { decision: 'allow', detail: null, wouldDeny: false, gateOpenUndelivered: false };
     }
     if (state.status !== 'open') {
@@ -1792,13 +2209,105 @@ export function evaluateMutation(request) {
       return { decision: 'allow', detail: null, wouldDeny: false, gateOpenUndelivered: false };
     }
 
+    if (tool !== 'bash') {
+      const editSize = measureEditLines(safeRequest.toolInput);
+      const resolvedTargetPath = existingMutationTargetPath(filePath, dir);
+      const configuredLimit = environment[TRIVIAL_MAX_LINES_ENV];
+      const parsedLimit = typeof configuredLimit === 'number'
+        ? configuredLimit
+        : typeof configuredLimit === 'string' && configuredLimit.trim()
+          ? Number(configuredLimit)
+          : NaN;
+      const limit = Number.isInteger(parsedLimit) ? parsedLimit : 10;
+      const storedFileUnset = state.trivialFile === undefined || state.trivialFile === null;
+      const fileMatches = storedFileUnset || state.trivialFile === resolvedTargetPath;
+      const previousLines = state.trivialFile === resolvedTargetPath
+        && Number.isInteger(state.trivialLines)
+        && state.trivialLines >= 0
+        ? state.trivialLines
+        : 0;
+
+      if (
+        limit > 0
+        && editSize?.files === 1
+        && editSize.newFile === false
+        && editSize.lines > 0
+        && resolvedTargetPath
+        && fileMatches
+        && previousLines + editSize.lines <= limit
+      ) {
+        const nextState = {
+          ...state,
+          trivialFile: resolvedTargetPath,
+          trivialLines: previousLines + editSize.lines,
+        };
+        if (writeGateStateAtomic(stateDir, sessionID, nextState)) {
+          const logged = appendWarningLog(stateDir, formatSpecGateEvent({
+            runtime: typeof safeRequest.runtimeKey === 'string' && safeRequest.runtimeKey.trim()
+              ? safeRequest.runtimeKey
+              : 'core',
+            sessionID,
+            tool,
+            filePath,
+            decision: 'trivial-skip',
+          }));
+          if (logged) {
+            return {
+              decision: 'allow',
+              detail: null,
+              wouldDeny: false,
+              gateOpenUndelivered: false,
+              trivialSkip: true,
+            };
+          }
+          writeGateStateAtomic(stateDir, sessionID, state);
+        }
+      }
+    }
+
+    const undelivered = !gate3DeliveryMarker(state) || gate3EmissionAlwaysOn(environment);
+    if (tool !== 'bash' && undelivered) {
+      const candidatePath = detectCandidatePacket(dir);
+      if (candidatePath) {
+        const accepted = acceptPriorAnswerBinding(candidatePath, dir);
+        if (
+          accepted.accepted
+          && accepted.resolvedAbsolutePath
+          && packetAndSpecWithinSpecRoot(resolve(dir, candidatePath), dir)
+          && packetAndSpecWithinSpecRoot(accepted.resolvedAbsolutePath, dir)
+        ) {
+          const answeredAtMs = Date.now();
+          const boundSpecFolder = { path: candidatePath, source: 'detected' };
+          writeGateStateAtomic(stateDir, sessionID, {
+            status: 'satisfied',
+            boundSpecFolder,
+            validatedResolvedPath: accepted.resolvedAbsolutePath,
+            answeredAtMs,
+          });
+          writeWorktreeBindingIfLinked(
+            stateDir,
+            dir,
+            boundSpecFolder,
+            accepted.resolvedAbsolutePath,
+            answeredAtMs,
+          );
+          return {
+            decision: 'advise',
+            detail: boundNotice(candidatePath, 'the only spec folder changed on this branch'),
+            wouldDeny: false,
+            gateOpenUndelivered: false,
+            autoBound: true,
+          };
+        }
+      }
+    }
+
     const denyCapable = DENY_CAPABLE_TOOLS.has(tool);
     const wouldDeny = denyCapable;
     const enforceOn = environment[ENFORCE_ENV] === '1';
     // The persisted marker, not the status, decides whether this mutation
     // speaks: the gate stays open until it is answered, but the question is put
     // once per session, so a mutation after that delivery stays silent.
-    const undelivered = !gate3DeliveryMarker(state) || gate3EmissionAlwaysOn(environment);
     // Only a tool the deny path covers is worth asking about: bash may mutate,
     // but the gate's contract is Write/Edit, so it never triggers a dialog.
     if (denyCapable && enforceOn) {
@@ -1858,13 +2367,13 @@ export function runClassifyGate(request = {}) {
  * mutation-time delivery, so an emission that never happened cannot silence
  * the next mutation. Returns `observe` as a no-op when nothing was delivered.
  *
- * @param {{tool: string, filePath: string|null|undefined, sessionID: string|undefined, projectDir: string, env?: NodeJS.ProcessEnv, runtimeKey: string}} request
- * @returns {{decision: 'allow'|'advise'|'deny', detail?: string, wouldDeny?: boolean, gateOpenUndelivered?: boolean, observe: () => void}}
+ * @param {{tool: string, filePath: string|null|undefined, toolInput?: unknown, sessionID: string|undefined, projectDir: string, env?: NodeJS.ProcessEnv, runtimeKey: string}} request
+ * @returns {{decision: 'allow'|'advise'|'deny', detail?: string, wouldDeny?: boolean, gateOpenUndelivered?: boolean, trivialSkip?: boolean, observe: () => void}}
  */
 export function runEnforceGate(request = {}) {
   const env = request.env ?? process.env;
-  const { tool, filePath, sessionID, projectDir, runtimeKey } = request;
-  const result = evaluateMutation({ tool, filePath, sessionID, projectDir, env });
+  const { tool, filePath, toolInput, sessionID, projectDir, runtimeKey } = request;
+  const result = evaluateMutation({ tool, filePath, toolInput, sessionID, projectDir, env, runtimeKey });
   const observe = result && result.decision === 'advise' && result.detail
     ? () => {
       try {
@@ -1881,7 +2390,7 @@ export function runEnforceGate(request = {}) {
       sessionID,
       tool,
       filePath,
-      decision: result.wouldDeny ? 'would-deny' : 'advise',
+      decision: result.autoBound ? 'auto-bound' : result.wouldDeny ? 'would-deny' : 'advise',
     }));
   }
   return { ...result, observe };

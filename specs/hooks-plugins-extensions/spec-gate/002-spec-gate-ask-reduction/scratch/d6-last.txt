@@ -1,0 +1,22 @@
+The requested changes are in the two authorized files. The required hook suite passed with 205 tests and 0 failures. `node --check`, the author quality gate and all four drift guards passed.
+
+The last 10 lines of the requested test command:
+
+```text
+✔ a missing/blank path resolves to an exempt allow, not a deny (306.078083ms)
+✔ a truthy non-string in an earlier field does not mask a valid string in a later field (113.150541ms)
+ℹ tests 205
+ℹ suites 0
+ℹ pass 205
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14423.295208
+```
+
+The broader runtime `npm test` exited 1. Its captured output did not identify the failing lane, so the cause is UNKNOWN. Strict packet validation also failed on generated metadata drift in `description.json` and `graph-metadata.json`. I left those files untouched because they are outside the authorized scope. `/doctor:setup` reported that Codex hook approval is missing, so live hook delivery remains unverified.
+
+Operator action: identify the failing runtime test lane and resolve the metadata drift before closing the packet.
+
+FILES CHANGED: [.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs](/Users/michelkerkmeester/worktrees/public/678-spec-gate-ask-reduction/.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs), [.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs](/Users/michelkerkmeester/worktrees/public/678-spec-gate-ask-reduction/.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs), TESTS: 205/0, EXIT: 0.
