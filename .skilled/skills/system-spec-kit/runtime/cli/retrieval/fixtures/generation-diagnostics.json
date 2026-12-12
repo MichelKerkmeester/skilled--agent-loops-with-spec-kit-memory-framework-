@@ -1,11 +1,11 @@
 {
   "counts": {
     "duplicate-phrase": 50,
-    "missing-frontmatter": 7837,
-    "ok": 21438,
+    "missing-frontmatter": 7848,
+    "ok": 21443,
     "valid-empty-list": 1582
   },
-  "documentsScanned": 30907,
+  "documentsScanned": 30923,
   "ignoredMalformedDocuments": 0,
   "ignoredPaths": [
     {
@@ -17,7 +17,7 @@
     "specs/sk-doc/016-create-diff-mode/014-skill-readme-standardization/012-mcp-chrome-devtools-readme/context/seats/iter-002/deepseek.extracted.md"
   ],
   "malformedDocuments": 0,
-  "manifestHash": "6699ac9c1461d94e13fc06f6a86912cabfc853975089e4600cedd2118ab72196",
+  "manifestHash": "05b8c19ea98a57fa021855ddabf8924a0619d5c15c3cad31489cd296ac1fd9b1",
   "parserVersion": "1.0.0",
   "phraseQuality": {
     "documents": {
@@ -35,7 +35,7 @@
       "folder-token-fallback": 31,
       "generic-workflow-word": 3,
       "numeric-only": 27,
-      "ok": 47497,
+      "ok": 47504,
       "prose-sentence": 23,
       "single-token": 154,
       "stop-word-only": 1,
@@ -38879,6 +38879,72 @@
     },
     {
       "category": "missing-frontmatter",
+      "line": 2,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/deep-review-dashboard.md",
+      "reason": "no trigger_phrases key in frontmatter"
+    },
+    {
+      "category": "missing-frontmatter",
+      "line": 2,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/deep-review-strategy.md",
+      "reason": "no trigger_phrases key in frontmatter"
+    },
+    {
+      "category": "missing-frontmatter",
+      "line": 1,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/iterations/iteration-001.md",
+      "reason": "no opening frontmatter delimiter"
+    },
+    {
+      "category": "missing-frontmatter",
+      "line": 1,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/iterations/iteration-002.md",
+      "reason": "no opening frontmatter delimiter"
+    },
+    {
+      "category": "missing-frontmatter",
+      "line": 1,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/iterations/iteration-003.md",
+      "reason": "no opening frontmatter delimiter"
+    },
+    {
+      "category": "missing-frontmatter",
+      "line": 1,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/prompts/iteration-1.md",
+      "reason": "no opening frontmatter delimiter"
+    },
+    {
+      "category": "missing-frontmatter",
+      "line": 1,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/prompts/iteration-2.md",
+      "reason": "no opening frontmatter delimiter"
+    },
+    {
+      "category": "missing-frontmatter",
+      "line": 1,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/prompts/iteration-3.md",
+      "reason": "no opening frontmatter delimiter"
+    },
+    {
+      "category": "missing-frontmatter",
+      "line": 2,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/resource-map.md",
+      "reason": "no trigger_phrases key in frontmatter"
+    },
+    {
+      "category": "missing-frontmatter",
+      "line": 2,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/review-report.md",
+      "reason": "no trigger_phrases key in frontmatter"
+    },
+    {
+      "category": "missing-frontmatter",
+      "line": 1,
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/scope-sweep.md",
+      "reason": "no opening frontmatter delimiter"
+    },
+    {
+      "category": "missing-frontmatter",
       "line": 1,
       "path": "specs/mcp/mcp-browser-use/001-mcp-browser-use-hub/001-research/research/research.md",
       "reason": "no opening frontmatter delimiter"
@@ -60153,6 +60219,10 @@
     },
     {
       "path": "specs/commands/007-alignment-lane-runner/scratch",
+      "reason": "excluded directory"
+    },
+    {
+      "path": "specs/commands/008-unified-local-alignment/scratch",
       "reason": "excluded directory"
     },
     {

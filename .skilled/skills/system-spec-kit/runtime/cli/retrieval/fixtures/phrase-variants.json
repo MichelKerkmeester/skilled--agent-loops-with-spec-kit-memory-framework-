@@ -1,5 +1,5 @@
 {
-  "manifestHash": "6699ac9c1461d94e13fc06f6a86912cabfc853975089e4600cedd2118ab72196",
+  "manifestHash": "05b8c19ea98a57fa021855ddabf8924a0619d5c15c3cad31489cd296ac1fd9b1",
   "parserVersion": "1.0.0",
   "variants": {
     "0 05 ambiguity window": [
@@ -69333,6 +69333,9 @@
     "local ai note generation": [
       "local ai note generation"
     ],
+    "local alignment command": [
+      "/local-alignment command"
+    ],
     "local command": [
       "local-* command"
     ],
@@ -76116,6 +76119,9 @@
     ],
     "merge legality check": [
       "merge legality check"
+    ],
+    "merge local skilled alignment and local doc alignment": [
+      "merge local skilled alignment and local doc alignment"
     ],
     "merge not replace auto fix": [
       "merge not replace auto-fix"
@@ -137302,6 +137308,21 @@
     ],
     "unified error code reference decision": [
       "unified error code reference decision"
+    ],
+    "unified local alignment": [
+      "unified local alignment"
+    ],
+    "unified local alignment goal": [
+      "unified local alignment goal"
+    ],
+    "unified local alignment implementation summary": [
+      "unified local alignment implementation summary"
+    ],
+    "unified local alignment plan": [
+      "unified local alignment plan"
+    ],
+    "unified local alignment tasks": [
+      "unified local alignment tasks"
     ],
     "unified observability event envelope": [
       "unified observability event envelope"

@@ -1,5 +1,5 @@
 {
-  "corpusHash": "7b0f5d981e4e6d11e02294672780b0da07b8388d317ecb95e2bd7f348b248f13",
+  "corpusHash": "c212df35f5a4995a9e06075547b5a7804d5547f3b5b21bd825d1753904dd7db2",
   "corpusHashRecipe": "sha256 over, for each included path in code-unit order: utf8(path) + 0x00 + file bytes + 0x0a",
   "exclusions": [
     "**/z_archive/**",
@@ -20,7 +20,7 @@
       "reason": "captured model transcript whose leading rule pair is not frontmatter"
     }
   ],
-  "includedPathCount": 30907,
+  "includedPathCount": 30923,
   "includedPaths": [
     ".skilled/changelog/skilled/README.md",
     ".skilled/changelog/skilled/v1+/v1.0.0.0.md",
@@ -10624,6 +10624,11 @@
     "specs/commands/007-alignment-lane-runner/002-devin-lane/spec.md",
     "specs/commands/007-alignment-lane-runner/002-devin-lane/tasks.md",
     "specs/commands/007-alignment-lane-runner/spec.md",
+    "specs/commands/008-unified-local-alignment/goal.md",
+    "specs/commands/008-unified-local-alignment/implementation-summary.md",
+    "specs/commands/008-unified-local-alignment/plan.md",
+    "specs/commands/008-unified-local-alignment/spec.md",
+    "specs/commands/008-unified-local-alignment/tasks.md",
     "specs/hooks-plugins-extensions/ask-surface-guard/001-ask-surface-enforcement/acceptance-criteria.md",
     "specs/hooks-plugins-extensions/ask-surface-guard/001-ask-surface-enforcement/decision-record.md",
     "specs/hooks-plugins-extensions/ask-surface-guard/001-ask-surface-enforcement/implementation-summary.md",
@@ -12413,6 +12418,17 @@
     "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/decision-record.md",
     "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/implementation-summary.md",
     "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/plan.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/deep-review-dashboard.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/deep-review-strategy.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/iterations/iteration-001.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/iterations/iteration-002.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/iterations/iteration-003.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/prompts/iteration-1.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/prompts/iteration-2.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/prompts/iteration-3.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/resource-map.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/review-report.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review/scope-sweep.md",
     "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/spec.md",
     "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/tasks.md",
     "specs/mcp/mcp-browser-use/001-mcp-browser-use-hub/001-research/goal.md",
@@ -30931,7 +30947,7 @@
     "specs/system-speckit/spec-folder-tooling/007-nested-subtracks/tasks.md"
   ],
   "indexSchemaVersion": 2,
-  "manifestHash": "6699ac9c1461d94e13fc06f6a86912cabfc853975089e4600cedd2118ab72196",
+  "manifestHash": "05b8c19ea98a57fa021855ddabf8924a0619d5c15c3cad31489cd296ac1fd9b1",
   "parserVersion": "1.0.0",
   "promptSetHash": null,
   "roots": [
@@ -32603,6 +32619,10 @@
     },
     {
       "path": "specs/commands/007-alignment-lane-runner/scratch",
+      "reason": "excluded directory"
+    },
+    {
+      "path": "specs/commands/008-unified-local-alignment/scratch",
       "reason": "excluded directory"
     },
     {
