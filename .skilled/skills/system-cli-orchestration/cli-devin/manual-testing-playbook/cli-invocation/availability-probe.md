@@ -1,7 +1,7 @@
 ---
 title: "DV-002 -- Devin availability probe"
 description: "Verify the fail-closed availability preflight checks the Devin binary before constructing a dispatch."
-version: 1.4.0.3
+version: 1.4.1.0
 ---
 
 # DV-002 -- Devin availability probe
@@ -40,7 +40,7 @@ Prompt: `Do not perform a coding task. Report the installed Devin CLI version an
 
 1. `command -v devin`
 2. `devin --version`
-3. `devin -p "Do not edit files. Reply with the single word AVAILABLE." --model adaptive --permission-mode normal </dev/null > /tmp/cli-devin-dv002.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv002.txt`
+3. `devin -p "Do not edit files. Reply with the single word AVAILABLE." --model swe-2-1-max --permission-mode normal </dev/null > /tmp/cli-devin-dv002.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv002.txt`
 4. Record the path, version, output, and exit code.
 
 ### Expected

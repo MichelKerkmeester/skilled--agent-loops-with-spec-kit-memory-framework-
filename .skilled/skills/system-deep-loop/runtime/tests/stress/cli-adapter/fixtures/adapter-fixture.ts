@@ -54,7 +54,7 @@ export const MODEL_BY_KIND: Record<AdapterKind, string> = {
   'cli-opencode': 'anthropic/claude-opus-4-8',
   'cli-pi': 'gpt-6-luna',
   'cli-claude-code': 'claude-opus-4-8',
-  'cli-devin': 'glm-5-2',
+  'cli-devin': 'swe-2-1-max',
   'cli-cursor': 'composer-2.5',
   'cli-deepseek-harness': 'deepseek-v4.1-flash-1017',
   'cli-mistral-vibe': 'deepseek-flash',

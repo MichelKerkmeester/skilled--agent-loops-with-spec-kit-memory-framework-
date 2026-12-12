@@ -88,7 +88,7 @@ const CODEX_MODEL = 'gpt-6-luna';
 // max level its settings file names.
 const OPENCODE_MODEL = 'opencode-go/deepseek-v4.1-flash';
 const PI_MODEL = 'opencode-go/deepseek-v4.1-flash:off';
-const DEVIN_MODEL = 'swe-2-max';
+const DEVIN_MODEL = 'swe-2-1-max';
 const DSH_MODEL = 'deepseek-v4.1-flash-1017';
 
 // Runtimes the phase reports as not measured, with the reason a run would be

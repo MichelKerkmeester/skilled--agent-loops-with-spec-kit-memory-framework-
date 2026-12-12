@@ -10,7 +10,7 @@ trigger_phrases:
   - "devin session resume continue"
 importance_tier: important
 contextType: implementation
-version: 1.4.3.0
+version: 1.5.0.0
 ---
 
 # Devin CLI - Complete Command Reference
@@ -35,7 +35,7 @@ Be the single source a dispatcher checks before running Devin, so every option a
 
 ### Core Principle
 
-Devin CLI is Cognition's terminal-based AI coding agent — a fast, minimal agent that lives both in the terminal and in the cloud. It fronts a broad multi-model surface; this skill curates seven families in scope — DeepSeek, Gemini, GLM-5.2, GPT-5.6 (Luna Max), GPT-6 (Luna Max), Grok (4.5 and 4.6), and SWE-2 (full catalog: [providers-and-models.md](./providers-and-models.md)). Devin's native Adaptive model router and its full 48-family roster remain available via `devin models list` but are out of this skill's curated scope. The skill dispatches `swe` (alias → `swe-2`) at `accept-edits` permission mode by default; users can override the model and mode. It provides direct access to multi-model coding, subagent delegation, cloud handoff, MCP integration, and session management — all governed by configurable permission modes.
+Devin CLI is Cognition's terminal-based AI coding agent — a fast, minimal agent that lives both in the terminal and in the cloud. It fronts a broad multi-model surface; this skill keeps one family in scope, SWE-2.1, at every effort tier (full catalog: [providers-and-models.md](./providers-and-models.md)). Devin's other families, its Adaptive router included, remain available via `devin models list` but are out of this skill's scope. The skill dispatches `swe-2-1-max` at `accept-edits` permission mode by default; users can override the effort tier and mode. It provides direct access to SWE-2.1 coding, subagent delegation, cloud handoff, MCP integration, and session management — all governed by configurable permission modes.
 
 ### Key Sources
 
@@ -109,7 +109,7 @@ Credentials:
 
 | Flag | Short | Values | Description |
 |------|-------|--------|-------------|
-| `--model` | | `<model-name>` | Model to use — `swe` (default alias → `swe-2`), plus the curated DeepSeek / GLM-5.2 / GPT-5.6 Luna Max / GPT-6 Luna Max / Grok (4.5 and 4.6) / SWE-2 families (see §5) |
+| `--model` | | `<model-name>` | Model to use — a SWE-2.1 uid, default `swe-2-1-max` (see §5) |
 | `--permission-mode` | | canonical: `normal`, `accept-edits`, `smart`, `dangerous`, `autonomous` — aliases: `auto`→`normal`, `yolo`/`bypass`→`dangerous` | Permission mode controlling tool auto-approval. **`devin --help` prints only 4 of these 8 accepted values** — it is not the authoritative enum. See the probe below. |
 | `--print` | `-p` | `[<prompt>]` | Non-interactive mode: print response and exit |
 | `--continue` | `-c` | (none) | Continue the most recent session in the current directory |
@@ -168,7 +168,7 @@ devin -p -- "prompt words here"    # Same, using -- separator
 devin
 
 # Non-interactive with model selection
-devin -p --model gpt-5-6-luna-max -- "Refactor utils.ts to use async/await"
+devin -p --model swe-2-1-max -- "Refactor utils.ts to use async/await"
 
 # With permission mode for file edits
 devin -p --permission-mode accept-edits -- "Add error handling to auth.ts"
@@ -198,27 +198,27 @@ devin -- add a login page
 
 ### Supported Models
 
-Devin dispatches **`swe-2-max`** at the **`dangerous`** permission mode by default. The model is switched per-dispatch with `--model <alias>` (short names resolve to the latest version in that family). There is no headless reasoning-effort flag — depth is expressed through the permission mode (autonomy) and the chosen model, not a reasoning flag; interactive REPL sessions cycle thinking depth with `Alt+T` (macOS: `Opt+T`).
+Devin dispatches **`swe-2-1-max`** at the **`dangerous`** permission mode by default. The effort tier is switched per-dispatch with `--model <uid>`. Always pass the full SWE-2.1 uid: the short `swe` alias still resolves to the older SWE-2. There is no headless reasoning-effort flag — depth is expressed through the permission mode (autonomy) and the SWE-2.1 effort tier in the uid, not a reasoning flag; interactive REPL sessions cycle thinking depth with `Alt+T` (macOS: `Opt+T`).
 
-**Full curated roster (DeepSeek / Gemini / GLM-5.2 / GPT-5.6 Luna Max / SWE-2 families) → [providers-and-models.md](./providers-and-models.md).** Devin's native Adaptive router and full 48-family roster are out of this skill's curated scope.
+**Full SWE-2.1 roster (18 uids across the standard, Ultrafast and Priority lanes) → [providers-and-models.md](./providers-and-models.md).** Every other Devin family, the Adaptive router included, is out of this skill's scope.
 
 ### Setting the Model
 
 ```bash
 # Command flag
-devin --model gpt-5-6-luna-max -- refactor this module
-devin --model glm-5-2 -- explain this code
-devin -p --model swe -- "list all TODO comments"
+devin --model swe-2-1-max -- refactor this module
+devin --model swe-2-1-medium -- explain this code
+devin -p --model swe-2-1-low -- "list all TODO comments"
 
 # Slash command (inside REPL)
-/model gpt-5-6-luna-max
-/model glm-5-2
-/model deepseek-v4-flash-max
+/model swe-2-1-max
+/model swe-2-1-high
+/model swe-2-1-max-lightning
 
 # Config file (~/.config/devin/config.json)
 {
   "agent": {
-    "model": "swe"
+    "model": "swe-2-1-max"
   }
 }
 ```
@@ -227,17 +227,17 @@ devin -p --model swe -- "list all TODO comments"
 
 | Task Type | Model | Rationale |
 |-----------|-------|-----------|
-| Architecture decisions | `gpt-5-6-luna-max` | Multi-faceted analysis benefits from deep reasoning |
-| Security audits | `gpt-5-6-luna-max` | Catches subtle vulnerability patterns |
-| Complex planning | `gpt-5-6-luna-max` / `glm-5-2-max` | Multi-strategy evaluation benefits from depth |
-| Code generation | `glm-5-2` / `glm-5-2-max` | Balanced for most generation tasks |
-| Standard code review | `glm-5-2` / `swe-2-high` | Efficient for pattern-based review |
-| Implementation | `glm-5-2` / `swe-2-high` | Balanced for translating specs to code |
-| Test generation | `swe-2-high` / `glm-5-2` | Solid test structure output |
-| Documentation | `glm-5-2` / `swe` | Efficient for structured doc generation |
-| Quick edits / lookups | `swe-2-medium` | Lowest-effort SWE-2 tier, free |
-| Lowest latency, cost accepted | `swe-1-7-lightning` | The only lightning tier; metered, not free |
-| Cost-sensitive work | `swe` / `swe-2-medium` | SWE-2 is free across all three effort tiers |
+| Architecture decisions | `swe-2-1-max` | Multi-faceted analysis benefits from the deepest tier |
+| Security audits | `swe-2-1-max` / `swe-2-1-xhigh` | Subtle vulnerability patterns reward depth |
+| Complex planning | `swe-2-1-max` / `swe-2-1-xhigh` | Multi-strategy evaluation benefits from depth |
+| Code generation | `swe-2-1-high` / `swe-2-1-max` | Balanced for most generation tasks |
+| Standard code review | `swe-2-1-high` | Efficient for pattern-based review |
+| Implementation | `swe-2-1-high` / `swe-2-1-max` | Balanced for translating specs to code |
+| Test generation | `swe-2-1-high` | Solid test structure output |
+| Documentation | `swe-2-1-medium` | Efficient for structured doc generation |
+| Quick edits / lookups | `swe-2-1-low` | Lowest-effort SWE-2.1 tier, free |
+| Lowest latency, cost accepted | `swe-2-1-<tier>-lightning` | The Ultrafast lane; metered, not free |
+| Cost-sensitive work | any suffix-free tier | The six standard SWE-2.1 uids are all free |
 
 Always specify `--model` explicitly in scripts for predictability; omitting it relies on the CLI default from `~/.config/devin/config.json`, which may differ across machines.
 
@@ -252,19 +252,19 @@ Always specify `--model` explicitly in scripts for predictability; omitting it r
 ```bash
 # Capture to file
 devin -p \
-  --model swe \
+  --model swe-2-1-max \
   -- \
   "Generate a TypeScript interface for the User model" > /tmp/user-interface.ts
 
 # Capture to variable
-RESULT=$(devin -p --model swe -- "List all exported functions in src/")
+RESULT=$(devin -p --model swe-2-1-max -- "List all exported functions in src/")
 echo "$RESULT"
 
 # Pipe to another command
-devin -p --model swe -- "Generate SQL schema for users table" | psql -d mydb -f -
+devin -p --model swe-2-1-max -- "Generate SQL schema for users table" | psql -d mydb -f -
 
 # Redirect stderr separately
-devin -p --model swe -- "Analyze auth flow" > /tmp/analysis.txt 2>/tmp/errors.txt
+devin -p --model swe-2-1-max -- "Analyze auth flow" > /tmp/analysis.txt 2>/tmp/errors.txt
 ```
 
 ### Export Format
@@ -389,10 +389,10 @@ Paste images from your clipboard with `Ctrl+V`. Attached images appear in the in
 
 ```bash
 # Pass git diff as context
-git diff HEAD~1 | devin -p --model swe -- "Summarize these changes"
+git diff HEAD~1 | devin -p --model swe-2-1-max -- "Summarize these changes"
 
 # Combine file content with prompt
-cat src/auth.ts | devin -p --model swe -- "Add input validation to all functions"
+cat src/auth.ts | devin -p --model swe-2-1-max -- "Add input validation to all functions"
 ```
 
 ---
@@ -417,7 +417,7 @@ cat src/auth.ts | devin -p --model swe -- "Add input validation to all functions
 // .devin/config.json or ~/.config/devin/config.json
 {
   "agent": {
-    "model": "swe"
+    "model": "swe-2-1-max"
   },
   "permissions": {
     "allow": [
@@ -486,16 +486,16 @@ Permission modes control what the agent can do without asking for approval. Alwa
 
 ```bash
 # SAFE: Auto mode for analysis
-devin -p --permission-mode auto --model swe -- "Map the authentication flow"
+devin -p --permission-mode auto --model swe-2-1-max -- "Map the authentication flow"
 
 # STANDARD: Accept Edits for code changes
-devin -p --permission-mode accept-edits --model swe -- "Add error handling to all API routes"
+devin -p --permission-mode accept-edits --model swe-2-1-max -- "Add error handling to all API routes"
 
 # ELEVATED RISK: Dangerous mode — use only with explicit approval
-devin -p --permission-mode dangerous --model gpt-5-6-luna-max -- "Migrate database schema"
+devin -p --permission-mode dangerous --model swe-2-1-max -- "Migrate database schema"
 
 # AUTONOMOUS: OS-enforced sandbox
-devin --sandbox -p --model swe -- "Run the test suite and fix failures"
+devin --sandbox -p --model swe-2-1-max -- "Run the test suite and fix failures"
 ```
 
 ### Bypass vs Autonomous
@@ -534,10 +534,10 @@ Running `devin` without arguments opens the REPL. Use `/resume` inside the REPL 
 
 ```bash
 # Continue the most recent session non-interactively
-devin -c -p "Continue implementing the rate limiter" --model swe
+devin -c -p "Continue implementing the rate limiter" --model swe-2-1-max
 
 # Resume a specific session
-devin -r brisk-otter -p "Continue from where we left off" --model swe
+devin -r brisk-otter -p "Continue from where we left off" --model swe-2-1-max
 
 # List sessions as JSON for scripting
 devin list --format json
@@ -588,7 +588,7 @@ devin list --format json
 | `Command not found: devin` | Not installed or not in PATH | Run `devin setup` or `curl -fsSL https://devin.ai/install \| bash`; verify with `which devin` |
 | Task ran but no files changed | `devin -p` defaulted to `auto` (read-only) | Add `--permission-mode accept-edits` or `dangerous` |
 | Session resume fails | Session ID invalid or expired | List sessions via `devin list`; start a new session |
-| Slow response | Large context or complex task | Break task into smaller steps; use `auto` for analysis; use `swe-2-medium` for quick lookups, or `swe-1-7-lightning` when latency matters more than cost |
+| Slow response | Large context or complex task | Break task into smaller steps; use `auto` for analysis; use `swe-2-1-low` for quick lookups, or a `-lightning` SWE-2.1 uid when latency matters more than cost |
 | `--sandbox` fails to start | Platform prerequisites missing | Run `devin sandbox setup` (Linux needs `bwrap` + `socat`; macOS works out of the box) |
 | Cloud handoff fails | Network issue or uncommitted changes blocking | Commit or stash unwanted changes; verify connectivity to `app.devin.ai` |
 | Subagent denied tools | Background subagent cannot prompt for permissions | Resume the subagent in the foreground to approve tools |
@@ -601,7 +601,7 @@ devin list --format json
 
 | Variable | Purpose | Example |
 |----------|---------|---------|
-| `DEVIN_MODEL` | Default model override | `swe`, `glm-5-2`, `gpt-5-6-luna-max` |
+| `DEVIN_MODEL` | Default model override | `swe-2-1-max`, `swe-2-1-high`, `swe-2-1-low` |
 | `DEVIN_PERMISSION_MODE` | Default permission mode | `auto`, `accept-edits`, `smart`, `dangerous` |
 | `DEVIN_SANDBOX` | Enable sandbox | `1` |
 | `DEVIN_PROJECT_DIR` | Project root directory (set automatically by Devin on session start) | `/path/to/project` |

@@ -1,0 +1,30 @@
+{
+  "specFolder": "system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster",
+  "description": "Cut the cli-devin roster to SWE-2.1 only, every effort, priority and lightning id, and move the fan-out runner default to swe-2-1-max",
+  "keywords": [
+    "cut",
+    "cli-devin",
+    "roster",
+    "swe-2",
+    "only",
+    "every",
+    "effort",
+    "priority",
+    "lightning",
+    "move",
+    "fan-out",
+    "runner",
+    "default",
+    "swe-2-1-max"
+  ],
+  "lastUpdated": "2026-12-12T08:45:22.656Z",
+  "specId": "011",
+  "folderSlug": "devin-swe-2-1-only-roster",
+  "parentChain": [
+    "system-cli-orchestration",
+    "model-rosters"
+  ],
+  "memorySequence": 0,
+  "memoryNameHistory": [],
+  "level": "2"
+}

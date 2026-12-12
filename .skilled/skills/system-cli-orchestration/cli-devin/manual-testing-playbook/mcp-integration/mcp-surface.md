@@ -1,7 +1,7 @@
 ---
 title: "DV-018 -- Devin MCP surface"
 description: "Inspect the real devin mcp command surface and verify list/help behavior without changing live MCP registrations."
-version: 1.4.0.3
+version: 1.4.1.0
 ---
 
 # DV-018 -- Devin MCP surface
@@ -40,7 +40,7 @@ Prompt: `Do not edit files or MCP configuration. Explain which MCP servers are c
 
 1. `devin mcp --help > /tmp/cli-devin-dv018-help.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv018-help.txt`
 2. `devin mcp list > /tmp/cli-devin-dv018-list.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv018-list.txt`
-3. `devin -p "Do not edit files or MCP configuration. Explain which MCP servers are currently visible to this Devin session and which management actions are available." --model adaptive --permission-mode normal </dev/null > /tmp/cli-devin-dv018-prompt.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv018-prompt.txt`
+3. `devin -p "Do not edit files or MCP configuration. Explain which MCP servers are currently visible to this Devin session and which management actions are available." --model swe-2-1-max --permission-mode normal </dev/null > /tmp/cli-devin-dv018-prompt.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv018-prompt.txt`
 4. Confirm no live config diff.
 
 ### Expected

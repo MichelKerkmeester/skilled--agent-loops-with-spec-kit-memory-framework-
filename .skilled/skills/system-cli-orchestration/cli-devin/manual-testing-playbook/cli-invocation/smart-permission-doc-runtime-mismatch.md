@@ -1,7 +1,7 @@
 ---
 title: "DV-004 -- Smart permission help/runtime mismatch"
 description: "Verify that the installed Devin binary rejects the smart permission value even though help text prints it."
-version: 1.4.0.4
+version: 1.4.1.0
 ---
 
 # DV-004 -- Smart permission help/runtime mismatch
@@ -47,8 +47,8 @@ Prompt: `Reply with one sentence only: report the result of the permission-mode 
 ### Commands
 
 1. `devin --help > /tmp/cli-devin-dv004-help.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv004-help.txt`
-2. `devin -p "Reply with one sentence only: permission probe control succeeded." --model adaptive --permission-mode smart </dev/null > /tmp/cli-devin-dv004-smart.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv004-smart.txt`
-3. `devin -p "Reply with one sentence only: permission probe control succeeded." --model adaptive --permission-mode normal </dev/null > /tmp/cli-devin-dv004-normal.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv004-normal.txt`
+2. `devin -p "Reply with one sentence only: permission probe control succeeded." --model swe-2-1-max --permission-mode smart </dev/null > /tmp/cli-devin-dv004-smart.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv004-smart.txt`
+3. `devin -p "Reply with one sentence only: permission probe control succeeded." --model swe-2-1-max --permission-mode normal </dev/null > /tmp/cli-devin-dv004-normal.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv004-normal.txt`
 4. Record the help line, rejection text, and control result.
 
 ### Expected

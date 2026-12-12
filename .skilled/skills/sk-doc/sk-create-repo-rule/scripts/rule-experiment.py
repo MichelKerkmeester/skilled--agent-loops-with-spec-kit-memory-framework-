@@ -60,8 +60,8 @@ SESSION_ID = re.compile(r"^session id: ([0-9a-f-]{36})", re.M)
 RUN_TIMEOUT = 900
 
 EXECUTORS = {
-    "deepseek": ["devin", "-p", "--model", "deepseek-v4-1-flash-max", "--permission-mode", "dangerous"],
-    "swe": ["devin", "-p", "--model", "swe-2-max", "--permission-mode", "dangerous"],
+    "deepseek": ["devin", "-p", "--model", "swe-2-1-high", "--permission-mode", "dangerous"],
+    "swe": ["devin", "-p", "--model", "swe-2-1-max", "--permission-mode", "dangerous"],
     "deepseek-oc": ["opencode", "run", "-m", "opencode-go/deepseek-v4.1-flash", "--variant", "max", "--format", "json",
                     "--auto"],
     "luna": ["codex", "exec", "--model", "gpt-6-luna", "-c", 'model_reasoning_effort="max"',

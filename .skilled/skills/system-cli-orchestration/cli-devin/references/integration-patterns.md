@@ -10,7 +10,7 @@ trigger_phrases:
   - "devin cloud handoff integration"
 importance_tier: normal
 contextType: planning
-version: 1.4.2.0
+version: 1.4.3.0
 ---
 
 # Cross-AI Orchestration Patterns: Calling AI + Devin CLI
@@ -28,7 +28,7 @@ Each pattern documented here includes the rationale, implementation template, an
 ### When to Use
 
 - You need a second AI perspective on generated code, architecture, or security
-- Devin's strengths (multi-model selection, subagent delegation, cloud handoff, Adaptive routing) complement the calling AI's strengths
+- Devin's strengths (SWE-2.1 effort tiers, subagent delegation, cloud handoff) complement the calling AI's strengths
 - You want to run parallel AI tasks through subagents while the calling AI continues working
 - Complex workflows benefit from structured, multi-stage generation and validation
 - You need to offload long-running tasks to a cloud VM with browser and shell access
@@ -56,7 +56,7 @@ Calling AI (plan) --> Devin CLI (generate) --> Calling AI (review) --> Devin CLI
 # Step 1: Devin generates the code
 devin -p \
   "Create a rate limiter middleware for Express with sliding window algorithm. Output only the code, no explanation." \
-  --model adaptive --permission-mode accept-edits > /tmp/rate-limiter.ts
+  --model swe-2-1-max --permission-mode accept-edits > /tmp/rate-limiter.ts
 
 # Step 2: Calling AI reviews (done within the calling AI session)
 # Read /tmp/rate-limiter.ts, identify issues, write review to /tmp/review.md
@@ -64,7 +64,7 @@ devin -p \
 # Step 3: Devin fixes based on review
 devin -p \
   "@/tmp/rate-limiter.ts Fix these issues: $(cat /tmp/review.md)" \
-  --model adaptive --permission-mode accept-edits > /tmp/rate-limiter-v2.ts
+  --model swe-2-1-max --permission-mode accept-edits > /tmp/rate-limiter-v2.ts
 ```
 
 ### When to Use
@@ -97,7 +97,7 @@ Calling AI (plan) --> Devin CLI (spawn subagents) --> [explore-1, explore-2, exp
 # Dispatch Devin to spawn multiple explore subagents for independent research
 devin -p \
   "Spawn three subagent_explore subagents: one to map the API layer, one to map the database layer, and one to map the auth layer. Run them in the background. When all three complete, summarize the key files, dependencies, and any circular imports found." \
-  --model adaptive --permission-mode auto > /tmp/subagent-summary.txt 2>&1
+  --model swe-2-1-max --permission-mode auto > /tmp/subagent-summary.txt 2>&1
 
 # Calling AI reads the summary
 cat /tmp/subagent-summary.txt
@@ -111,7 +111,7 @@ cat /tmp/subagent-summary.txt
 
 ### Considerations
 
-- `subagent_explore` runs on the cheap default subagent model (SWE-1.6) — cost-effective
+- `subagent_explore` runs on Devin's cheap default subagent model — cost-effective
 - `subagent_general` inherits the parent's model — more expensive, use for code changes
 - Background subagents cannot prompt for new permissions — pre-approve tools first
 - Each subagent has its own context window — they do not inherit the parent's conversation history
@@ -127,11 +127,11 @@ cat /tmp/subagent-summary.txt
 ```bash
 # Launch multiple Devin tasks in background
 devin -p "Review src/api/ for security vulnerabilities. Return structured findings." \
-  --model opus --permission-mode auto > /tmp/security-review.txt 2>&1 &
+  --model swe-2-1-max --permission-mode auto > /tmp/security-review.txt 2>&1 &
 PID1=$!
 
 devin -p "Generate unit tests for src/utils.ts" \
-  --model adaptive --permission-mode accept-edits > /tmp/generated-tests.ts 2>&1 &
+  --model swe-2-1-max --permission-mode accept-edits > /tmp/generated-tests.ts 2>&1 &
 PID2=$!
 
 # Calling AI continues other work...
@@ -225,40 +225,40 @@ done < input.jsonl
 
 | Task Type | Model | Flag | Rationale |
 |-----------|-------|------|-----------|
-| General delegation | `adaptive` | `--model adaptive` | Router auto-selects best model per task |
-| Architecture analysis | `opus` | `--model opus` | Deep reasoning for complex analysis |
-| Security audit | `opus` | `--model opus` | Catches subtle vulnerability patterns |
-| Complex planning | `opus` / `adaptive` | `--model opus` | Multi-strategy evaluation |
-| Research synthesis | `sonnet` / `adaptive` | `--model sonnet` | Good synthesis at reasonable cost |
-| Code generation | `adaptive` / `sonnet` | `--model adaptive` | Balanced for code output |
-| Standard review | `sonnet` / `adaptive` | `--model sonnet` | Efficient pattern-based review |
-| Implementation | `adaptive` / `sonnet` | `--model adaptive` | Balanced for spec-to-code |
-| Test generation | `gpt` / `adaptive` | `--model gpt` | Solid test structure |
-| Documentation | `adaptive` / `sonnet` | `--model adaptive` | Efficient structured generation |
-| Quick edits | `swe-1-6-fast` | `--model swe-1-6-fast` | Minimize latency and cost |
-| Cost-sensitive | `swe` / `adaptive` | `--model swe` | Reasonable intelligence at low cost |
+| General delegation | `swe-2-1-max` | `--model swe-2-1-max` | The skill default, free |
+| Architecture analysis | `swe-2-1-max` | `--model swe-2-1-max` | Deepest tier for complex analysis |
+| Security audit | `swe-2-1-max` | `--model swe-2-1-max` | Subtle vulnerability patterns reward depth |
+| Complex planning | `swe-2-1-max` / `swe-2-1-xhigh` | `--model swe-2-1-xhigh` | Multi-strategy evaluation |
+| Research synthesis | `swe-2-1-high` | `--model swe-2-1-high` | Good synthesis at a lighter tier |
+| Code generation | `swe-2-1-high` / `swe-2-1-max` | `--model swe-2-1-max` | Balanced for code output |
+| Standard review | `swe-2-1-high` | `--model swe-2-1-high` | Efficient pattern-based review |
+| Implementation | `swe-2-1-high` / `swe-2-1-max` | `--model swe-2-1-max` | Balanced for spec-to-code |
+| Test generation | `swe-2-1-high` | `--model swe-2-1-high` | Solid test structure |
+| Documentation | `swe-2-1-medium` | `--model swe-2-1-medium` | Efficient structured generation |
+| Quick edits | `swe-2-1-low-lightning` | `--model swe-2-1-low-lightning` | Minimize latency, paid |
+| Cost-sensitive | `swe-2-1-low` | `--model swe-2-1-low` | Lowest free tier |
 
 ### Implementation
 
 ```bash
-# Deep analysis with Opus
+# Deep analysis at max effort
 devin -p "Review the authentication architecture for security gaps" \
-  --model opus --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 
-# Code-focused tasks with Adaptive
+# Code-focused tasks at the default tier
 devin -p "Write tests for utils.ts" \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 
-# Quick edits with SWE Fast
+# Quick edits on the Ultrafast lane
 devin -p "Fix the typo in the error message at line 42" \
-  --model swe-1-6-fast --permission-mode accept-edits
+  --model swe-2-1-low-lightning --permission-mode accept-edits
 
-# Mixed workflow: analyze with Opus, implement with Adaptive
+# Mixed workflow: analyze read-only, then implement, both at max effort
 devin -p "Identify all security vulnerabilities in src/auth/" \
-  --model opus --permission-mode auto > /tmp/security-findings.txt
+  --model swe-2-1-max --permission-mode auto > /tmp/security-findings.txt
 
 devin -p "Fix these security issues: $(cat /tmp/security-findings.txt)" \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Why Explicit Model Specification Matters
@@ -294,22 +294,22 @@ Task type?
 ```bash
 # Analysis: auto (read-only auto-approve)
 devin -p "Identify all N+1 query patterns in src/" \
-  --permission-mode auto --model adaptive
+  --permission-mode auto --model swe-2-1-max
 
 # Code generation: accept-edits
 devin -p "Add retry logic to all API calls in src/api/" \
-  --permission-mode accept-edits --model adaptive
+  --permission-mode accept-edits --model swe-2-1-max
 
 # Unattended execution: sandbox
 devin --sandbox -p "Run the test suite and fix any failures" \
-  --model adaptive
+  --model swe-2-1-max
 
 # Preview before committing: auto first, accept-edits after review
 devin -p "List all files that would be changed by the auth refactor" \
-  --permission-mode auto --model adaptive > /tmp/files-to-change.txt
+  --permission-mode auto --model swe-2-1-max > /tmp/files-to-change.txt
 # Review /tmp/files-to-change.txt, then proceed:
 devin -p "Apply the auth refactor to the files listed in /tmp/files-to-change.txt" \
-  --permission-mode accept-edits --model adaptive
+  --permission-mode accept-edits --model swe-2-1-max
 ```
 
 ### Mode Combinations to Avoid
@@ -334,7 +334,7 @@ devin -p "Apply the auth refactor to the files listed in /tmp/files-to-change.tx
 
 # Non-interactive with file content piped in
 cat src/auth.ts | devin -p "Add input validation to all functions in this file" \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Explicit Context Injection
@@ -346,7 +346,7 @@ is not being rotated on use, allowing token replay attacks."
 
 devin -p \
   "Fix this security issue in the auth token handler. Context from prior analysis: $CALLING_AI_ANALYSIS" \
-  --model opus --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Web Research via Fetch
@@ -354,7 +354,7 @@ devin -p \
 ```bash
 # Devin can fetch URLs during execution for current information
 devin -p "Fetch the latest Express.js 5.x migration guide and summarize the breaking changes. Implement the recommended patterns in src/app.ts." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ---
@@ -368,21 +368,21 @@ devin -p "Fetch the latest Express.js 5.x migration guide and summarize the brea
 ```bash
 # Stage 1: Generate
 devin -p "Create a webhook handler for Stripe events" \
-  --model adaptive --permission-mode accept-edits > /tmp/webhook.ts
+  --model swe-2-1-max --permission-mode accept-edits > /tmp/webhook.ts
 
 # Stage 2: Syntax check
 npx tsc --noEmit /tmp/webhook.ts 2>/tmp/syntax-errors.txt
 if [ $? -ne 0 ]; then
   devin -p \
     "Fix these TypeScript errors in the webhook handler: $(cat /tmp/syntax-errors.txt)" \
-    --model adaptive --permission-mode accept-edits > /tmp/webhook-fixed.ts
+    --model swe-2-1-max --permission-mode accept-edits > /tmp/webhook-fixed.ts
   cp /tmp/webhook-fixed.ts /tmp/webhook.ts
 fi
 
 # Stage 3: Security scan
 devin -p \
   "Audit this webhook handler for security issues. Focus on: input validation, injection attacks, authentication bypasses. Return structured findings." \
-  --model opus --permission-mode auto > /tmp/security-scan.txt
+  --model swe-2-1-max --permission-mode auto > /tmp/security-scan.txt
 
 # Stage 4: Functional check (calling AI reviews the result)
 # Read /tmp/webhook.ts and /tmp/security-scan.txt within the calling AI
@@ -390,18 +390,18 @@ devin -p \
 # Stage 5: Style alignment
 devin -p \
   "Reformat the webhook handler to match project conventions. Functional style, JSDoc on exports." \
-  --model adaptive --permission-mode accept-edits > /tmp/webhook-final.ts
+  --model swe-2-1-max --permission-mode accept-edits > /tmp/webhook-final.ts
 ```
 
 ### Pipeline Stages (Recommended Order)
 
 | Stage | Purpose | Tool |
 |-------|---------|------|
-| 1. Generate | Create initial artifact | Devin (`adaptive`, `accept-edits`) |
+| 1. Generate | Create initial artifact | Devin (`swe-2-1-max`, `accept-edits`) |
 | 2. Syntax | Verify it compiles/parses | Language toolchain (tsc, eslint, etc.) |
-| 3. Security | Check for vulnerabilities | Devin (`opus`, `auto`) |
+| 3. Security | Check for vulnerabilities | Devin (`swe-2-1-max`, `auto`) |
 | 4. Functional | Verify correctness | Calling AI review or tests |
-| 5. Style | Match project conventions | Devin (`adaptive`, `accept-edits`) |
+| 5. Style | Match project conventions | Devin (`swe-2-1-high`, `accept-edits`) |
 
 ### When to Use
 
@@ -422,7 +422,7 @@ devin -p \
 # Then Devin reviews it:
 devin -p \
   "Review the newly-generated module for: correctness, edge cases, performance issues, and adherence to SOLID principles. Be critical. Return structured findings." \
-  --model opus --permission-mode auto > /tmp/devin-review.txt
+  --model swe-2-1-max --permission-mode auto > /tmp/devin-review.txt
 ```
 
 ### Devin Generates, Calling AI Reviews
@@ -430,7 +430,7 @@ devin -p \
 ```bash
 # Devin generates
 devin -p "Create a caching layer with TTL support and LRU eviction" \
-  --model adaptive --permission-mode accept-edits > /tmp/cache.ts
+  --model swe-2-1-max --permission-mode accept-edits > /tmp/cache.ts
 
 # Calling AI reviews within the session (read /tmp/cache.ts and analyze)
 ```
@@ -440,7 +440,7 @@ devin -p "Create a caching layer with TTL support and LRU eviction" \
 ```bash
 # Devin generates one approach
 devin -p "Design a caching strategy for this API. Consider Redis, in-memory, and CDN approaches." \
-  --model opus --permission-mode auto > /tmp/devin-plan.txt
+  --model swe-2-1-max --permission-mode auto > /tmp/devin-plan.txt
 
 # Codex generates another approach (via cli-codex)
 codex exec "Design a caching strategy for this API. Consider Redis, in-memory, and CDN approaches." \
@@ -454,14 +454,14 @@ codex exec "Design a caching strategy for this API. Consider Redis, in-memory, a
 | Strength Area | Calling AI | Devin CLI |
 |---------------|-------------|-----------|
 | Codebase context | Deep (built-in tools, spec-folder continuity docs) | Good (with @ file references and subagents) |
-| Multi-model access | Single model | Multiple (Opus, Sonnet, GPT, SWE, Codex, Gemini, etc.) |
-| Multi-file refactoring | Strong | Strong (especially with Opus) |
-| Architecture reasoning | Strong | Strong (Opus reasoning) |
+| Model choice | Single model | SWE-2.1 at five effort tiers plus Ultrafast and Priority lanes |
+| Multi-file refactoring | Strong | Strong (especially at `swe-2-1-max`) |
+| Architecture reasoning | Strong | Strong (`swe-2-1-max` reasoning) |
 | Subagent delegation | Not native | Native (`run_subagent`) |
 | Cloud execution | Not built-in | `/handoff` to cloud VM |
 | Session continuity | Built-in (conversation context) | Via `-c` / `-r` / `/resume` / `/fork` |
 | Spec-folder continuity | Native | Not available |
-| Cost optimization | Single model | Adaptive router + SWE-1.6 for cheap tasks |
+| Cost optimization | Single model | Free standard tiers, `swe-2-1-low` for cheap tasks |
 
 ### Cross-Validation Strategies
 
@@ -471,7 +471,7 @@ codex exec "Design a caching strategy for this API. Consider Redis, in-memory, a
 | **Consensus check** | Both solve independently, compare | Architectural decisions |
 | **Specialist routing** | Route by strength (table above) | Efficiency optimization |
 | **Red team** | A writes, B tries to break | Auth, payments, data access |
-| **Multi-model consensus** | Devin runs multiple models internally | Tasks where model diversity helps |
+| **Effort-tier consensus** | Devin runs the same task at two SWE-2.1 tiers | Tasks where a second pass at a different depth helps |
 
 ---
 
@@ -490,7 +490,7 @@ devin -r brisk-otter
 
 # Non-interactive continuation
 devin -c -p "Continue implementing the rate limiter from where we left off" \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 
 # List sessions
 devin list --format json
@@ -501,12 +501,12 @@ devin list --format json
 ```bash
 # Turn 1: Analysis - capture session ID from output
 devin -p "Analyze src/auth/ architecture. List 5 improvements." \
-  --model opus --permission-mode auto > /tmp/analysis.txt
+  --model swe-2-1-max --permission-mode auto > /tmp/analysis.txt
 # Note the session ID from the output or session list
 
 # Turn 2: Implement first improvement (continue same session)
 devin -c -p "Implement improvement #1 from your analysis" \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 
 # Fork before trying a risky approach (inside REPL)
 # /fork
@@ -542,7 +542,7 @@ devin -p "Clean up the codebase" --permission-mode dangerous
 
 # GOOD: Review plan first, then execute with appropriate mode
 devin -p "List files that could be cleaned up. Do not delete anything." \
-  --permission-mode auto --model adaptive
+  --permission-mode auto --model swe-2-1-max
 # Review the list, then selectively execute
 ```
 
@@ -550,11 +550,11 @@ devin -p "List files that could be cleaned up. Do not delete anything." \
 
 ```bash
 # BAD: Direct pipe to production
-devin -p "Generate migration SQL" --model adaptive --permission-mode auto \
+devin -p "Generate migration SQL" --model swe-2-1-max --permission-mode auto \
   | psql production_db
 
 # GOOD: Generate, review, test, then apply
-devin -p "Generate migration SQL" --model adaptive --permission-mode auto \
+devin -p "Generate migration SQL" --model swe-2-1-max --permission-mode auto \
   > /tmp/migration.sql
 # Review /tmp/migration.sql
 # Test on staging: psql staging_db -f /tmp/migration.sql
@@ -566,11 +566,11 @@ devin -p "Generate migration SQL" --model adaptive --permission-mode auto \
 ```bash
 # BAD: Everything at once
 devin -p "Create a complete REST API with auth, CRUD, rate limiting, caching, logging, monitoring, tests, and deployment config" \
-  --model adaptive
+  --model swe-2-1-max
 
 # GOOD: Incremental
 devin -p "Create type definitions for a blog API: User, Post, Comment" \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 # Then build on top incrementally
 ```
 
@@ -578,13 +578,13 @@ devin -p "Create type definitions for a blog API: User, Post, Comment" \
 
 ```bash
 # BAD: Parallel writes to overlapping files
-devin -p "Fix auth" --permission-mode accept-edits --model adaptive &
-devin -p "Fix auth tests" --permission-mode accept-edits --model adaptive &
+devin -p "Fix auth" --permission-mode accept-edits --model swe-2-1-max &
+devin -p "Fix auth tests" --permission-mode accept-edits --model swe-2-1-max &
 # Race condition: both modify src/auth/ simultaneously
 
 # GOOD: Background only for independent, read-only analysis
-devin -p "Review src/auth/" --permission-mode auto --model opus > /tmp/auth-review.txt &
-devin -p "Review src/payments/" --permission-mode auto --model opus > /tmp/pay-review.txt &
+devin -p "Review src/auth/" --permission-mode auto --model swe-2-1-max > /tmp/auth-review.txt &
+devin -p "Review src/payments/" --permission-mode auto --model swe-2-1-max > /tmp/pay-review.txt &
 wait
 ```
 
@@ -605,13 +605,13 @@ devin -p "Deep review all phases" --permission-mode accept-edits > /tmp/result.t
 
 ```bash
 # BAD: Follow-up without re-providing context
-devin -p "Analyze src/auth.ts" --model adaptive  # Turn 1
-devin -p "Now fix the issue you found" --model adaptive  # Turn 2: Devin has no memory of Turn 1
+devin -p "Analyze src/auth.ts" --model swe-2-1-max  # Turn 1
+devin -p "Now fix the issue you found" --model swe-2-1-max  # Turn 2: Devin has no memory of Turn 1
 
 # GOOD: Re-provide context or use session continue
-devin -p "Analyze src/auth.ts" --model adaptive > /tmp/analysis.txt
+devin -p "Analyze src/auth.ts" --model swe-2-1-max > /tmp/analysis.txt
 devin -p "Fix the issues identified: $(cat /tmp/analysis.txt)" \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### 7. Using subagent_general for Read-Only Research
@@ -619,9 +619,9 @@ devin -p "Fix the issues identified: $(cat /tmp/analysis.txt)" \
 ```bash
 # BAD: general subagent runs on parent's (possibly expensive) model for research
 devin -p "Use a subagent_general subagent to research the auth module" \
-  --model opus --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 
-# GOOD: explore subagent runs on cheap SWE-1.6 for read-only research
+# GOOD: explore subagent runs on Devin's cheap default for read-only research
 devin -p "Use a subagent_explore subagent to research the auth module" \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```

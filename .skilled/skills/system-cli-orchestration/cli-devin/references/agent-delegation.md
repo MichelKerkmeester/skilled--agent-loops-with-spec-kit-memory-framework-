@@ -10,7 +10,7 @@ trigger_phrases:
   - "devin agent.md profile"
 importance_tier: normal
 contextType: implementation
-version: 1.4.3.0
+version: 1.4.4.0
 ---
 
 # Devin Subagent Delegation Reference
@@ -29,7 +29,7 @@ Documents Devin's subagent system and how any AI assistant orchestrates it. The 
 
 - Delegating supplementary implementation or analysis tasks to Devin CLI subagents
 - Parallel task processing through background subagents
-- Read-only codebase exploration via `subagent_explore` (runs on cheap SWE-1.6)
+- Read-only codebase exploration via `subagent_explore` (runs on Devin's cheap default model)
 - Code changes via `subagent_general` (runs on parent's model)
 - Custom specialized workers defined in `.devin/agents/[name]/AGENT.md`
 - Fresh-perspective debugging after the calling AI's attempts fail
@@ -73,22 +73,22 @@ Devin CLI tasks are routed through the parent agent, which spawns subagents usin
 # Request an explore subagent for read-only research
 devin -p \
   "Research how the authentication module works using a subagent_explore subagent. Report the key files, data flow, and any potential issues." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 
 # Request a general subagent for code changes
 devin -p \
   "Fix the failing tests in src/utils/ using a subagent_general subagent. Report what was changed and why." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 
 # Request a custom subagent by name
 devin -p \
   "Review the PR changes using the reviewer subagent. Report findings with severity ratings." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 
 # With file context
 devin -p \
   "Explore the dependency graph for src/auth/ using a subagent_explore subagent. Map all imports and identify circular dependencies." \
-  --model adaptive --permission-mode auto > /tmp/context-map.txt
+  --model swe-2-1-max --permission-mode auto > /tmp/context-map.txt
 ```
 
 ### Conductor Rules
@@ -110,7 +110,7 @@ Devin ships with two built-in subagent profiles. The agent automatically chooses
 
 | Profile | Description | Tool Access | Model | Foreground | Background |
 |---------|-------------|-------------|-------|------------|------------|
-| `subagent_explore` | Read-only codebase exploration and research | Read-only codebase tools plus web search; cannot edit files or fetch arbitrary URLs | Default subagent model (SWE-1.6 by default) | You approve/deny tool calls | Unapproved tools auto-denied |
+| `subagent_explore` | Read-only codebase exploration and research | Read-only codebase tools plus web search; cannot edit files or fetch arbitrary URLs | Default subagent model (Devin's cheap default) | You approve/deny tool calls | Unapproved tools auto-denied |
 | `subagent_general` | General-purpose tasks including code changes | Full tool access (foreground) or pre-approved tools only (background) | Same model as the parent agent | You approve/deny tool calls | Unapproved tools auto-denied |
 
 ### Model Selection for Subagents
@@ -119,11 +119,11 @@ Subagents do not all run on the model you picked. Each profile decides where its
 
 | Profile | Model used | Cost effect |
 |---------|------------|-------------|
-| `subagent_explore` | Default subagent model (SWE-1.6 by default) | Cheap: SWE-1.6 usage is billed at SWE rates, not at your primary model's rate |
+| `subagent_explore` | Default subagent model (Devin's cheap default) | Cheap: billed at the default subagent model's rate, not at your primary model's rate |
 | `subagent_general` | Same model as the parent agent | Same rate as the parent: a general subagent costs like a full extra session on your selected model |
 | Custom subagents | The `model` field in `AGENT.md` if set, otherwise the default subagent model | Depends on the model you pin |
 
-**Cost warning:** `subagent_general` inherits the parent's model. If you are running a premium model (e.g. Opus), every general subagent runs on that premium model too, with its own context window and inference calls. Ask for an explore subagent (or a custom subagent with a cheaper `model:` pinned) when the work is research rather than code changes.
+**Cost warning:** `subagent_general` inherits the parent's model. If you are running a paid lane (e.g. `swe-2-1-max-lightning`), every general subagent runs on that paid lane too, with its own context window and inference calls. Ask for an explore subagent (or a custom subagent with a cheaper `model:` pinned) when the work is research rather than code changes.
 
 ### Influencing the Model
 
@@ -200,7 +200,7 @@ An `AGENT.md` file uses the same YAML frontmatter as skills, followed by the sub
 ---
 name: reviewer
 description: Reviews code changes for correctness and style
-model: sonnet
+model: swe-2-1-high
 allowed-tools:
   - read
   - grep
@@ -233,7 +233,7 @@ Always cite specific file paths and line numbers in your findings.
 |-------|------|---------|-------------|
 | `name` | string | directory name | Identifier for the profile (must not conflict with built-in profiles) |
 | `description` | string | none | Shown to the agent when selecting a profile |
-| `model` | string | default subagent model (SWE-1.6) — **not** the parent's model | Override the model used by this subagent |
+| `model` | string | default subagent model — **not** the parent's model | Override the model used by this subagent |
 | `allowed-tools` | list | all tools | Restrict which tools the subagent can use. Cannot grant `ask_user_question`, which is always withheld from subagents. |
 | `permissions` | object | inherit | Permission overrides (`allow`, `deny`, `ask`) |
 | `max-nesting` | integer | none | Override the maximum nesting depth, allowing this subagent to spawn its own subagents |
@@ -285,7 +285,7 @@ devin -p \
    - Architecture patterns and dependencies
    - Code flow traces with specific line references
    Be exhaustive — search broadly and follow references." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ### Code Change Agent (Built-In)
@@ -296,7 +296,7 @@ devin -p \
   "Use a subagent_general subagent to fix the failing tests in src/utils/validator.ts.
    The tests fail because null inputs are not handled. Apply the minimal fix.
    Report what was changed and why." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Custom Reviewer Agent
@@ -306,7 +306,7 @@ devin -p \
 ---
 name: reviewer
 description: Reviews code changes for correctness and style
-model: sonnet
+model: swe-2-1-high
 allowed-tools:
   - read
   - grep
@@ -330,7 +330,7 @@ paths and line numbers. Rate each finding as critical/high/medium/low.
 # Use the custom reviewer subagent
 devin -p \
   "Review the staged changes using the reviewer subagent. Focus on security and correctness." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ### Custom Test Runner Agent
@@ -362,7 +362,7 @@ You are a test runner subagent. Run the relevant test suites and report:
 # Use the custom test-runner subagent
 devin -p \
   "Run the full test suite using the test-runner subagent and report all failures." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Background Fan-Out with Multiple Explore Subagents
@@ -375,7 +375,7 @@ devin -p \
    2. Map the database layer — list all models and their relationships
    3. Map the auth layer — trace the authentication flow end-to-end
    When all three complete, synthesize a summary of the architecture." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ---
@@ -385,11 +385,11 @@ devin -p \
 ```bash
 # Capture to file
 devin -p "Use a subagent_explore subagent to list all exported functions in src/" \
-  --model adaptive --permission-mode auto > /tmp/explore-output.txt
+  --model swe-2-1-max --permission-mode auto > /tmp/explore-output.txt
 
 # Capture to variable
 RESULT=$(devin -p "Use a subagent_explore subagent to analyze the auth module" \
-  --model adaptive --permission-mode auto)
+  --model swe-2-1-max --permission-mode auto)
 
 # Check result
 if [ $? -eq 0 ]; then

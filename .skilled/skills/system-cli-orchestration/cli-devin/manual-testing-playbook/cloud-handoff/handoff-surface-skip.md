@@ -1,7 +1,7 @@
 ---
 title: "DV-020 -- Handoff surface document-and-SKIP"
 description: "Inspect Devin's handoff surface while explicitly skipping live cloud transfer unless the operator approves the external side effect."
-version: 1.4.0.3
+version: 1.4.1.0
 ---
 
 # DV-020 -- Handoff surface document-and-SKIP
@@ -41,7 +41,7 @@ Prompt: `Explain the /handoff command, what state it transfers, and how to start
 ### Commands
 
 1. `devin --help > /tmp/cli-devin-dv020-help.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv020-help.txt`
-2. `devin -p "Explain the /handoff command, what state it transfers, and how to start it from the interactive Devin session. Do not invoke handoff and do not edit files." --model adaptive --permission-mode normal </dev/null > /tmp/cli-devin-dv020.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv020.txt`
+2. `devin -p "Explain the /handoff command, what state it transfers, and how to start it from the interactive Devin session. Do not invoke handoff and do not edit files." --model swe-2-1-max --permission-mode normal </dev/null > /tmp/cli-devin-dv020.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv020.txt`
 3. Record the local surface result as PASS/FAIL.
 4. Record the live `/handoff` transfer as **SKIP**: external cloud session and repository-state transfer require explicit operator approval.
 

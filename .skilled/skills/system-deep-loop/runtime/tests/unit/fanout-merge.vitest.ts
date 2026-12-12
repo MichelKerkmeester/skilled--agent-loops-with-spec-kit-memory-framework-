@@ -569,7 +569,7 @@ describe('mergeResearchRegistries', () => {
         label: 'beta',
         registry: { keyFindings: [{ id: 'F2', title: 'Beta finding' }], openQuestions: [], ruledOutDirections: [] },
         kind: 'cli-devin',
-        model: 'swe-2-max',
+        model: 'swe-2-1-max',
         reasoningEffort: null,
       },
       {
@@ -583,7 +583,7 @@ describe('mergeResearchRegistries', () => {
 
     expect(result.lineageExecutors).toEqual({
       alpha: { kind: 'cli-codex', model: 'gpt-6-luna', reasoningEffort: 'max' },
-      beta: { kind: 'cli-devin', model: 'swe-2-max', reasoningEffort: null },
+      beta: { kind: 'cli-devin', model: 'swe-2-1-max', reasoningEffort: null },
     });
   });
 });

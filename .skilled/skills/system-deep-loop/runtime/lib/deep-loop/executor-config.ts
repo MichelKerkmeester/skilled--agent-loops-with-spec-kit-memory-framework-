@@ -122,8 +122,8 @@ export const EXECUTOR_KIND_FLAG_SUPPORT: Record<ExecutorKind, readonly (keyof Ex
   'cli-cursor': ['model', 'sandboxMode', 'timeoutSeconds', 'liveTools'],
   // No reasoningEffort and no serviceTier: `devin --help` (live 2026-07-27) lists
   // only --model, --permission-mode, --sandbox, and --config. Both thinking tier
-  // and priority routing are baked into the model uid instead — `glm-5-2` vs
-  // `glm-5-2-max`, `gpt-5-6-sol-high` vs `gpt-5-6-sol-high-priority` — so neither
+  // and priority routing are baked into the model uid instead — `swe-2-1-high` vs
+  // `swe-2-1-max`, `swe-2-1-max` vs `swe-2-1-max-priority` — so neither
   // is a separate flag. No configDir: --config takes a config *file* path
   // (~/.config/devin/config.json), not a home directory, so it does not fit the
   // configDir contract the way CLAUDE_CONFIG_DIR does.
@@ -588,101 +588,45 @@ export function isCursorModelAllowed(model: string): model is CursorSupportedMod
 }
 
 /**
- * Enforced allowlist of devin --model ids. Devin exposes 37 model families and
- * accepts a family slug, an alias, or a full model uid, which is far more
+ * Enforced allowlist of devin --model ids. Devin accepts a family slug, an
+ * alias, or a full model uid across dozens of families, which is far more
  * surface than deep-loop dispatch needs or has prompt-craft data for. This set
- * is the curated five-family scope: DeepSeek, GLM-5.2, GPT-5.6 (Luna
- * Max only), Grok (4.5 and 4.6), and SWE-1.7. Every entry was read from the
- * live `devin models list` — no id here was inferred from documentation.
- * Entries are sorted alphabetically, not grouped by family.
+ * is one family, SWE-2.1, at every effort tier Devin lists for it: the bare id
+ * plus low, medium, high, xhigh and max, each also in its paid `-lightning`
+ * (Ultrafast) and `-priority` variants. Every entry was read verbatim from the
+ * live `devin models list` on devin 3000.17.16. Entries are sorted
+ * alphabetically.
  *
- * Tier naming matters and is easy to get wrong: `glm-5-2` is "GLM-5.2 High" and
- * is the free tier, while `glm-5-2-max` is the separate paid "GLM-5.2 Max"
- * tier. The skill's reference table lists these uids without their tier names,
- * so read the live list rather than the doc when picking one.
- *
- * Grok 4.6 joined this allowlist alongside Grok 4.5 (2026-08-12, devin
- * 3000.4.16) — both versions are live and dispatchable on Devin, so this is
- * an addition, not a swap. 4.6 adds a fourth tier, xhigh, that 4.5 never had
- * (4 uids: low/medium/high/xhigh); 4.5 keeps its original 3
- * (low/medium/high). All 4 Grok 4.6 uids were live-dispatch-tested
- * end-to-end before being added here.
- *
- * Three max-tier additions joined this allowlist (2026-08-14): the DeepSeek
- * max tiers deepseek-v4-flash-max and deepseek-v4-pro-max, and the first
- * GPT-5.6 persona uids gpt-5-6-luna-max and gpt-5-6-luna-max-priority. Of those,
- * deepseek-v4-pro-max has since been retired along with the rest of the V4 Pro
- * family, so only the flash max tier survives here. (Devin
- * labels the -priority suffix "…Max Thinking Fast", so it is the Fast variant
- * of Luna Max). All four were confirmed present verbatim in the live `devin
- * models list` output on 2026-08-14. Unlike the Grok entries above, these
- * four were list-verified only, NOT dispatch-tested (operator decision) — no
- * dispatch-test claim is made for them.
- *
- * Gemini 3.8 Flash High returns to this scope by operator decision, which accepts
- * the same two costs that retired it: the billing premium over Gemini 3.7, and the
- * daily-quota pressure a full research pass puts on it. It stays reachable through
- * the cursor route as well, so one model is now dispatchable on two routes. Spelling
- * the uid is the trap: Devin's roster publishes the dashed `gemini-3-8-flash-high`,
- * while the Cursor scope spells the same model with dots.
- *
- * The DeepSeek V4.1 Flash family joined 2026-09-15, both tiers confirmed
- * verbatim in the live `devin models list` output. Devin exposes this family
- * as two uids rather than one max-only uid, so unlike V4 Flash the high tier
- * is reachable here too. deepseek-v4-1-flash-max is dispatch-tested: a direct
- * `devin -p` call returned a live model response. deepseek-v4-1-flash-high is
- * list-verified only, and no dispatch-test claim is made for it. The family
- * prices higher on output than V4 Flash, so it is a deliberate choice rather
- * than a drop-in default, and the default here does not move.
- *
- * The dated V4.1 Flash release deepseek-v4-1-flash-1017-max joined 2026-11-23,
- * verbatim in the live `devin models` output beside its none, low and high
- * tiers. Only the max tier is allowed, and it is list-verified only.
- *
- * GPT-6 Luna joined 2026-09-24 as the same max pair GPT-5.6 Luna carries:
- * gpt-6-luna-max and gpt-6-luna-max-priority, both verbatim in the live
- * `devin models list` on devin 3000.11.1. Devin lists the two generations as
- * separate families, so the GPT-5.6 pair stays. gpt-6-luna-max-priority is
- * dispatch-tested: a direct `devin -p` call returned a live model response.
- * gpt-6-luna-max is list-verified only.
+ * The bare `swe` alias is left out on purpose: Devin still resolves it to the
+ * older SWE-2 family, so allowing it would let an unpinned id leave SWE-2.1.
  */
 export const DEVIN_SUPPORTED_MODELS = [
-  'deepseek-v4-1-flash-1017-max',
-  'deepseek-v4-1-flash-high',
-  'deepseek-v4-1-flash-max',
-  'deepseek-v4-flash-max',
-  'gemini-3-8-flash-high',
-  'glm-5-2',
-  'glm-5-2-1m',
-  'glm-5-2-max',
-  'glm-5-2-max-1m',
-  'glm-5-2-none',
-  'glm-5-2-none-1m',
-  'glm-5-3-flash-high',
-  'glm-5-3-flash-max',
-  'gpt-5-6-luna-max',
-  'gpt-5-6-luna-max-priority',
-  'gpt-6-luna-max',
-  'gpt-6-luna-max-priority',
-  'swe',
-  'swe-1-7',
-  'swe-1-7-lightning',
-  'swe-1-7-medium',
-  'swe-2-high',
-  'swe-2-max',
-  'swe-2-medium',
+  'swe-2-1',
+  'swe-2-1-high',
+  'swe-2-1-high-lightning',
+  'swe-2-1-high-priority',
+  'swe-2-1-lightning',
+  'swe-2-1-low',
+  'swe-2-1-low-lightning',
+  'swe-2-1-low-priority',
+  'swe-2-1-max',
+  'swe-2-1-max-lightning',
+  'swe-2-1-max-priority',
+  'swe-2-1-medium',
+  'swe-2-1-medium-lightning',
+  'swe-2-1-medium-priority',
+  'swe-2-1-priority',
+  'swe-2-1-xhigh',
+  'swe-2-1-xhigh-lightning',
+  'swe-2-1-xhigh-priority',
 ] as const;
 export type DevinSupportedModel = typeof DEVIN_SUPPORTED_MODELS[number];
 
 /**
- * Follows the skill's curated default: the bare `swe` alias, rather than Devin's
- * model router. Cognition repointed that alias to the SWE-2 family, so the
- * default resolves to SWE-2 now and the literal here did not have to move.
- * The three SWE-2 effort ids joined 2026-09-12; `swe-2-max` is dispatch-verified
- * on devin 3000.10.21, the other two list-verified only. There is no bare
- * `swe-2` id to pin.
+ * The free max-effort tier. `swe-2-1-max` is dispatch-verified on devin
+ * 3000.17.16; the other ids are list-verified only.
  */
-export const DEVIN_DEFAULT_MODEL: DevinSupportedModel = 'swe-2-max';
+export const DEVIN_DEFAULT_MODEL: DevinSupportedModel = 'swe-2-1-max';
 
 /** True when `model` is in the enforced cli-devin allowlist. */
 export function isDevinModelAllowed(model: string): model is DevinSupportedModel {

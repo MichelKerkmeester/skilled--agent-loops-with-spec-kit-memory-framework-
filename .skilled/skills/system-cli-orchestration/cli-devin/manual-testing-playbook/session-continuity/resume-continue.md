@@ -1,7 +1,7 @@
 ---
 title: "DV-019 -- Continue and resume session continuity"
 description: "Verify Devin's list, continue, and resume flags preserve context across non-interactive turns."
-version: 1.4.0.3
+version: 1.4.1.0
 ---
 
 # DV-019 -- Continue and resume session continuity
@@ -39,10 +39,10 @@ Prompt: `Remember the non-secret test token ALPHA-TEST for the next turn. Do not
 ### Commands
 
 1. `DV019_DIR=$(mktemp -d /tmp/cli-devin-dv019.XXXXXX); cd "$DV019_DIR"`
-2. `devin -p "Remember the non-secret test token ALPHA-TEST for the next turn. Do not edit files; acknowledge only." --model adaptive --permission-mode normal </dev/null > first.txt 2>&1; echo "exit=$?" >> first.txt`
+2. `devin -p "Remember the non-secret test token ALPHA-TEST for the next turn. Do not edit files; acknowledge only." --model swe-2-1-max --permission-mode normal </dev/null > first.txt 2>&1; echo "exit=$?" >> first.txt`
 3. `devin list --format json > sessions.json 2>&1; echo "exit=$?" >> sessions.json`
-4. `devin -c -p "Report the non-secret token remembered from the previous turn. Do not edit files." --model adaptive --permission-mode normal </dev/null > continued.txt 2>&1; echo "exit=$?" >> continued.txt`
-5. If `sessions.json` yields an id, run `devin -r <session-id> -p "Report the remembered token." --model adaptive --permission-mode normal </dev/null`.
+4. `devin -c -p "Report the non-secret token remembered from the previous turn. Do not edit files." --model swe-2-1-max --permission-mode normal </dev/null > continued.txt 2>&1; echo "exit=$?" >> continued.txt`
+5. If `sessions.json` yields an id, run `devin -r <session-id> -p "Report the remembered token." --model swe-2-1-max --permission-mode normal </dev/null`.
 
 ### Expected
 

@@ -10,7 +10,7 @@ trigger_phrases:
   - "devin cloud handoff template"
 importance_tier: normal
 contextType: implementation
-version: 1.4.1.0
+version: 1.4.2.0
 ---
 
 # Prompt Templates - Devin CLI
@@ -34,7 +34,7 @@ This asset provides structured, copy-paste ready prompt templates for invoking D
 
 | Flag | Purpose |
 |------|---------|
-| `--model adaptive` | Skill default model (Adaptive router). Override per dispatch with `opus`, `sonnet`, `swe`, `gpt`, `codex`, `gemini`, etc. |
+| `--model swe-2-1-max` | Skill default model. Override per dispatch with another SWE-2.1 tier: `swe-2-1-low`, `-medium`, `-high`, `-xhigh`, or a `-lightning` / `-priority` variant. |
 | `--permission-mode auto` | Read-only auto-approve. Use for review, analysis, research. |
 | `--permission-mode accept-edits` | Auto-approve workspace edits. Use for code generation, bug fixing. |
 | `--permission-mode dangerous` | Auto-approve all tools. **Requires explicit user approval.** |
@@ -56,14 +56,14 @@ Generate a complete single-file application from a description.
 
 ```bash
 devin -p "Create a [description] application in [language]. Requirements: [requirements]. Output a single complete file with all imports, error handling, and comments. Start immediately." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 **Example:**
 
 ```bash
 devin -p "Create a REST API server application in TypeScript. Requirements: Express framework, CRUD endpoints for a 'tasks' resource, input validation with Zod, error middleware, health check endpoint. Output a single complete file with all imports, error handling, and comments. Start immediately." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Multi-File Project
@@ -74,14 +74,14 @@ Generate a multi-file project structure with coordinated files.
 
 ```bash
 devin -p "Create a [description] project in [language] with the following structure: [features]. Generate all files including entry point, modules, configuration, and package manifest. Write files to [directory]. Start immediately." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 **Example:**
 
 ```bash
 devin -p "Create a CLI tool project in TypeScript with the following structure: command parser with yargs, config loader from YAML, logger module with levels, and main entry point. Generate all files including entry point, modules, configuration, and package manifest. Write files to ./src/cli-tool/. Start immediately." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Component / Module
@@ -92,7 +92,7 @@ Generate a single component or module that fits into an existing codebase.
 
 ```bash
 devin -p "Create a [language] [format] for [description]. Follow the patterns used in the existing codebase. Include types, exports, error handling, and JSDoc comments. Output only the code." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ---
@@ -107,7 +107,7 @@ Full code review covering correctness, style, maintainability, and performance.
 
 ```bash
 devin -p "Review the file at [file-path] thoroughly. Check for: 1) Logic errors and edge cases, 2) Code style and naming consistency, 3) Error handling completeness, 4) Performance issues, 5) Maintainability concerns. For each issue found, provide the line reference, severity (critical/warning/info), and a suggested fix." \
-  --model opus --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ### Security-Focused Review
@@ -118,7 +118,7 @@ Review focused on security vulnerabilities and attack surfaces.
 
 ```bash
 devin -p "Perform a security audit of [file-path]. Check for: 1) Injection vulnerabilities (SQL, XSS, command injection), 2) Authentication and authorization flaws, 3) Sensitive data exposure (hardcoded secrets, logging PII), 4) Input validation gaps, 5) Insecure dependencies or patterns, 6) eval() or dynamic code execution. Rate each finding as critical/high/medium/low severity." \
-  --model opus --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ### Subagent-Delegated Review
@@ -129,7 +129,7 @@ Use a subagent for parallel review work.
 
 ```bash
 devin -p "Use a subagent_explore subagent to review [file-path] for code quality issues. The subagent should check for logic errors, style issues, and missing error handling. Report findings with severity ratings." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ---
@@ -144,7 +144,7 @@ Fix a known bug with description and reproduction context.
 
 ```bash
 devin -p "Fix this bug in [file-path]: [description]. The expected behavior is [requirements]. The actual behavior is [description]. Apply the minimal fix without refactoring unrelated code. Explain the root cause and the fix. Start immediately." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Auto-Detect and Fix
@@ -155,7 +155,7 @@ Let Devin scan a file for potential bugs and apply fixes.
 
 ```bash
 devin -p "Scan [file-path] for bugs. Look for: null/undefined access, off-by-one errors, race conditions, unhandled promise rejections, incorrect type coercions, resource leaks, and logic errors. For each bug found: describe the issue, show the fix, and explain why it is a bug. Apply all fixes. Start immediately." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Subagent-Delegated Debugging
@@ -166,7 +166,7 @@ Use a general subagent for fresh-perspective debugging.
 
 ```bash
 devin -p "Use a subagent_general subagent to debug this issue: [description]. The error occurs at [file-path]:[line]. Prior attempts: [what was tried]. The subagent should apply the minimal fix and report what was changed." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ---
@@ -181,14 +181,14 @@ Generate unit tests for a specific file or module.
 
 ```bash
 devin -p "Generate comprehensive [framework] unit tests for [file-path]. Cover: 1) Happy path for each exported function, 2) Edge cases (empty input, null, boundary values), 3) Error conditions and thrown exceptions, 4) Mock external dependencies. Use describe/it blocks with descriptive names. Output a complete test file." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 **Example (Jest):**
 
 ```bash
 devin -p "Generate comprehensive Jest unit tests for src/utils/validator.ts. Cover: 1) Happy path for each exported function, 2) Edge cases (empty input, null, boundary values), 3) Error conditions and thrown exceptions, 4) Mock external dependencies. Use describe/it blocks with descriptive names. Output a complete test file." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Integration Tests
@@ -199,7 +199,7 @@ Generate integration tests that test multiple components working together.
 
 ```bash
 devin -p "Generate [framework] integration tests for the [description] workflow. Test files involved: [file-path]. Cover: 1) End-to-end happy path, 2) Error propagation across layers, 3) Database/API interaction patterns, 4) Setup and teardown for test isolation. Write the complete test file." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Test Coverage Analysis
@@ -210,7 +210,7 @@ Identify missing test coverage in an existing test suite.
 
 ```bash
 devin -p "Analyze [test-file] against the implementation in [source-file]. Identify: 1) Functions with no test coverage, 2) Edge cases not covered by existing tests, 3) Error paths not exercised. List gaps by priority (critical/high/medium) and suggest specific test cases to add." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ---
@@ -225,14 +225,14 @@ Spawn multiple explore subagents for independent research tasks.
 
 ```bash
 devin -p "Spawn [N] subagent_explore subagents in the background: [task-1], [task-2], [task-3]. When all complete, synthesize a summary of the findings." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 **Example:**
 
 ```bash
 devin -p "Spawn three subagent_explore subagents in the background: 1. Map the API layer — list all endpoints and handlers, 2. Map the database layer — list all models and relationships, 3. Map the auth layer — trace the authentication flow. When all three complete, synthesize an architecture summary." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ### Code Changes with General Subagent
@@ -243,7 +243,7 @@ Use a general subagent for focused code changes.
 
 ```bash
 devin -p "Use a subagent_general subagent to [description]. Apply the changes and report what was modified and why." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Custom Subagent Profile
@@ -254,7 +254,7 @@ Use a custom AGENT.md profile for specialized work.
 
 ```bash
 devin -p "Use the [profile-name] subagent to [description]. Report the results." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ---
@@ -306,7 +306,7 @@ Analyze overall project architecture and structure.
 
 ```bash
 devin -p "Analyze the project structure in [directory]. Provide: 1) High-level architecture overview, 2) Key modules and their responsibilities, 3) Dependency relationships between major components, 4) Entry points and data flow, 5) Technology stack summary. Output as structured markdown." \
-  --model opus --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ### Dependency Analysis
@@ -317,7 +317,7 @@ Map dependencies and identify coupling issues.
 
 ```bash
 devin -p "Analyze dependencies in [directory]. Identify: 1) Direct and transitive dependency chains, 2) Circular dependencies, 3) Tightly coupled modules, 4) Unused imports or dead code paths, 5) Dependency inversion violations. Suggest concrete decoupling strategies." \
-  --model opus --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ---
@@ -332,7 +332,7 @@ Generate a commit message from staged changes.
 
 ```bash
 devin -p "Based on the following git diff, write a commit message following Conventional Commits format (type(scope): description). Include a body explaining why the change was made. Diff: $(git diff --cached)" \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ### Code Explanation
@@ -343,7 +343,7 @@ Get a detailed explanation of unfamiliar code.
 
 ```bash
 devin -p "Explain [file-path] in detail. Cover: 1) What the code does at a high level, 2) Key algorithms or patterns used, 3) How data flows through the functions, 4) Why certain design decisions were likely made, 5) Any non-obvious behavior or gotchas. Write for a developer unfamiliar with this codebase." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ### Error Diagnosis
@@ -354,7 +354,7 @@ Diagnose an error message with full context.
 
 ```bash
 devin -p "Diagnose this error: [error message]. It occurs when running [description] in [file-path]. Stack trace: [stack trace]. Provide: 1) Root cause analysis, 2) Step-by-step fix, 3) How to prevent this error in the future." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Session-Based Multi-Step Task
@@ -366,11 +366,11 @@ Orchestrate a complex multi-step task across sessions.
 ```bash
 # Step 1: Begin task
 devin -p "Begin implementing [feature]. Start with the interface design and data model. Stop before writing implementation. Describe the planned approach." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 
 # Step 2: Continue and implement
 devin -c -p "Continue implementing [feature] from where we left off. Implement the core logic." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ### Research-Then-Implement
@@ -382,11 +382,11 @@ Research best practices, then apply them to the codebase.
 ```bash
 # Phase 1: Research
 devin -p "Research current best practices for [topic] in [language/framework]. Summarize the top 3 recommended approaches with pros and cons." \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 
 # Phase 2: Implement
 devin -p "Based on best practices for [topic], implement [description] in [file-path]. Use the [approach] pattern. Preserve all existing behavior." \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 ---
@@ -425,44 +425,44 @@ All placeholders used across templates in this file:
 
 ## 11. MODEL SELECTION FOR TEMPLATES
 
-All templates default to `--model adaptive`. Tune the model to the task.
+All templates default to `--model swe-2-1-max`. Tune the SWE-2.1 effort tier to the task.
 
 ### Deep Reasoning (architecture, security, planning)
 
 ```bash
-# Architecture analysis with Opus
+# Architecture analysis at max effort
 devin -p "Analyze the architecture of this project. Identify coupling issues, circular dependencies, and scalability concerns." \
-  --model opus --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 
-# Security audit with Opus
+# Security audit at max effort
 devin -p "Perform a thorough security audit of [file-path]. Check OWASP Top 10, auth bypasses, injection vectors, and cryptographic weaknesses." \
-  --model opus --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 ### Quick Edits (cost-sensitive)
 
 ```bash
-# Quick fix with SWE Fast
+# Quick fix on the Ultrafast lane (paid)
 devin -p "Fix the typo in the error message at line 42 in [file-path]." \
-  --model swe-1-6-fast --permission-mode accept-edits
+  --model swe-2-1-low-lightning --permission-mode accept-edits
 
-# Quick lookup with SWE
+# Quick lookup at low effort (free)
 devin -p "List all TODO comments in src/." \
-  --model swe --permission-mode auto
+  --model swe-2-1-low --permission-mode auto
 ```
 
 ### Mixed Effort Workflow
 
-Use `opus` for analysis, then `adaptive` for implementation:
+Analyze read-only at `swe-2-1-max`, then implement at `swe-2-1-high`:
 
 ```bash
-# Step 1: Deep analysis with Opus
+# Step 1: Deep analysis at max effort
 devin -p "Identify all security vulnerabilities in src/auth/" \
-  --model opus --permission-mode auto > /tmp/security-findings.txt
+  --model swe-2-1-max --permission-mode auto > /tmp/security-findings.txt
 
-# Step 2: Fix with Adaptive
+# Step 2: Fix at high effort
 devin -p "Fix these security issues: $(cat /tmp/security-findings.txt)" \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-high --permission-mode accept-edits
 ```
 
 ---

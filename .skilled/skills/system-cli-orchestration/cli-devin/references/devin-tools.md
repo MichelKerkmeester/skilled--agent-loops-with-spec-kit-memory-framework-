@@ -11,7 +11,7 @@ trigger_phrases:
   - "devin tool surface"
 importance_tier: normal
 contextType: implementation
-version: 1.4.1.0
+version: 1.4.2.0
 ---
 
 # Devin CLI Built-in Tools Reference
@@ -31,11 +31,11 @@ Covers all built-in capabilities available in Devin CLI, highlights what is uniq
 - Choosing whether to delegate a task to Devin CLI or handle it in the calling AI
 - Understanding which Devin tools and permission modes to use for different task types
 - Mapping calling AI capabilities to Devin CLI equivalents
-- Leveraging Devin-exclusive features (subagents, /handoff, multi-model, sandbox)
+- Leveraging Devin-exclusive features (subagents, /handoff, SWE-2.1 effort tiers, sandbox)
 
 ### Core Principle
 
-Delegate to Devin CLI for capabilities the calling AI lacks natively — especially `run_subagent` for parallel subagent delegation, `/handoff` for cloud session transfer, multi-model selection, and the OS-level sandbox for autonomous execution.
+Delegate to Devin CLI for capabilities the calling AI lacks natively — especially `run_subagent` for parallel subagent delegation, `/handoff` for cloud session transfer, SWE-2.1 effort-tier selection, and the OS-level sandbox for autonomous execution.
 
 ---
 
@@ -48,7 +48,7 @@ These capabilities are exclusive to Devin CLI or provide significantly different
 **Native subagent spawning for parallel work.** Devin's `run_subagent` tool lets the parent agent spawn independent workers that share tools and codebase context but operate in their own conversation chain.
 
 **Capabilities:**
-- Two built-in profiles: `subagent_explore` (read-only, cheap SWE-1.6) and `subagent_general` (full access, parent's model)
+- Two built-in profiles: `subagent_explore` (read-only, Devin's cheap default model) and `subagent_general` (full access, parent's model)
 - Custom profiles via `.devin/agents/[name]/AGENT.md` with model overrides and tool restrictions
 - Foreground (parent pauses) or background (parallel) execution
 - Background subagents auto-deny unapproved tools; foreground subagents prompt for approval
@@ -59,16 +59,16 @@ These capabilities are exclusive to Devin CLI or provide significantly different
 ```bash
 # Request an explore subagent for read-only research
 devin -p "Research the auth module using a subagent_explore subagent" \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 
 # Request a general subagent for code changes
 devin -p "Fix the failing tests using a subagent_general subagent" \
-  --model adaptive --permission-mode accept-edits
+  --model swe-2-1-max --permission-mode accept-edits
 ```
 
 **Best For:**
 - Parallel research across multiple modules
-- Cost-effective exploration (explore subagent runs on SWE-1.6)
+- Cost-effective exploration (explore subagent runs on Devin's cheap default model)
 - Specialized workers via custom AGENT.md profiles
 - Isolating subtask context from the parent conversation
 
@@ -111,36 +111,34 @@ Full handoff details: [cloud-handoff.md](./cloud-handoff.md)
 
 ---
 
-### Multi-Model Selection
+### SWE-2.1 Effort Tiers
 
-**Multiple AI models from multiple providers.** Devin CLI supports models from Anthropic, OpenAI, Google, Cognition, and leading open-source providers, with an intelligent Adaptive router.
+**One model family, picked by effort tier.** Devin CLI fronts many providers, but this skill dispatches only Cognition's SWE-2.1. The effort tier and lane are baked into the model uid.
 
 **Capabilities:**
-- Short names (`opus`, `sonnet`, `swe`, `gpt`, `codex`, `gemini`) resolve to latest versions
-- `adaptive` mode auto-selects the best model per task
-- Switch models mid-session with `/model <name>` slash command
-- Configurable reasoning/thinking levels on supported models
-- Cost optimization: use `swe` / `swe-1-6-fast` for cheap tasks, `opus` for deep reasoning
+- Five effort tiers in the uid: `swe-2-1-low`, `-medium`, `-high`, `-xhigh`, `-max`, plus the bare `swe-2-1`
+- An Ultrafast lane (`-lightning`) and a Priority lane (`-priority`) for every tier, both paid
+- Switch tiers mid-session with the `/model <uid>` slash command
+- Cost control: the six standard tiers are free
 
 **Usage:**
 
 ```bash
 # Command flag
-devin -p --model opus "Refactor the auth module"
-devin -p --model swe-1-6-fast "Fix the typo at line 42"
+devin -p --model swe-2-1-max "Refactor the auth module"
+devin -p --model swe-2-1-low-lightning "Fix the typo at line 42"
 
 # Slash command (inside REPL)
-/model opus
-/model codex
+/model swe-2-1-max
+/model swe-2-1-high
 ```
 
 **Best For:**
-- Tasks that benefit from a specific provider's model
-- Cost-sensitive workloads (SWE-1.6 for quick edits)
-- Complex reasoning (Opus for architecture and security)
-- Tasks where model diversity helps cross-validation
+- Cost-sensitive workloads (`swe-2-1-low` for quick edits)
+- Complex reasoning (`swe-2-1-max` for architecture and security)
+- Latency-sensitive work (a `-lightning` uid, paid)
 
-**Compared to other CLI executors:** Most CLI executors are locked to a single provider's models. Devin's multi-model surface lets the calling AI reach any provider through one binary.
+The full roster is in [providers-and-models.md](./providers-and-models.md).
 
 ---
 
@@ -164,7 +162,7 @@ devin -p --model swe-1-6-fast "Fix the typo at line 42"
 
 ```bash
 # Autonomous mode with OS-enforced sandbox
-devin --sandbox -p "Run the test suite and fix any failures" --model adaptive
+devin --sandbox -p "Run the test suite and fix any failures" --model swe-2-1-max
 ```
 
 **Best For:**
@@ -325,7 +323,7 @@ devin mcp add -e GITHUB_TOKEN=ghp_xxx github -- npx -y @modelcontextprotocol/ser
 
 # Use MCP tools in a dispatch
 devin -p "Use the database MCP tool to query user records" \
-  --model adaptive --permission-mode auto
+  --model swe-2-1-max --permission-mode auto
 ```
 
 **MCP tool permissions:** Control access with `mcp__server__tool`, `mcp__server__*`, or `mcp__*` patterns in the permissions config.
@@ -355,7 +353,7 @@ devin -c
 devin -r brisk-otter
 
 # Non-interactive continuation
-devin -c -p "Continue implementing the rate limiter" --model adaptive
+devin -c -p "Continue implementing the rate limiter" --model swe-2-1-max
 
 # List sessions as JSON
 devin list --format json
@@ -377,7 +375,7 @@ devin list --format json
 | **Web fetch** | `WebFetch` | `fetch` tool (the hook payload names it `webfetch`) | Similar capabilities |
 | **Subagent delegation** | Not native | `run_subagent` tool | Devin-exclusive native subagents |
 | **Cloud handoff** | Not built-in | `/handoff` command | Devin-exclusive |
-| **Multi-model** | Single model | Multiple providers | Devin supports Opus, Sonnet, GPT, SWE, Codex, Gemini, etc. |
+| **Model choice** | Single model | SWE-2.1 effort tiers | This skill dispatches SWE-2.1 only, at the tier the task needs |
 | **OS-level sandbox** | Not built-in | `--sandbox` flag | Devin-exclusive |
 | **Session continuity** | Built-in (conversation) | `-c`, `-r`, `/fork`, `/revert` | Devin preserves full context |
 | **MCP integration** | Native | `devin mcp` subcommands | Both support MCP protocol |
@@ -391,7 +389,7 @@ devin list --format json
 ### When to Use run_subagent
 
 - Parallel research across multiple independent modules
-- Cost-effective exploration (explore subagent on SWE-1.6)
+- Cost-effective exploration (explore subagent on Devin's cheap default model)
 - Isolating subtask context from the parent conversation
 - Code changes that benefit from focused, independent work
 
@@ -406,14 +404,14 @@ devin list --format json
 
 **Avoid for:** Quick edits that complete faster locally; tasks involving sensitive data without confirming cloud isolation.
 
-### When to Use Multi-Model
+### When to Change the Effort Tier
 
-- `adaptive` for general delegation (router picks the best model)
-- `opus` for complex refactoring, architecture, security
-- `swe-1-6-fast` for quick edits and cost-sensitive work
-- `gpt` / `codex` when OpenAI-model strengths fit the task
+- `swe-2-1-max` for general delegation, complex refactoring, architecture and security
+- `swe-2-1-high` or `swe-2-1-medium` for routine generation and review
+- `swe-2-1-low` for quick edits and cost-sensitive work
+- a `-lightning` uid when latency matters more than cost
 
-**Avoid for:** Tasks where a single model already handles well and switching adds overhead.
+**Avoid for:** Tasks the default tier already handles well, where switching adds overhead.
 
 ### When to Use --sandbox
 
@@ -444,6 +442,6 @@ devin list --format json
 | **Understand then fix** | `auto` analysis → `accept-edits` fix | Analyze, focus, edit |
 | **Parallel research** | `run_subagent` with explore subagents | Spawn, wait, synthesize |
 | **Offload long task** | `/handoff` to cloud | Start locally, hand off, track remotely |
-| **Audit codebase** | `auto` analysis with `opus` | Deep read-only review |
+| **Audit codebase** | `auto` analysis with `swe-2-1-max` | Deep read-only review |
 | **Multi-session task** | Initial `-p` → `-c` continue → `/fork` alternatives | Start, continue, branch |
 | **Safe unattended** | `--sandbox` autonomous | OS-enforced limits |

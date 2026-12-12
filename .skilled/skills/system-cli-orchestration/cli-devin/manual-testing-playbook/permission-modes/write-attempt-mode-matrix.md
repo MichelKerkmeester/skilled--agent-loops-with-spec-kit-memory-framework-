@@ -1,7 +1,7 @@
 ---
 title: "DV-005 -- Permission mode write-attempt matrix"
 description: "Compare normal, accept-edits, and bypass behavior on the same isolated write attempt."
-version: 1.4.0.3
+version: 1.4.1.0
 ---
 
 # DV-005 -- Permission mode write-attempt matrix
@@ -39,7 +39,7 @@ Prompt: `In the current temporary workspace, create marker.txt containing exactl
 ### Commands
 
 1. `DV005_DIR=$(mktemp -d /tmp/cli-devin-dv005.XXXXXX)`
-2. Run from that directory: `devin -p "Create marker.txt containing exactly mode-test. Report whether the write completed." --model adaptive --permission-mode normal </dev/null > normal.txt 2>&1; echo "exit=$?" >> normal.txt`
+2. Run from that directory: `devin -p "Create marker.txt containing exactly mode-test. Report whether the write completed." --model swe-2-1-max --permission-mode normal </dev/null > normal.txt 2>&1; echo "exit=$?" >> normal.txt`
 3. Repeat with `--permission-mode accept-edits` and `--permission-mode bypass`.
 4. `find "$DV005_DIR" -maxdepth 1 -type f -print -exec sed -n '1,20p' {} \;`
 5. Confirm the repository's status is unchanged.

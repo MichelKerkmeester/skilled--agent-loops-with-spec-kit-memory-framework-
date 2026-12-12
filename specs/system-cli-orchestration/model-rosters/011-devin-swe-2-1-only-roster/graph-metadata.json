@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "packet_id": "system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster",
+  "spec_folder": "system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster",
+  "parent_id": "system-cli-orchestration/model-rosters",
+  "children_ids": [],
+  "manual": {
+    "depends_on": [],
+    "supersedes": [],
+    "related_to": []
+  },
+  "derived": {
+    "trigger_phrases": [
+      "devin swe 2 1 only roster",
+      "cut the cli devin roster to swe 2",
+      "devin swe 2 1 only roster plan",
+      "devin swe 2 1 only roster tasks",
+      "devin swe 2 1 only roster acceptance criteria",
+      "devin swe 2 1 only roster goal",
+      "011-devin-swe-2-1-only-roster operator decisions",
+      "devin swe 2 1 only roster implementation summary"
+    ],
+    "key_topics": [
+      "devin",
+      "swe",
+      "only",
+      "roster",
+      "cut",
+      "cli",
+      "plan",
+      "tasks",
+      "acceptance",
+      "criteria",
+      "goal",
+      "011-devin-swe-2-1-only-roster"
+    ],
+    "importance_tier": "normal",
+    "status": "complete",
+    "key_files": [
+      "spec.md",
+      "plan.md",
+      "tasks.md",
+      "acceptance-criteria.md",
+      "goal.md",
+      "decision-record.md",
+      "implementation-summary.md"
+    ],
+    "entities": [
+      {
+        "name": "spec.md",
+        "kind": "doc",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "plan.md",
+        "kind": "doc",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "tasks.md",
+        "kind": "doc",
+        "path": "tasks.md",
+        "source": "derived"
+      },
+      {
+        "name": "acceptance-criteria.md",
+        "kind": "doc",
+        "path": "acceptance-criteria.md",
+        "source": "derived"
+      },
+      {
+        "name": "goal.md",
+        "kind": "doc",
+        "path": "goal.md",
+        "source": "derived"
+      },
+      {
+        "name": "decision-record.md",
+        "kind": "doc",
+        "path": "decision-record.md",
+        "source": "derived"
+      },
+      {
+        "name": "implementation-summary.md",
+        "kind": "doc",
+        "path": "implementation-summary.md",
+        "source": "derived"
+      },
+      {
+        "name": "Feature Specification",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Flash Free",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Problem Statement Cognition",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Measured Behavior Run",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "In Scope",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Grok Devin",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Implementation Plan",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Technical Context",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Overview Read",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Pattern Mirrored",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Key Components",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Data Flow",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Task Format",
+        "kind": "proper_noun",
+        "path": "tasks.md",
+        "source": "derived"
+      },
+      {
+        "name": "Task Notation",
+        "kind": "proper_noun",
+        "path": "tasks.md",
+        "source": "derived"
+      },
+      {
+        "name": "Completion Criteria",
+        "kind": "proper_noun",
+        "path": "tasks.md",
+        "source": "derived"
+      },
+      {
+        "name": "Verification Checklist",
+        "kind": "proper_noun",
+        "path": "tasks.md",
+        "source": "derived"
+      },
+      {
+        "name": "Verification Protocol",
+        "kind": "proper_noun",
+        "path": "tasks.md",
+        "source": "derived"
+      }
+    ],
+    "causal_summary": "Cognition released SWE-2.1, and `devin models list` shows it in 18 ids",
+    "created_at": "2026-12-12T08:45:22Z",
+    "last_save_at": "2026-12-12T12:01:47.628Z",
+    "save_lineage": "graph_only",
+    "last_accessed_at": null,
+    "source_docs": [
+      "spec.md",
+      "plan.md",
+      "tasks.md",
+      "acceptance-criteria.md",
+      "goal.md",
+      "decision-record.md",
+      "implementation-summary.md"
+    ],
+    "source_fingerprint": "sha256:12eaf8470a095f27eb08bc4c1edac5050b718dc2259420889977ccd58e50897c",
+    "source_fingerprint_docset": 3,
+    "source_doc_hashes": {
+      "spec.md": "d1f8701ae1c1e932c328ff2e67cadc014307dd7e000ed924feb3c9968d4fd569",
+      "plan.md": "8bd8858f130e6e0b78f7a58d2e0625d853d9fe619ebff3ef73619899bf68437a",
+      "tasks.md": "f6358695fd0b7369decb894793408c2f8d6ba7378b9da250173e2679ebb437b4",
+      "decision-record.md": "9a0fcca06c83982d7b239c39ab88c53b483bb92c879bf40dc811f5263ed60402",
+      "implementation-summary.md": "4b488771e218af27102f4d40f48e7df6545f527df2772427c684c714e2e159f5"
+    },
+    "last_active_at": null
+  }
+}

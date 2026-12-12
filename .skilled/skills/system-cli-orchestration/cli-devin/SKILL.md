@@ -2,7 +2,7 @@
 name: cli-devin
 description: "Devin CLI executor for Cognition-backed coding, cloud handoff, subagent delegation, and cross-AI validation."
 allowed-tools: [Bash, Read, Glob, Grep]
-version: 1.4.13.0
+version: 1.5.0.0
 ---
 
 # Devin CLI Orchestrator - Cross-AI Task Delegation
@@ -13,7 +13,7 @@ version: 1.4.13.0
 >
 > A running CLI skill never dispatches itself. The cli-X skills are for **cross-AI delegation only** — never self-invocation.
 
-Orchestrate Cognition's Devin CLI for tasks that benefit from a second AI perspective, multi-model selection (DeepSeek, GLM-5.2, GPT-5.6 Luna Max, Grok (4.5 and 4.6), SWE-2), subagent delegation with `run_subagent`, cloud handoff via `/handoff`, or parallel code generation.
+Orchestrate Cognition's Devin CLI for tasks that benefit from a second AI perspective, Cognition's SWE-2.1 model at the effort tier the task needs, subagent delegation with `run_subagent`, cloud handoff via `/handoff`, or parallel code generation.
 
 **Core Principle**: Use Devin for what it does best. Delegate, validate, integrate. The calling AI stays the conductor.
 
@@ -26,7 +26,7 @@ Orchestrate Cognition's Devin CLI for tasks that benefit from a second AI perspe
 - **Cross-AI Validation** — code review second perspective, security audit alternative analysis, bug detection, independent implementation attempts.
 - **Cloud Handoff** — long-running tasks, complex refactors, CI-like validation, browser-dependent workflows offloaded to a cloud Devin session via `/handoff`.
 - **Subagent Delegation** — specialized profile matches (`subagent_explore`, `subagent_general`, custom `.devin/agents/[name]/AGENT.md` profiles), parallel task processing through Devin's native subagent system.
-- **Multi-Model Dispatch** — tasks that specifically want a model available through Devin's multi-model surface (DeepSeek, GLM-5.2, GPT-5.6 Luna Max, Grok (4.5 and 4.6), SWE-2), selected per-dispatch with `--model`.
+- **SWE-2.1 Dispatch** — tasks that specifically want Cognition's SWE-2.1, the only model family this skill dispatches, with the effort tier selected per-dispatch with `--model`.
 - **Parallel Code Generation** — offloading generation, simultaneous code generations, background docs/test generation through subagents.
 - **Specialized Generation** — explicit Devin requests, test suite generation, code translation, batch documentation, visual input via clipboard paste or `@` file mentions.
 
@@ -97,11 +97,11 @@ then confirm when login finishes — the skill will retry the original dispatch.
 
 ### Default Invocation (Skill Default)
 
-**Default model + permission mode**: `swe-2-max` · `dangerous` permission mode. The CLI's own `swe` alias is not pinned, so every dispatch names `swe-2-max`.
+**Default model + permission mode**: `swe-2-1-max` · `dangerous` permission mode. The CLI's `swe` alias still resolves to the older SWE-2, so every dispatch names the full `swe-2-1-max` id.
 
 ```bash
 devin -p \
-  --model swe \
+  --model swe-2-1-max \
   --permission-mode dangerous \
   -- \
   "<prompt>"
@@ -134,37 +134,31 @@ devin -p \
 
 | User says | Resolve to |
 |-----------|------------|
-| (nothing specified) | `--model swe-2-max --permission-mode dangerous` |
-| "Use glm" / "Use glm high" | `--model glm-5-2 --permission-mode dangerous` |
-| "Use glm no-thinking" | `--model glm-5-2-none --permission-mode dangerous` |
-| "Use glm max" | `--model glm-5-2-max --permission-mode dangerous` |
-| "Use deepseek" | `--model deepseek-v4-flash-max --permission-mode dangerous` |
-| "Use swe max" | `--model swe-2-max --permission-mode dangerous` |
-| "Use glm accept-edits" | `--model glm-5-2 --permission-mode accept-edits` |
+| (nothing specified) | `--model swe-2-1-max --permission-mode dangerous` |
+| "Use swe high" / "Use swe xhigh" | `--model swe-2-1-high` / `--model swe-2-1-xhigh` `--permission-mode dangerous` |
+| "Use swe low" / "Use swe medium" | `--model swe-2-1-low` / `--model swe-2-1-medium` `--permission-mode dangerous` |
+| "Use swe max fast" / "ultrafast" | `--model swe-2-1-max-lightning --permission-mode dangerous` |
+| "Use swe max priority" | `--model swe-2-1-max-priority --permission-mode dangerous` |
+| "Use swe accept-edits" | `--model swe-2-1-max --permission-mode accept-edits` |
 | "Use autonomous sandbox" | `--sandbox --permission-mode autonomous` |
 
-> **Fan-out fallback:** a deep-loop lineage that pins no model runs **SWE 2 Max**. The family is named here on purpose, without a version or an effort tier, so this line does not go stale when the family ships a point release; the runner resolves the current id. A drift test keeps the two in the same family.
+> **Fan-out fallback:** a deep-loop lineage that pins no model runs **SWE 2.1 Max**. The family is named here on purpose, without a version or an effort tier, so this line does not go stale when the family ships a point release; the runner resolves the current id. A drift test keeps the two in the same family.
 
-Honor the dimensions the user names. Otherwise the model stays `swe` and the permission mode stays `dangerous`.
+Honor the dimensions the user names. Otherwise the model stays `swe-2-1-max` and the permission mode stays `dangerous`.
 
 ### Model Selection
 
-Default `swe-2-max`. Switch per-dispatch with `--model <name>`; there is no headless reasoning-effort flag, so autonomy is set through `--permission-mode`.
+Default `swe-2-1-max`. Switch per-dispatch with `--model <name>`; there is no headless reasoning-effort flag, so the effort tier is picked through the model id and autonomy through `--permission-mode`.
 
-Curated families, alphabetical:
+The roster is one family, **SWE-2.1**, 262K context, in 18 ids:
 
-- **DeepSeek**: `deepseek-v4-1-flash-1017-max`, `deepseek-v4-1-flash-high`, `deepseek-v4-1-flash-max`, `deepseek-v4-flash-max`.
-- **Gemini**: `gemini-3-8-flash-high`. The uid spells the family with dashes while the Cursor scope spells the same model with dots.
-- **GLM-5.2**: `glm-5-2` = **GLM-5.2 High**, free tier; `glm-5-2-1m` = High 1M; `glm-5-2-max` = Max; `glm-5-2-max-1m` = Max 1M; `glm-5-2-none` = No Thinking; `glm-5-2-none-1m` = No Thinking 1M.
-- **GLM-5.3**: `glm-5-3-flash-high`, `glm-5-3-flash-max`.
-- **GPT-5.6 Luna Max**: `gpt-5-6-luna-max`, `gpt-5-6-luna-max-priority`.
-- **GPT-6 Luna Max**: `gpt-6-luna-max`, `gpt-6-luna-max-priority`. A separate family from GPT-5.6.
-- **SWE-2**: `swe-2-max`, `swe-2-high`, `swe-2-medium`; free, 262K context.
-- **SWE-1.7**: `swe-1-7`, `swe-1-7-lightning`, `swe-1-7-medium`.
+- **Free effort tiers**: `swe-2-1-low`, `swe-2-1-medium`, `swe-2-1-high`, `swe-2-1-xhigh`, `swe-2-1-max`, and the bare `swe-2-1`.
+- **Ultrafast (paid)**: the same six with a `-lightning` suffix, e.g. `swe-2-1-max-lightning`, and the bare `swe-2-1-lightning`.
+- **Priority (paid)**: the same six with a `-priority` suffix, e.g. `swe-2-1-max-priority`, and the bare `swe-2-1-priority`.
 
-Full roster and the permission-mode effort lever in [references/providers-and-models.md](references/providers-and-models.md).
+Full roster, prices and the permission-mode lever in [references/providers-and-models.md](references/providers-and-models.md).
 
-**Selection Strategy**: default `swe-2-max` for everyday and cost-sensitive work, with `swe-2-medium` for quick edits; switch to `gpt-5-6-luna-max` for reasoning-heavy work (architecture, security, deep planning); use `glm-5-2` / `glm-5-2-max` for general generation. Per-task rationale table: [cli-reference.md](./references/cli-reference.md) §5.
+**Selection Strategy**: default `swe-2-1-max` for reasoning-heavy and everyday work, `swe-2-1-high` or `swe-2-1-medium` for routine generation and review, `swe-2-1-low` for quick edits and lookups. Add `-lightning` only when latency matters more than cost. Per-task rationale table: [cli-reference.md](./references/cli-reference.md) §5.
 
 ### Devin Subagent Delegation
 
@@ -176,7 +170,7 @@ Full roster and invocation patterns: [agent-delegation.md](./references/agent-de
 
 | Task Type | Profile | Model |
 |-----------|---------|-------|
-| Read-only codebase exploration | `subagent_explore` | Default subagent model (SWE-1.6) |
+| Read-only codebase exploration | `subagent_explore` | Devin's cheap default subagent model |
 | General-purpose code changes | `subagent_general` | Same as parent agent |
 | Custom specialized worker | `.devin/agents/[name]/AGENT.md` | Pinned in AGENT.md or default |
 
@@ -233,8 +227,9 @@ The full flag glossary, permission modes, unique capabilities (`/handoff`, `run_
 ```
 Then `auto`/`accept-edits` auto-approve exactly those MCP tools; reserve `dangerous` for throwaway isolated runners.
 - **Always pass `--model` explicitly in scripts** — omitting it relies on the caller's `~/.config/devin/config.json` default, which may be a different model. Explicit means reproducible regardless of who runs it.
-- **Model ids carry no `-high` suffix, but the interactive picker shows one** — the TUI labels `glm-5-2` as "GLM-5.2 High", so an operator asking for "GLM 5.2 high" means the id `glm-5-2`. No `glm-5-2-high` exists. `devin models list` is the authority for every id and its display name; this document's roster is a convenience copy.
-- **A free-tier model still dispatches when the Pro quota reads 0%** — `glm-5-2` is billed as Free, and a dispatch succeeded with `Pro · 0% remaining` showing in the TUI. Quota exhaustion gates the paid families, so do not abandon a dispatch on the quota banner alone; probe with a trivial read-only call first.
+- **The `swe` alias is not SWE-2.1** — `devin models list` shows `aliases: swe` under the older SWE-2 family, and SWE-2.1 has no alias. Always name the full id, e.g. `swe-2-1-max`. `devin models list` is the authority for every id and its display name; this document's roster is a convenience copy.
+- **The picker's "Ultrafast" is the `-lightning` suffix** — the TUI labels `swe-2-1-max-lightning` as "SWE-2.1 Ultrafast Max", so an operator asking for "fast" or "ultrafast" means a `-lightning` id. The `-priority` ids are a separate paid lane.
+- **A free-tier model still dispatches when the Pro quota reads 0%** — the six SWE-2.1 effort ids without a suffix are billed as Free, and a free-tier dispatch succeeded with `Pro · 0% remaining` showing in the TUI. Quota exhaustion gates the paid `-lightning` and `-priority` ids, so do not abandon a dispatch on the quota banner alone; probe with a trivial read-only call first.
 - **`devin --help` is NOT the authoritative `--permission-mode` enum.** It prints 4 values; the binary accepts 8.
   - Canonical set with aliases: `normal` (`auto`), `accept-edits`, `smart`, `dangerous` (`yolo`, `bypass`), `autonomous` (requires `--sandbox`).
   - Do not "correct" a mode value in this skill because help omits it. That conclusion is wrong and has been reached before.
@@ -257,7 +252,7 @@ Then `auto`/`accept-edits` auto-approve exactly those MCP tools; reserve `danger
 6. **Redirect devin stdin from `/dev/null` on EVERY non-interactive dispatch**, not only inside a `while read` loop, the condition this rule used to name and the reason it was skipped.
     Pattern: `devin -p -- "$PROMPT" > "$LOG" 2>&1 </dev/null &`. Without `</dev/null`, the backgrounded devin process inherits the loop's stdin and silently consumes the remaining lines.
     See `references/integration-patterns.md#background-execution` → "Silent Stdin Consumption".
-7. **Specify model + permission mode explicitly** — never rely on caller environment. Default: `--model swe --permission-mode dangerous`. Honor user overrides verbatim. Use `gpt-5-6-luna-max` for reasoning-heavy tasks (architecture, security, deep planning).
+7. **Specify model + permission mode explicitly** — never rely on caller environment. Default: `--model swe-2-1-max --permission-mode dangerous`. Honor user overrides verbatim. Drop to `swe-2-1-medium` or `swe-2-1-low` for quick, cheap work.
 8. Route to the appropriate subagent profile when the task matches a specialization (see Section 3 routing table); use `subagent_explore` for read-only research, `subagent_general` for code changes.
 9. **Pass the spec folder to the delegated agent** in the prompt: if the calling AI has an active Gate-3 spec folder, include `Spec folder: <path> (pre-approved, skip Gate 3)`. If none, ASK the user before delegating — the delegated agent cannot answer Gate 3 in non-interactive `-p` mode.
 10. **Prompt construction & model-craft (cli-* family precedence).** Compose every dispatch prompt via the 2-tier rule canonical in `../../sk-prompt/assets/cli-prompt-quality-card.md`:
@@ -337,7 +332,7 @@ printf '%s' "$JSON_PAYLOAD" | node .skilled/skills/system-spec-kit/runtime/cli/d
 - [devin-tools.md](./references/devin-tools.md) - Built-in capabilities documentation (run_subagent, /handoff, MCP, session management, Fetch)
 - [agent-delegation.md](./references/agent-delegation.md) - Subagent profile roster, routing table, and invocation patterns
 - [cloud-handoff.md](./references/cloud-handoff.md) - /handoff cloud-handoff mechanics, use cases, and state transfer
-- [providers-and-models.md](./references/providers-and-models.md) - Curated model families, aliases and defaults
+- [providers-and-models.md](./references/providers-and-models.md) - The SWE-2.1 roster, tiers and defaults
 - [manual-testing-playbook.md](./manual-testing-playbook/manual-testing-playbook.md) - 20-scenario Devin-native manual validation package
 
 ### Templates and Assets

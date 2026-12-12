@@ -1,6 +1,6 @@
 ---
 title: cli-devin
-description: Cross-AI dispatcher that delegates a task to Cognition's Devin CLI for multi-model coding, subagent delegation, cloud handoff and cross-model validation.
+description: Cross-AI dispatcher that delegates a task to Cognition's Devin CLI for SWE-2.1 coding, subagent delegation, cloud handoff and cross-AI validation.
 trigger_phrases:
   - "devin"
   - "devin cli"
@@ -9,7 +9,7 @@ trigger_phrases:
   - "subagent delegation"
   - "second opinion"
   - "cross-validate"
-version: 1.4.12.0
+version: 1.5.0.0
 ---
 
 # cli-devin
@@ -41,7 +41,7 @@ The skill covers the parts of Devin that a calling AI cannot reach on its own. E
 
 | Capability | What the skill can operate |
 |---|---|
-| **Multi-model dispatch** | a focused roster of model families, selected per dispatch with `--model` |
+| **SWE-2.1 dispatch** | Cognition's SWE-2.1 at every effort tier, plus its Ultrafast and Priority lanes, selected per dispatch with `--model` |
 | **Subagent delegation** | read-only and full-access workers through `run_subagent`, plus custom `.devin/agents/<name>/AGENT.md` profiles |
 | **Cloud handoff** | a cloud VM with its own shell and browser plus full repo access through `/handoff` |
 | **Session management** | continue and resume sessions with `devin -c` and `devin -r <session-id>` |
@@ -69,7 +69,7 @@ devin auth status
 **Step 2: Run a read-only dispatch.**
 
 ```bash
-devin -p --model swe-2-max --permission-mode auto -- "Summarize what src/utils.ts exports" 2>&1
+devin -p --model swe-2-1-max --permission-mode auto -- "Summarize what src/utils.ts exports" 2>&1
 ```
 
 Expect the model's reply on stdout and exit code 0. `auto` approves read-only tools and prompts for writes and shell. A print-mode session has nobody to answer a prompt, so keep a read-only dispatch to reading and summarizing.
@@ -77,7 +77,7 @@ Expect the model's reply on stdout and exit code 0. `auto` approves read-only to
 **Step 3: Raise the mode for an edit task.**
 
 ```bash
-devin -p --model swe-2-max --permission-mode dangerous -- "Add input validation to src/utils.ts" 2>&1
+devin -p --model swe-2-1-max --permission-mode dangerous -- "Add input validation to src/utils.ts" 2>&1
 ```
 
 Expect the file changed in the working tree and a short response on stdout. `dangerous` auto-approves every tool, so use it only after the operator approves it for the task. Its alias is `bypass`. For a narrower grant, `accept-edits` approves workspace edits and leaves shell commands to prompt.
@@ -153,7 +153,7 @@ If the calling session is itself running inside Devin, the skill refuses to load
 | `README.md` | this front page |
 | `hard-rules.json` | dispatch preflight checks |
 | `references/cli-reference.md` | flags, auth, permission modes, sessions and troubleshooting |
-| `references/providers-and-models.md` | model families, ids, aliases and dispatch shapes |
+| `references/providers-and-models.md` | the SWE-2.1 ids, tiers, prices and dispatch shapes |
 | `references/agent-delegation.md` | subagent profiles and installed-version probes |
 | `references/cloud-handoff.md` | `/handoff` mechanics and state transfer |
 | `references/devin-tools.md` | built-in tools, MCP and sessions |
@@ -251,7 +251,7 @@ The validator prints `✅ VALID` and `Total issues: 0` when the structure holds.
 | [`SKILL.md`](./SKILL.md) | runtime instructions and hard rules |
 | [`ROUTER.md`](./ROUTER.md) | intent map, resource map and loading levels |
 | [`references/cli-reference.md`](./references/cli-reference.md) | flags, auth, permission modes, sessions and troubleshooting |
-| [`references/providers-and-models.md`](./references/providers-and-models.md) | model families, ids, aliases and dispatch shapes |
+| [`references/providers-and-models.md`](./references/providers-and-models.md) | the SWE-2.1 ids, tiers, prices and dispatch shapes |
 | [`references/agent-delegation.md`](./references/agent-delegation.md) | subagent profiles and custom profiles |
 | [`references/cloud-handoff.md`](./references/cloud-handoff.md) | `/handoff` mechanics and state transfer |
 | [`references/devin-tools.md`](./references/devin-tools.md) | built-in tools, MCP and sessions |

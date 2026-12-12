@@ -4327,50 +4327,31 @@ function buildCursorLineageCommand(lineage, prompt, resolvedSandbox, resolvedPer
 // Must mirror DEVIN_SUPPORTED_MODELS in executor-config.ts; duplicated as plain JS
 // literal for the same reason CURSOR_ALLOWED_MODELS is: buildDevinLineageCommand
 // stays synchronous and directly unit-testable.
-// Sorted alphabetically, not grouped by family. Grok 4.6 joined alongside
-// Grok 4.5 (2026-08-12) — both versions are live and dispatchable on Devin.
-// DeepSeek max tiers (deepseek-v4-flash-max, deepseek-v4-pro-max) and the first
-// GPT-5.6 persona uids (gpt-5-6-luna-max, gpt-5-6-luna-max-priority; -priority
-// is Devin's Fast variant) joined 2026-08-14, list-verified via `devin models
-// Gemini 3.8 Flash High returns to this scope by operator decision, accepting the
-// billing premium and daily-quota pressure that retired it, and stays reachable
-// through cursor as well. Mirrors the note on DEVIN_SUPPORTED_MODELS, including
-// the uid spelling: Devin publishes the dashed form, cursor the dotted one.
-// The three SWE-2 effort ids joined 2026-09-12. Cognition had already repointed
-// the bare `swe` alias to that family, so the default was reaching SWE-2 before
-// these ids were pinnable. `swe-2-max` is dispatch-verified on 3000.10.21; the
-// other two are list-verified only. There is no bare `swe-2` id to pin.
-// The GPT-6 Luna max pair joined 2026-09-24 beside the GPT-5.6 pair, which stays
-// because Devin lists the two generations as separate families.
-// gpt-6-luna-max-priority is dispatch-verified on 3000.11.1; gpt-6-luna-max is
-// list-verified only.
+// One family, SWE-2.1, at every effort tier plus its -lightning and -priority
+// variants, read verbatim from `devin models list` on 3000.17.16. The bare `swe`
+// alias is left out because Devin still resolves it to the older SWE-2 family.
+// `swe-2-1-max` is dispatch-verified; the other ids are list-verified only.
 const DEVIN_ALLOWED_MODELS = new Set([
-  'deepseek-v4-1-flash-1017-max',
-  'deepseek-v4-1-flash-high',
-  'deepseek-v4-1-flash-max',
-  'deepseek-v4-flash-max',
-  'gemini-3-8-flash-high',
-  'glm-5-2',
-  'glm-5-2-1m',
-  'glm-5-2-max',
-  'glm-5-2-max-1m',
-  'glm-5-2-none',
-  'glm-5-2-none-1m',
-  'glm-5-3-flash-high',
-  'glm-5-3-flash-max',
-  'gpt-5-6-luna-max',
-  'gpt-5-6-luna-max-priority',
-  'gpt-6-luna-max',
-  'gpt-6-luna-max-priority',
-  'swe',
-  'swe-1-7',
-  'swe-1-7-lightning',
-  'swe-1-7-medium',
-  'swe-2-high',
-  'swe-2-max',
-  'swe-2-medium',
+  'swe-2-1',
+  'swe-2-1-high',
+  'swe-2-1-high-lightning',
+  'swe-2-1-high-priority',
+  'swe-2-1-lightning',
+  'swe-2-1-low',
+  'swe-2-1-low-lightning',
+  'swe-2-1-low-priority',
+  'swe-2-1-max',
+  'swe-2-1-max-lightning',
+  'swe-2-1-max-priority',
+  'swe-2-1-medium',
+  'swe-2-1-medium-lightning',
+  'swe-2-1-medium-priority',
+  'swe-2-1-priority',
+  'swe-2-1-xhigh',
+  'swe-2-1-xhigh-lightning',
+  'swe-2-1-xhigh-priority',
 ]);
-const DEVIN_DEFAULT_MODEL = 'swe-2-max';
+const DEVIN_DEFAULT_MODEL = 'swe-2-1-max';
 
 function buildDevinLineageCommand(lineage, prompt, resolvedSandbox, resolvedPermission, options) {
   if (!isDevinBinaryAvailable(options.env || process.env)) {
@@ -4384,8 +4365,8 @@ function buildDevinLineageCommand(lineage, prompt, resolvedSandbox, resolvedPerm
     );
   }
   // Devin has no --reasoning-effort and no service-tier flag: both the thinking
-  // tier and priority routing are encoded in the model uid itself (`glm-5-2` vs
-  // `glm-5-2-max`, `gpt-5-6-sol-high` vs `gpt-5-6-sol-high-priority`), so
+  // tier and priority routing are encoded in the model uid itself (`swe-2-1-high`
+  // vs `swe-2-1-max`, `swe-2-1-max` vs `swe-2-1-max-priority`), so
   // reasoningEffort/serviceTier are never forwarded here — matching the
   // flag-support declaration in executor-config.ts.
   //

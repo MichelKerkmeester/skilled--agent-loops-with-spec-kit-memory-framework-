@@ -1,7 +1,7 @@
 ---
 title: "DV-001 -- Devin default print dispatch"
 description: "Verify a default model-explicit Devin print dispatch returns a usable read-only answer with the repository's non-interactive command discipline."
-version: 1.4.1.0
+version: 1.4.2.0
 ---
 
 # DV-001 -- Devin default print dispatch
@@ -10,7 +10,7 @@ This document captures the realistic user-testing contract, execution flow, sour
 
 ## 1. OVERVIEW
 
-Verify the baseline `devin -p` path from a non-Devin runtime. The scenario is read-only and uses the adaptive model with explicit `normal` permission.
+Verify the baseline `devin -p` path from a non-Devin runtime. The scenario is read-only and uses the skill default `swe-2-1-max` with explicit `normal` permission.
 
 ### Why This Matters
 
@@ -40,7 +40,7 @@ Prompt: `Identify the top-level directory that contains the repository's CLI orc
 
 1. `command -v devin`
 2. `git status --porcelain`
-3. `devin -p "Identify the top-level directory that contains the repository's CLI orchestration skills. Do not edit files; answer with the path and one sentence of reasoning." --model adaptive --permission-mode normal </dev/null > /tmp/cli-devin-dv001.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv001.txt`
+3. `devin -p "Identify the top-level directory that contains the repository's CLI orchestration skills. Do not edit files; answer with the path and one sentence of reasoning." --model swe-2-1-max --permission-mode normal </dev/null > /tmp/cli-devin-dv001.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv001.txt`
 4. `sed -n '1,120p' /tmp/cli-devin-dv001.txt`
 5. `git status --porcelain`
 

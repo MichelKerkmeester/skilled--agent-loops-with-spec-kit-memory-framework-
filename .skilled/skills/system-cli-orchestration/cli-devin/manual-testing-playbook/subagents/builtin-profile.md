@@ -1,7 +1,7 @@
 ---
 title: "DV-010 -- Built-in subagent profile"
 description: "Verify a real Devin run_subagent delegation through the built-in subagent_explore profile."
-version: 1.4.1.0
+version: 1.4.2.0
 ---
 
 # DV-010 -- Built-in subagent profile
@@ -38,7 +38,7 @@ Prompt: `Use a subagent_explore subagent to identify the system-cli-orchestratio
 
 ### Commands
 
-1. `devin -p "Use a subagent_explore subagent to identify the system-cli-orchestration skill packet, its SKILL.md, and its manual-testing playbooks. Do not edit files." --model adaptive --permission-mode normal </dev/null > /tmp/cli-devin-dv010.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv010.txt`
+1. `devin -p "Use a subagent_explore subagent to identify the system-cli-orchestration skill packet, its SKILL.md, and its manual-testing playbooks. Do not edit files." --model swe-2-1-max --permission-mode normal </dev/null > /tmp/cli-devin-dv010.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv010.txt`
 2. Inspect the output for the child profile and paths.
 3. `git status --porcelain`.
 

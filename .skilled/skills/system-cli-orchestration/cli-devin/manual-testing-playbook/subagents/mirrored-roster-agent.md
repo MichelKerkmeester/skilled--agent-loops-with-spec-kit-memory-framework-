@@ -1,7 +1,7 @@
 ---
 title: "DV-011 -- Mirrored roster agent dispatch"
 description: "Verify a real run_subagent dispatch through one of the repo's mirrored agent profiles."
-version: 1.4.0.3
+version: 1.4.1.0
 ---
 
 # DV-011 -- Mirrored roster agent dispatch
@@ -39,7 +39,7 @@ Prompt: `Use the prompt-improver subagent to improve this request: "Fix auth." R
 ### Commands
 
 1. `test -L .devin/agents/prompt-improver/AGENT.md && readlink .devin/agents/prompt-improver/AGENT.md`
-2. `devin -p "Use the prompt-improver subagent to improve this request: \"Fix auth.\" Return the improved request and name the constraints you added. Do not edit files." --model adaptive --permission-mode normal </dev/null > /tmp/cli-devin-dv011.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv011.txt`
+2. `devin -p "Use the prompt-improver subagent to improve this request: \"Fix auth.\" Return the improved request and name the constraints you added. Do not edit files." --model swe-2-1-max --permission-mode normal </dev/null > /tmp/cli-devin-dv011.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv011.txt`
 3. Inspect the response for profile-derived behavior and confirm `git status --porcelain` is unchanged.
 
 ### Expected

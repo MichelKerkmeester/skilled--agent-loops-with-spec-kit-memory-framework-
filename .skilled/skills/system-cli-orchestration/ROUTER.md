@@ -8,7 +8,7 @@ trigger_phrases:
   - "cli dispatch resource map"
 importance_tier: important
 contextType: general
-version: 1.7.19.0
+version: 1.7.20.0
 router_state: active
 skill_pointer: SKILL.md
 ---
@@ -68,7 +68,7 @@ per-mode references, it is not part of the first slice.
   Composer + the enforced model allowlist) and the integration-pattern guide a
   request to dispatch a Cursor-Composer coding session loads.
 - **cli-devin leaves** — the Devin CLI command reference (`devin -p`, the curated
-  DeepSeek / Gemini / GLM-5.2 / GPT-5.6 Luna Max / Grok (4.5 and 4.6) / SWE-2 roster, permission modes) and the
+  SWE-2.1 roster, permission modes) and the
   integration-pattern guide a request to dispatch a Cognition-backed autonomous
   SWE session or cloud handoff loads.
 - **cli-pi leaves** — the Pi CLI command reference (headless print mode, the
@@ -126,7 +126,7 @@ INTENT_SIGNALS = {
     "CLAUDE_CODE": {"weight": 4, "keywords": ["claude code", "claude cli", "cli-claude-code", "anthropic cli", "anthropic cli second opinion", "delegate to claude", "extended thinking", "deep reasoning handoff", "deeply-reasoned opinion", "structured claude code output", "claude code review", "claude-code", "claude-cli"]},
     "CODEX":       {"weight": 4, "keywords": ["codex", "codex cli", "codex exec", "cli-codex", "openai cli second opinion", "delegate to codex", "openai coding agent", "codex web search", "codex diff review", "codex sandbox", "gpt codex dispatch", "cli codex"]},
     "CURSOR":      {"weight": 4, "keywords": ["cursor", "cursor cli", "cursor-agent", "cli-cursor", "composer", "cursor composer", "composer dispatch", "delegate to cursor", "cursor agent dispatch", "grok coding dispatch", "cursor agent", "cursor plan mode", "cursor ask mode", "cursor worktree", "cursor cloud worker"]},
-    "DEVIN":       {"weight": 4, "keywords": ["devin", "devin cli", "cli-devin", "cognition devin", "delegate to devin", "swe-2 dispatch", "autonomous swe agent", "devin cloud session", "devin headless", "grok 4.5 devin dispatch", "grok 4.6 devin dispatch", "cognition cli", "cognition cli second opinion", "devin handoff", "cognition-cli", "devin subagent", "devin cloud handoff", "swe-1.7 dispatch"]},
+    "DEVIN":       {"weight": 4, "keywords": ["devin", "devin cli", "cli-devin", "cognition devin", "delegate to devin", "swe-2.1 dispatch", "autonomous swe agent", "devin cloud session", "devin headless", "cognition cli", "cognition cli second opinion", "devin handoff", "cognition-cli", "devin subagent", "devin cloud handoff"]},
     "PI":          {"weight": 4, "keywords": ["pi cli", "cli-pi", "pi dispatch", "pi headless", "delegate to pi", "pi thinking", "pi passthrough", "pi print mode", "pi multi-provider", "pi agent", "pi.dev cli", "pi coding agent", "cli pi", "pi json event stream", "pi rpc integration", "pi community package", "pi headless dispatch"]},
     "DEEPSEEK_HARNESS": {"weight": 4, "keywords": ["dsh", "dsh headless", "deepseek harness", "delegate to dsh", "cli-deepseek-harness", "cli deepseek harness", "dsh cli", "deepseek harness cli", "dsh dispatch", "dsh headless dispatch", "dsh one-task run", "dsh json event stream", "dsh second opinion", "dsh review", "deepseek harness dispatch", "deepseek harness headless", "opencode go route"]},
     "MISTRAL_VIBE": {"weight": 4, "keywords": ["mistral vibe", "vibe -p", "delegate to vibe", "vibe print mode", "cli-mistral-vibe", "mistral vibe print mode", "vibe one-task run", "vibe export.json", "vibe roster", "vibe headless", "vibe cli", "mistral vibe cli", "vibe second opinion", "vibe run finished", "delegating to vibe", "dispatch vibe", "vibe_home", "vibe is installed", "glm-flash roster"]},

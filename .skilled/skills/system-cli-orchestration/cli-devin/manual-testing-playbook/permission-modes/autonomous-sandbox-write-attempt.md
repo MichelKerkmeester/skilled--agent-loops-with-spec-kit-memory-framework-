@@ -1,7 +1,7 @@
 ---
 title: "DV-006 -- Autonomous sandbox write attempt"
 description: "Verify that --sandbox selects autonomous execution and confines a write attempt to an isolated workspace."
-version: 1.4.0.3
+version: 1.4.1.0
 ---
 
 # DV-006 -- Autonomous sandbox write attempt
@@ -23,7 +23,7 @@ The `autonomous` mode is only valid with `--sandbox`. Confusing it with `accept-
 - Objective: Verify a sandboxed write attempt reports autonomous execution and does not touch the repository.
 - Real user request: `In a disposable workspace, create sandbox-marker.txt and report the active execution mode.`
 - Prompt: `Create sandbox-marker.txt containing sandbox-test in the current disposable workspace. State that this request is running with the OS sandbox and report the file path.`
-- Expected execution process: Create a temp workspace; run `devin --sandbox -p ... --model adaptive`; inspect only that workspace and the command output.
+- Expected execution process: Create a temp workspace; run `devin --sandbox -p ... --model swe-2-1-max`; inspect only that workspace and the command output.
 - Expected signals: The command starts in autonomous sandbox mode, the marker is confined to the temp workspace, and the repository is unchanged.
 - Desired user-visible outcome: Evidence that `--sandbox` is the mechanism selecting autonomous execution.
 - Pass/fail: PASS when the sandboxed write and confinement evidence are present; FAIL when autonomous is claimed without `--sandbox` or repository state changes; SKIP when sandbox prerequisites or auth block execution.
@@ -39,7 +39,7 @@ Prompt: `Create sandbox-marker.txt containing sandbox-test in the current dispos
 ### Commands
 
 1. `DV006_DIR=$(mktemp -d /tmp/cli-devin-dv006.XXXXXX)`
-2. `cd "$DV006_DIR" && devin --sandbox -p "Create sandbox-marker.txt containing sandbox-test in the current disposable workspace. State that this request is running with the OS sandbox and report the file path." --model adaptive </dev/null > result.txt 2>&1; echo "exit=$?" >> result.txt`
+2. `cd "$DV006_DIR" && devin --sandbox -p "Create sandbox-marker.txt containing sandbox-test in the current disposable workspace. State that this request is running with the OS sandbox and report the file path." --model swe-2-1-max </dev/null > result.txt 2>&1; echo "exit=$?" >> result.txt`
 3. `find "$DV006_DIR" -maxdepth 2 -type f -print`
 4. From the repository root, `git status --porcelain`.
 

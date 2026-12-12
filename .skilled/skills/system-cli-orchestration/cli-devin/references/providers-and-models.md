@@ -6,11 +6,11 @@ trigger_phrases:
   - "which model for devin dispatch"
   - "devin swe default model"
   - "devin permission mode effort lever"
-  - "devin glm swe grok deepseek dispatch"
+  - "devin swe 2.1 effort tiers"
   - "devin model alias reference"
 importance_tier: normal
 contextType: implementation
-version: 1.4.12.0
+version: 1.5.0.0
 ---
 
 # cli-devin Providers, Models & Invocation
@@ -32,7 +32,7 @@ One place to answer "which model, which uid, which permission mode, how to dispa
 
 ### Core Principle
 
-This mode is backed by **Cognition's Devin CLI**, a single binary that fronts 37 model families through family slugs, aliases, and model uids. This catalog curates the families kept in scope for cli-devin: DeepSeek, GLM-5.2, GPT-5.6 (Luna Max only), Grok, and SWE-1.7. Gemini 3.8 Flash High was retired from this route on 2026-09-06 (see the note below).
+This mode is backed by **Cognition's Devin CLI**, a single binary that fronts dozens of model families through family slugs, aliases, and model uids. cli-devin keeps one family in scope: **SWE-2.1**, at every effort tier Devin lists for it.
 
 ### Scope
 This file enumerates the model/alias/default facts and the dispatch envelope. It does NOT own: the full `devin` flag surface, auth pre-flight, session and troubleshooting tables (see [cli-reference.md](./cli-reference.md)), per-model prompt-craft (see [../SKILL.md](../SKILL.md) §4 Rule 10), or the fan-out / model-enforcement runtime (see §6).
@@ -46,50 +46,40 @@ This file enumerates the model/alias/default facts and the dispatch envelope. It
 
 ## 2. PROVIDERS & MODELS
 
-Devin resolves models through a single backing service (Cognition) that fronts 37 model families. The value passed to `--model` is a family slug, an alias, or a full model uid. This catalog is a **curated subset**, the nine families kept in scope for cli-devin. Model uids, context, and tier are read live from `devin models list`.
+Devin resolves models through a single backing service (Cognition). The value passed to `--model` is a family slug, an alias, or a full model uid. cli-devin dispatches one family, SWE-2.1, in the 18 uids `devin models list` printed for it on devin 3000.17.16. Model uids, context, and price are read live from that command.
 
-### Cognition
+### Cognition: SWE-2.1
 
-Alphabetical by family, then by model uid within each family.
+Every uid has a 262K context. Sorted by lane, then by effort tier.
 
-| Family | Model uid | Context | Notes |
-|--------|-----------|---------|-------|
-| DeepSeek V4 Flash | `deepseek-v4-flash-max` | 1M | V4 Flash, Max thinking tier (added 2026-08-14) |
-| DeepSeek V4.1 Flash | `deepseek-v4-1-flash-high` | 1M | V4.1 Flash, High thinking tier. A separate family from V4 Flash, not a rename |
-| DeepSeek V4.1 Flash | `deepseek-v4-1-flash-max` | 1M | V4.1 Flash, Max thinking tier |
-| DeepSeek V4.1 Flash | `deepseek-v4-1-flash-1017-max` | 1M | The dated 1017 V4.1 Flash release, Max thinking tier. Listed live, not dispatch-tested |
-| GLM-5.2 | `glm-5-2` | 200K | High, free tier |
-| GLM-5.2 | `glm-5-2-1m` | 1M | High, 1M context |
-| GLM-5.2 | `glm-5-2-max` | 200K | Max (paid) |
-| GLM-5.2 | `glm-5-2-max-1m` | 1M | Max, 1M context |
-| GLM-5.2 | `glm-5-2-none` | 200K | Reasoning disabled |
-| GLM-5.2 | `glm-5-2-none-1m` | 1M | Reasoning disabled, 1M context |
-| GLM-5.3 Flash | `glm-5-3-flash-high` | 1M | GLM-5.3 Flash, High thinking tier |
-| GLM-5.3 Flash | `glm-5-3-flash-max` | 1M | GLM-5.3 Flash, Max thinking tier |
-| GPT-5.6 Luna | `gpt-5-6-luna-max` | 1M | Luna Max thinking, the cheapest GPT-5.6 persona (added 2026-08-14) |
-| GPT-5.6 Luna | `gpt-5-6-luna-max-priority` | 1M | Luna Max, Fast: `-priority` is Devin's Fast suffix (added 2026-08-14) |
-| GPT-6 Luna | `gpt-6-luna-max` | 1M | GPT-6 Luna Max thinking, a separate family from GPT-5.6 Luna (added 2026-09-24) |
-| GPT-6 Luna | `gpt-6-luna-max-priority` | 1M | GPT-6 Luna Max, Fast (added 2026-09-24) |
-| SWE-1.7 | `swe-1-7` | 262K | Max effort, free (beta) |
-| SWE-1.7 | `swe-1-7-lightning` | 203K | Lightning speed tier (beta) |
-| SWE-1.7 | `swe-1-7-medium` | 262K | Medium effort, free (beta) |
-| SWE-2 | `swe-2-high` | 262K | High effort, free |
-| SWE-2 | `swe-2-max` | 262K | Max effort, free. The `swe` alias resolves to this family |
-| SWE-2 | `swe-2-medium` | 262K | Medium effort, free |
+| Model uid | Lane | Effort | Price |
+|-----------|------|--------|-------|
+| `swe-2-1` | Standard | No tier suffix | Free |
+| `swe-2-1-low` | Standard | Low | Free |
+| `swe-2-1-medium` | Standard | Medium | Free |
+| `swe-2-1-high` | Standard | High | Free |
+| `swe-2-1-xhigh` | Standard | XHigh | Free |
+| `swe-2-1-max` | Standard | Max. **The skill default** | Free |
+| `swe-2-1-lightning` | Ultrafast | No tier suffix | $5 in · $0.5 cached · $25 out per 1M |
+| `swe-2-1-low-lightning` | Ultrafast | Low | $5 in · $0.5 cached · $25 out per 1M |
+| `swe-2-1-medium-lightning` | Ultrafast | Medium | $5 in · $0.5 cached · $25 out per 1M |
+| `swe-2-1-high-lightning` | Ultrafast | High | $5 in · $0.5 cached · $25 out per 1M |
+| `swe-2-1-xhigh-lightning` | Ultrafast | XHigh | $5 in · $0.5 cached · $25 out per 1M |
+| `swe-2-1-max-lightning` | Ultrafast | Max | $5 in · $0.5 cached · $25 out per 1M |
+| `swe-2-1-priority` | Priority | No tier suffix | $0.5 in · $0.05 cached · $2.5 out per 1M |
+| `swe-2-1-low-priority` | Priority | Low | $0.5 in · $0.05 cached · $2.5 out per 1M |
+| `swe-2-1-medium-priority` | Priority | Medium | $0.5 in · $0.05 cached · $2.5 out per 1M |
+| `swe-2-1-high-priority` | Priority | High | $0.5 in · $0.05 cached · $2.5 out per 1M |
+| `swe-2-1-xhigh-priority` | Priority | XHigh | $0.5 in · $0.05 cached · $2.5 out per 1M |
+| `swe-2-1-max-priority` | Priority | Max | $0.5 in · $0.05 cached · $2.5 out per 1M |
 
 ### Notes on the roster
-- Pass a family slug, alias, or full model uid to `--model` (e.g. `--model swe`, `--model glm-5-2-max`). The `swe` alias resolves to the SWE-2 family. Pin the exact uid in scripts for predictability.
-- **DeepSeek Max tiers + GPT-5.6 Luna Max join (2026-08-14).** `deepseek-v4-flash-max` (the Max thinking tier of the DeepSeek V4 Flash family) and `gpt-5-6-luna-max` + `gpt-5-6-luna-max-priority` (the first GPT-5.6 persona in this catalog) were confirmed present verbatim in the live `devin models list` output on 2026-08-14. Devin encodes the "Fast" speed tier as the `-priority` suffix, not `-fast`, so `gpt-5-6-luna-max-priority` is the Fast variant of Luna Max. These four were **list-verified only, not dispatch-tested** (operator decision).
-- **GPT-6 Luna Max joins (2026-09-24).** `gpt-6-luna-max` and `gpt-6-luna-max-priority` were confirmed verbatim in the live `devin models list` on devin 3000.11.1, which lists GPT-6 Luna and GPT-5.6 Luna as separate families, so the GPT-5.6 pair stays. `gpt-6-luna-max-priority` is dispatch-tested: a direct `devin -p` call returned a live reply at exit 0. `gpt-6-luna-max` is list-verified only.
-- **DeepSeek Flash is Max-thinking-only (policy).** Dispatch DeepSeek V4 Flash only via `deepseek-v4-flash-max`. On devin the max thinking tier is baked into the uid, and this roster carries no bare `deepseek-v4-flash`. The sibling cli-pi and cli-opencode surfaces reach the same tier through a flag; their fan-out builders pin `deepseek-v4-flash` to max thinking:
-  - cli-pi passes `--thinking max`.
-  - On OpenCode 2 it rides on the model id instead (`-m provider/model#max`), so a reader confirms that `opencode models --standalone` lists the `<provider>/` prefix of the model you pass to `-m` first.
-
-**Gemini 3.8 Flash High retired from cli-devin (2026-09-06).** The uid `gemini-3-8-flash-high` was in scope from 2026-08-15 and is now rejected by the fan-out allowlist: Devin bills it at twice the 3.7 rate and a single two-iteration research pass exhausted the daily quota. Gemini 3.8 Flash High stays reachable through the cursor route. Do not dispatch it through Devin.
-
-- GLM tier suffixes stack: `-max` = Max reasoning, `-1m` = 1M context, `-none` = reasoning disabled. `glm-5-2` (no suffix) is GLM-5.2 High (free tier).
-- This is a curated subset. Devin's full 48-family roster (Claude, GPT, other Gemini, Kimi, older SWE, Fusion pairings, and the `adaptive` router) is available via `devin models list` but is out of this catalog's scope.
-- Subagents dispatched via `run_subagent` take a profile, not a model: `subagent_explore` runs on the cheap default, `subagent_general` inherits the parent model. To pin a model on a write-capable subagent, use a custom `.devin/agents/<name>/AGENT.md` with a `model:` field.
+- Pass the full uid to `--model`, e.g. `--model swe-2-1-max`. SWE-2.1 has no alias, and the bare `swe` alias still resolves to the older SWE-2 family, so `--model swe-2-1-max` leaves this roster.
+- `swe-2-1-max` is dispatch-verified: a direct `devin -p` call on devin 3000.17.16 returned the requested reply at exit 0 on 2026-12-12. The other 17 uids are list-verified only.
+- The picker calls the `-lightning` lane "Ultrafast". A request for "fast" means a `-lightning` uid. The `-priority` lane is a separate paid lane.
+- The bare `swe-2-1`, `swe-2-1-lightning` and `swe-2-1-priority` carry no tier name in the picker, so this catalog does not claim which effort they run at. Name a tier when the effort matters.
+- Every other Devin family, including SWE-2, SWE-2 Flash, SWE-1.7, the `adaptive` router and the third-party models, is out of this skill's scope and rejected by the fan-out allowlist. `devin models list` still shows them.
+- Subagents dispatched via `run_subagent` take a profile, not a model: `subagent_explore` runs on Devin's cheap default, `subagent_general` inherits the parent model. To pin a model on a write-capable subagent, use a custom `.devin/agents/<name>/AGENT.md` with a `model:` field.
 
 ---
 
@@ -99,7 +89,7 @@ Dispatch this mode's default without opening any other file:
 
 | Field | Value |
 |-------|-------|
-| Default model | `swe-2-max` |
+| Default model | `swe-2-1-max` |
 | Default permission mode | `--permission-mode accept-edits` |
 | Prompt separator | `--` before the print-mode prompt (required) |
 
@@ -107,7 +97,7 @@ If Devin is not authenticated (`devin auth status` not "logged in"), the mode AS
 
 ```bash
 devin -p \
-  --model swe \
+  --model swe-2-1-max \
   --permission-mode accept-edits \
   -- \
   "<prompt>"
@@ -137,7 +127,7 @@ cli-devin has **no headless reasoning-effort flag**. There is no `--effort` equi
 
 `--sandbox` is orthogonal containment, not a fifth permission mode. It enables Devin's OS sandboxing and does not select an additional `--permission-mode` value. Combine it with one of the four modes above when containment is required. This separation matches the live `devin --help` surface.
 
-**2. Model thinking level, interactive only.** Some models support configurable reasoning depth, but it is **not exposed as a headless flag**. In an interactive REPL session, cycle the thinking level with `Alt+T` (macOS: `Opt+T`), or switch the interactive model with `/model <name>` / `Alt+T`. For non-interactive `-p` dispatch, choose the depth by picking the model instead: `deepseek-v4-flash-max` or `gpt-5-6-luna-max` for deep/max reasoning, `glm-5-2-max` for strong generation, and `swe-1-7-lightning` for minimal. The Max thinking tier is baked into the uid (`…-max`). The Fast speed tier is the `-priority` suffix (e.g. `gpt-5-6-luna-max-priority`), not a separate flag.
+**2. Model thinking level, interactive only.** Some models support configurable reasoning depth, but it is **not exposed as a headless flag**. In an interactive REPL session, cycle the thinking level with `Alt+T` (macOS: `Opt+T`), or switch the interactive model with `/model <name>` / `Alt+T`. For non-interactive `-p` dispatch, choose the depth by picking the SWE-2.1 uid instead: `swe-2-1-max` or `swe-2-1-xhigh` for deep reasoning, `swe-2-1-high` or `swe-2-1-medium` for routine work, `swe-2-1-low` for minimal. The effort tier is baked into the uid, and so are the Ultrafast lane (`-lightning`) and the Priority lane (`-priority`). Neither is a separate flag.
 
 ---
 
@@ -148,7 +138,7 @@ When dispatching as a non-interactive child (spec-gate-neutralized worker), pref
 
 ```bash
 SYSTEM_SPEC_GATE_ENFORCE=0 AI_SESSION_CHILD=1 devin -p \
-  --model swe --permission-mode accept-edits \
+  --model swe-2-1-max --permission-mode accept-edits \
   -- "<prompt>" </dev/null > stdout.log 2> stderr.log
 ```
 

@@ -110,7 +110,7 @@ const PROBE_MODEL: Record<ExecutorKind, string | null> = {
   'cli-claude-code': 'claude-opus-4-8',
   'cli-opencode': 'openai/gpt-6-luna',
   'cli-cursor': 'composer-2.5',
-  'cli-devin': 'swe-2-max',
+  'cli-devin': 'swe-2-1-max',
   'cli-pi': 'gpt-6-luna',
   'cli-deepseek-harness': 'deepseek-v4.1-flash-1017',
   'cli-mistral-vibe': 'deepseek-flash',

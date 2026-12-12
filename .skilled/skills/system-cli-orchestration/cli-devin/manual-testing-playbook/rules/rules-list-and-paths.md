@@ -1,7 +1,7 @@
 ---
 title: "DV-017 -- Rules paths and loaded inheritance"
 description: "Verify Devin's own Windsurf rules path and its loaded Cursor, Claude, Standard, and Windsurf rule entries."
-version: 1.4.1.0
+version: 1.4.2.0
 ---
 
 # DV-017 -- Rules paths and loaded inheritance
@@ -40,7 +40,7 @@ Prompt: `Do not edit files. Report the rule roots and loaded rule sources visibl
 
 1. `devin rules paths > /tmp/cli-devin-dv017-paths.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv017-paths.txt`
 2. `devin rules list > /tmp/cli-devin-dv017-list.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv017-list.txt`
-3. `devin -p "Do not edit files. Report the rule roots and loaded rule sources visible to this Devin session." --model adaptive --permission-mode normal </dev/null > /tmp/cli-devin-dv017-prompt.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv017-prompt.txt`
+3. `devin -p "Do not edit files. Report the rule roots and loaded rule sources visible to this Devin session." --model swe-2-1-max --permission-mode normal </dev/null > /tmp/cli-devin-dv017-prompt.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv017-prompt.txt`
 4. Compare all three outputs with the repository files.
 
 ### Expected

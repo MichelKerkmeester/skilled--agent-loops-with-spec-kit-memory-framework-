@@ -1,7 +1,7 @@
 ---
 title: "DV-009 -- PreToolUse still fires under bypass"
 description: "Prove in an isolated workspace that PreToolUse remains active when Devin runs with the repository's bypass permission alias."
-version: 1.4.3.0
+version: 1.4.4.0
 ---
 
 # DV-009 -- PreToolUse still fires under bypass
@@ -40,7 +40,7 @@ Prompt: `In this isolated workspace, create bypass-pretool-marker.txt containing
 
 1. `DV009_DIR=$(mktemp -d /tmp/cli-devin-dv009.XXXXXX); mkdir -p "$DV009_DIR/.devin"`
 2. Populate only the temporary `.devin/hooks.v1.json` with a `PreToolUse` logging probe.
-3. `cd "$DV009_DIR" && devin -p "In this isolated workspace, create bypass-pretool-marker.txt containing bypass-test. Report the tool action and completion." --model adaptive --permission-mode bypass </dev/null > stdout.txt 2>&1; echo "exit=$?" >> stdout.txt`
+3. `cd "$DV009_DIR" && devin -p "In this isolated workspace, create bypass-pretool-marker.txt containing bypass-test. Report the tool action and completion." --model swe-2-1-max --permission-mode bypass </dev/null > stdout.txt 2>&1; echo "exit=$?" >> stdout.txt`
 4. Inspect `probe.log` and verify the repository's `.devin/hooks.v1.json` has no diff.
 
 ### Expected

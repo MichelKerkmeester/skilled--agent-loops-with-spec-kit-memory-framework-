@@ -1676,7 +1676,7 @@ describe('fanout-run.cjs — cli-devin adapter', () => {
     const binDir = makeTempDir('fanout-run-devin-');
     writeStubBinary(binDir, 'devin');
     const command = buildLineageCommand(
-      { kind: 'cli-devin', model: 'glm-5-2' },
+      { kind: 'cli-devin', model: 'swe-2-1-max' },
       'bounded prompt',
       'workspace-write',
       'default',
@@ -1686,7 +1686,7 @@ describe('fanout-run.cjs — cli-devin adapter', () => {
       command: 'devin',
       args: [
         '-p', 'bounded prompt',
-        '--model', 'glm-5-2',
+        '--model', 'swe-2-1-max',
         '--permission-mode', 'dangerous',
         '--respect-workspace-trust', 'false',
       ],
@@ -1695,7 +1695,7 @@ describe('fanout-run.cjs — cli-devin adapter', () => {
     expect(command.effectiveConfig).toMatchObject({
       kind: 'cli-devin',
       executable: 'devin',
-      model: 'glm-5-2',
+      model: 'swe-2-1-max',
       reasoningEffort: null,
       sandboxMode: 'danger-full-access',
       sandboxWidenedFrom: 'workspace-write',
@@ -1712,16 +1712,16 @@ describe('fanout-run.cjs — cli-devin adapter', () => {
     // read-only must NOT pass --sandbox: --sandbox forces autonomous mode and,
     // without granted Write scopes, defaults to a writable cwd, so the leaf could
     // write. "auto" alone cleanly rejects exec/write in non-interactive mode.
-    const readOnly = buildLineageCommand({ kind: 'cli-devin', model: 'glm-5-2' }, 'p', 'read-only', 'plan', opts);
-    expect(readOnly.args).toEqual(['-p', 'p', '--model', 'glm-5-2', '--permission-mode', 'auto', '--respect-workspace-trust', 'false']);
+    const readOnly = buildLineageCommand({ kind: 'cli-devin', model: 'swe-2-1-max' }, 'p', 'read-only', 'plan', opts);
+    expect(readOnly.args).toEqual(['-p', 'p', '--model', 'swe-2-1-max', '--permission-mode', 'auto', '--respect-workspace-trust', 'false']);
     expect(readOnly.args).not.toContain('--sandbox');
 
-    const workspace = buildLineageCommand({ kind: 'cli-devin', model: 'glm-5-2' }, 'p', 'workspace-write', 'default', opts);
-    expect(workspace.args).toEqual(['-p', 'p', '--model', 'glm-5-2', '--permission-mode', 'dangerous', '--respect-workspace-trust', 'false']);
+    const workspace = buildLineageCommand({ kind: 'cli-devin', model: 'swe-2-1-max' }, 'p', 'workspace-write', 'default', opts);
+    expect(workspace.args).toEqual(['-p', 'p', '--model', 'swe-2-1-max', '--permission-mode', 'dangerous', '--respect-workspace-trust', 'false']);
     expect(workspace.args).not.toContain('--sandbox');
 
-    const danger = buildLineageCommand({ kind: 'cli-devin', model: 'glm-5-2' }, 'p', 'danger-full-access', 'bypassPermissions', opts);
-    expect(danger.args).toEqual(['-p', 'p', '--model', 'glm-5-2', '--permission-mode', 'dangerous', '--respect-workspace-trust', 'false']);
+    const danger = buildLineageCommand({ kind: 'cli-devin', model: 'swe-2-1-max' }, 'p', 'danger-full-access', 'bypassPermissions', opts);
+    expect(danger.args).toEqual(['-p', 'p', '--model', 'swe-2-1-max', '--permission-mode', 'dangerous', '--respect-workspace-trust', 'false']);
     expect(danger.args).not.toContain('--sandbox');
   });
 
@@ -1729,7 +1729,7 @@ describe('fanout-run.cjs — cli-devin adapter', () => {
     const binDir = makeTempDir('fanout-run-devin-no-effort-');
     writeStubBinary(binDir, 'devin');
     const command = buildLineageCommand(
-      { kind: 'cli-devin', model: 'glm-5-2', reasoningEffort: 'high', serviceTier: 'fast' },
+      { kind: 'cli-devin', model: 'swe-2-1-max', reasoningEffort: 'high', serviceTier: 'fast' },
       'p',
       'workspace-write',
       'default',
@@ -1740,7 +1740,7 @@ describe('fanout-run.cjs — cli-devin adapter', () => {
     expect(command.effectiveConfig).toMatchObject({ reasoningEffort: null, serviceTier: null });
   });
 
-  it('defaults an omitted model to the pinned SWE-2 Max id', () => {
+  it('defaults an omitted model to the pinned SWE-2.1 Max id', () => {
     const binDir = makeTempDir('fanout-run-devin-default-model-');
     writeStubBinary(binDir, 'devin');
     const command = buildLineageCommand(
@@ -1750,8 +1750,8 @@ describe('fanout-run.cjs — cli-devin adapter', () => {
       'default',
       { env: { ...process.env, PATH: `${binDir}:${process.env.PATH ?? ''}` } },
     );
-    expect(command.args).toContain('swe-2-max');
-    expect(command.effectiveConfig.model).toBe('swe-2-max');
+    expect(command.args).toContain('swe-2-1-max');
+    expect(command.effectiveConfig.model).toBe('swe-2-1-max');
   });
 
   it('accepts every model in the enforced allowlist', () => {
@@ -1759,14 +1759,12 @@ describe('fanout-run.cjs — cli-devin adapter', () => {
     writeStubBinary(binDir, 'devin');
     const opts = { env: { ...process.env, PATH: `${binDir}:${process.env.PATH ?? ''}` } };
     const allowed = [
-      'deepseek-v4-1-flash-1017-max', 'deepseek-v4-1-flash-high', 'deepseek-v4-1-flash-max', 'deepseek-v4-flash-max',
-      'gemini-3-8-flash-high',
-      'glm-5-2', 'glm-5-2-1m', 'glm-5-2-max', 'glm-5-2-max-1m', 'glm-5-2-none', 'glm-5-2-none-1m',
-      'glm-5-3-flash-high', 'glm-5-3-flash-max',
-      'gpt-5-6-luna-max', 'gpt-5-6-luna-max-priority',
-      'gpt-6-luna-max', 'gpt-6-luna-max-priority',
-      'swe', 'swe-1-7', 'swe-1-7-lightning', 'swe-1-7-medium',
-      'swe-2-high', 'swe-2-max', 'swe-2-medium',
+      'swe-2-1', 'swe-2-1-high', 'swe-2-1-high-lightning',
+      'swe-2-1-high-priority', 'swe-2-1-lightning', 'swe-2-1-low',
+      'swe-2-1-low-lightning', 'swe-2-1-low-priority', 'swe-2-1-max',
+      'swe-2-1-max-lightning', 'swe-2-1-max-priority', 'swe-2-1-medium',
+      'swe-2-1-medium-lightning', 'swe-2-1-medium-priority', 'swe-2-1-priority',
+      'swe-2-1-xhigh', 'swe-2-1-xhigh-lightning', 'swe-2-1-xhigh-priority',
     ];
     // The fixture is the whole roster on purpose, so an id added to the allowlist
     // without a passing dispatch shape fails here rather than at run time.
@@ -1781,7 +1779,7 @@ describe('fanout-run.cjs — cli-devin adapter', () => {
     const binDir = makeTempDir('fanout-run-devin-rejected-model-');
     writeStubBinary(binDir, 'devin');
     const opts = { env: { ...process.env, PATH: `${binDir}:${process.env.PATH ?? ''}` } };
-    for (const model of ['kimi-k3-high', 'gpt-5-6-sol-high', 'cursor-grok-4.6-high', 'adaptive', 'opus', 'gemini-3-8-flash-low', 'gemini-3-7-flash-high', 'deepseek-v4', 'deepseek-v4-pro', 'deepseek-v4-pro-max', 'swe-2', 'swe-1-7-lightning-medium']) {
+    for (const model of ['swe', 'swe-2-max', 'swe-2-1-ultra', 'swe-2-flash-max', 'swe-1-7', 'glm-5-2', 'gpt-6-luna-max', 'deepseek-v4-flash-max', 'gemini-3-8-flash-high', 'adaptive', 'opus', 'kimi-k3-high']) {
       expect(() => buildLineageCommand({ kind: 'cli-devin', model }, 'p', 'workspace-write', 'default', opts))
         .toThrow(/not in the enforced allowlist/);
     }
@@ -1791,7 +1789,7 @@ describe('fanout-run.cjs — cli-devin adapter', () => {
     const env = { ...process.env, PATH: makeTempDir('fanout-run-no-devin-') };
     expect(isDevinBinaryAvailable(env)).toBe(false);
     expect(() => buildLineageCommand(
-      { kind: 'cli-devin', model: 'glm-5-2' },
+      { kind: 'cli-devin', model: 'swe-2-1-max' },
       'bounded prompt',
       'workspace-write',
       'default',
@@ -1857,7 +1855,7 @@ describe('fanout-run.cjs — unpinned lineage fallbacks match their packets', ()
     ['CLAUDE_DEFAULT_MODEL', 'cli-claude-code', 'Opus', /claude-opus-/],
     ['OPENCODE_DEFAULT_MODEL', 'cli-opencode', 'DeepSeek V4.1 Flash', /deepseek-v4\.1-flash/],
     ['CURSOR_DEFAULT_MODEL', 'cli-cursor', 'Composer', /composer-/],
-    ['DEVIN_DEFAULT_MODEL', 'cli-devin', 'SWE 2 Max', /swe-2-max/],
+    ['DEVIN_DEFAULT_MODEL', 'cli-devin', 'SWE 2.1 Max', /swe-2-1-max/],
     ['PI_DEFAULT_MODEL', 'cli-pi', 'DeepSeek V4.1 Flash', /deepseek-v4\.1-flash/],
   ];
 

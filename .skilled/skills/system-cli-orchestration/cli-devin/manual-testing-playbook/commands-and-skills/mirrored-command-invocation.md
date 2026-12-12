@@ -1,7 +1,7 @@
 ---
 title: "DV-015 -- Native repository skill invocation"
 description: "Verify that Devin invokes a real repository skill discovered natively from .opencode/skills."
-version: 1.4.0.3
+version: 1.4.1.0
 ---
 
 # DV-015 -- Native repository skill invocation
@@ -39,7 +39,7 @@ Discovery output alone does not prove a repository skill can be used. A direct, 
 ### Commands
 
 1. `git status --porcelain=v1 > /tmp/cli-devin-dv015-before.txt`
-2. `devin -p --model swe --permission-mode auto -- "/sk-doc Inspect the manual-testing-playbook authoring contract and report the required per-feature section order. Do not create or modify files." </dev/null > /tmp/cli-devin-dv015.txt 2>&1`
+2. `devin -p --model swe-2-1-max --permission-mode auto -- "/sk-doc Inspect the manual-testing-playbook authoring contract and report the required per-feature section order. Do not create or modify files." </dev/null > /tmp/cli-devin-dv015.txt 2>&1`
 3. `git status --porcelain=v1 > /tmp/cli-devin-dv015-after.txt`
 4. `diff -u /tmp/cli-devin-dv015-before.txt /tmp/cli-devin-dv015-after.txt`
 
@@ -63,7 +63,7 @@ Confirm `/sk-doc` appears in `devin skills list`, verify `.skilled/skills/sk-doc
 
 | Feature ID | Feature Name | Scenario Name/Objective | Exact Prompt | Exact Command Sequence | Expected Signals | Evidence | Pass/Fail Criteria | Failure Triage |
 |---|---|---|---|---|---|---|---|---|
-| DV-015 | Native repository skill invocation | Invoke real `/sk-doc` read-only | `/sk-doc Inspect the manual-testing-playbook authoring contract and report the required per-feature section order. Do not create or modify files.` | Snapshot status; run `devin -p --model swe --permission-mode auto --` with the exact prompt; snapshot and diff status. | Skill-specific five-section order; no unknown-skill error; no mutation. | Transcript, exit status, status snapshots, and empty diff. | PASS on correct skill output and clean status delta; FAIL on fallback, wrong output, or mutation; SKIP only for a specific unavailable auth or CLI runtime. | Confirm native discovery and the real `sk-doc` packet before diagnosing invocation. |
+| DV-015 | Native repository skill invocation | Invoke real `/sk-doc` read-only | `/sk-doc Inspect the manual-testing-playbook authoring contract and report the required per-feature section order. Do not create or modify files.` | Snapshot status; run `devin -p --model swe-2-1-max --permission-mode auto --` with the exact prompt; snapshot and diff status. | Skill-specific five-section order; no unknown-skill error; no mutation. | Transcript, exit status, status snapshots, and empty diff. | PASS on correct skill output and clean status delta; FAIL on fallback, wrong output, or mutation; SKIP only for a specific unavailable auth or CLI runtime. | Confirm native discovery and the real `sk-doc` packet before diagnosing invocation. |
 
 ---
 

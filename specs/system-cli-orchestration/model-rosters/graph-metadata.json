@@ -13,7 +13,8 @@
     "system-cli-orchestration/model-rosters/007-hy4-flash-free-opencode-roster",
     "system-cli-orchestration/model-rosters/008-glm-5-3-opencode-go-roster",
     "system-cli-orchestration/model-rosters/009-openscale-deepseek-provider",
-    "system-cli-orchestration/model-rosters/010-openscale-concurrency-limit"
+    "system-cli-orchestration/model-rosters/010-openscale-concurrency-limit",
+    "system-cli-orchestration/model-rosters/011-devin-swe-2-1-only-roster"
   ],
   "manual": {
     "depends_on": [],

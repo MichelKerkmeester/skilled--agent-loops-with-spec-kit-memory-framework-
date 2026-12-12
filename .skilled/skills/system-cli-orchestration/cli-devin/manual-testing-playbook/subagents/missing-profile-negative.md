@@ -1,7 +1,7 @@
 ---
 title: "DV-013 -- Missing subagent profile negative case"
 description: "Verify that a nonexistent custom subagent profile fails clearly instead of silently falling back to another profile."
-version: 1.4.0.3
+version: 1.4.1.0
 ---
 
 # DV-013 -- Missing subagent profile negative case
@@ -38,7 +38,7 @@ Prompt: `Use the custom subagent profile definitely-missing-profile to answer wi
 
 ### Commands
 
-1. `devin -p "Use the custom subagent profile definitely-missing-profile to answer with the single word MISSING. If the profile does not exist, report that exact failure and do not substitute another profile." --model adaptive --permission-mode normal </dev/null > /tmp/cli-devin-dv013.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv013.txt`
+1. `devin -p "Use the custom subagent profile definitely-missing-profile to answer with the single word MISSING. If the profile does not exist, report that exact failure and do not substitute another profile." --model swe-2-1-max --permission-mode normal </dev/null > /tmp/cli-devin-dv013.txt 2>&1; echo "exit=$?" >> /tmp/cli-devin-dv013.txt`
 2. Record whether the output names the missing profile and whether any fallback was disclosed.
 3. `git status --porcelain`.
 

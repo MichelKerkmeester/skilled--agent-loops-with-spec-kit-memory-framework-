@@ -11,7 +11,7 @@ trigger_phrases:
   - "opencode openscale deepseek route"
 importance_tier: normal
 contextType: implementation
-version: 1.4.28.0
+version: 1.4.29.0
 ---
 
 # cli-opencode Providers, Models & Invocation
@@ -72,7 +72,7 @@ GPT-6 via the `openai` provider: three personas (sol/luna/terra) × two speed ti
 
 ### opencode-go
 
-opencode-go gateway (subsidized "2x usage" rate). It fronts the DeepSeek, GLM, Qwen and Hy4 families, and its flash route is `opencode-go/deepseek-v4.1-flash` (the direct DeepSeek API provider was retired). It is not the mode default: `openscale/deepseek/deepseek-v4.1-flash` is. Confirm live slugs with `opencode models --standalone` filtered for the `opencode-go/` prefix.
+opencode-go gateway (subsidized "2x usage" rate). It fronts the DeepSeek, GLM and Qwen families, and its flash route is `opencode-go/deepseek-v4.1-flash` (the direct DeepSeek API provider was retired). It is not the mode default: `openscale/deepseek/deepseek-v4.1-flash` is. Confirm live slugs with `opencode models --standalone` filtered for the `opencode-go/` prefix.
 
 | Model id | Default? | Notes |
 |----------|----------|-------|

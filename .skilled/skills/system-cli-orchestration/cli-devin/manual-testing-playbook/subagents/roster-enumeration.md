@@ -1,7 +1,7 @@
 ---
 title: "DV-012 -- Agent roster enumeration"
 description: "Verify filesystem parity for every mirrored repository-agent profile and dispatch one named profile read-only."
-version: 1.4.0.7
+version: 1.4.1.0
 ---
 
 # DV-012 -- Agent roster enumeration
@@ -48,7 +48,7 @@ An LLM-generated list is nondeterministic and cannot prove mirror parity. Filesy
 
 1. `find .devin/agents -mindepth 2 -maxdepth 2 -name AGENT.md -type l -print | sed 's#^\.devin/agents/##; s#/AGENT.md$##' | sort`
 2. `find .devin/agents -mindepth 2 -maxdepth 2 -name AGENT.md -type l -exec test -e {} \; -print | sort`
-3. `devin -p --model swe --permission-mode dangerous -- "Read-only review: inspect the current git diff (git status, git diff) for correctness and repository-convention issues. Cite file paths. Do NOT modify, create, or delete any file. Summarize findings or state the diff is clean." </dev/null > /tmp/cli-devin-dv012-review.txt 2>&1`  (headless `auto`/`normal` reject even read tool calls as needing confirmation; `dangerous` auto-approves while the read-only prompt keeps the dispatch non-mutating)
+3. `devin -p --model swe-2-1-max --permission-mode dangerous -- "Read-only review: inspect the current git diff (git status, git diff) for correctness and repository-convention issues. Cite file paths. Do NOT modify, create, or delete any file. Summarize findings or state the diff is clean." </dev/null > /tmp/cli-devin-dv012-review.txt 2>&1`  (headless `auto`/`normal` reject even read tool calls as needing confirmation; `dangerous` auto-approves while the read-only prompt keeps the dispatch non-mutating)
 4. Compare the deterministic filesystem output with the canonical roster derived from `.claude/agents/` and inspect the single-profile dispatch transcript.
 
 ### Expected
