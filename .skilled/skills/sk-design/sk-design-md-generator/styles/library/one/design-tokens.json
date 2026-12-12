@@ -29,7 +29,8 @@
         "fontFamily": "MagicUiPro",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -39,7 +40,8 @@
         "fontFamily": "MagicUiPro",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -49,7 +51,8 @@
         "fontFamily": "MagicUiPro",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -59,7 +62,8 @@
         "fontFamily": "MagicUiPro",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"

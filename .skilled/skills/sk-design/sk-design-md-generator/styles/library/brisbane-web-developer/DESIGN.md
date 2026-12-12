@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Carl Beaverson's portfolio operates on radical restraint: a warm off-white canvas, exclusively neutral tones, and a single accent typeface (Suisse Works) reserved for the smallest typographic moments. The entire system is achromatic — no brand color, no chromatic accent, no semantic hues. Hierarchy is built through scale jumps, tracking, and generous negative space rather than color or weight. Components float on warm-tinted brown shadows that subtly warm an otherwise cold minimalist grid. The reading order is content-first: three-up project tiles, tiny attribution text, and large section gutters that let each piece breathe independently.
 
 ## Tokens — Colors
@@ -35,11 +37,11 @@ Carl Beaverson's portfolio operates on radical restraint: a warm off-white canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | -0.49px | `--text-caption` |
-| body | 15px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.2 | — | `--text-subheading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | -0.49px | `--text-caption` |
+| body | — | — | 15px | 1.4 | — | `--text-body` |
+| subheading | — | — | 20px | 1.2 | — | `--text-subheading` |
 
 ## Tokens — Spacing & Shapes
 

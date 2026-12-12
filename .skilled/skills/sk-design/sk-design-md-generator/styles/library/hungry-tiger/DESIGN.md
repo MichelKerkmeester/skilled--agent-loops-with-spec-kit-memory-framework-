@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hungry Tiger is a fire-roasted condiment brand rendered as a maximalist typographic poster: a deep rust-brown canvas, a single searing Tiger Gold accent, and an absurdly oversized custom display face that swallows the viewport. The system behaves like a spice label — confident, warm, slightly aggressive — with pill-shaped controls, dotted horizontal rules, and dense botanical watermarks that suggest Indian heat without literal illustration. Text is the hero; product photography is small and isolated against the dark. Every surface shares the same warm brown family, and contrast is driven by the gold against charred browns, not by adding new hues.
 
 ## Tokens — Colors
@@ -37,14 +39,14 @@ Hungry Tiger is a fire-roasted condiment brand rendered as a maximalist typograp
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | 0.02px | `--text-caption` |
-| subheading | 18px | 1.2 | 0.01px | `--text-subheading` |
-| heading-sm | 29px | 1.1 | -0.005px | `--text-heading-sm` |
-| heading | 65px | 0.95 | -0.01px | `--text-heading` |
-| heading-lg | 101px | 0.9 | -0.016px | `--text-heading-lg` |
-| display | 195px | 0.8 | -0.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | 0.02px | `--text-caption` |
+| subheading | — | — | 18px | 1.2 | 0.01px | `--text-subheading` |
+| heading-sm | — | — | 29px | 1.1 | -0.005px | `--text-heading-sm` |
+| heading | — | — | 65px | 0.95 | -0.01px | `--text-heading` |
+| heading-lg | — | — | 101px | 0.9 | -0.016px | `--text-heading-lg` |
+| display | — | — | 195px | 0.8 | -0.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tinybird is a dark-mode developer console aesthetic: near-black canvas, one electric green accent that acts as the only chromatic voice on screen, and a strict division between humanist Roboto for prose and monospaced Roboto Mono for tags, labels, and code. The interface reads as terminal-grade — monospace badges sit inside square brackets like log entries, and the green accent behaves like a blinking cursor rather than a brand color, used sparingly for CTAs, links, and the occasional inline highlight. Surfaces are flat, borders are hairline, and elevation is achieved through subtle dark-to-darker layering rather than shadows. The result is a product page that feels engineered rather than marketed, confident in its restraint.
 
 ## Tokens — Colors
@@ -42,15 +44,15 @@ Tinybird is a dark-mode developer console aesthetic: near-black canvas, one elec
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.57 | — | `--text-caption` |
-| body-sm | 14px | 1.57 | — | `--text-body-sm` |
-| body | 16px | 1.67 | — | `--text-body` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.31px | `--text-heading-sm` |
-| stat-figure | 56px | 1 | -4.7px | `--text-stat-figure` |
-| display | 64px | 1.13 | -1.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.57 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.67 | — | `--text-body` |
+| subheading | — | — | 18px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.31px | `--text-heading-sm` |
+| stat-figure | — | — | 56px | 1 | -4.7px | `--text-stat-figure` |
+| display | — | — | 64px | 1.13 | -1.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -241,6 +243,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.57;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.57;
   --text-body: 16px;
@@ -324,6 +327,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.57;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.57;
   --text-body: 16px;

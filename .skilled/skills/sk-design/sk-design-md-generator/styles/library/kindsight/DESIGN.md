@@ -5,6 +5,8 @@ Kindsight feels like a sustainably-printed nonprofit annual report: warm cream b
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Kindsight operates in a warm, editorial register that reads more like a design magazine than a SaaS dashboard. A cream canvas (#faf5f1) holds the page, with a deep olive hero (#3d4128) creating an earthy, almost botanical atmosphere. Display type uses Times Now at whisper weights (200-300) with aggressive negative tracking, producing compressed, magazine-cover headlines. A single chartreuse accent (#e1f079) appears as decorative highlight — underlines beneath italic display words, badges, illustration fills — never as a utility color. Terracotta (#de7653) is the only CTA color, appearing as solid filled buttons or thick outlined pills. Components favor generous 24px card radii, thin hairline borders, and zero or very subtle elevation; the design relies on tonal contrast between cream, near-black with green undertones (#0e0f0a), and the dark olive hero block to create depth rather than shadows.
 
 ## Tokens — Colors
@@ -43,18 +45,18 @@ Kindsight operates in a warm, editorial register that reads more like a design m
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| fine-print | 10px | 1.2 | — | `--text-fine-print` |
-| micro | 12px | 1.2 | — | `--text-micro` |
-| caption | 14px | 1.33 | — | `--text-caption` |
-| body-sm | 16px | 1.4 | -0.13px | `--text-body-sm` |
-| body | 18px | 1.36 | -0.18px | `--text-body` |
-| subheading | 40px | 1 | -1px | `--text-subheading` |
-| heading-sm | 50px | 0.9 | -2px | `--text-heading-sm` |
-| heading | 60px | 0.86 | -2.94px | `--text-heading` |
-| heading-lg | 80px | 0.84 | -4px | `--text-heading-lg` |
-| display | 120px | 0.78 | -7.68px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| fine-print | — | — | 10px | 1.2 | 0px | `--text-fine-print` |
+| micro | — | — | 12px | 1.2 | 0px | `--text-micro` |
+| caption | — | — | 14px | 1.33 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.4 | -0.13px | `--text-body-sm` |
+| body | — | — | 18px | 1.36 | -0.18px | `--text-body` |
+| subheading | — | — | 40px | 1 | -1px | `--text-subheading` |
+| heading-sm | — | — | 50px | 0.9 | -2px | `--text-heading-sm` |
+| heading | — | — | 60px | 0.86 | -2.94px | `--text-heading` |
+| heading-lg | — | — | 80px | 0.84 | -4px | `--text-heading-lg` |
+| display | — | — | 120px | 0.78 | -7.68px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -272,10 +274,13 @@ The single most distinctive typographic gesture in Kindsight's system is the ita
   /* Typography — Scale */
   --text-fine-print: 10px;
   --leading-fine-print: 1.2;
+  --tracking-fine-print: 0px;
   --text-micro: 12px;
   --leading-micro: 1.2;
+  --tracking-micro: 0px;
   --text-caption: 14px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: -0.13px;
@@ -375,10 +380,13 @@ The single most distinctive typographic gesture in Kindsight's system is the ita
   /* Typography — Scale */
   --text-fine-print: 10px;
   --leading-fine-print: 1.2;
+  --tracking-fine-print: 0px;
   --text-micro: 12px;
   --leading-micro: 1.2;
+  --tracking-micro: 0px;
   --text-caption: 14px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: -0.13px;

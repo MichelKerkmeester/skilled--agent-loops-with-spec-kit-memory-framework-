@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Workflow uses an editorial-manuscript language: a white paper canvas, whisper-weight serif headlines in Crimson Pro 300, and Inter as the working sans for body and UI. The palette is aggressively monochrome — nearly every surface is white, off-white, or warm gray, with the only chromatic note being a dusty sage green used as functional punctuation (active states, approved indicators). Components are thin and flat: hairline borders, 4–8px radii, and shadows so faint they barely register. The aesthetic reads more like a printed design quarterly than a SaaS dashboard — authority comes from typographic restraint and generous whitespace, not from saturated color or heavy elevation. An AI agent building for this brand should treat serif headings at weight 300 as the signature move, keep color to near-zero, and let borders and spacing do the structural work.
 
 ## Tokens — Colors
@@ -48,12 +50,12 @@ Workflow uses an editorial-manuscript language: a white paper canvas, whisper-we
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | 0.04px | `--text-caption` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| heading-sm | 26px | 1 | — | `--text-heading-sm` |
-| heading | 32px | 1 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | 0.04px | `--text-caption` |
+| body-lg | — | — | 16px | 1.5 | 0px | `--text-body-lg` |
+| heading-sm | — | — | 26px | 1 | 0px | `--text-heading-sm` |
+| heading | — | — | 32px | 1 | 0px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -265,10 +267,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.04px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-heading-sm: 26px;
   --leading-heading-sm: 1;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;
@@ -353,10 +358,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.04px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-heading-sm: 26px;
   --leading-heading-sm: 1;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

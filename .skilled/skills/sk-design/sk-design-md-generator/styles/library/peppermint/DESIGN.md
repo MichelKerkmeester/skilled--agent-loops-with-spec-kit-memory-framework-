@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Peppermint runs on a midnight-canvas principle: a near-black indigo (#0a1d4b) saturates the page as both background and brand DNA, giving the site the feeling of a deep-ocean screen where bold illustrations and geometric type float free. Excon's display cuts — tightly tracked, geometric, editorial — are the visual signature, paired with Generalsans' humanist warmth for everything conversational. The system deliberately alternates between dark immersion bands and warm cream (#fcf6ea, #faedd2) paper-surfaces, so heavy content areas (FAQ, forms) feel grounded in tactile warmth rather than floating in the void. Hand-drawn illustrations with flowing ribbon strokes in pink, teal, and ice-blue do the heavy atmospheric lifting — there is no photography, no gradients, no decorative shadows. Components are confidently round (24px cards, 48–100px pill buttons) and sit on the canvas with color contrast alone rather than elevation.
 
 ## Tokens — Colors
@@ -41,15 +43,15 @@ Peppermint runs on a midnight-canvas principle: a near-black indigo (#0a1d4b) sa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.43 | — | `--text-body` |
-| subheading | 24px | 1.22 | -1.32px | `--text-subheading` |
-| heading | 48px | 1.09 | -2.21px | `--text-heading` |
-| heading-lg | 90px | 0.92 | -3.96px | `--text-heading-lg` |
-| display | 128px | 0.87 | -5.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.43 | — | `--text-body` |
+| subheading | — | — | 24px | 1.22 | -1.32px | `--text-subheading` |
+| heading | — | — | 48px | 1.09 | -2.21px | `--text-heading` |
+| heading-lg | — | — | 90px | 0.92 | -3.96px | `--text-heading-lg` |
+| display | — | — | 128px | 0.87 | -5.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

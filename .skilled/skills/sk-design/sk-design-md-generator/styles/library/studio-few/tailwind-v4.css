@@ -29,8 +29,10 @@
   --tracking-body-sm: 0.196px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-display: 115px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
   --text-display-lg: 158px;
   --leading-display-lg: 1;
   --tracking-display-lg: -3.16px;

@@ -134,7 +134,8 @@
         "fontFamily": "ui-monospace",
         "fontSize": "8px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 8px"
@@ -144,7 +145,8 @@
         "fontFamily": "ui-monospace",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 8px"
@@ -154,7 +156,8 @@
         "fontFamily": "Akkurat",
         "fontSize": "9px",
         "fontWeight": 500,
-        "lineHeight": 2.89
+        "lineHeight": 2.89,
+        "letterSpacing": "0.14em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 9px"
@@ -164,7 +167,8 @@
         "fontFamily": "Akkurat",
         "fontSize": "9px",
         "fontWeight": 500,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0.14em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 9px"
@@ -174,7 +178,8 @@
         "fontFamily": "Akkurat",
         "fontSize": "9px",
         "fontWeight": 500,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 9px"
@@ -184,7 +189,8 @@
         "fontFamily": "ui-monospace",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.08em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 9px"
@@ -194,7 +200,8 @@
         "fontFamily": "ui-monospace",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 9px"
@@ -204,7 +211,8 @@
         "fontFamily": "Akkurat",
         "fontSize": "9px",
         "fontWeight": 500,
-        "lineHeight": 2.89
+        "lineHeight": 2.89,
+        "letterSpacing": "0.08em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 9px"
@@ -214,7 +222,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 9px"
@@ -224,7 +233,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 2.89
+        "lineHeight": 2.89,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 9px"
@@ -234,7 +244,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-11 at 10px"
@@ -244,7 +255,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-12 at 10px"
@@ -254,7 +266,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-13 at 10px"
@@ -264,7 +277,8 @@
         "fontFamily": "akkurat",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-14 at 10px"
@@ -274,7 +288,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xs-15 at 10px"
@@ -284,7 +299,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.26
+        "lineHeight": 1.26,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xs-16 at 10px"
@@ -294,7 +310,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-17 at 11px"
@@ -304,7 +321,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-18 at 11px"
@@ -314,7 +332,8 @@
         "fontFamily": "Akkurat",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-19 at 11px"
@@ -324,7 +343,8 @@
         "fontFamily": "ui-monospace",
         "fontSize": "11px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xs-20 at 11px"
@@ -334,7 +354,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 2.48
+        "lineHeight": 2.48,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-21 at 11px"
@@ -344,7 +365,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-22 at 11px"
@@ -354,7 +376,8 @@
         "fontFamily": "Fragment Mono",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.52
+        "lineHeight": 1.52,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-23 at 11px"
@@ -364,7 +387,8 @@
         "fontFamily": "Akkurat",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-24 at 11px"
@@ -374,7 +398,8 @@
         "fontFamily": "Akkurat",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-25 at 11px"
@@ -384,7 +409,8 @@
         "fontFamily": "fragmentMono",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-26 at 11px"
@@ -394,7 +420,8 @@
         "fontFamily": "akkurat",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 2.36
+        "lineHeight": 2.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-27 at 11px"
@@ -404,7 +431,8 @@
         "fontFamily": "akkurat",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-28 at 12px"
@@ -414,7 +442,8 @@
         "fontFamily": "akkurat",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -424,7 +453,8 @@
         "fontFamily": "fragmentMono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -434,7 +464,8 @@
         "fontFamily": "fragmentMono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -444,7 +475,8 @@
         "fontFamily": "akkurat",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -454,7 +486,8 @@
         "fontFamily": "akkurat",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.47
+        "lineHeight": 1.47,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -464,7 +497,8 @@
         "fontFamily": "akkurat",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -474,7 +508,8 @@
         "fontFamily": "akkurat",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -484,7 +519,8 @@
         "fontFamily": "akkurat",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -494,7 +530,8 @@
         "fontFamily": "akkurat",
         "fontSize": "26px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -504,7 +541,8 @@
         "fontFamily": "fragmentMono",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 0.5
+        "lineHeight": 0.5,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -514,7 +552,8 @@
         "fontFamily": "akkurat",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -524,7 +563,8 @@
         "fontFamily": "akkurat",
         "fontSize": "53px",
         "fontWeight": 400,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 53px"
@@ -534,7 +574,8 @@
         "fontFamily": "Newsreader",
         "fontSize": "108px",
         "fontWeight": 300,
-        "lineHeight": 0.98
+        "lineHeight": 0.98,
+        "letterSpacing": "-0.032em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 108px"

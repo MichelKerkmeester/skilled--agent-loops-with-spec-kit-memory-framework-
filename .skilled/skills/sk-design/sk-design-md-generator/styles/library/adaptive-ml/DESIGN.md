@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Adaptive ML presents a warm editorial-monochrome language: a near-black ink (#272421) on warm cream-white paper (#ffffff, #edebe8), with classical serif headlines (Egyptienne F) that read like printed monograph typography rather than web display text. The interface is deliberately austere — no chromatic accent, no decorative gradient panels, no colored badges — so the eye is pulled to one of two things: the editorial headlines, or the vivid abstract gradient artwork on content cards that acts as the only color in the system. Components are flat and confident: dark filled buttons, hairline borders, 9px radii, and an almost invisible 12px shadow reserved for elevated cards. The overall rhythm is spacious and sectioned, with uppercase tracked mono labels (Diatype Mono) used as quiet typographic furniture next to flowing serif display text.
 
 ## Tokens — Colors
@@ -46,16 +48,16 @@ Adaptive ML presents a warm editorial-monochrome language: a near-black ink (#27
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | 0.33px | `--text-caption` |
-| body | 15px | 1.43 | 0.27px | `--text-body` |
-| subheading | 18px | 1.3 | 0.32px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | 0.43px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.96px | `--text-heading` |
-| heading-lg | 48px | 1.2 | -1.44px | `--text-heading-lg` |
-| display | 77px | 1 | -2.16px | `--text-display` |
-| display-xl | 94px | 0.9 | -2.82px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | 0.33px | `--text-caption` |
+| body | — | — | 15px | 1.43 | 0.27px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | 0.32px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | 0.43px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -1.44px | `--text-heading-lg` |
+| display | — | — | 77px | 1 | -2.16px | `--text-display` |
+| display-xl | — | — | 94px | 0.9 | -2.82px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

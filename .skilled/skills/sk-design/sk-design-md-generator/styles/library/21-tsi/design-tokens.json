@@ -34,7 +34,8 @@
         "fontFamily": "Saans",
         "fontSize": "12px",
         "fontWeight": 380,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -44,7 +45,8 @@
         "fontFamily": "Saans",
         "fontSize": "14px",
         "fontWeight": 380,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -54,7 +56,8 @@
         "fontFamily": "Saans",
         "fontSize": "14px",
         "fontWeight": 380,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -64,7 +67,8 @@
         "fontFamily": "Saans",
         "fontSize": "14px",
         "fontWeight": 380,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -74,7 +78,8 @@
         "fontFamily": "Saans",
         "fontSize": "14px",
         "fontWeight": 380,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -84,7 +89,8 @@
         "fontFamily": "Saans",
         "fontSize": "14px",
         "fontWeight": 380,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -94,7 +100,8 @@
         "fontFamily": "Saans",
         "fontSize": "14px",
         "fontWeight": 380,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -104,7 +111,8 @@
         "fontFamily": "Saans",
         "fontSize": "14px",
         "fontWeight": 790,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -114,7 +122,8 @@
         "fontFamily": "Saans",
         "fontSize": "16px",
         "fontWeight": 380,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -124,7 +133,8 @@
         "fontFamily": "Saans",
         "fontSize": "16px",
         "fontWeight": 570,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -134,7 +144,8 @@
         "fontFamily": "Saans",
         "fontSize": "18px",
         "fontWeight": 380,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -144,7 +155,8 @@
         "fontFamily": "Saans",
         "fontSize": "20px",
         "fontWeight": 300,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -154,7 +166,8 @@
         "fontFamily": "Saans",
         "fontSize": "47px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 47px"
@@ -164,7 +177,8 @@
         "fontFamily": "Saans",
         "fontSize": "47px",
         "fontWeight": 300,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 47px"
@@ -174,7 +188,8 @@
         "fontFamily": "Saans",
         "fontSize": "79px",
         "fontWeight": 300,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 79px"
@@ -184,7 +199,8 @@
         "fontFamily": "Saans",
         "fontSize": "106px",
         "fontWeight": 300,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 106px"
@@ -194,7 +210,8 @@
         "fontFamily": "Saans",
         "fontSize": "130px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 130px"
@@ -204,7 +221,8 @@
         "fontFamily": "Saans",
         "fontSize": "136px",
         "fontWeight": 300,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 136px"
@@ -214,7 +232,8 @@
         "fontFamily": "Saans",
         "fontSize": "245px",
         "fontWeight": 380,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 245px"

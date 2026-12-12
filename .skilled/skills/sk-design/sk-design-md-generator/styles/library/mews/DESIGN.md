@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mews operates as a hospitality command center bathed in pink dawn: a predominantly white canvas, warm cream card surfaces, and a saturated candy-pink accent that drives every primary action. The visual language is unapologetically confident — headlines render at extreme weights (900) at display sizes, pushed tight with aggressive negative tracking, while body copy sits in a comfortable 400-weight Soehne. Surfaces stay flat and minimal; the few chromatic moments (soft pink, ice blue, lime green) are reserved for categorical tiles, product UI highlights, and the signature pill-shaped CTA. The result reads as a modern operating system for hotels: structured, optimistic, slightly playful, and decidedly not corporate-grey SaaS.
 
 ## Tokens — Colors
@@ -36,15 +38,15 @@ Mews operates as a hospitality command center bathed in pink dawn: a predominant
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.35 | 0.5px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.35 | -0.2px | `--text-subheading` |
-| heading-sm | 22px | 1.2 | -0.33px | `--text-heading-sm` |
-| heading | 28px | 1.15 | -0.42px | `--text-heading` |
-| heading-lg | 48px | 1.03 | -0.72px | `--text-heading-lg` |
-| display | 96px | 0.9 | -1.68px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.35 | 0.5px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.35 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | -0.33px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.15 | -0.42px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.03 | -0.72px | `--text-heading-lg` |
+| display | — | — | 96px | 0.9 | -1.68px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -254,6 +256,7 @@ Three choices make Mews visually distinctive: (1) the candy-pink #ff83da pill CT
   --tracking-caption: 0.5px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.35;
   --tracking-subheading: -0.2px;
@@ -349,6 +352,7 @@ Three choices make Mews visually distinctive: (1) the candy-pink #ff83da pill CT
   --tracking-caption: 0.5px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.35;
   --tracking-subheading: -0.2px;

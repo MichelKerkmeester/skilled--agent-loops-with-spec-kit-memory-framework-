@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Boost Insurance inhabits an abyssal command center: deep teal canvas, faint topographic grid lines, and bioluminescent lime-green accents that feel switched-on against the matte dark surface. The platform is rendered as floating glass UI cards — slightly translucent, subtly bordered, rounded generously — floating over the dark ocean of the page, suggesting infrastructure and scale rather than personality. Typography does most of the talking: an enormous light-weight display cut (Gellix at 90–120px) with tight negative tracking, paired against a quiet, readable body. Color is rationed — a single signature cyan-to-lime gradient powers the primary action and a few under-line flourishes, while the rest of the surface stays deep teal, off-white text, and barely-visible hairline borders. The overall density is spacious and confident, with breathing room between every section and section transitions that feel like descending deeper into a system rather than scrolling a brochure.
 
 ## Tokens — Colors
@@ -44,17 +46,17 @@ Boost Insurance inhabits an abyssal command center: deep teal canvas, faint topo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | 0.35px | `--text-caption` |
-| body-sm | 14px | 1.45 | 0.08px | `--text-body-sm` |
-| body | 16px | 1.25 | -0.01px | `--text-body` |
-| subheading | 18px | 1.3 | -0.01px | `--text-subheading` |
-| heading-sm | 22px | 1.25 | -0.02px | `--text-heading-sm` |
-| heading | 26px | 1.2 | -0.02px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -0.03px | `--text-heading-lg` |
-| display | 90px | 1 | -0.04px | `--text-display` |
-| display-xl | 120px | 0.85 | -0.04px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | 0.35px | `--text-caption` |
+| body-sm | — | — | 14px | 1.45 | 0.08px | `--text-body-sm` |
+| body | — | — | 16px | 1.25 | -0.01px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.25 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 26px | 1.2 | -0.02px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -0.03px | `--text-heading-lg` |
+| display | — | — | 90px | 1 | -0.04px | `--text-display` |
+| display-xl | — | — | 120px | 0.85 | -0.04px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

@@ -64,7 +64,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -74,7 +75,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -84,7 +86,8 @@
         "fontFamily": "Manrope",
         "fontSize": "23px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 23px"
@@ -94,7 +97,8 @@
         "fontFamily": "Manrope",
         "fontSize": "23px",
         "fontWeight": 700,
-        "lineHeight": 2.4
+        "lineHeight": 2.4,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 23px"
@@ -104,7 +108,8 @@
         "fontFamily": "Manrope",
         "fontSize": "23px",
         "fontWeight": 700,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 23px"
@@ -114,7 +119,8 @@
         "fontFamily": "Manrope",
         "fontSize": "29px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.12em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 29px"
@@ -124,7 +130,8 @@
         "fontFamily": "Manrope",
         "fontSize": "30px",
         "fontWeight": 700,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -134,7 +141,8 @@
         "fontFamily": "Manrope",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 30px"
@@ -144,7 +152,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 30px"
@@ -154,7 +163,8 @@
         "fontFamily": "Manrope",
         "fontSize": "36px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -164,7 +174,8 @@
         "fontFamily": "Manrope",
         "fontSize": "60px",
         "fontWeight": 200,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"
@@ -174,7 +185,8 @@
         "fontFamily": "Manrope",
         "fontSize": "68px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 68px"
@@ -184,7 +196,8 @@
         "fontFamily": "Manrope",
         "fontSize": "68px",
         "fontWeight": 700,
-        "lineHeight": 4
+        "lineHeight": 4,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 68px"
@@ -194,7 +207,8 @@
         "fontFamily": "Manrope",
         "fontSize": "68px",
         "fontWeight": 700,
-        "lineHeight": 2.4
+        "lineHeight": 2.4,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 68px"
@@ -204,7 +218,8 @@
         "fontFamily": "Manrope",
         "fontSize": "72px",
         "fontWeight": 700,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 72px"
@@ -214,7 +229,8 @@
         "fontFamily": "Manrope",
         "fontSize": "126px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 126px"

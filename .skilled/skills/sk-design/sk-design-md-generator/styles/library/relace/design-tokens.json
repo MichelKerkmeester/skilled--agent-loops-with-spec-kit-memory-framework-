@@ -74,7 +74,8 @@
         "fontFamily": "Decima Mono Pro Regular",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -84,7 +85,8 @@
         "fontFamily": "Parabole Trial Regular Text",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -94,7 +96,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -104,7 +107,8 @@
         "fontFamily": "Parabole Trial Regular Text",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -114,7 +118,8 @@
         "fontFamily": "Karla",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -124,7 +129,8 @@
         "fontFamily": "Decima Mono Pro Regular",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -134,7 +140,8 @@
         "fontFamily": "Parabole Trial Medium Text",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -144,7 +151,8 @@
         "fontFamily": "Parabole Trial Regular Text",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -154,7 +162,8 @@
         "fontFamily": "Decima Mono Pro Regular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -164,7 +173,8 @@
         "fontFamily": "Parabole Trial Regular Text",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -174,7 +184,8 @@
         "fontFamily": "Parabole Trial Medium Text",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -184,7 +195,8 @@
         "fontFamily": "Parabole Trial Regular Text",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -194,7 +206,8 @@
         "fontFamily": "Parabole Trial Regular Display",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 36px"
@@ -204,7 +217,8 @@
         "fontFamily": "Parabole Trial Regular Text",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 40px"
@@ -214,7 +228,8 @@
         "fontFamily": "Parabole Trial Regular Display",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 40px"
@@ -224,7 +239,8 @@
         "fontFamily": "Parabole Trial Regular Text",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 64px"
@@ -234,7 +250,8 @@
         "fontFamily": "Parabole Trial Regular Display",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -244,7 +261,8 @@
         "fontFamily": "Parabole Trial Regular Text",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 64px"
@@ -254,7 +272,8 @@
         "fontFamily": "Parabole Trial Regular Display",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 64px"

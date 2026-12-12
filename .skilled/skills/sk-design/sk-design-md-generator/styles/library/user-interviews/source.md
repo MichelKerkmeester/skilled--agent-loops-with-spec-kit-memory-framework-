@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"hand-drawn research field notes on warm paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/b0dec40d-bcb1-4cd6-ad6b-eafa058b1214.jpg)
 - **Style UUID:** `376baf20-9ace-405d-bf4a-086016f2b1e3`
-- **Captured:** 2026-07-18T08:35:22.741Z
+- **Captured:** 2026-12-12T09:04:57.861Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `user-interviews-canonical.json`

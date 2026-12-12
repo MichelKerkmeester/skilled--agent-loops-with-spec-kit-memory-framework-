@@ -44,7 +44,8 @@
         "fontFamily": "GT America Mono Regular",
         "fontSize": "5px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 5px"
@@ -54,7 +55,8 @@
         "fontFamily": "GT America Mono Regular",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -64,7 +66,8 @@
         "fontFamily": "GT America Mono Regular",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -74,7 +77,8 @@
         "fontFamily": "Roobert",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 0.78
+        "lineHeight": 0.78,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -84,7 +88,8 @@
         "fontFamily": "Roobert",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -94,7 +99,8 @@
         "fontFamily": "Roobert",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -104,7 +110,8 @@
         "fontFamily": "Roobert",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 80px"

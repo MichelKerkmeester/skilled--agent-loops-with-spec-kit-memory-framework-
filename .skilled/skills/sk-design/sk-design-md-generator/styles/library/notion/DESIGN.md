@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Notion reads like a well-loved paper notebook under afternoon light: a warm off-white canvas (#f6f5f4) that feels tactile rather than clinical, generous sans typography that gives editorial weight to product copy, and color used as sparse punctuation — peachy pills highlight verbs, a single blue anchors the primary action, and a rotating cast of accent hues (coral, amber, sky, midnight) paints the feature card backgrounds like sticky notes. Cards sit on the canvas with 1px hairline borders and 12px corners — no shadows, no chrome — like ruled sections in a Moleskine. Motion is playful and springy, with 200ms ease transitions and bouncy character-mark animations that make the interface feel alive without ever being decorative.
 
 ## Tokens — Colors
@@ -47,18 +49,18 @@ Notion reads like a well-loved paper notebook under afternoon light: a warm off-
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1 | — | `--text-subheading` |
-| heading-sm | 22px | 1.27 | -0.242px | `--text-heading-sm` |
-| heading | 40px | 1.5 | — | `--text-heading` |
-| heading-lg | 48px | 1.5 | — | `--text-heading-lg` |
-| display-sm | 54px | 1.04 | -1.89px | `--text-display-sm` |
-| display | 72px | 1.21 | -2.016px | `--text-display` |
-| display-lg | 96px | 1.04 | -4.608px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.27 | -0.242px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.5 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.5 | — | `--text-heading-lg` |
+| display-sm | — | — | 54px | 1.04 | -1.89px | `--text-display-sm` |
+| display | — | — | 72px | 1.21 | -2.016px | `--text-display` |
+| display-lg | — | — | 96px | 1.04 | -4.608px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

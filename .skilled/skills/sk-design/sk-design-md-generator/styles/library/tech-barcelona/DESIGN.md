@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tech Barcelona operates on a typographic-first language: a single custom neo-grotesque (FavoritPro) set at a whisper-light 400 weight governs the entire interface, letting scale and whitespace do the structural work rather than weight contrast. The canvas is predominantly white and quiet, with a single vivid cobalt blue (#0075ff) reserved exclusively for action — it appears once as a filled button in the nav and never decorates elsewhere. A near-black #090707 carries headlines and image content, creating stark tonal contrast against the white surface. The hero band inverts this relationship: black canvas, white type, oversized geometric logo. Components are flat and minimal — hairline borders, no shadows, no gradients — letting the photography and large-scale type carry visual weight. The overall rhythm is editorial: generous vertical space, oversized display sizes up to 80px, and tight letter-spacing pulling large headlines into compact, confident masses.
 
 ## Tokens — Colors
@@ -30,14 +32,14 @@ Tech Barcelona operates on a typographic-first language: a single custom neo-gro
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | -0.45px | `--text-caption` |
-| body | 14px | 1.5 | -0.14px | `--text-body` |
-| subheading | 18px | 1.33 | -0.18px | `--text-subheading` |
-| heading-sm | 22px | 1.2 | -0.22px | `--text-heading-sm` |
-| heading | 50px | 1 | -2.25px | `--text-heading` |
-| display | 80px | 1 | -3.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | -0.45px | `--text-caption` |
+| body | — | — | 14px | 1.5 | -0.14px | `--text-body` |
+| subheading | — | — | 18px | 1.33 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | -0.22px | `--text-heading-sm` |
+| heading | — | — | 50px | 1 | -2.25px | `--text-heading` |
+| display | — | — | 80px | 1 | -3.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

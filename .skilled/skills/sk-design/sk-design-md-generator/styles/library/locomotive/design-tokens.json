@@ -29,7 +29,8 @@
         "fontFamily": "HelveticaNowDisplay",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -39,7 +40,8 @@
         "fontFamily": "HelveticaNowDisplay",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -49,7 +51,8 @@
         "fontFamily": "HelveticaNowDisplay",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -59,7 +62,8 @@
         "fontFamily": "LocomotiveNew",
         "fontSize": "70px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 70px"
@@ -69,7 +73,8 @@
         "fontFamily": "LocomotiveNew",
         "fontSize": "110px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 110px"

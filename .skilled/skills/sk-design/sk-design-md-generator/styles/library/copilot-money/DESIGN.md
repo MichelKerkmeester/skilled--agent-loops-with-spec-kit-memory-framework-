@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Copilot Money is a midnight-canvas finance app where the interface stays dark, quiet, and nearly monochrome while a playful parade of candy-colored category tags — groceries, baby, wedding, home — float at jaunty angles around the hero, providing the only visual noise the page allows. Typography is the other signature: body copy at weight 100 in Matter Variable Thin creates a whisper-thin, almost-printed-on-vellum feeling, while Jokker display headings at 148px deliver structural authority through sheer scale rather than weight. A single vivid blue (#1c6cff) punctuates the darkness as the only call to action. Surfaces are given depth through layered inset shadows rather than drop shadows — a neomorphic approach that keeps the UI feeling pressed into the dark plane rather than floating above it.
 
 ## Tokens — Colors
@@ -65,18 +67,18 @@ Copilot Money is a midnight-canvas finance app where the interface stays dark, q
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.4 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.6 | -0.18px | `--text-body-lg` |
-| subheading | 24px | 1.4 | -0.24px | `--text-subheading` |
-| eyebrow | 28px | 1 | 1.12px | `--text-eyebrow` |
-| heading-sm | 38px | 1.3 | -0.76px | `--text-heading-sm` |
-| heading | 56px | 1.2 | -1.12px | `--text-heading` |
-| heading-lg | 64px | 1.1 | -0.64px | `--text-heading-lg` |
-| display | 148px | 0.9 | -2.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.6 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.4 | -0.24px | `--text-subheading` |
+| eyebrow | — | — | 28px | 1 | 1.12px | `--text-eyebrow` |
+| heading-sm | — | — | 38px | 1.3 | -0.76px | `--text-heading-sm` |
+| heading | — | — | 56px | 1.2 | -1.12px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.1 | -0.64px | `--text-heading-lg` |
+| display | — | — | 148px | 0.9 | -2.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -301,6 +303,7 @@ Centered, max-width 1200px container with generous 80-120px vertical section gap
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: -0.14px;
@@ -427,6 +430,7 @@ Centered, max-width 1200px container with generous 80-120px vertical section gap
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: -0.14px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ada operates as a daylight gallery: an off-white canvas with generous breathing room, a single humanist sans-serif doing all the voice work, and jewel-toned accent colors that appear only as deliberate punctuation marks. The visual system resists decoration — no gradients on buttons, no drop shadows on cards, no chrome competing with content. Instead, identity comes from a small, disciplined palette (forest green, periwinkle blue, candy pink, butter yellow) used as left-edge accent bars on stat cards and as filled pill buttons. Hierarchy is built through size contrast and whitespace, not color volume. Surfaces sit on a warm #f9f9f9 ground with #ffffff cards floating above. The hero's defining move is a heavily blurred photographic background that feels like looking through frosted glass — it adds warmth and depth without competing with the white headline that reads like editorial typography.
 
 ## Tokens — Colors
@@ -31,16 +33,16 @@ Ada operates as a daylight gallery: an off-white canvas with generous breathing 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.56 | — | `--text-body` |
-| subheading | 20px | 1.38 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 32px | 1.25 | — | `--text-heading` |
-| heading-lg | 48px | 1.11 | — | `--text-heading-lg` |
-| display | 72px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.56 | — | `--text-body` |
+| subheading | — | — | 20px | 1.38 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.11 | — | `--text-heading-lg` |
+| display | — | — | 72px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

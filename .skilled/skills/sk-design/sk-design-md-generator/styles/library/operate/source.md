@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Botanist's data terminal"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/ca67e20b-4441-448e-9f80-fdbf2f04dafa.jpg)
 - **Style UUID:** `f682f0ea-632d-4d09-bfdf-6a43f5e5a7d8`
-- **Captured:** 2026-07-18T09:11:04.033Z
+- **Captured:** 2026-12-12T11:32:24.823Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `operate-canonical.json`

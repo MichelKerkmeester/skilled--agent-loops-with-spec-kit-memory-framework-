@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Concrete Club is a warm editorial zine on dusty rose: oversized serif wordmarks dominate generous pink and off-white fields, small uppercase sans-serif tags steer the eye, and single warm orange-red ink bleeds through the layout as the one chromatic accent. Sections alternate between dusty rose, off-white canvas, and deep charcoal — each acts as a separate printed page bound into one publication. Typography is the interface: a distinctive humanist serif (DaVinci) carries all display weight, while Helvetica Neue Light whispers at body and nav scale. Hand-drawn line illustrations interrupt the grid at the right margin of the wordmark, softening the bold typographic authority with lo-fi charm. Everything else is restrained — no buttons, no cards, no shadows — the page behaves like a printed art book, not a software product.
 
 ## Tokens — Colors
@@ -40,15 +42,15 @@ Concrete Club is a warm editorial zine on dusty rose: oversized serif wordmarks 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.17 | — | `--text-caption` |
-| body-sm | 14px | 1.14 | -0.42px | `--text-body-sm` |
-| body | 16px | 1.19 | -0.48px | `--text-body` |
-| subheading | 26px | 1.15 | — | `--text-subheading` |
-| heading | 48px | 0.78 | — | `--text-heading` |
-| heading-lg | 112px | 0.78 | — | `--text-heading-lg` |
-| display | 300px | 0.73 | -9px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.17 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.14 | -0.42px | `--text-body-sm` |
+| body | — | — | 16px | 1.19 | -0.48px | `--text-body` |
+| subheading | — | — | 26px | 1.15 | — | `--text-subheading` |
+| heading | — | — | 48px | 0.78 | — | `--text-heading` |
+| heading-lg | — | — | 112px | 0.78 | — | `--text-heading-lg` |
+| display | — | — | 300px | 0.73 | -9px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -227,6 +229,7 @@ Full-bleed editorial layout with no max-width container. The page reads top-to-b
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.17;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.14;
   --tracking-body-sm: -0.42px;
@@ -291,6 +294,7 @@ Full-bleed editorial layout with no max-width container. The page reads top-to-b
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.17;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.14;
   --tracking-body-sm: -0.42px;

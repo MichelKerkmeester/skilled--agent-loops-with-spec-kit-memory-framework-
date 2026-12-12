@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Spellbook operates as a midnight legal library: near-black canvas, editorial serif display type, and a single coral-orange action color that cuts through the darkness. The system refuses the typical SaaS blue/gradient playbook — instead it borrows from premium print: Arizona Mix at 67–77px with aggressively tight tracking turns headlines into magazine covers, while Soehne handles all UI at quiet, compact sizes. The visual hierarchy is built on contrast between white text on #121719 and the warmth of #f94d1 CTAs, not on shadows or elevation. Surfaces stay flat; depth comes from background shifts (canvas → #222729 → #2b3133 for inputs) and from typographic scale, not drop shadows. Components are sharp-edged (4px radius) except buttons and badges which go full pill (1600px/100px), creating a deliberate tension between editorial precision and soft, inviting action targets.
 
 ## Tokens — Colors
@@ -40,17 +42,17 @@ Spellbook operates as a midnight legal library: near-black canvas, editorial ser
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.4 | -0.13px | `--text-caption` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 18px | 1.6 | -0.18px | `--text-subheading` |
-| heading-sm | 20px | 1.5 | -0.2px | `--text-heading-sm` |
-| heading | 24px | 1.3 | -0.24px | `--text-heading` |
-| heading-lg | 28px | 1 | -0.56px | `--text-heading-lg` |
-| display | 51px | 1.1 | -1.53px | `--text-display` |
-| display-lg | 67px | 1 | -2.01px | `--text-display-lg` |
-| display-xl | 77px | 1 | -3.08px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.4 | -0.13px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.6 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.5 | -0.2px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.3 | -0.24px | `--text-heading` |
+| heading-lg | — | — | 28px | 1 | -0.56px | `--text-heading-lg` |
+| display | — | — | 51px | 1.1 | -1.53px | `--text-display` |
+| display-lg | — | — | 67px | 1 | -2.01px | `--text-display-lg` |
+| display-xl | — | — | 77px | 1 | -3.08px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

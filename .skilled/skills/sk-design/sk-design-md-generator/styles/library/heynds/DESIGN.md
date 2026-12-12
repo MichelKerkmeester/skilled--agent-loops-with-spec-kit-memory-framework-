@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Heynds speaks in a high-contrast productivity language: a near-white canvas (#fffafa) lit by a single vivid orange ember (#f53900) that does all the work — CTAs, accent text, icons, decorative rays. Typography is modern and confident via Geist, with heavy display weights anchoring headlines and comfortable 16px reading sizes for body. The surface treatment stays almost flat: hairline #e5e5e5 dividers, tiny 4–8px corner radii, and one whisper-soft 0.05 shadow that barely registers. The single-color discipline means the orange reads as energy and urgency against the quiet monochrome chrome. Decorative radiating line patterns in faint orange wash warmth across hero and FAQ sections without breaking the clean surface.
 
 ## Tokens — Colors
@@ -29,16 +31,16 @@ Heynds speaks in a high-contrast productivity language: a near-white canvas (#ff
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.33 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | — | `--text-heading-sm` |
-| heading | 32px | 1.25 | — | `--text-heading` |
-| heading-lg | 40px | 1.11 | — | `--text-heading-lg` |
-| display | 64px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | — | `--text-body` |
+| subheading | — | — | 20px | 1.33 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.11 | — | `--text-heading-lg` |
+| display | — | — | 64px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

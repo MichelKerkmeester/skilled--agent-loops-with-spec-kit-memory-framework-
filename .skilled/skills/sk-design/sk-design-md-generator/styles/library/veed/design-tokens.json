@@ -89,7 +89,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -99,7 +100,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -109,7 +111,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.8
+        "lineHeight": 1.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -119,7 +122,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -129,7 +133,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -139,7 +144,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -149,7 +155,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -159,7 +166,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -169,7 +177,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -179,7 +188,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -189,7 +199,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -199,7 +210,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -209,7 +221,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -219,7 +232,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -229,7 +243,8 @@
         "fontFamily": "PPEditorialNew",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -239,7 +254,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "40px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -249,7 +265,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 40px"
@@ -259,7 +276,8 @@
         "fontFamily": "PPEditorialNew",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 40px"
@@ -269,7 +287,8 @@
         "fontFamily": "PPEditorialNew",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 0.96
+        "lineHeight": 0.96,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-5 at 40px"
@@ -279,7 +298,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "44px",
         "fontWeight": 500,
-        "lineHeight": 0.88
+        "lineHeight": 0.88,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-6 at 44px"
@@ -289,7 +309,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "44px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-7 at 44px"
@@ -299,7 +320,8 @@
         "fontFamily": "PPEditorialNew",
         "fontSize": "44px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-8 at 44px"
@@ -309,7 +331,8 @@
         "fontFamily": "SwissNow",
         "fontSize": "54px",
         "fontWeight": 400,
-        "lineHeight": 0.88
+        "lineHeight": 0.88,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 54px"
@@ -319,7 +342,8 @@
         "fontFamily": "PPEditorialNew",
         "fontSize": "54px",
         "fontWeight": 400,
-        "lineHeight": 0.88
+        "lineHeight": 0.88,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 54px"

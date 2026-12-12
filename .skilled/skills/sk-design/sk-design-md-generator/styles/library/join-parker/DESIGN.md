@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Parker operates as a confident fintech command center: white parchment canvas, single electric-blue primary, and a quiet italic serif that interrupts the all-sans orthodoxy. The dual-typeface system — Inter for everything functional, Gambetta italic for a single word of emphasis — is the signature: a sans headline reads as utility, but 'Powers Your Growth' in italic serif turns the value prop into editorial copy. Components are generously rounded (24px cards, 9999px pills) giving the dense financial UI a soft, approachable feel. A full-bleed electric-blue feature section breaks the white rhythm and re-establishes the brand as the visual anchor. Color is used sparingly and functionally: blue for action and brand surfaces, orange for one conversion-critical CTA, warm parchment and sand for soft surfaces that keep the page from feeling sterile.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ Parker operates as a confident fintech command center: white parchment canvas, s
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | -0.14px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.32px | `--text-body-sm` |
-| body | 18px | 1.43 | -0.36px | `--text-body` |
-| subheading | 20px | 1.42 | -0.46px | `--text-subheading` |
-| heading-sm | 32px | 1.16 | -0.96px | `--text-heading-sm` |
-| heading | 48px | 1.13 | -2.88px | `--text-heading` |
-| display | 64px | 1.05 | -6.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | -0.14px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.32px | `--text-body-sm` |
+| body | — | — | 18px | 1.43 | -0.36px | `--text-body` |
+| subheading | — | — | 20px | 1.42 | -0.46px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.16 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.13 | -2.88px | `--text-heading` |
+| display | — | — | 64px | 1.05 | -6.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

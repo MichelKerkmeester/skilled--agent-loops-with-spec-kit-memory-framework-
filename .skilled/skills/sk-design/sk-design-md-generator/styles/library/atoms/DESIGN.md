@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Atoms operates as a quiet workshop: near-white canvas, one confident blue-violet accent, and typography that lets content breathe rather than perform. The system is almost achromatic — gray is the structural material, and the single chromatic note appears only when something is actionable, linked, or wants to be named. Surfaces are flat and soft, cards float on barely-there shadows, and radii swing between fully pill-shaped (9999px) and generously rounded (24px) — never sharp, never heavy. IBM Plex Sans carries the UI at compact sizes while Plex Serif surfaces once, at 48px, giving the hero headline a literary weight that the product photography (template thumbnails with Mac chrome) deliberately undercuts with its playful, colorful content.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ Atoms operates as a quiet workshop: near-white canvas, one confident blue-violet
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.57 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.49 | — | `--text-subheading` |
-| heading-sm | 20px | 1.4 | — | `--text-heading-sm` |
-| heading | 24px | 1.33 | — | `--text-heading` |
-| heading-lg | 32px | 1.25 | — | `--text-heading-lg` |
-| display | 48px | 1.17 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.49 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.33 | — | `--text-heading` |
+| heading-lg | — | — | 32px | 1.25 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.17 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

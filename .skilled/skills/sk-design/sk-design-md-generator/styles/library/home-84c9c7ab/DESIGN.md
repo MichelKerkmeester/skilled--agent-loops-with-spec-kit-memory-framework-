@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Savor uses a warm editorial-ingredient-archive language: cream-paper canvases, full-bleed macro photographs of fats and oils as the dominant visual, and a single deep oxblood accent that replaces shadows with hairline 1px borders. Typography carries a deliberate weight contrast — Roslindale Display Condensed whispers at weight 300 across 120–140px display lines, while Suisse Intl handles body, nav, and UI chrome at 400/700. Components stay thin and outlined rather than filled: a uniform 5px corner radius across buttons, cards, and badges, generous warm-cream negative space, and a palette of essentially three tones — cream, oxblood, and ink. The site reads less like a product page and more like a botanical plate or a science monograph photographed in late-afternoon light.
 
 ## Tokens — Colors
@@ -36,16 +38,16 @@ Savor uses a warm editorial-ingredient-archive language: cream-paper canvases, f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.45 | -0.13px | `--text-caption` |
-| body-sm | 16px | 1.45 | -0.14px | `--text-body-sm` |
-| body | 18px | 1.35 | -0.18px | `--text-body` |
-| heading-sm | 22px | 1.35 | -0.22px | `--text-heading-sm` |
-| subheading | 28px | 1.25 | -0.28px | `--text-subheading` |
-| heading | 40px | 1.24 | -0.4px | `--text-heading` |
-| display | 120px | 0.9 | -1.2px | `--text-display` |
-| display-xl | 140px | 0.86 | -1.4px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.45 | -0.13px | `--text-caption` |
+| body-sm | — | — | 16px | 1.45 | -0.14px | `--text-body-sm` |
+| body | — | — | 18px | 1.35 | -0.18px | `--text-body` |
+| heading-sm | — | — | 22px | 1.35 | -0.22px | `--text-heading-sm` |
+| subheading | — | — | 28px | 1.25 | -0.28px | `--text-subheading` |
+| heading | — | — | 40px | 1.24 | -0.4px | `--text-heading` |
+| display | — | — | 120px | 0.9 | -1.2px | `--text-display` |
+| display-xl | — | — | 140px | 0.86 | -1.4px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

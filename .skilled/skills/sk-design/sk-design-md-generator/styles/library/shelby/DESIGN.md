@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Shelby runs on a warm-cocoa dark canvas punctuated by electric hot-pink type — a brutalist-cute aesthetic that swaps the typical fintech dark-gray for an almost edible brown background and turns contrast into spectacle. Typography is the hero: oversized GT-Planar display weights at 59-95px with aggressively tight tracking, set center-aligned on full-bleed color blocks that flip between deep umber, hot pink, and pale rose. Components are flat and undecorated — no shadows, tiny 4-10px radii, monospaced uppercase micro-labels in ABCReproMono that float above headlines like product codes. The rhythm is theatrical: each section is a color field change, not a card grid.
 
 ## Tokens — Colors
@@ -52,15 +54,15 @@ Shelby runs on a warm-cocoa dark canvas punctuated by electric hot-pink type —
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 0.79 | — | `--text-caption` |
-| body | 18px | 1.4 | — | `--text-body` |
-| subheading | 22px | 1.2 | — | `--text-subheading` |
-| heading-sm | 42px | 1 | -0.84px | `--text-heading-sm` |
-| heading | 48px | 0.95 | -0.96px | `--text-heading` |
-| heading-lg | 59px | 0.95 | -1.18px | `--text-heading-lg` |
-| display | 95px | 0.9 | -3.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 0.79 | 0px | `--text-caption` |
+| body | — | — | 18px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 22px | 1.2 | 0px | `--text-subheading` |
+| heading-sm | — | — | 42px | 1 | -0.84px | `--text-heading-sm` |
+| heading | — | — | 48px | 0.95 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 59px | 0.95 | -1.18px | `--text-heading-lg` |
+| display | — | — | 95px | 0.9 | -3.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -260,10 +262,13 @@ Full-bleed stacked color bands, no card grids in the main flow. Page model is a 
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 0.79;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading-sm: 42px;
   --leading-heading-sm: 1;
   --tracking-heading-sm: -0.84px;
@@ -342,10 +347,13 @@ Full-bleed stacked color bands, no card grids in the main flow. Page model is a 
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 0.79;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading-sm: 42px;
   --leading-heading-sm: 1;
   --tracking-heading-sm: -0.84px;

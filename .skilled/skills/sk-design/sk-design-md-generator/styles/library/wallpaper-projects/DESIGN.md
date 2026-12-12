@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Wallpaper Projects reads like a high-end art book spread printed on warm cream stock: massive editorial serif type (Cardinal Fruit) set against quiet, paper-warm surfaces, with a single near-black ink doing all the work. The palette is rigorously monochrome — no chromatic accents, no decorative gradients, no shadows — letting the photography and the typographic scale do the heavy lifting. Layout is asymmetric and gallery-paced: full-bleed atmospheric heroes give way to split text+image compositions on cream, with generous negative space acting as the primary structural device. Every interactive element is reduced to a dark pill on warm paper, and the entire system whispers 'considered, expensive, restrained' rather than shouting.
 
 ## Tokens — Colors
@@ -41,14 +43,14 @@ Wallpaper Projects reads like a high-end art book spread printed on warm cream s
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 1px | `--text-caption` |
-| body | 14px | 1.6 | — | `--text-body` |
-| subheading | 36px | 1.1 | -0.72px | `--text-subheading` |
-| heading-sm | 48px | 1.05 | -1.2px | `--text-heading-sm` |
-| heading | 72px | 1 | -1.44px | `--text-heading` |
-| display | 132px | 1 | -6.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 1px | `--text-caption` |
+| body | — | — | 14px | 1.6 | 0px | `--text-body` |
+| subheading | — | — | 36px | 1.1 | -0.72px | `--text-subheading` |
+| heading-sm | — | — | 48px | 1.05 | -1.2px | `--text-heading-sm` |
+| heading | — | — | 72px | 1 | -1.44px | `--text-heading` |
+| display | — | — | 132px | 1 | -6.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -237,6 +239,7 @@ Page model: full-bleed sections that alternate between atmospheric image backgro
   --tracking-caption: 1px;
   --text-body: 14px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-subheading: 36px;
   --leading-subheading: 1.1;
   --tracking-subheading: -0.72px;
@@ -311,6 +314,7 @@ Page model: full-bleed sections that alternate between atmospheric image backgro
   --tracking-caption: 1px;
   --text-body: 14px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-subheading: 36px;
   --leading-subheading: 1.1;
   --tracking-subheading: -0.72px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aninix operates on near-total chromatic restraint: a white canvas, bold confident type, and a single electric indigo that activates only where human intent lives. The page reads like a minimalist product gallery — every element is either pure structural gray or that one vivid blue-violet, which makes the brand color feel like a switch being thrown rather than decoration. Components are flat, lightly bordered, and generous with whitespace; the layout alternates light and dark showcase cards to let the product work breathe. Typography is large, heavy, and unapologetic — a 64px-plus display headline against a quiet field, with body text that stays at human scale.
 
 ## Tokens — Colors
@@ -64,16 +66,16 @@ Aninix operates on near-total chromatic restraint: a white canvas, bold confiden
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.44 | — | `--text-body-lg` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading | 32px | 1.2 | -0.32px | `--text-heading` |
-| heading-lg | 48px | 1.15 | -0.48px | `--text-heading-lg` |
-| display | 72px | 1.05 | -0.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.44 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading | — | — | 32px | 1.2 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.15 | -0.48px | `--text-heading-lg` |
+| display | — | — | 72px | 1.05 | -0.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

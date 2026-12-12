@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hyperstudio runs on a near-black canvas where everything is carved out by light. The aesthetic is editorial-tech: a deep matte black background (#101010), crisp off-white type (#f3f3f3), hairline 1px borders (#212121), and the occasional warm gold or signal-green dot for punctuation. Typography does the heavy lifting — oversized 400-weight headlines with aggressive negative tracking create a quiet, confident voice, never shouting. Components are reduced to their skeleton: outlined buttons, ghost pills, thin dividers, no shadows, no fills beyond a single white pill for primary actions. The whole system feels like a wireframe rendered in light on obsidian — restrained, precise, and deliberate.
 
 ## Tokens — Colors
@@ -41,16 +43,16 @@ Hyperstudio runs on a near-black canvas where everything is carved out by light.
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 2.69 | — | `--text-caption` |
-| body | 16px | 1.25 | — | `--text-body` |
-| heading-xs | 18px | 1.31 | — | `--text-heading-xs` |
-| subheading | 21px | 0.95 | — | `--text-subheading` |
-| heading-sm | 23px | 1.07 | — | `--text-heading-sm` |
-| heading | 34px | 1.03 | — | `--text-heading` |
-| heading-lg | 44px | 1.07 | -0.31px | `--text-heading-lg` |
-| display | 63px | 1.05 | -0.69px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 2.69 | — | `--text-caption` |
+| body | — | — | 16px | 1.25 | — | `--text-body` |
+| heading-xs | — | — | 18px | 1.31 | — | `--text-heading-xs` |
+| subheading | — | — | 21px | 0.95 | — | `--text-subheading` |
+| heading-sm | — | — | 23px | 1.07 | — | `--text-heading-sm` |
+| heading | — | — | 34px | 1.03 | — | `--text-heading` |
+| heading-lg | — | — | 44px | 1.07 | -0.31px | `--text-heading-lg` |
+| display | — | — | 63px | 1.05 | -0.69px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Airtree's design language reads as a sunlit editorial spread on warm parchment: a cream canvas (#f7f6e3) carries confident charcoal type, with a single electric yellow accent that punctuates rather than decorates. Prody's oversized display serif at 131px is the brand's loudest voice — everything else is deliberate whitespace and a clean grotesque. Components stay light and paper-like: 37px-rounded cards, outlined ghost controls, pill-shaped yellow CTAs, and hairline borders that define structure without weight. The system avoids heavy elevation, gradients, or saturated color fields; it relies on generous spacing, large radii, and a calm two-tone palette to let photography and quoted founders carry the emotional weight. Color is rationed: a cream page, ink-black type, and one jolt of yellow — no decorative gradients, no multi-hue branding.
 
 ## Tokens — Colors
@@ -38,15 +40,15 @@ Airtree's design language reads as a sunlit editorial spread on warm parchment: 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.15 | — | `--text-caption` |
-| body | 16px | 1.15 | — | `--text-body` |
-| subheading | 19px | 1.15 | — | `--text-subheading` |
-| heading-sm | 21px | 1.15 | — | `--text-heading-sm` |
-| heading | 33px | 1.15 | — | `--text-heading` |
-| heading-lg | 42px | 1.15 | — | `--text-heading-lg` |
-| display | 131px | 1.15 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.15 | — | `--text-caption` |
+| body | — | — | 16px | 1.15 | — | `--text-body` |
+| subheading | — | — | 19px | 1.15 | — | `--text-subheading` |
+| heading-sm | — | — | 21px | 1.15 | — | `--text-heading-sm` |
+| heading | — | — | 33px | 1.15 | — | `--text-heading` |
+| heading-lg | — | — | 42px | 1.15 | — | `--text-heading-lg` |
+| display | — | — | 131px | 1.15 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

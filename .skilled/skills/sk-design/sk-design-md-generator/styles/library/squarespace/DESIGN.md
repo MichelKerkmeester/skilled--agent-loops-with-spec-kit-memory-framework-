@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Squarespace speaks in absolute black and white — a purely achromatic system where drama comes from scale, contrast, and full-bleed photography rather than color. The visual identity is cinematic: a single massive headline floats over a full-bleed photographic hero, then the page alternates between stark black bands and white expanses, each section announcing itself through scale rather than color. Typography carries the entire brand voice — Clarkson, a custom geometric sans, is used at whisper-light 300 weight for huge 64–72px displays with aggressively tight tracking (-0.06em), creating a serif-like density that feels editorial. Components are intentionally minimal: ghost buttons, pill-shaped filter tabs, dark image cards with arrow indicators. The system is deliberately austere so user content (the websites being built) inherits all the visual energy.
 
 ## Tokens — Colors
@@ -42,14 +44,14 @@ Squarespace speaks in absolute black and white — a purely achromatic system wh
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | -0.001px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.01px | `--text-body-sm` |
-| subheading | 20px | 1.2 | -0.02px | `--text-subheading` |
-| heading-sm | 26px | 1.2 | -0.04px | `--text-heading-sm` |
-| heading | 40px | 1 | -0.05px | `--text-heading` |
-| display | 72px | 0.93 | -0.06px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | -0.001px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.01px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.2 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.2 | -0.04px | `--text-heading-sm` |
+| heading | — | — | 40px | 1 | -0.05px | `--text-heading` |
+| display | — | — | 72px | 0.93 | -0.06px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

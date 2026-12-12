@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Whimsical operates as a dark-plum-on-cream workspace: a near-black purple (#250835) does the heavy structural work — nav borders, body text, primary buttons — while Agrandir display headlines at 48-96px float above the surface with generous negative tracking. The palette is deliberately narrow: two purples, one warm-gray-purple for muted copy, and vivid violet/blue accents that read as functional punctuation on links and icons rather than decorative noise. Sections break the monochrome discipline with full-bleed gradient washes (blue→violet→pink, purple→pink) that preview the product canvas. Cards live at 8-16px radius with plum-tinted shadows at very low opacity, and the white canvas carries a barely-there lavender undertone (#ebe6ee, #f5f4f5) rather than pure neutral gray — everything sits in the same purple family.
 
 ## Tokens — Colors
@@ -44,17 +46,17 @@ Whimsical operates as a dark-plum-on-cream workspace: a near-black purple (#2508
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| label | 10px | 1.2 | 1.5px | `--text-label` |
-| caption | 12px | 1.2 | 0.24px | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 24px | 1.2 | -0.24px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -0.32px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -0.48px | `--text-heading` |
-| heading-lg | 64px | 1.05 | -0.64px | `--text-heading-lg` |
-| display | 96px | 1 | -0.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| label | — | — | 10px | 1.2 | 1.5px | `--text-label` |
+| caption | — | — | 12px | 1.2 | 0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 24px | 1.2 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -0.32px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.05 | -0.64px | `--text-heading-lg` |
+| display | — | — | 96px | 1 | -0.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -279,8 +281,10 @@ Two signature gradients carry the brand's visual energy: (1) Plum-to-Pink (linea
   --tracking-caption: 0.24px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.24px;
@@ -393,8 +397,10 @@ Two signature gradients carry the brand's visual energy: (1) Plum-to-Pink (linea
   --tracking-caption: 0.24px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.24px;

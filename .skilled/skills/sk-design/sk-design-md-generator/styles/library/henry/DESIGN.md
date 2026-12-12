@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Henry Codes reads like an editorial broadside printed in warm ink: near-black headlines carved into cream paper, alternating with full-bleed dark sections where cream serif type glows. The palette is one-hundred-percent warm monochrome — no chromatic accent, no product color, no blue link — every visual move comes from scale, weight, and inversion. Type is the brand: a display serif (Louize) sets poetry and editorial prose, a condensed display sans (Manuka) stamps section headers at 200–370px, and a neo-grotesque (Neue Montreal) carries all UI at 12–24px. The spacing system is austere: 4–32px increments, one radius (12px), no shadows. Sections flip between paper and ink like a broadsheet newspaper, and most screens should be dominated by two or three enormous words rather than illustrated product art.
 
 ## Tokens — Colors
@@ -51,16 +53,16 @@ Henry Codes reads like an editorial broadside printed in warm ink: near-black he
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.12px | `--text-caption` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.3 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.24px | `--text-heading-sm` |
-| heading | 32px | 1.1 | -0.32px | `--text-heading` |
-| heading-lg | 77px | 0.9 | — | `--text-heading-lg` |
-| display | 132px | 0.8 | — | `--text-display` |
-| display-xl | 371px | 0.75 | — | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.12px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 77px | 0.9 | 0px | `--text-heading-lg` |
+| display | — | — | 132px | 0.8 | 0px | `--text-display` |
+| display-xl | — | — | 371px | 0.75 | 0px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -256,10 +258,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-heading: -0.32px;
   --text-heading-lg: 77px;
   --leading-heading-lg: 0.9;
+  --tracking-heading-lg: 0px;
   --text-display: 132px;
   --leading-display: 0.8;
+  --tracking-display: 0px;
   --text-display-xl: 371px;
   --leading-display-xl: 0.75;
+  --tracking-display-xl: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -334,10 +339,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-heading: -0.32px;
   --text-heading-lg: 77px;
   --leading-heading-lg: 0.9;
+  --tracking-heading-lg: 0px;
   --text-display: 132px;
   --leading-display: 0.8;
+  --tracking-display: 0px;
   --text-display-xl: 371px;
   --leading-display-xl: 0.75;
+  --tracking-display-xl: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

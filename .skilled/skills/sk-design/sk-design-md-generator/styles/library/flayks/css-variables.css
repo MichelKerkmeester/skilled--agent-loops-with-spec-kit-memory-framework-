@@ -24,6 +24,7 @@
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.2;
   --tracking-body: 1.8px;

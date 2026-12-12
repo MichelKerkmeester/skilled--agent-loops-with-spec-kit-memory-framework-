@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cap reads as a calm, white-canvas workspace with a single confident blue accent — the visual language of a focused native desktop tool that happens to live in a browser. Surfaces are nearly white with hairline gray borders doing most of the structural work; elevation is barely-there, leaning on 1px strokes and subtle inset highlights rather than heavy drop shadows. Typography is a single geometric sans at three weights, set generously tight on display sizes, with uppercase eyebrow labels floating at 20% letter-spacing above section headings. The two-color button system — black for download/ownership, blue for upgrade/purchase — carries all the decision-making in the layout; everything else stays quiet. Multi-color gradients appear only inside the product mockup (the wave/ribbon artwork) and never bleed into UI chrome, keeping the interface disciplined.
 
 ## Tokens — Colors
@@ -56,16 +58,16 @@ Cap reads as a calm, white-canvas workspace with a single confident blue accent 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.2px | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.63 | — | `--text-body` |
-| subheading | 18px | 1.56 | — | `--text-subheading` |
-| heading-sm | 20px | 1.4 | — | `--text-heading-sm` |
-| heading | 30px | 1.2 | — | `--text-heading` |
-| heading-lg | 36px | 1.25 | — | `--text-heading-lg` |
-| display | 52px | 1.07 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.63 | — | `--text-body` |
+| subheading | — | — | 18px | 1.56 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 36px | 1.25 | — | `--text-heading-lg` |
+| display | — | — | 52px | 1.07 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Arthur Simonini is a high-contrast editorial showcase built on absolute monochrome: pure black canvas, pure white type, and nothing in between. The visual identity is carried entirely by two custom serif faces — a quiet text-grade serif for navigation and metadata, and an ornamental didone with discretionary ligatures reserved for oversized display moments. Layout is ruled by hairline white borders that act as section dividers and grid rails, not by cards, shadows, or color. Content is presented like a printed film programme or a French luxury maison lookbook: typographic marquees scroll repeated section titles, film posters fill grids in grayscale, and generous negative space lets the ligature-rich display type breathe. No color, no gradients, no fills, no elevation — the entire system is an exercise in typographic and structural discipline.
 
 ## Tokens — Colors
@@ -32,11 +34,11 @@ Arthur Simonini is a high-contrast editorial showcase built on absolute monochro
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 18px | 1 | — | `--text-caption` |
-| heading-sm | 65px | 0.9 | — | `--text-heading-sm` |
-| display | 167px | 0.73 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 18px | 1 | — | `--text-caption` |
+| heading-sm | — | — | 65px | 0.9 | — | `--text-heading-sm` |
+| display | — | — | 167px | 0.73 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

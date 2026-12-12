@@ -5,6 +5,8 @@ Two-tone cream and near-black panels alternate like editorial spreads; monospace
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Smiling Wolf uses an editorial Swiss-minimalist language: a warm off-white canvas (#f7f3f0) and near-black surfaces (#131713) alternate to create a strict two-tone rhythm, with no chromatic accent, no gradients, and no shadows anywhere. Typography carries the entire brand voice — a custom display serif/sans hybrid (Bagoss Standard) speaks at large sizes with tight negative tracking and near-unity line-heights, while a wide-tracked monospace (General Grotesque Mono) stamps every label, tag, and metadata line in uppercase 9-10px. All corners are 4px sharp. The result reads like a print magazine spread — high-contrast blocks, generous negative space, hairline dividers, and a refusal of decoration.
 
 ## Tokens — Colors
@@ -45,12 +47,12 @@ Smiling Wolf uses an editorial Swiss-minimalist language: a warm off-white canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 14px | 1.4 | 0.14px | `--text-body` |
-| subheading | 20px | 1.15 | -0.2px | `--text-subheading` |
-| display | 59px | 0.98 | -1.18px | `--text-display` |
-| display-lg | 63px | 1 | -1.26px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 14px | 1.4 | 0.14px | `--text-body` |
+| subheading | — | — | 20px | 1.15 | -0.2px | `--text-subheading` |
+| display | — | — | 59px | 0.98 | -1.18px | `--text-display` |
+| display-lg | — | — | 63px | 1 | -1.26px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

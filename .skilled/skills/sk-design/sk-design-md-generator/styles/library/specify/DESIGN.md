@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Specify operates as a dark-to-light narrative canvas: pitch-black hero sections with luminous violet gradient headlines command the top of the page, then flip to clean white surfaces for content and social proof. The visual identity is restrained SaaS geometry — compact 8px-grid spacing, Inter at every weight, subtle dual-layer shadows — with one signal breaking the monochrome: a vivid violet (#624de3) that lives inside text, icon strokes, and a handful of accent fills. Buttons are squat pills (40px radius) rather than the more common 6px chamfer; cards are 16px-rounded; the overall feel is dense, confident, and slightly editorial. The brand voice reads as engineer-adjacent: a product page for people who build design systems, not people who buy them.
 
 ## Tokens — Colors
@@ -71,15 +73,15 @@ Specify operates as a dark-to-light narrative canvas: pitch-black hero sections 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.71 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.6 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.74px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.99px | `--text-heading` |
-| display | 64px | 1.13 | -1.34px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.71 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.6 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.74px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.99px | `--text-heading` |
+| display | — | — | 64px | 1.13 | -1.34px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -287,12 +289,16 @@ The page alternates between full-bleed dark bands and centered max-width-1200px 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.71;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.6;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.74px;
@@ -391,12 +397,16 @@ The page alternates between full-bleed dark bands and centered max-width-1200px 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.71;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.6;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.74px;

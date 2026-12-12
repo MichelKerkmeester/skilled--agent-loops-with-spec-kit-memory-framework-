@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 MetaMask's visual system is a warm, maximalist-on-type language built on a single signature cream-peach canvas (#fff1eb) that makes every page feel like an editorial spread. Display type does the heavy lifting: an ultra-condensed geometric face at 75–158px in deep violet carries authority through sheer scale rather than weight, while the rest of the interface stays compact and quiet. CTAs are small black pill buttons that sit against the warm canvas as a precise, high-contrast anchor. Color is used functionally as wash — green, pink, blue, and orange swatches paint cards and illustrations rather than chrome — leaving the chrome itself nearly monochrome.
 
 ## Tokens — Colors
@@ -52,17 +54,17 @@ MetaMask's visual system is a warm, maximalist-on-type language built on a singl
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 24px | 1.2 | — | `--text-subheading` |
-| heading-sm | 32px | 1.16 | -0.19px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -0.29px | `--text-heading` |
-| heading-lg | 75px | 1.1 | -0.45px | `--text-heading-lg` |
-| display | 127px | 1.05 | -0.76px | `--text-display` |
-| display-xl | 158px | 1 | -0.95px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 24px | 1.2 | 0px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.16 | -0.19px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -0.29px | `--text-heading` |
+| heading-lg | — | — | 75px | 1.1 | -0.45px | `--text-heading-lg` |
+| display | — | — | 127px | 1.05 | -0.76px | `--text-display` |
+| display-xl | — | — | 158px | 1 | -0.95px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -257,12 +259,16 @@ Four accent washes rotate through feature cards and illustrations: Lime Wash (#e
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.16;
   --tracking-heading-sm: -0.19px;
@@ -371,12 +377,16 @@ Four accent washes rotate through feature cards and illustrations: Lime Wash (#e
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.16;
   --tracking-heading-sm: -0.19px;

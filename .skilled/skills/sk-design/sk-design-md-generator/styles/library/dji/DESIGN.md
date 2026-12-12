@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 DJI presents its products like aviation reveal footage: the hero is a near-black void where the device emerges from shadow, then the rest of the site opens into a clean, light-gray editorial grid of product cards. The palette is deliberately restrained — nearly monochromatic — with one vivid blue (#0070d5) that does the work of brand recognition, active state, and the one persistent call to action. Typography is Open Sans in a wide weight range (300–600) with tight negative tracking on display sizes, giving headlines a engineered, technical feel without serif warmth. Components are minimal: pill-shaped buttons at 64px radius, flat product cards with no decorative borders, ghost links with chevrons, and an almost shadowless surface system that lets the product photography carry all visual weight.
 
 ## Tokens — Colors
@@ -38,15 +40,15 @@ DJI presents its products like aviation reveal footage: the hero is a near-black
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.43 | -0.02px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.02px | `--text-heading-sm` |
-| heading | 32px | 1.25 | -0.02px | `--text-heading` |
-| display | 40px | 1.2 | -0.03px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.43 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | -0.02px | `--text-heading` |
+| display | — | — | 40px | 1.2 | -0.03px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -248,10 +250,13 @@ The system intentionally avoids gradients. All surfaces are flat solid colors. T
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.43;
   --tracking-subheading: -0.02px;
@@ -338,10 +343,13 @@ The system intentionally avoids gradients. All surfaces are flat solid colors. T
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.43;
   --tracking-subheading: -0.02px;

@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Sun-drenched vineyard at golden hour. Warm cream paper, walnut ink, terracotta warmth — a wine label breathed into a full interface."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/cc0e7025-6a44-4cdb-8b6a-6d9059bc5082.jpg)
 - **Style UUID:** `17ce9ad2-f22d-4e48-92de-e28fb8551cc5`
-- **Captured:** 2026-07-18T08:23:51.131Z
+- **Captured:** 2026-12-12T08:54:55.487Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `fallen-grape-canonical.json`

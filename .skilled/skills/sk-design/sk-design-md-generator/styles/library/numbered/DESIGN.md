@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Numbered operates as a fashion-editorial canvas: a deep ink-black void that lets full-bleed portrait photography and oversized typography do all the work. The interface is almost invisible — no buttons, no cards, no grids — just hairline white type floating over imagery and near-black panels. A single warm bronze tone (#bc9873) surfaces occasionally as a material accent against the monochrome severity, echoing the golden-hour skin tones in the photography. Whitespace is treated as a luxury material: sections are separated by 80–120px vertical gaps, content is anchored to wide left/right gutters of ~119–238px, and links are underlined plain text rather than interactive widgets. The system reads as a magazine spread, not a product UI.
 
 ## Tokens — Colors
@@ -32,13 +34,13 @@ Numbered operates as a fashion-editorial canvas: a deep ink-black void that lets
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 15px | 1.5 | — | `--text-body` |
-| subheading | 25px | 1.2 | — | `--text-subheading` |
-| heading | 54px | 1.2 | — | `--text-heading` |
-| display | 74px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body | — | — | 15px | 1.5 | — | `--text-body` |
+| subheading | — | — | 25px | 1.2 | — | `--text-subheading` |
+| heading | — | — | 54px | 1.2 | — | `--text-heading` |
+| display | — | — | 74px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

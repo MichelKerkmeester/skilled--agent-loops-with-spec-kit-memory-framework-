@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Busy Bee Honey speaks in a roadside-Americana voice: full-bleed bands of dark cocoa, honeycomb gold, and cornflower blue, each separated by a scrolling marquee strip. Display headlines are enormous — up to 238px — in a condensed display serif with aggressive 0.80 line-height and slight negative tracking, so words like 'KNOW YOUR HONEY' loom like painted barn-side lettering. The product (the bear-shaped bottle) is the visual anchor: centered, unframed, full-bleed, no card chrome around it. Color blocks are flat, unshadowed, and contiguous — the design relies on brutal color contrast and type scale to create rhythm, not on elevation or container surfaces. Pills are the only shape language; everything else is rectangular and sectioned. The feel is less 'ecommerce product page' and more 'printed honey label folded into a billboard'.
 
 ## Tokens — Colors
@@ -65,17 +67,17 @@ Busy Bee Honey speaks in a roadside-Americana voice: full-bleed bands of dark co
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.2 | — | `--text-body` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.1 | — | `--text-heading-sm` |
-| heading | 28px | 1 | — | `--text-heading` |
-| heading-lg | 65px | 1 | — | `--text-heading-lg` |
-| display | 90px | 0.82 | -0.9px | `--text-display` |
-| display-lg | 135px | 0.8 | -1.35px | `--text-display-lg` |
-| display-xl | 238px | 0.8 | -2.38px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body | — | — | 16px | 1.2 | — | `--text-body` |
+| subheading | — | — | 20px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.1 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1 | — | `--text-heading` |
+| heading-lg | — | — | 65px | 1 | — | `--text-heading-lg` |
+| display | — | — | 90px | 0.82 | -0.9px | `--text-display` |
+| display-lg | — | — | 135px | 0.8 | -1.35px | `--text-display-lg` |
+| display-xl | — | — | 238px | 0.8 | -2.38px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

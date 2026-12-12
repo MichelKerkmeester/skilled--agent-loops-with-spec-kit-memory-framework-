@@ -84,7 +84,8 @@
         "fontFamily": "Cofo Sans Pixel",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -94,7 +95,8 @@
         "fontFamily": "Cofo Sans Pixel",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -104,7 +106,8 @@
         "fontFamily": "Cofo Sans Pixel",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -114,7 +117,8 @@
         "fontFamily": "Cofo Sans",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -124,7 +128,8 @@
         "fontFamily": "Cofo Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -134,7 +139,8 @@
         "fontFamily": "Cofo Sans Pixel",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -144,7 +150,8 @@
         "fontFamily": "Cofo Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -154,7 +161,8 @@
         "fontFamily": "Cofo Sans",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -164,7 +172,8 @@
         "fontFamily": "Cofo Sans",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -174,7 +183,8 @@
         "fontFamily": "Cofo Sans",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -184,7 +194,8 @@
         "fontFamily": "Cofo Sans",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 24px"
@@ -194,7 +205,8 @@
         "fontFamily": "Cofo Sans",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 64px"
@@ -204,7 +216,8 @@
         "fontFamily": "Cofo Sans",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -214,7 +227,8 @@
         "fontFamily": "Cofo Sans",
         "fontSize": "64px",
         "fontWeight": 700,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 64px"

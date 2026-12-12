@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 MindMarket is a warm, illustrated editorial system built on a cream-paper canvas rather than stark white, with massive Inter display type that fills the frame and a single vivid green accent that anchors the brand across navigation strokes, borders, and hero fills. The visual language borrows from paper-cut storybook illustration — flat, vibrant character art sits directly on warm neutral backgrounds, never on photographic or gradient surfaces, and the UI chrome is deliberately minimal so the artwork leads. Components are generously rounded (50–64px radii on cards and nav), creating a soft, sticker-like quality. Color behaves decoratively rather than functionally: the green, blue, red, and yellow accents repeat across illustrations and are used sparingly in UI as borders, icon accents, and surface highlights rather than as a strict semantic state system. The overall density is breathable and confident — few elements per screen, enormous type, wide margins, and the cream canvas doing the structural work that shadow systems usually handle in product UIs.
 
 ## Tokens — Colors
@@ -33,16 +35,16 @@ MindMarket is a warm, illustrated editorial system built on a cream-paper canvas
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 15px | 1.5 | — | `--text-body-sm` |
-| body-lg | 18px | 1.5 | — | `--text-body-lg` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| heading-sm | 30px | 1.2 | — | `--text-heading-sm` |
-| heading | 53px | 1.15 | -2.12px | `--text-heading` |
-| heading-lg | 81px | 1.2 | -4.86px | `--text-heading-lg` |
-| display | 140px | 0.95 | -8.4px | `--text-display` |
-| display-lg | 144px | 0.95 | -8.64px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 15px | 1.5 | — | `--text-body-sm` |
+| body-lg | — | — | 18px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.25 | — | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 53px | 1.15 | -2.12px | `--text-heading` |
+| heading-lg | — | — | 81px | 1.2 | -4.86px | `--text-heading-lg` |
+| display | — | — | 140px | 0.95 | -8.4px | `--text-display` |
+| display-lg | — | — | 144px | 0.95 | -8.64px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

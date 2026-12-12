@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Electronic Materials Office is a nocturnal atelier: matte charcoal canvas, a single incandescent orange ember, and type that whispers rather than declares. The interface treats every screen like a darkened studio — the keyboard product photographs are the only true light source, and the UI surrenders to them. Headlines at weight 200 in GT-Flexa float in vast negative space; body text is deliberately small and humanist (Times). Color is rationed: pure white for type, a desaturated violet (#9e9eff) for links, and one orange (#f45500) CTA per page that glows with its own 30px bloom. Components stay flush to the 20px radius, borders whisper at #9d9d9d, and the only shadows in the system are those two colored halos around the primary action.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Electronic Materials Office is a nocturnal atelier: matte charcoal canvas, a sin
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.2 | — | `--text-body-sm` |
-| subheading | 24px | 1.2 | — | `--text-subheading` |
-| subheading-lg | 26px | 1.2 | — | `--text-subheading-lg` |
-| subheading-xl | 28px | 1.2 | — | `--text-subheading-xl` |
-| heading-sm | 32px | 1.2 | -1.536px | `--text-heading-sm` |
-| heading | 42px | 1.2 | -2.604px | `--text-heading` |
-| heading-lg | 68px | 1.06 | — | `--text-heading-lg` |
-| display | 86px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.2 | 0px | `--text-body-sm` |
+| subheading | — | — | 24px | 1.2 | 0px | `--text-subheading` |
+| subheading-lg | — | — | 26px | 1.2 | 0px | `--text-subheading-lg` |
+| subheading-xl | — | — | 28px | 1.2 | 0px | `--text-subheading-xl` |
+| heading-sm | — | — | 32px | 1.2 | -1.536px | `--text-heading-sm` |
+| heading | — | — | 42px | 1.2 | -2.604px | `--text-heading` |
+| heading-lg | — | — | 68px | 1.06 | 0px | `--text-heading-lg` |
+| display | — | — | 86px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -242,12 +244,16 @@ Example Component Prompts
   /* Typography — Scale */
   --text-body-sm: 16px;
   --leading-body-sm: 1.2;
+  --tracking-body-sm: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-subheading-lg: 26px;
   --leading-subheading-lg: 1.2;
+  --tracking-subheading-lg: 0px;
   --text-subheading-xl: 28px;
   --leading-subheading-xl: 1.2;
+  --tracking-subheading-xl: 0px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.2;
   --tracking-heading-sm: -1.536px;
@@ -256,8 +262,10 @@ Example Component Prompts
   --tracking-heading: -2.604px;
   --text-heading-lg: 68px;
   --leading-heading-lg: 1.06;
+  --tracking-heading-lg: 0px;
   --text-display: 86px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-extralight: 200;
@@ -318,12 +326,16 @@ Example Component Prompts
   /* Typography — Scale */
   --text-body-sm: 16px;
   --leading-body-sm: 1.2;
+  --tracking-body-sm: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-subheading-lg: 26px;
   --leading-subheading-lg: 1.2;
+  --tracking-subheading-lg: 0px;
   --text-subheading-xl: 28px;
   --leading-subheading-xl: 1.2;
+  --tracking-subheading-xl: 0px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.2;
   --tracking-heading-sm: -1.536px;
@@ -332,8 +344,10 @@ Example Component Prompts
   --tracking-heading: -2.604px;
   --text-heading-lg: 68px;
   --leading-heading-lg: 1.06;
+  --tracking-heading-lg: 0px;
   --text-display: 86px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

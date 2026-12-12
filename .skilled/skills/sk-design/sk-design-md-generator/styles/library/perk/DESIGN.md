@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Perk operates as an electric yellow command center on warm off-white paper — a travel platform that treats every screen like a piece of editorial product design. The dominant lime accent (#beff50) charges through an otherwise quiet achromatic palette of near-black ink (#14140f) and parchment cream (#f5f5eb), creating a brand presence that feels activated rather than decorated. Typography is single-source: OTSono carries every voice from 90px display headlines down to 10px micro-labels, weight 500 for emphasis moments, weight 400 for body, with tight tracking at scale (-0.03em) and a generous all-caps tracking (0.1em) reserved for tiny eyebrow labels. Surfaces stack in soft radii — 28px for cards and primary buttons, 9999px for pills and tags — and the system avoids elevation entirely, relying on tonal contrast and generous whitespace to separate layers.
 
 ## Tokens — Colors
@@ -31,16 +33,16 @@ Perk operates as an electric yellow command center on warm off-white paper — a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 10px | 1.4 | 1px | `--text-eyebrow` |
-| caption | 12px | 1.33 | 1.2px | `--text-caption` |
-| body-sm | 14px | 1.29 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 22px | 1.18 | — | `--text-subheading` |
-| heading | 28px | 1.14 | -0.56px | `--text-heading` |
-| heading-lg | 60px | 1 | -1.8px | `--text-heading-lg` |
-| display | 90px | 0.89 | -2.7px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 10px | 1.4 | 1px | `--text-eyebrow` |
+| caption | — | — | 12px | 1.33 | 1.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.29 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 22px | 1.18 | — | `--text-subheading` |
+| heading | — | — | 28px | 1.14 | -0.56px | `--text-heading` |
+| heading-lg | — | — | 60px | 1 | -1.8px | `--text-heading-lg` |
+| display | — | — | 90px | 0.89 | -2.7px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -89,7 +89,8 @@
         "fontFamily": "Ease Standard",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.08em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -99,7 +100,8 @@
         "fontFamily": "Ease Standard",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -109,7 +111,8 @@
         "fontFamily": "Ease Display",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -119,7 +122,8 @@
         "fontFamily": "Ease Standard",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.053em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -129,7 +133,8 @@
         "fontFamily": "Ease Standard",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -139,7 +144,8 @@
         "fontFamily": "Ease Display",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.034em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -149,7 +155,8 @@
         "fontFamily": "Ease Display",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -159,7 +166,8 @@
         "fontFamily": "Ease Display",
         "fontSize": "68px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 68px"
@@ -169,7 +177,8 @@
         "fontFamily": "Ease Display",
         "fontSize": "100px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 100px"

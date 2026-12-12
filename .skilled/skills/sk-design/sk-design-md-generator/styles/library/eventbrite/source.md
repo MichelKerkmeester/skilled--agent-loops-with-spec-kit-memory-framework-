@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"pillow-soft discovery wall with a single electric blue pulse"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/08c41b27-4919-484f-bb6b-393eca33d37b.jpg)
 - **Style UUID:** `1fa0d9da-966f-4d43-9775-e156bec3a3b3`
-- **Captured:** 2026-07-18T09:43:22.536Z
+- **Captured:** 2026-12-12T12:10:11.779Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `eventbrite-canonical.json`

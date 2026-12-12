@@ -49,7 +49,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -59,7 +60,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -69,7 +71,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 2.14
+        "lineHeight": 2.14,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -79,7 +82,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 3.75
+        "lineHeight": 3.75,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -89,7 +93,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -99,7 +104,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -109,7 +115,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -119,7 +126,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -129,7 +137,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -139,7 +148,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -149,7 +159,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -159,7 +170,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -169,7 +181,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -179,7 +192,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 2.5
+        "lineHeight": 2.5,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -189,7 +203,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -199,7 +214,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "53px",
         "fontWeight": 400,
-        "lineHeight": 1.51
+        "lineHeight": 1.51,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 53px"
@@ -209,7 +225,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "56px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 56px"
@@ -219,7 +236,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "72px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 72px"
@@ -229,7 +247,8 @@
         "fontFamily": "Good Sans",
         "fontSize": "86px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 86px"

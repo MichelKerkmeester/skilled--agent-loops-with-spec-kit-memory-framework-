@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Firecrawl operates as a developer-first workspace: a pale near-white canvas overlaid with a fine grid of hairline borders, a single vivid orange accent (#ff4d00) that acts as functional punctuation, and typography set in Suisse — a humanist grotesque whose tight tracking and generous x-height keep everything feeling engineered rather than editorial. Components are flat and quiet: pill-shaped controls (999px radius), 8px card corners, and shadow stacks that are barely perceptible (black at 2-3% alpha) so that depth comes from layering and the orange border-glow, not from drop shadows. The orange is never decorative — it appears on the CTA, the fire icon, highlight words in headlines, badge dots, and tab underlines. Everything else is a calibrated gray scale, with #e5e7eb doing the work of a thousand borders and #262626 carrying the full weight of body and heading text at AAA contrast against the off-white surfaces.
 
 ## Tokens — Colors
@@ -42,15 +44,15 @@ Firecrawl operates as a developer-first workspace: a pale near-white canvas over
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.2px | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| heading-sm | 20px | 1.33 | — | `--text-heading-sm` |
-| heading | 24px | 1.2 | — | `--text-heading` |
-| heading-lg | 40px | 1.1 | -0.2px | `--text-heading-lg` |
-| display | 52px | 1.07 | -0.26px | `--text-display` |
-| display-xl | 60px | 1 | -0.6px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.2px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0px | `--text-body` |
+| heading-sm | — | — | 20px | 1.33 | 0px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | 0px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | -0.2px | `--text-heading-lg` |
+| display | — | — | 52px | 1.07 | -0.26px | `--text-display` |
+| display-xl | — | — | 60px | 1 | -0.6px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -293,10 +295,13 @@ Suisse carries all human-facing copy: headlines, body, nav, buttons, card titles
   --tracking-caption: 0.2px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.1;
   --tracking-heading-lg: -0.2px;
@@ -396,10 +401,13 @@ Suisse carries all human-facing copy: headlines, body, nav, buttons, card titles
   --tracking-caption: 0.2px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.1;
   --tracking-heading-lg: -0.2px;

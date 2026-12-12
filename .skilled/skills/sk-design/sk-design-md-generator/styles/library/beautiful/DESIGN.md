@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Beautiful's design system is a warm, domestic tableau: a cream-ivory canvas (#fff5e6) replaces the typical white product background, immediately signaling "home" rather than "software." A single vivid coral accent (#fa7864) punctuates the interface — appearing only on filled action buttons, the serif editorial headings, and one coral CTA banner — while everything else stays restrained: thin black 1px borders, white card surfaces, and an elegant GascogneTS serif paired with the practical Basis Grotesque Pro sans. Components lean generous and pill-shaped, always outlined in black rather than elevated with shadow, always warm-toned rather than cool-neutral. The system reads like a lifestyle magazine spread, not a product catalog: serif hero headlines whisper authority, the coral accent is rationed like saffron, and the cream canvas does the heavy lifting of mood.
 
 ## Tokens — Colors
@@ -47,16 +49,16 @@ Beautiful's design system is a warm, domestic tableau: a cream-ivory canvas (#ff
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.19px | `--text-caption` |
-| body | 16px | 1.3 | 0.45px | `--text-body` |
-| body-lg | 18px | 1.3 | 0.52px | `--text-body-lg` |
-| subheading | 21px | 1.3 | 0.65px | `--text-subheading` |
-| heading-sm | 25px | 1.2 | — | `--text-heading-sm` |
-| heading | 30px | 1.2 | — | `--text-heading` |
-| heading-lg | 39px | 1.1 | — | `--text-heading-lg` |
-| display | 52px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.19px | `--text-caption` |
+| body | — | — | 16px | 1.3 | 0.45px | `--text-body` |
+| body-lg | — | — | 18px | 1.3 | 0.52px | `--text-body-lg` |
+| subheading | — | — | 21px | 1.3 | 0.65px | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.2 | 0px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | 0px | `--text-heading` |
+| heading-lg | — | — | 39px | 1.1 | 0px | `--text-heading-lg` |
+| display | — | — | 52px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -273,12 +275,16 @@ The system uses a two-voice typographic structure: GascogneTS (old-style serif) 
   --tracking-subheading: 0.65px;
   --text-heading-sm: 25px;
   --leading-heading-sm: 1.2;
+  --tracking-heading-sm: 0px;
   --text-heading: 30px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 39px;
   --leading-heading-lg: 1.1;
+  --tracking-heading-lg: 0px;
   --text-display: 52px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -363,12 +369,16 @@ The system uses a two-voice typographic structure: GascogneTS (old-style serif) 
   --tracking-subheading: 0.65px;
   --text-heading-sm: 25px;
   --leading-heading-sm: 1.2;
+  --tracking-heading-sm: 0px;
   --text-heading: 30px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 39px;
   --leading-heading-lg: 1.1;
+  --tracking-heading-lg: 0px;
   --text-display: 52px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-6: 6px;

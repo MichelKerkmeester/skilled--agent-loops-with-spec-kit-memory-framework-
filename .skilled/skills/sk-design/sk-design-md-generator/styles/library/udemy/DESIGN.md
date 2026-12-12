@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Udemy reads as a calm, instructive marketplace: white canvas with soft cool-gray surfaces, a near-black ink scale for type, and two chromatic accents — a signature violet and a warm orange — that always appear as outlined borders or small marks rather than filled panels. Components are flat and lightweight, leaning on 8px radii and hairline borders instead of heavy elevation. A 3D-illustration vocabulary (soft clay-like product objects, isometric shapes, saturated accent pops) carries the personality, while the UI itself stays disciplined and instructional.
 
 ## Tokens — Colors
@@ -35,14 +37,14 @@ Udemy reads as a calm, instructive marketplace: white canvas with soft cool-gray
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.6 | — | `--text-body` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.4 | — | `--text-heading-sm` |
-| heading | 32px | 1.2 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | — | `--text-body` |
+| subheading | — | — | 18px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

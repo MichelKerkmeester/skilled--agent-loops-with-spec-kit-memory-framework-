@@ -31,12 +31,16 @@
   /* Typography — Scale */
   --text-micro: 10px;
   --leading-micro: 1.5;
+  --tracking-micro: 0px;
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.33;
+  --tracking-body-lg: 0px;
   --text-subheading-sm: 20px;
   --leading-subheading-sm: 1.1;
   --tracking-subheading-sm: -0.2px;

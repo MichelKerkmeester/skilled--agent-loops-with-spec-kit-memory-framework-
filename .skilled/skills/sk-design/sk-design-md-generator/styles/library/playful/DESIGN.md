@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Playful reads like a warm, hand-crafted workshop printed on cream paper. The entire surface sits on a sandy oat canvas (#f6f2ee) rather than clinical white, giving every screen a paper-like, approachable warmth. A single hot-pink (#ff2e95) does all the chromatic work — CTAs, links, logo mark — against a near-black ink (#111/#000), so screens stay visually quiet until a moment of action is needed. The display type is unapologetically heavy and italic at 70–79px, leaning into editorial poster energy rather than SaaS neutrality. Components are large and soft: 44px cards on pill-shaped buttons, deep diffused shadows, generous breathing room. The overall rhythm is one bold typographic statement per section, surrounded by quiet warm whitespace.
 
 ## Tokens — Colors
@@ -43,14 +45,14 @@ Playful reads like a warm, hand-crafted workshop printed on cream paper. The ent
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.4 | -0.026px | `--text-caption` |
-| body | 16px | 1.5 | -0.032px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.036px | `--text-body-lg` |
-| subheading | 26px | 1.23 | -0.052px | `--text-subheading` |
-| heading-sm | 30px | 1.2 | -0.06px | `--text-heading-sm` |
-| display | 79px | 1 | -0.158px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.4 | -0.026px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.032px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.036px | `--text-body-lg` |
+| subheading | — | — | 26px | 1.23 | -0.052px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | -0.06px | `--text-heading-sm` |
+| display | — | — | 79px | 1 | -0.158px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

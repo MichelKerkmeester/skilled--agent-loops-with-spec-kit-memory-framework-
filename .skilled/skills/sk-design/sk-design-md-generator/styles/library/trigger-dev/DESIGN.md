@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Trigger.dev's visual system is a dark-mode developer terminal transplanted into a marketing surface: matte charcoal canvas, Geist's quiet technical voice for body and UI, and Satoshi's geometric precision stretched to display scale with generous tracking. A single electric lime (#a8ff53) carries the brand's signal — it lives in the logo glyph, the primary nav button, and feature pills, giving the whole interface a charging-light quality against the dark. The rest of the chromatic vocabulary is a syntax-highlighting palette (pinks, violets, soft greens) borrowed from code editors, applied to feature icons and inline code so the site visually rhymes with the TypeScript it asks you to write. Surfaces stay flat and low-contrast; depth comes from 1px hairlines and the gradient stack, not from drop shadows.
 
 ## Tokens — Colors
@@ -52,17 +54,17 @@ Trigger.dev's visual system is a dark-mode developer terminal transplanted into 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body | 16px | 1.56 | — | `--text-body` |
-| body-lg | 18px | 1.5 | — | `--text-body-lg` |
-| subheading | 20px | 1.4 | 0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.38 | — | `--text-heading-sm` |
-| heading | 30px | 1.33 | — | `--text-heading` |
-| heading-lg | 36px | 1.2 | 1.8px | `--text-heading-lg` |
-| display | 48px | 1.11 | 2.4px | `--text-display` |
-| hero | 60px | 1 | 3px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.56 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | 0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.38 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.33 | — | `--text-heading` |
+| heading-lg | — | — | 36px | 1.2 | 1.8px | `--text-heading-lg` |
+| display | — | — | 48px | 1.11 | 2.4px | `--text-display` |
+| hero | — | — | 60px | 1 | 3px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -269,6 +271,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.56;
   --text-body-lg: 18px;
@@ -366,6 +369,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.56;
   --text-body-lg: 18px;

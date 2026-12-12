@@ -59,7 +59,8 @@
         "fontFamily": "Times",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -69,7 +70,8 @@
         "fontFamily": "Neue Haas Grotesk",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -79,7 +81,8 @@
         "fontFamily": "Neue Haas Grotesk",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -89,7 +92,8 @@
         "fontFamily": "Neue Haas Grotesk",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -99,7 +103,8 @@
         "fontFamily": "Neue Haas Grotesk",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 0.5
+        "lineHeight": 0.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 23px"
@@ -109,7 +114,8 @@
         "fontFamily": "Neue Haas Grotesk",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 23px"
@@ -119,7 +125,8 @@
         "fontFamily": "Neue Haas Grotesk",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -129,7 +136,8 @@
         "fontFamily": "Neue Haas Grotesk",
         "fontSize": "31px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 31px"
@@ -139,7 +147,8 @@
         "fontFamily": "Neue Haas Grotesk",
         "fontSize": "71px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 71px"

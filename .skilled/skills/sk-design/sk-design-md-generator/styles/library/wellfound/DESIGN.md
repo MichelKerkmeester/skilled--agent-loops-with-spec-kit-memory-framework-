@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Wellfound speaks in the language of opportunity constellations: a crisp white editorial canvas where job-title pills float freely like sticky notes on a research wall. The brand is almost achromatic at its core — near-black ink text, generous white space, and whisper-thin borders — but punctuates this restraint with two signature chromatic notes: a signal-red used as accent punctuation (the colon in the wordmark, dot ornaments, border highlights) and a deep aubergine that turns the stats band into a velvet curtain of dark authority. Type is the workhorse: Graphik at every weight and size, with aggressive negative tracking on display sizes that pulls headlines into tight, confident shapes. Components stay flat and honest — pill-shaped tags, 12px-radius buttons, hairline borders, a single soft shadow reserved for elevation moments. The mood is 'startup-editorial': more The Information than SaaS dashboard.
 
 ## Tokens — Colors
@@ -46,16 +48,16 @@ Wellfound speaks in the language of opportunity constellations: a crisp white ed
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.4 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| subheading | 21px | 1.36 | -0.27px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.31px | `--text-heading-sm` |
-| heading | 30px | 1.27 | -0.48px | `--text-heading` |
-| heading-lg | 40px | 1.14 | -0.64px | `--text-heading-lg` |
-| display | 72px | 1 | -1.44px | `--text-display` |
-| display-xl | 100px | 0.82 | -2px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.4 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| subheading | — | — | 21px | 1.36 | -0.27px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.31px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.27 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.14 | -0.64px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -1.44px | `--text-display` |
+| display-xl | — | — | 100px | 0.82 | -2px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -264,6 +266,7 @@ Wellfound's display typography is defined by three simultaneous choices: (1) ext
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
   --text-subheading: 21px;
@@ -363,6 +366,7 @@ Wellfound's display typography is defined by three simultaneous choices: (1) ext
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
   --text-subheading: 21px;

@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"midnight precision instrument"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/17d8b2ae-d82e-461d-a94b-bc5054836305.jpg)
 - **Style UUID:** `90ce5883-bb24-4466-93f7-801cd617b0d1`
-- **Captured:** 2026-07-18T07:10:59.188Z
+- **Captured:** 2026-12-12T07:51:17.240Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `linear-canonical.json`

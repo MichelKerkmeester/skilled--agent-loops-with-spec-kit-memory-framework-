@@ -39,7 +39,8 @@
         "fontFamily": "Lausanne",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -49,7 +50,8 @@
         "fontFamily": "Lausanne",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -59,7 +61,8 @@
         "fontFamily": "Lausanne",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -69,7 +72,8 @@
         "fontFamily": "Lausanne",
         "fontSize": "22px",
         "fontWeight": 700,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 22px"
@@ -79,7 +83,8 @@
         "fontFamily": "Lausanne",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 22px"
@@ -89,7 +94,8 @@
         "fontFamily": "Lausanne",
         "fontSize": "28px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.007em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -99,7 +105,8 @@
         "fontFamily": "Lausanne",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -109,7 +116,8 @@
         "fontFamily": "Lausanne",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -119,7 +127,8 @@
         "fontFamily": "Lausanne",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"

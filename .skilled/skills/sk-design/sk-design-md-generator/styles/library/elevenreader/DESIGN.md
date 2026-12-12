@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ElevenReader runs on a near-monochrome visual language: paper-white canvas, ink-black type, and hairline gray borders doing all the structural work. A single custom display face (WaldenburgHF, bold only) carries every heading at a fixed tight leading, creating a single typographic voice across the whole product surface. The interface stays flat — no shadows, no elevation stacks, no decorative gradients in the UI — with one moment of color appearing as an atmospheric radial wash in the hero (forest green dissolving into lavender) that sets an emotional tone without ever repeating inside components. Pill-shaped controls (9999px radius), large generous gutters, and a single weight contrast (Inter 400 vs 700) keep the system feeling like printed editorial spread — content-first, ornament-last.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@ ElevenReader runs on a near-monochrome visual language: paper-white canvas, ink-
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.4 | 0.16px | `--text-body` |
-| subheading | 18px | 1.1 | 0.18px | `--text-subheading` |
-| heading-sm | 28px | 1.1 | 0.28px | `--text-heading-sm` |
-| heading-lg | 32px | 1.1 | 0.32px | `--text-heading-lg` |
-| display | 48px | 1.1 | 0.48px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | 0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.1 | 0.18px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.1 | 0.28px | `--text-heading-sm` |
+| heading-lg | — | — | 32px | 1.1 | 0.32px | `--text-heading-lg` |
+| display | — | — | 48px | 1.1 | 0.48px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SuperHi Plus uses a split-screen cobalt-and-ice language: one half of every section is saturated electric blue, the other is near-white, and the two panels swap roles as you scroll. Typography is a single-weight neo-grotesque display face at enormous scale (up to 85px) — the design speaks in one voice, never shouting or whispering, just stating. Decorative 3D emoji marbles anchor the light panels as visual texture while flat content lives on the blue. Components are chunky and tactile: 1px inset borders replace shadows, pill radii (50–72px) sit next to sharp 16px cards, and arrow-prefixed text labels function as navigation. The system is deliberately unornamented — no gradients, no drop shadows, no color tints — relying on the binary blue/white tension to create rhythm.
 
 ## Tokens — Colors
@@ -26,15 +28,15 @@ SuperHi Plus uses a split-screen cobalt-and-ice language: one half of every sect
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.33 | — | `--text-body` |
-| subheading | 24px | 1.25 | — | `--text-subheading` |
-| heading-sm | 32px | 1.2 | — | `--text-heading-sm` |
-| heading | 42px | 1.14 | — | `--text-heading` |
-| heading-lg | 56px | 1.13 | — | `--text-heading-lg` |
-| display | 85px | 1.14 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.33 | — | `--text-body` |
+| subheading | — | — | 24px | 1.25 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 42px | 1.14 | — | `--text-heading` |
+| heading-lg | — | — | 56px | 1.13 | — | `--text-heading-lg` |
+| display | — | — | 85px | 1.14 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

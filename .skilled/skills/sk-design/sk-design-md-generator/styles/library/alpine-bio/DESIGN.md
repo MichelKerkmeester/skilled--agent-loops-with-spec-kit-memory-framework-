@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Alpine Bio reads as a warm apothecary-editorial system: cream-parchment canvases, a single sky-blue pill accent, and Switzer display type sized like a botanical journal. The interface is deliberately chromatically silent — nearly every surface lives in the warm off-white family, with one soft blue for actions and one pollen-yellow for tiny typographic highlights. Components are flat, unshadowed, and pill-rounded; the design is defined as much by what it withholds (no gradients, no shadows, no dark mode) as by what it adds. Full-bleed close-up product photography carries all atmospheric warmth, letting the UI stay calm and lab-like while the imagery feels edible and alive.
 
 ## Tokens — Colors
@@ -53,15 +55,15 @@ Alpine Bio reads as a warm apothecary-editorial system: cream-parchment canvases
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 15px | 1.35 | -0.75px | `--text-body` |
-| subheading | 18px | 1.35 | -0.9px | `--text-subheading` |
-| heading-sm | 22px | 1.2 | -0.66px | `--text-heading-sm` |
-| heading | 32px | 1.1 | -1.6px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -2.4px | `--text-heading-lg` |
-| display | 76px | 1.1 | -3.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 15px | 1.35 | -0.75px | `--text-body` |
+| subheading | — | — | 18px | 1.35 | -0.9px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | -0.66px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -1.6px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -2.4px | `--text-heading-lg` |
+| display | — | — | 76px | 1.1 | -3.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -267,6 +269,7 @@ The system is defined by 22px. Buttons are 22px pills, labels are 22px pills, im
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.35;
   --tracking-body: -0.75px;
@@ -356,6 +359,7 @@ The system is defined by 22px. Buttons are 22px pills, labels are 22px pills, im
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.35;
   --tracking-body: -0.75px;

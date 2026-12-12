@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Monte Café is a sun-baked coastal café language: a single dominant terracotta field floods the hero like rusted corten steel under a Newcastle morning, then dissolves into warm cream interiors and café photography. The design is built on two surfaces only — terracotta and cream — and a single serif face (Riposte) that does all the talking, from eyebrow labels to display headlines. Apercu Mono appears as small functional print for metadata, hours, and temperature. The mood is hand-drawn and human: line-art illustrations, curved headline text wrapping circular forms, pill-shaped ghost buttons, and generous breathing room. There are no shadows, no gradients, no decorative chrome — just ink, warmth, and white space.
 
 ## Tokens — Colors
@@ -39,13 +41,13 @@ Monte Café is a sun-baked coastal café language: a single dominant terracotta 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.25px | `--text-caption` |
-| body | 16px | 1.35 | 0.8px | `--text-body` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| heading-sm | 24px | 1.2 | 2.4px | `--text-heading-sm` |
-| heading | 36px | 1.1 | 3.6px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.25px | `--text-caption` |
+| body | — | — | 16px | 1.35 | 0.8px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | 2.4px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.1 | 3.6px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

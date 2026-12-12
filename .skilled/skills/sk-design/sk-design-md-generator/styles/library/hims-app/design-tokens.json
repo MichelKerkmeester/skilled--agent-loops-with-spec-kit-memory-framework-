@@ -59,7 +59,8 @@
         "fontFamily": "sofia",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "-0.017em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -69,7 +70,8 @@
         "fontFamily": "sofia",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -79,7 +81,8 @@
         "fontFamily": "sofia",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -89,7 +92,8 @@
         "fontFamily": "sofia",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -99,7 +103,8 @@
         "fontFamily": "sofia",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 2.78
+        "lineHeight": 2.78,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -109,7 +114,8 @@
         "fontFamily": "sofia",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -119,7 +125,8 @@
         "fontFamily": "sofia",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -129,7 +136,8 @@
         "fontFamily": "sofia",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 2.5
+        "lineHeight": 2.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -139,7 +147,8 @@
         "fontFamily": "sofia",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -149,7 +158,8 @@
         "fontFamily": "sofia",
         "fontSize": "35px",
         "fontWeight": 500,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "-0.047em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 35px"
@@ -159,7 +169,8 @@
         "fontFamily": "sofia",
         "fontSize": "37px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 37px"
@@ -169,7 +180,8 @@
         "fontFamily": "sofia",
         "fontSize": "39px",
         "fontWeight": 500,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "-0.047em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 39px"
@@ -179,7 +191,8 @@
         "fontFamily": "sofia",
         "fontSize": "44px",
         "fontWeight": 500,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "-0.047em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 44px"
@@ -189,7 +202,8 @@
         "fontFamily": "sofia",
         "fontSize": "81px",
         "fontWeight": 500,
-        "lineHeight": 1.04
+        "lineHeight": 1.04,
+        "letterSpacing": "-0.057em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 81px"
@@ -199,7 +213,8 @@
         "fontFamily": "sofia",
         "fontSize": "84px",
         "fontWeight": 500,
-        "lineHeight": 2.44
+        "lineHeight": 2.44,
+        "letterSpacing": "-0.057em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 84px"
@@ -209,7 +224,8 @@
         "fontFamily": "sofia",
         "fontSize": "85px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.047em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 85px"
@@ -219,7 +235,8 @@
         "fontFamily": "sofia",
         "fontSize": "141px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.057em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 141px"
@@ -229,7 +246,8 @@
         "fontFamily": "sofia",
         "fontSize": "220px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.057em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 220px"
@@ -239,7 +257,8 @@
         "fontFamily": "sofia",
         "fontSize": "280px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.057em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 280px"

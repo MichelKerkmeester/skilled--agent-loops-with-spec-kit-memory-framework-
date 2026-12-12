@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Freitag operates as a Swiss industrial catalog in monochrome: an almost color-zero system where the only chromatic surface is the product itself (truck tarpaulin bags bleeding red, yellow, blue, green). The UI is a grid of black, white, and concrete gray, serving as a neutral stage for the circular-economy merchandise. Typography is compressed and uppercase-driven (Akkurat Standard), line-heights tight as machinery, letterspacing wide on labels, and interactive elements shaped as horizontal pills with hard-edged 1px outlines. Layout follows a strict modular grid — full-bleed 50/50 hero, then 3-column category blocks, then 6-column product matrices. The signature trick: the site reads as a technical specification sheet or shipping manifest, not a fashion storefront. Components feel like they're stamped on the page rather than designed — pill buttons, thin rules, hairline grids, and almost no shadow depth.
 
 ## Tokens — Colors
@@ -58,13 +60,13 @@ Freitag operates as a Swiss industrial catalog in monochrome: an almost color-ze
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| label-sm | 11px | 1.15 | 0.44px | `--text-label-sm` |
-| body | 16px | 1.5 | 0.32px | `--text-body` |
-| subheading | 24px | 1.28 | — | `--text-subheading` |
-| heading | 32px | 0.97 | -0.16px | `--text-heading` |
-| display | 48px | 0.97 | -0.48px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| label-sm | — | — | 11px | 1.15 | 0.44px | `--text-label-sm` |
+| body | — | — | 16px | 1.5 | 0.32px | `--text-body` |
+| subheading | — | — | 24px | 1.28 | 0px | `--text-subheading` |
+| heading | — | — | 32px | 0.97 | -0.16px | `--text-heading` |
+| display | — | — | 48px | 0.97 | -0.48px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -273,6 +275,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-body: 0.32px;
   --text-subheading: 24px;
   --leading-subheading: 1.28;
+  --tracking-subheading: 0px;
   --text-heading: 32px;
   --leading-heading: 0.97;
   --tracking-heading: -0.16px;
@@ -358,6 +361,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-body: 0.32px;
   --text-subheading: 24px;
   --leading-subheading: 1.28;
+  --tracking-subheading: 0px;
   --text-heading: 32px;
   --leading-heading: 0.97;
   --tracking-heading: -0.16px;

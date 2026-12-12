@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Seline sits on a warm-stone canvas (#fafaf9) with a single vivid cyan as its only chromatic accent — every other color is a neutral pulled from the Tailwind stone scale. Headlines use a custom geometric sans (roobert) at weight 400 with tight negative tracking, giving display copy an unhurried, almost whispered authority that contrasts with the usual SaaS shout. UI surfaces are flat white cards floating over the warm background via a single soft 16px-blur shadow; borders are 1px stone hairlines used generously as the primary structural device instead of heavy dividers or panels. The layout breathes: max-width content centered on generous vertical rhythm, with pill-shaped interactive controls, a mascot sticker illustration for personality, and data dashboard screenshots as proof-of-product. The overall feel is editorial analytics — calm, monochrome, confident — where the blue CTA is the loudest thing on the page by deliberate restraint of everything else.
 
 ## Tokens — Colors
@@ -41,13 +43,13 @@ Seline sits on a warm-stone canvas (#fafaf9) with a single vivid cyan as its onl
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 2.3 | — | `--text-caption` |
-| body-lg | 16px | 1.69 | 0.048px | `--text-body-lg` |
-| subheading | 20px | 1.2 | -0.1px | `--text-subheading` |
-| heading-sm | 32px | 1.25 | -0.8px | `--text-heading-sm` |
-| display | 52px | 1.12 | -1.092px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 2.3 | 0px | `--text-caption` |
+| body-lg | — | — | 16px | 1.69 | 0.048px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.2 | -0.1px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.25 | -0.8px | `--text-heading-sm` |
+| display | — | — | 52px | 1.12 | -1.092px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -272,6 +274,7 @@ The signature typographic move is the inline highlight: one phrase per headline 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 2.3;
+  --tracking-caption: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.69;
   --tracking-body-lg: 0.048px;
@@ -363,6 +366,7 @@ The signature typographic move is the inline highlight: one phrase per headline 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 2.3;
+  --tracking-caption: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.69;
   --tracking-body-lg: 0.048px;

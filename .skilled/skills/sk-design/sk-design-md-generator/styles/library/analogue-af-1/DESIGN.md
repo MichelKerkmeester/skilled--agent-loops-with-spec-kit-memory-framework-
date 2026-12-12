@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Analogue aF-1 speaks the visual language of a luxury editorial print magazine: stark white canvases, Garamond serif whispers for moments of meaning, and a single jolt of electric blue that only appears when a hand is asked to act. Surfaces are flat, defined by hairline borders and generous corner radii (20-30px) rather than shadows — depth comes from layering soft radial washes and full-bleed photography behind film-strip frames. The palette is almost fanatically achromatic; the blue is rationed like ink, reserved exclusively for the primary action and atmospheric product vignettes. Components feel like printed editorial spreads — confident negative space, confident typography, and no decoration that doesn't earn its place.
 
 ## Tokens — Colors
@@ -46,14 +48,14 @@ Analogue aF-1 speaks the visual language of a luxury editorial print magazine: s
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | — | `--text-caption` |
-| body | 15px | 1.2 | -0.26px | `--text-body` |
-| heading-sm | 22px | 1.2 | -0.46px | `--text-heading-sm` |
-| heading | 34px | 1 | -1.02px | `--text-heading` |
-| heading-lg | 40px | 1 | -0.88px | `--text-heading-lg` |
-| display | 64px | 0.9 | -1.15px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 15px | 1.2 | -0.26px | `--text-body` |
+| heading-sm | — | — | 22px | 1.2 | -0.46px | `--text-heading-sm` |
+| heading | — | — | 34px | 1 | -1.02px | `--text-heading` |
+| heading-lg | — | — | 40px | 1 | -0.88px | `--text-heading-lg` |
+| display | — | — | 64px | 0.9 | -1.15px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -261,6 +263,7 @@ Page is max-width 1200px centered. Hero is full-bleed with centered text and cen
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.2;
   --tracking-body: -0.26px;
@@ -353,6 +356,7 @@ Page is max-width 1200px centered. Hero is full-bleed with centered text and cen
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.2;
   --tracking-body: -0.26px;

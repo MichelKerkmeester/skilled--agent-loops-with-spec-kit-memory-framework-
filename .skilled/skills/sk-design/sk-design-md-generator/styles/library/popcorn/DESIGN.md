@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Popcorn operates as a warm editorial-monochrome system: a creamy off-white canvas (#f7f7f7) carries a near-black warm gray for type (#393737) and a dual-font pairing where Untitled Serif at 64–88px acts as broadsheet display and Messina Sans handles every functional role underneath. The two custom typefaces — a high-contrast serif and a humanist sans — create an editorial gravitas rarely seen in telecom, and the aggressive negative tracking on display sizes tightens the headlines into confident blocks rather than decorative flourishes. Color is nearly absent (2% colorfulness); the system relies on scale contrast, tight tracking, and one soft drop shadow (rgba(0,0,0,0.05) 0 4px 20px) to build hierarchy. Interactive elements are uniformly pill-shaped (100px radius) to create a soft humanistic counterpoint to the formal type, while a conic gradient and a lavender testimonial band provide the only chromatic punctuation.
 
 ## Tokens — Colors
@@ -37,15 +39,15 @@ Popcorn operates as a warm editorial-monochrome system: a creamy off-white canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.5 | -0.36px | `--text-subheading` |
-| heading-sm | 22px | 1.2 | -0.55px | `--text-heading-sm` |
-| heading | 30px | 1.2 | -0.75px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -1px | `--text-heading-lg` |
-| display | 84px | 1 | -2.52px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | -0.55px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | -0.75px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -1px | `--text-heading-lg` |
+| display | — | — | 84px | 1 | -2.52px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -259,8 +261,10 @@ The system operates with two shape modes: pill (100px radius) for all interactiv
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
   --tracking-subheading: -0.36px;
@@ -358,8 +362,10 @@ The system operates with two shape modes: pill (100px radius) for all interactiv
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
   --tracking-subheading: -0.36px;

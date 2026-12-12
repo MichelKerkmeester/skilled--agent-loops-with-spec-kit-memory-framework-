@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Morning dispatch beneath open sky"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/bf430eb1-f6d7-4323-b961-f8ce2ddac230.jpg)
 - **Style UUID:** `aa9234ca-0cc8-470b-bd38-398712de3e95`
-- **Captured:** 2026-07-18T09:25:22.044Z
+- **Captured:** 2026-12-12T11:46:28.613Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `bluesky-social-canonical.json`

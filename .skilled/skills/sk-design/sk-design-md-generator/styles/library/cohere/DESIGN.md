@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cohere reads as an editorial product monograph: a cream-white canvas, near-black typography, and pill-shaped dark CTAs carry the entire hierarchy without ornament. The signature is restraint — one tri-color gradient (coral → violet → blue) appears only inside photography and decorative washes, never on UI controls, so the interface stays monochrome while imagery supplies chromatic warmth. Typography does the heavy lifting: Unica77 at every UI role with tight negative tracking, and a wider CohereText display face for hero headlines, creating editorial authority rather than SaaS density. Components are minimal and confident — 22px rounded image cards, hairline #e5e7eb borders, dark filled actions — letting photography, code snippets, and copy carry the narrative weight.
 
 ## Tokens — Colors
@@ -53,16 +55,16 @@ Cohere reads as an editorial product monograph: a cream-white canvas, near-black
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 18px | 1.4 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.24px | `--text-heading-sm` |
-| heading | 32px | 1.3 | -0.32px | `--text-heading` |
-| heading-lg | 48px | 1.2 | -0.48px | `--text-heading-lg` |
-| display | 72px | 1 | -1.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.3 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -0.48px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -1.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

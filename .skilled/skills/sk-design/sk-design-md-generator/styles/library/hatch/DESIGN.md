@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hatch operates as a playful creative-agency brand on a warm cream canvas: the page reads like a hand-illustrated zine rather than a corporate SaaS site. Recoleta, a chunky high-contrast serif at very large sizes with tight negative tracking, carries every headline while a quiet grotesque (Lota Grotes Que Alt) handles UI and body. A four-color pastel palette — mint, sky, peach, pink — functions as functional punctuation against the cream, with mint green reserved for the primary action and the other three cycling through decorative dots, highlight swashes, illustration strokes, and tag chips. Cards, buttons, and tags lean heavily rounded (16–40px, full pill for CTAs), generous 4px-based spacing creates breathing room, and a recurring visual vocabulary of hand-drawn mint highlight swashes, confetti dots, and a cute blue mascot character threads the whole system together.
 
 ## Tokens — Colors
@@ -41,16 +43,16 @@ Hatch operates as a playful creative-agency brand on a warm cream canvas: the pa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body | 18px | 1.5 | — | `--text-body` |
-| subheading | 24px | 1.3 | — | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -0.9px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -1.34px | `--text-heading` |
-| heading-lg | 64px | 1.1 | -1.79px | `--text-heading-lg` |
-| display | 84px | 1.05 | -2.35px | `--text-display` |
-| hero | 151px | 1 | -4.23px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 18px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 24px | 1.3 | 0px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -0.9px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -1.34px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.1 | -1.79px | `--text-heading-lg` |
+| display | — | — | 84px | 1.05 | -2.35px | `--text-display` |
+| hero | — | — | 151px | 1 | -4.23px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -254,10 +256,13 @@ The mint highlight behind keywords is a defining brand element and should be app
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.2;
   --tracking-heading-sm: -0.9px;
@@ -354,10 +359,13 @@ The mint highlight behind keywords is a defining brand element and should be app
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.2;
   --tracking-heading-sm: -0.9px;

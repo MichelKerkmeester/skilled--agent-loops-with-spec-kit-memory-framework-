@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Jam is a late-night dev console with a mint signal pulse: a near-black canvas in deep plum-black, massive geometric grotesk headlines that take over the viewport, and a single electric mint accent that marks everything that is on, active, or ready. The interface is deliberately quiet — most surfaces share a tonal near-gray darkness, letting the mint and violet accents do the talking. Cards, pills, and controls are generously rounded (12–24px) and defined by hairline borders rather than heavy shadows, giving the product a lightweight, paper-on-graphite feel. The brand oscillates between three chromatic voices: mint for primary actions and status, violet for secondary icons and gradients, and a hot pink-red for the persistent header CTA and the wordmark — each one a small electric punctuation against the dark.
 
 ## Tokens — Colors
@@ -52,13 +54,13 @@ Jam is a late-night dev console with a mint signal pulse: a near-black canvas in
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.43 | -0.28px | `--text-caption` |
-| heading-sm | 24px | 1.33 | -0.6px | `--text-heading-sm` |
-| heading | 66px | 1.1 | — | `--text-heading` |
-| heading-lg | 88px | 1 | — | `--text-heading-lg` |
-| display | 116px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.43 | -0.28px | `--text-caption` |
+| heading-sm | — | — | 24px | 1.33 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 66px | 1.1 | 0px | `--text-heading` |
+| heading-lg | — | — | 88px | 1 | 0px | `--text-heading-lg` |
+| display | — | — | 116px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -284,10 +286,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-heading-sm: -0.6px;
   --text-heading: 66px;
   --leading-heading: 1.1;
+  --tracking-heading: 0px;
   --text-heading-lg: 88px;
   --leading-heading-lg: 1;
+  --tracking-heading-lg: 0px;
   --text-display: 116px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -382,10 +387,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-heading-sm: -0.6px;
   --text-heading: 66px;
   --leading-heading: 1.1;
+  --tracking-heading: 0px;
   --text-heading-lg: 88px;
   --leading-heading-lg: 1;
+  --tracking-heading-lg: 0px;
   --text-display: 116px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

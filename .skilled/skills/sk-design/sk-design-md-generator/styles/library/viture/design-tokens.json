@@ -84,7 +84,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -94,7 +95,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -104,7 +106,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -114,7 +117,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -124,7 +128,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -134,7 +139,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -144,7 +150,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -154,7 +161,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -164,7 +172,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -174,7 +183,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -184,7 +194,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -194,7 +205,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -204,7 +216,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -214,7 +227,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -224,7 +238,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -234,7 +249,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -244,7 +260,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -254,7 +271,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 3.75
+        "lineHeight": 3.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -264,7 +282,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -274,7 +293,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -284,7 +304,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -294,7 +315,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -304,7 +326,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -314,7 +337,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -324,7 +348,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -334,7 +359,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.012em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -344,7 +370,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -354,7 +381,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -364,7 +392,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 20px"
@@ -374,7 +403,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "23px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.026em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 23px"
@@ -384,7 +414,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "28px",
         "fontWeight": 700,
-        "lineHeight": 0.68
+        "lineHeight": 0.68,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -394,7 +425,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -404,7 +436,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -414,7 +447,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "60px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"
@@ -424,7 +458,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "60px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 60px"
@@ -434,7 +469,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "72px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 72px"
@@ -444,7 +480,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "105px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 105px"
@@ -454,7 +491,8 @@
         "fontFamily": "FontSeasonSans",
         "fontSize": "340px",
         "fontWeight": 800,
-        "lineHeight": 0.6
+        "lineHeight": 0.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 340px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A domain-marketplace surface that turns a wall of human portraits into the brand canvas: a dense color-coded photo mosaic of diverse faces on saturated background blocks, with crisp white information cards floating on top like sticky notes. Typography is the loud element — oversized all-caps display lockup sits above utilitarian sans body text in a calm neutral scale. Chromatic accents are functional, not decorative: a single blue drives links and the Buy Now affordance, while a vivid green signals availability and supplementary actions. The overall impression is a premium product card that breathes through whitespace inside each panel rather than through gaps between them, letting the portrait grid supply all the energy the chrome refuses to.
 
 ## Tokens — Colors
@@ -68,15 +70,15 @@ A domain-marketplace surface that turns a wall of human portraits into the brand
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.31 | — | `--text-caption` |
-| body-sm | 16px | 1.2 | — | `--text-body-sm` |
-| body-lg | 20px | 1.21 | — | `--text-body-lg` |
-| subheading | 22px | 1.2 | — | `--text-subheading` |
-| heading-sm | 31px | 1.2 | — | `--text-heading-sm` |
-| heading | 33px | 1.2 | — | `--text-heading` |
-| display | 46px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.31 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.2 | — | `--text-body-sm` |
+| body-lg | — | — | 20px | 1.21 | — | `--text-body-lg` |
+| subheading | — | — | 22px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 31px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 33px | 1.2 | — | `--text-heading` |
+| display | — | — | 46px | 1.2 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

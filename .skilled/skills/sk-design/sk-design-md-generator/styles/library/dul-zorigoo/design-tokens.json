@@ -39,7 +39,8 @@
         "fontFamily": "Inter",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -49,7 +50,8 @@
         "fontFamily": "Inter",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"

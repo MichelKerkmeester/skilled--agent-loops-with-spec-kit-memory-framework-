@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Capital reads as a high-end editorial spread rendered in dark mode: true black canvases alternating with warm cream sections, enormous light-weight Muoto display type, and a single vivid red ember (#ed5145) used sparingly as functional punctuation. Type carries the entire weight of the design — weight 300 at 90–115px with tight negative tracking whispers authority rather than shouts it, and uppercase GT America Mono labels in wide tracking act as section markers above each headline. The layout alternates between dramatic full-bleed dark sections with centered editorial typography and lighter cream sections that feel like magazine pages, with product mockups and portrait photography breaking the rhythm. Surfaces stay flat and matte; the only warmth comes from the cream neutrals and the red accent, never from gradients or decoration.
 
 ## Tokens — Colors
@@ -41,16 +43,16 @@ Capital reads as a high-end editorial spread rendered in dark mode: true black c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.15 | 0.96px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.67 | -0.16px | `--text-body` |
-| subheading | 20px | 1.43 | -0.2px | `--text-subheading` |
-| heading-sm | 28px | 1.4 | -0.336px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.384px | `--text-heading` |
-| heading-lg | 72px | 1.15 | -1.44px | `--text-heading-lg` |
-| display | 115px | 1.15 | -2.3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.15 | 0.96px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.67 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.43 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.4 | -0.336px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.384px | `--text-heading` |
+| heading-lg | — | — | 72px | 1.15 | -1.44px | `--text-heading-lg` |
+| display | — | — | 115px | 1.15 | -2.3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

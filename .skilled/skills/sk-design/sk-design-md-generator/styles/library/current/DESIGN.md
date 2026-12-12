@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Current uses an editorial monochrome language: stark white canvas, pure black navigation, and whisper-thin soehne headlines that command through restraint rather than weight. The UI itself contains zero chromatic color — every screen is built from black, white, and two shades of slate gray, with a single warm-to-cool gradient reserved for brand expression. Photography brings all the color, and it does so in saturated, slightly surreal editorial frames. Components are pill-shaped and ghost-like: black-filled primary buttons sit beside thin-outlined ghost links, and the only meaningful shadow in the system is a soft ambient glow on the floating app CTA. The aesthetic reads more like a fashion magazine spread than a banking app.
 
 ## Tokens — Colors
@@ -35,17 +37,17 @@ Current uses an editorial monochrome language: stark white canvas, pure black na
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.4 | -0.18px | `--text-body-lg` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.31px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -0.96px | `--text-heading` |
-| heading-lg | 72px | 1.05 | -2.88px | `--text-heading-lg` |
-| display | 90px | 1 | -3.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.4 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.31px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 72px | 1.05 | -2.88px | `--text-heading-lg` |
+| display | — | — | 90px | 1 | -3.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -238,6 +240,7 @@ Max-width 1200px centered content column with generous 48px horizontal padding o
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
   --tracking-body-sm: -0.14px;
@@ -329,6 +332,7 @@ Max-width 1200px centered content column with generous 48px horizontal padding o
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
   --tracking-body-sm: -0.14px;

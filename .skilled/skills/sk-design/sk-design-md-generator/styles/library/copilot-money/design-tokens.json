@@ -124,7 +124,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "11px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -134,7 +135,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -144,7 +146,8 @@
         "fontFamily": "Jokker Medium",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -154,7 +157,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "12px",
         "fontWeight": 100,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -164,7 +168,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "13px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -174,7 +179,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "13px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -184,7 +190,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "13px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -194,7 +201,8 @@
         "fontFamily": "Jokker Regular",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -204,7 +212,8 @@
         "fontFamily": "Jokker Medium",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -214,7 +223,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "14px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -224,7 +234,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "14px",
         "fontWeight": 100,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -234,7 +245,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "15px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -244,7 +256,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "15px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -254,7 +267,8 @@
         "fontFamily": "Jokker Medium",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -264,7 +278,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "16px",
         "fontWeight": 100,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -274,7 +289,8 @@
         "fontFamily": "Jokker Medium",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -284,7 +300,8 @@
         "fontFamily": "Jokker Medium",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -294,7 +311,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "18px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -304,7 +322,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "18px",
         "fontWeight": 100,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -314,7 +333,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "22px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -324,7 +344,8 @@
         "fontFamily": "Jokker Medium",
         "fontSize": "22px",
         "fontWeight": 500,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -334,7 +355,8 @@
         "fontFamily": "Jokker Medium",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -344,7 +366,8 @@
         "fontFamily": "Jokker Semibold",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -354,7 +377,8 @@
         "fontFamily": "Jokker Regular",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -364,7 +388,8 @@
         "fontFamily": "Matter-TRIAL SemiBold",
         "fontSize": "28px",
         "fontWeight": 670,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 28px"
@@ -374,7 +399,8 @@
         "fontFamily": "Jokker Medium",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -384,7 +410,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "38px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -394,7 +421,8 @@
         "fontFamily": "Matter Variable Thin",
         "fontSize": "56px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"
@@ -404,7 +432,8 @@
         "fontFamily": "Jokker Medium",
         "fontSize": "64px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -414,7 +443,8 @@
         "fontFamily": "Jokker Semibold",
         "fontSize": "64px",
         "fontWeight": 600,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 64px"
@@ -424,7 +454,8 @@
         "fontFamily": "Jokker Semibold",
         "fontSize": "148px",
         "fontWeight": 600,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 148px"

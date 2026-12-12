@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Vibrants reads as a bright, clinical wellness counter: white canvas, a deep-navy ink that does the heavy lifting for text and primary buttons, and a full-spectrum rainbow that lives only on the product surface. The visual grammar is deliberately quiet outside the hero and product imagery — almost monochrome structure with a single vivid green punctuating sales, badges, and confirmations. Headlines use a custom serif that leans editorial and trustworthy, while body copy and UI stay in geometric sans-serifs that feel pharmaceutical-precise. Components are flat with hairline borders, soft 8px corners, and minimal elevation; depth comes from color contrast and generous whitespace rather than shadow. The sky-blue gradient hero and floating product mockup set a calm, optimistic tone that the rest of the page sustains through airy spacing and restrained typography.
 
 ## Tokens — Colors
@@ -67,18 +69,18 @@ Vibrants reads as a bright, clinical wellness counter: white canvas, a deep-navy
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 1.3px | `--text-caption` |
-| label | 12px | 1.2 | 1.56px | `--text-label` |
-| body-sm | 14px | 1.43 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.35px | `--text-body` |
-| body-lg | 20px | 1.5 | -0.1px | `--text-body-lg` |
-| subheading | 24px | 1.33 | -0.24px | `--text-subheading` |
-| heading-sm | 32px | 1.25 | -0.32px | `--text-heading-sm` |
-| heading | 36px | 1.17 | -0.54px | `--text-heading` |
-| heading-lg | 44px | 1.14 | -0.88px | `--text-heading-lg` |
-| display | 48px | 1.13 | -0.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 1.3px | `--text-caption` |
+| label | — | — | 12px | 1.2 | 1.56px | `--text-label` |
+| body-sm | — | — | 14px | 1.43 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.35px | `--text-body` |
+| body-lg | — | — | 20px | 1.5 | -0.1px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.33 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.25 | -0.32px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.17 | -0.54px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.14 | -0.88px | `--text-heading-lg` |
+| display | — | — | 48px | 1.13 | -0.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

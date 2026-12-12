@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A warm dark 'private clinic at dusk' system: coffee-black canvas (#140b00), cream typography (#fff1e0), and a single amber accent (#ffb442) that fires only on action. PP Neue Montreal carries the entire voice at weights 400 and 500 — geometric and clinical, but the cream ink and tight negative tracking on the 43–81px range give it editorial weight rather than generic SaaS feel. The defining rhythm is a shape contrast: full-pill controls (buttons, inputs, links at ~1296px radius) sit on gently squared 6px surfaces, so action elements feel pressed-in and tactile while content cards stay quiet. Restraint is the system: one chromatic accent, two font weights, compact 12px gaps, and 52px section breath that reads premium without becoming airy.
 
 ## Tokens — Colors
@@ -32,18 +34,18 @@ A warm dark 'private clinic at dusk' system: coffee-black canvas (#140b00), crea
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.12px | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| subheading | 19px | 1.4 | — | `--text-subheading` |
-| heading-sm | 22px | 1.2 | -0.05px | `--text-heading-sm` |
-| heading-lg | 35px | 1.1 | -0.21px | `--text-heading-lg` |
-| display | 43px | 1.1 | -0.3px | `--text-display` |
-| display-lg | 55px | 1.1 | -0.44px | `--text-display-lg` |
-| hero | 73px | 1 | -0.8px | `--text-hero` |
-| hero-xl | 81px | 0.8 | -1.13px | `--text-hero-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.12px | `--text-caption` |
+| body | — | — | 14px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 19px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | -0.05px | `--text-heading-sm` |
+| heading-lg | — | — | 35px | 1.1 | -0.21px | `--text-heading-lg` |
+| display | — | — | 43px | 1.1 | -0.3px | `--text-display` |
+| display-lg | — | — | 55px | 1.1 | -0.44px | `--text-display-lg` |
+| hero | — | — | 73px | 1 | -0.8px | `--text-hero` |
+| hero-xl | — | — | 81px | 0.8 | -1.13px | `--text-hero-xl` |
 
 ## Tokens — Spacing & Shapes
 

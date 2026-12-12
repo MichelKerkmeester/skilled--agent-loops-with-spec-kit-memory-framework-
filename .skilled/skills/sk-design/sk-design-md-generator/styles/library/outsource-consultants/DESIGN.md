@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Outsource Consultants operates on a stark editorial-architectural system: a warm bone-gray canvas, a single vivid indigo that detonates across full-bleed sections, and typography that swings between a grotesque sans at 160px and a mono micro-label at 10px. The aesthetic borrows from Swiss broadsides and architecture plates — large type does the heavy lifting while information is compressed into monospaced metadata. Layouts are asymmetric and generous, with sections alternating between bone and indigo rather than stacking on white. Components are borderless, almost flat, relying on scale and the indigo-on-bone contrast to create hierarchy rather than elevation, shadows, or fills. The system feels less like a SaaS dashboard and more like a printed monograph for a technical practice.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ Outsource Consultants operates on a stark editorial-architectural system: a warm
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | -0.5px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.5 | — | `--text-body-lg` |
-| subheading | 24px | 1.3 | — | `--text-subheading` |
-| heading-sm | 30px | 1.2 | — | `--text-heading-sm` |
-| heading | 36px | 1.1 | — | `--text-heading` |
-| heading-lg | 46px | 1.05 | — | `--text-heading-lg` |
-| display | 160px | 0.94 | -0.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | -0.5px | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 24px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 46px | 1.05 | — | `--text-heading-lg` |
+| display | — | — | 160px | 0.94 | -0.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

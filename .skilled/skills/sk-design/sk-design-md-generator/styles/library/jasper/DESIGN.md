@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Jasper reads like an editorial print magazine that learned to ship software. The canvas is pure white, the type is a high-contrast serif (Feature) set tight and tall, and the only structural color is a near-black midnight navy that does duty as both ink and filled button surface. Around that disciplined spine, the design opens up a toy box: pastel card backgrounds in coral, mint, sky, butter, and lilac, each carrying flat geometric illustrations on faint grid textures. The rhythm is generous — breathing room between sections, small-caps eyebrow labels above each headline, and two-button CTAs that pair a quiet outline with a confident filled action. Everything else stays out of the way: no shadows, no gradients, no decorative chrome, just ink, paper, and the occasional pop of color as functional punctuation.
 
 ## Tokens — Colors
@@ -59,16 +61,16 @@ Jasper reads like an editorial print magazine that learned to ship software. The
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1 | -0.14px | `--text-caption` |
-| body-sm | 16px | 1.2 | -0.16px | `--text-body-sm` |
-| body | 18px | 1.4 | -0.18px | `--text-body` |
-| subheading | 24px | 1.1 | -0.24px | `--text-subheading` |
-| heading-sm | 28px | 1.1 | -0.28px | `--text-heading-sm` |
-| heading | 38px | 1.1 | -0.76px | `--text-heading` |
-| heading-lg | 54px | 1.05 | -1.08px | `--text-heading-lg` |
-| display | 80px | 1 | -2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1 | -0.14px | `--text-caption` |
+| body-sm | — | — | 16px | 1.2 | -0.16px | `--text-body-sm` |
+| body | — | — | 18px | 1.4 | -0.18px | `--text-body` |
+| subheading | — | — | 24px | 1.1 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.1 | -0.28px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.1 | -0.76px | `--text-heading` |
+| heading-lg | — | — | 54px | 1.05 | -1.08px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

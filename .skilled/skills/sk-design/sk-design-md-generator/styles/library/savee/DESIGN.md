@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Savee operates in near-total darkness: an almost pure black canvas (#050505) where the only chromatic element is a single electric indigo (#1500ff) that punctuates the interface like a neon gallery light. Typography does all the heavy lifting — a single custom sans-serif used at every level, from 96px display headlines with 0.96 line-height and -0.04em tracking down to 13px captions, creating a confident editorial rhythm that feels more like a museum wall than a SaaS dashboard. Surfaces are barely distinguishable: the page canvas, elevated cards (#151515), and deeper overlays (#1e1e1e) form a near-invisible hierarchy that lets imagery and type carry the experience. The lone violet accent on the primary CTA is the only visual noise the system permits — everything else is white type on black, pill-shaped controls, and generous 64px section breathing room.
 
 ## Tokens — Colors
@@ -32,17 +34,17 @@ Savee operates in near-total darkness: an almost pure black canvas (#050505) whe
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | 0.195px | `--text-caption` |
-| body | 16px | 1.5 | 0.16px | `--text-body` |
-| body-lg | 18px | 1.38 | — | `--text-body-lg` |
-| subheading | 21px | 1.33 | — | `--text-subheading` |
-| heading-sm | 24px | 1.29 | -0.24px | `--text-heading-sm` |
-| heading | 30px | 1.25 | -0.3px | `--text-heading` |
-| heading-lg | 36px | 1.13 | -0.36px | `--text-heading-lg` |
-| display | 60px | 1 | -1.2px | `--text-display` |
-| display-lg | 96px | 0.96 | -3.84px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0.195px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.38 | 0px | `--text-body-lg` |
+| subheading | — | — | 21px | 1.33 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.29 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.25 | -0.3px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.13 | -0.36px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -1.2px | `--text-display` |
+| display-lg | — | — | 96px | 0.96 | -3.84px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -243,8 +245,10 @@ The system uses exactly two radius values: 9999px for all interactive elements (
   --tracking-body: 0.16px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.38;
+  --tracking-body-lg: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.29;
   --tracking-heading-sm: -0.24px;
@@ -333,8 +337,10 @@ The system uses exactly two radius values: 9999px for all interactive elements (
   --tracking-body: 0.16px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.38;
+  --tracking-body-lg: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.29;
   --tracking-heading-sm: -0.24px;

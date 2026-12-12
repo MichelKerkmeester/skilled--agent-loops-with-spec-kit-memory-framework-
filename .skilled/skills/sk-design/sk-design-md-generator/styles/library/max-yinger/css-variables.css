@@ -16,10 +16,13 @@
   --tracking-caption: -0.6px;
   --text-body: 16px;
   --leading-body: 20;
+  --tracking-body: 0px;
   --text-subheading: 30px;
   --leading-subheading: 34;
+  --tracking-subheading: 0px;
   --text-display: 80px;
   --leading-display: 56;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;

@@ -34,7 +34,8 @@
         "fontFamily": "ABC Diatype",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -44,7 +45,8 @@
         "fontFamily": "ABC Diatype",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -54,7 +56,8 @@
         "fontFamily": "ABC Diatype",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -64,7 +67,8 @@
         "fontFamily": "ABC Diatype",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 19px"
@@ -74,7 +78,8 @@
         "fontFamily": "ABC Diatype",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -84,7 +89,8 @@
         "fontFamily": "ABC Diatype",
         "fontSize": "21px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -94,7 +100,8 @@
         "fontFamily": "ABC Diatype",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 21px"
@@ -104,7 +111,8 @@
         "fontFamily": "ABC Diatype",
         "fontSize": "34px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 34px"
@@ -114,7 +122,8 @@
         "fontFamily": "Feature Deck",
         "fontSize": "44px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 44px"
@@ -124,7 +133,8 @@
         "fontFamily": "Feature Deck",
         "fontSize": "104px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 104px"

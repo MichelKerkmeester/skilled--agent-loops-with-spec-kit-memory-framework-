@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Preply projects a warm, confident energy built on saturated pink hero canvases, near-black typography, and white product surfaces. The visual system is deliberately loud in the top fold to express brand personality, then quiets down into a calm black-and-white catalog of tutors and content once the user moves into functional areas. Platform (a chunky, high-contrast display face) carries all headings at weight 700 with very tight tracking and line-heights, making 48–96px headlines read as solid blocks of voice rather than delicate type. Figtree handles all UI and body text at moderate weights with slightly looser tracking. Components are flat and rectangular — 4px and 8px corners are the only soft edge in the system, and shadows are nearly absent. Photography is integral: real tutor/learner portraits are cropped, slightly rotated, and layered with black text stickers, giving the brand a handmade, scrapbook-like quality that contrasts the structured grid below.
 
 ## Tokens — Colors
@@ -40,15 +42,15 @@ Preply projects a warm, confident energy built on saturated pink hero canvases, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.06px | `--text-caption` |
-| body | 16px | 1.5 | 0.16px | `--text-body` |
-| subheading | 20px | 1.4 | 0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | 0.24px | `--text-heading-sm` |
-| heading | 32px | 1.2 | 0.16px | `--text-heading` |
-| heading-lg | 48px | 1.13 | 0.24px | `--text-heading-lg` |
-| display | 64px | 1.08 | 0.32px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.06px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | 0.24px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | 0.16px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.13 | 0.24px | `--text-heading-lg` |
+| display | — | — | 64px | 1.08 | 0.32px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

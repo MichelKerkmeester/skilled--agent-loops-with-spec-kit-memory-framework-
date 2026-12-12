@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Daniel Triendl is a digital gallery wall disguised as a portfolio site. The chrome is deliberately austere — pure white canvas, black hairline borders, serif body text, a tiny avatar — so that the kaleidoscopic illustration work can carry every screen without competition. The UI behaves like a museum label: small, quiet, always secondary to the artwork it describes. Navigation is stripped to two ghost buttons and three floating pills, and the only surfaces that deviate from white are a single soft-gray tint used for those pills and the occasional tag background.
 
 ## Tokens — Colors
@@ -50,10 +52,10 @@ Daniel Triendl is a digital gallery wall disguised as a portfolio site. The chro
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | -0.1px | `--text-caption` |
-| body-sm | 14px | 1.2 | -0.14px | `--text-body-sm` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | -0.1px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | -0.14px | `--text-body-sm` |
 
 ## Tokens — Spacing & Shapes
 

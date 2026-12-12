@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apollo uses a deep-space command-center language: a near-black navy canvas anchors every major surface, a star-field line pattern reinforces the cosmic/orchestration metaphor, and one vivid orange does all the shouting. Inter at confident weights (400 for body, 600–700 for headings, 900 for hero) keeps the system feeling developer-native rather than marketing-polished. Components are oversized and generous — testimonial cards, video panels, and feature blocks all carry 24–32px radii and 48px internal padding, making the interface feel more like a product tour than a landing page. The orange #e75e15 is rationed: it colors brand name mentions, one per-screen hero accent, and the pill action button, but never decorates backgrounds or fills cards. Every transition from dark to light surfaces uses the same gray-50 (#efefef) as a neutral floor, creating a predictable rhythm of starfield-dark panels floating on a quiet gray field.
 
 ## Tokens — Colors
@@ -36,16 +38,16 @@ Apollo uses a deep-space command-center language: a near-black navy canvas ancho
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 30px | 1.3 | — | `--text-heading` |
-| heading-lg | 38px | 1.25 | — | `--text-heading-lg` |
-| display | 50px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.3 | — | `--text-heading` |
+| heading-lg | — | — | 38px | 1.25 | — | `--text-heading-lg` |
+| display | — | — | 50px | 1.1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

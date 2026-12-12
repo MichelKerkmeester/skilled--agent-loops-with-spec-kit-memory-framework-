@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ashton Bespoke operates as an editorial gallery for craftsmanship rather than a traditional website: a warm parchment canvas, one custom serif voice, and near-zero UI chrome. The entire palette collapses to stone, ink, and white with a single restrained wine note reserved for footer gravity and atmospheric emphasis. Photography carries the brand — full-bleed workshop imagery with no decorative overlay competes with nothing because the interface refuses to compete back. Generous negative space, hairline borders, and letterspaced serif headlines give every page the cadence of a printed monograph.
 
 ## Tokens — Colors
@@ -49,13 +51,13 @@ Ashton Bespoke operates as an editorial gallery for craftsmanship rather than a 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 15px | 1.1 | 0.32px | `--text-body-sm` |
-| subheading | 18px | 1.3 | — | `--text-subheading` |
-| heading | 32px | 1.1 | 0.54px | `--text-heading` |
-| heading-lg | 46px | 1.1 | 1.01px | `--text-heading-lg` |
-| display | 60px | 1.1 | 1.86px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 15px | 1.1 | 0.32px | `--text-body-sm` |
+| subheading | — | — | 18px | 1.3 | — | `--text-subheading` |
+| heading | — | — | 32px | 1.1 | 0.54px | `--text-heading` |
+| heading-lg | — | — | 46px | 1.1 | 1.01px | `--text-heading-lg` |
+| display | — | — | 60px | 1.1 | 1.86px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

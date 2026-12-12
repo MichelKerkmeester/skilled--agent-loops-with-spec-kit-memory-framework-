@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Allbirds runs on quiet, natural confidence — a near-totally achromatic canvas punctuated by warm sand (#e0dacf) and muted earth tones lifted directly from the product photography. The UI stays out of the product's way: white surfaces, hairline borders, uppercase tracking-heavy nav, and pill-shaped controls that feel like physical buttons rather than web elements. Self Modern (a custom serif) is reserved for the few moments of editorial weight — hero headlines and collection names — while Geograph carries every label, body line, and button at three disciplined weights. Category cards become the color system: each one takes its background swatch from the product it features, turning the navigation into a living Pantone deck.
 
 ## Tokens — Colors
@@ -47,14 +49,14 @@ Allbirds runs on quiet, natural confidence — a near-totally achromatic canvas 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.25 | 0.3px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.35px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.8px | `--text-body` |
-| subheading | 20px | 1.4 | 1px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | 1.2px | `--text-heading-sm` |
-| heading | 40px | 1.2 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.25 | 0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.8px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 1px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | 1.2px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | 0px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -289,6 +291,7 @@ Geograph is the voice — it speaks in a calm, slightly tracked monotone that fe
   --tracking-heading-sm: 1.2px;
   --text-heading: 40px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -381,6 +384,7 @@ Geograph is the voice — it speaks in a calm, slightly tracked monotone that fe
   --tracking-heading-sm: 1.2px;
   --text-heading: 40px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

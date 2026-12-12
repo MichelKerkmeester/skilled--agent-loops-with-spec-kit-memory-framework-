@@ -19,14 +19,19 @@
   --tracking-caption: 0.8px;
   --text-body: 16px;
   --leading-body: 1.15;
+  --tracking-body: 0px;
   --text-subheading: 23px;
   --leading-subheading: 1.15;
+  --tracking-subheading: 0px;
   --text-heading-sm: 27px;
   --leading-heading-sm: 0.9;
+  --tracking-heading-sm: 0px;
   --text-heading: 40px;
   --leading-heading: 0.9;
+  --tracking-heading: 0px;
   --text-display: 47px;
   --leading-display: 0.87;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

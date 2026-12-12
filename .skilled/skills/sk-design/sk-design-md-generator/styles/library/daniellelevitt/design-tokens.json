@@ -39,7 +39,8 @@
         "fontFamily": "Helvetica Now Display",
         "fontSize": "10px",
         "fontWeight": 800,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -49,7 +50,8 @@
         "fontFamily": "Helvetica Now Display",
         "fontSize": "18px",
         "fontWeight": 800,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -59,7 +61,8 @@
         "fontFamily": "Helvetica Now Display",
         "fontSize": "29px",
         "fontWeight": 800,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 29px"
@@ -69,7 +72,8 @@
         "fontFamily": "Helvetica Now Display",
         "fontSize": "29px",
         "fontWeight": 800,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 29px"
@@ -79,7 +83,8 @@
         "fontFamily": "Helvetica Now Display Condensed",
         "fontSize": "72px",
         "fontWeight": 800,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 72px"

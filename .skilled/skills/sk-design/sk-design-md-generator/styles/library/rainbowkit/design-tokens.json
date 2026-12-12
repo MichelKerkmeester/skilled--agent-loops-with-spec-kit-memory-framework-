@@ -119,7 +119,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "11px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.032em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -129,7 +130,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "11px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 11px"
@@ -139,7 +141,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -149,7 +152,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -159,7 +163,8 @@
         "fontFamily": "SFMono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -169,7 +174,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -179,7 +185,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -189,7 +196,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -199,7 +207,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.022em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -209,7 +218,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -219,7 +229,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.022em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -229,7 +240,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.31
+        "lineHeight": 1.31,
+        "letterSpacing": "0.022em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -239,7 +251,8 @@
         "fontFamily": "Arial",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -249,7 +262,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -259,7 +273,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.31
+        "lineHeight": 1.31,
+        "letterSpacing": "0.022em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -269,7 +284,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "18px",
         "fontWeight": 800,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.019em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -279,7 +295,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.018em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -289,7 +306,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -299,7 +317,8 @@
         "fontFamily": "system-ui",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -309,7 +328,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -319,7 +339,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -329,7 +350,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "40px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.009em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -339,7 +361,8 @@
         "fontFamily": "SFRounded",
         "fontSize": "52px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.007em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 52px"

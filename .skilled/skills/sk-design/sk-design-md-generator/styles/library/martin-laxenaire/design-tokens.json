@@ -39,7 +39,8 @@
         "fontFamily": "Swiss",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -49,7 +50,8 @@
         "fontFamily": "Swiss",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -59,7 +61,8 @@
         "fontFamily": "MonumentExtended Regular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -69,7 +72,8 @@
         "fontFamily": "Swiss",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -79,7 +83,8 @@
         "fontFamily": "MonumentExtended UltraBold",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -89,7 +94,8 @@
         "fontFamily": "Swiss",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -99,7 +105,8 @@
         "fontFamily": "Swiss",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -109,7 +116,8 @@
         "fontFamily": "MonumentExtended UltraBold",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -119,7 +127,8 @@
         "fontFamily": "Swiss",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 21px"
@@ -129,7 +138,8 @@
         "fontFamily": "MonumentExtended Regular",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 21px"
@@ -139,7 +149,8 @@
         "fontFamily": "MonumentExtended Regular",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 21px"
@@ -149,7 +160,8 @@
         "fontFamily": "MonumentExtended Regular",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -159,7 +171,8 @@
         "fontFamily": "MonumentExtended Regular",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -169,7 +182,8 @@
         "fontFamily": "Swiss",
         "fontSize": "31px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 31px"
@@ -179,7 +193,8 @@
         "fontFamily": "MonumentExtended UltraBold",
         "fontSize": "63px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 63px"
@@ -189,7 +204,8 @@
         "fontFamily": "MonumentExtended UltraBold",
         "fontSize": "94px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 94px"
@@ -199,7 +215,8 @@
         "fontFamily": "MonumentExtended UltraBold",
         "fontSize": "105px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 105px"
@@ -209,7 +226,8 @@
         "fontFamily": "MonumentExtended UltraBold",
         "fontSize": "167px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 167px"
@@ -219,7 +237,8 @@
         "fontFamily": "MonumentExtended UltraBold",
         "fontSize": "419px",
         "fontWeight": 400,
-        "lineHeight": 0.75
+        "lineHeight": 0.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 419px"

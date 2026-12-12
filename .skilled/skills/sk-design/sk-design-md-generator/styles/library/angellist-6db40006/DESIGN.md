@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Angellist's 2024 Year in Review reads as a printed editorial annual repurposed for the web — enormous display type set in a custom sans, a single chromatic accent, and surfaces that breathe. The system runs light: warm off-white canvases carry deep teal ink, while a soft lavender punctuates highlights, badges, and the signature gradient that floods the hero headlines. Everything rounds to a pill (9999px) — buttons, tags, nav anchors, even section labels — which makes the monumental type feel approachable rather than imposing. The result is confident, restrained, and slightly literary: an annual report, not a product page.
 
 ## Tokens — Colors
@@ -46,18 +48,18 @@ Angellist's 2024 Year in Review reads as a printed editorial annual repurposed f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | -0.002px | `--text-caption` |
-| body | 16px | 1.5 | -0.004px | `--text-body` |
-| body-lg | 18px | 1.6 | -0.004px | `--text-body-lg` |
-| subheading | 20px | 1.4 | -0.004px | `--text-subheading` |
-| heading-sm | 28px | 1.25 | -0.01px | `--text-heading-sm` |
-| heading-lg | 60px | 1.1 | -0.02px | `--text-heading-lg` |
-| display | 80px | 1.05 | -0.025px | `--text-display` |
-| display-lg | 144px | 1 | -0.025px | `--text-display-lg` |
-| display-xl | 260px | 0.8 | -0.025px | `--text-display-xl` |
-| display-2xl | 288px | 0.75 | -0.025px | `--text-display-2xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | -0.002px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.004px | `--text-body` |
+| body-lg | — | — | 18px | 1.6 | -0.004px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | -0.004px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.25 | -0.01px | `--text-heading-sm` |
+| heading-lg | — | — | 60px | 1.1 | -0.02px | `--text-heading-lg` |
+| display | — | — | 80px | 1.05 | -0.025px | `--text-display` |
+| display-lg | — | — | 144px | 1 | -0.025px | `--text-display-lg` |
+| display-xl | — | — | 260px | 0.8 | -0.025px | `--text-display-xl` |
+| display-2xl | — | — | 288px | 0.75 | -0.025px | `--text-display-2xl` |
 
 ## Tokens — Spacing & Shapes
 

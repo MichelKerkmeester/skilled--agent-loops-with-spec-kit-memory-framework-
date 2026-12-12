@@ -64,7 +64,8 @@
         "fontFamily": "Poppins",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 2.27
+        "lineHeight": 2.27,
+        "letterSpacing": "0.091em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -74,7 +75,8 @@
         "fontFamily": "Raleway",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 4.08
+        "lineHeight": 4.08,
+        "letterSpacing": "0.192em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -84,7 +86,8 @@
         "fontFamily": "Poppins",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0.154em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -94,7 +97,8 @@
         "fontFamily": "Raleway",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 4.15
+        "lineHeight": 4.15,
+        "letterSpacing": "0.231em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -104,7 +108,8 @@
         "fontFamily": "Raleway",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.79
+        "lineHeight": 1.79,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -114,7 +119,8 @@
         "fontFamily": "Raleway",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -124,7 +130,8 @@
         "fontFamily": "Raleway",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -134,7 +141,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.063em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -144,7 +152,8 @@
         "fontFamily": "Raleway",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.7
+        "lineHeight": 1.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -154,7 +163,8 @@
         "fontFamily": "Poppins",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -164,7 +174,8 @@
         "fontFamily": "Poppins",
         "fontSize": "62px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.065em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 62px"

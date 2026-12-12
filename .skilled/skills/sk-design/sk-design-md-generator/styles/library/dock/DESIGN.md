@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dock operates in a sunlit, cream-warm workspace language: a soft #faf9f7 canvas replaces the usual pure-white SaaS backdrop, giving every screen a paper-like, approachable feel. Typography carries the weight — 84px Roobert display headlines sit alongside 16px body text with generous breathing room, letting the copy feel like confident printed prose rather than UI chrome. A single electric cobalt blue (#0068f9) punctuates the calm neutrals as the only interactive color: filled CTAs, active states, and links all share this vivid hue, while a secondary violet (#6736eb) appears sparingly as decorative accent. Components stay featherlight — pill-shaped buttons, hairline borders, soft elevated cards, and zero heavy shadows — so the product screenshots become the visual heroes rather than chrome around them.
 
 ## Tokens — Colors
@@ -40,17 +42,17 @@ Dock operates in a sunlit, cream-warm workspace language: a soft #faf9f7 canvas 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | 0.077px | `--text-caption` |
-| body | 16px | 1.56 | — | `--text-body` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-sm | 20px | 1.38 | — | `--text-heading-sm` |
-| heading | 24px | 1.33 | — | `--text-heading` |
-| heading-lg | 40px | 1.25 | — | `--text-heading-lg` |
-| heading-xl | 48px | 1.2 | — | `--text-heading-xl` |
-| display | 57px | 1.09 | — | `--text-display` |
-| display-lg | 84px | 1.06 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0.077px | `--text-caption` |
+| body | — | — | 16px | 1.56 | — | `--text-body` |
+| subheading | — | — | 18px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.38 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.33 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.25 | — | `--text-heading-lg` |
+| heading-xl | — | — | 48px | 1.2 | — | `--text-heading-xl` |
+| display | — | — | 57px | 1.09 | — | `--text-display` |
+| display-lg | — | — | 84px | 1.06 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

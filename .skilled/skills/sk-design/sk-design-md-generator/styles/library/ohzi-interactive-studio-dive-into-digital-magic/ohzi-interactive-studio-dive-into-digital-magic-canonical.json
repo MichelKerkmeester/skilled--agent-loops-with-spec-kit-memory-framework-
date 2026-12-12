@@ -3,7 +3,7 @@
   "uuid": "03e03554-d7aa-40da-9764-79320ecfa1d0",
   "name": "OHZI Interactive Studio / Dive into digital magic.",
   "northStar": "A glowing cube suspended in a dark gallery",
-  "capturedAt": "2026-07-18T09:27:59.417Z",
+  "capturedAt": "2026-12-12T11:48:53.759Z",
   "meta": {
     "url": "https://ohzi.io",
     "siteName": "OHZI Interactive Studio / Dive into digital magic.",
@@ -228,7 +228,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$29"
+        "content": "$2f"
       }
     ],
     "elevationPhilosophy": "No shadows, no glows, no blur. Depth is created entirely through the 3D scene's own lighting and the reflective floor effect. UI elements sit flat against the void — any elevation would compete with the central 3D object."
@@ -768,5 +768,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/e8ad18d2-6f55-486d-ae91-6d5368b7e7eb.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/66daa2e1-ed49-4e33-bdab-e3660b6cb8d3.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/03e03554-d7aa-40da-9764-79320ecfa1d0#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"OHZI Interactive Studio / Dive into digital magic. design system\",\"item\":\"https://styles.refero.design/style/03e03554-d7aa-40da-9764-79320ecfa1d0\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/03e03554-d7aa-40da-9764-79320ecfa1d0#style-reference\",\"name\":\"OHZI Interactive Studio / Dive into digital magic. design system reference\",\"headline\":\"OHZI Interactive Studio / Dive design system | Refero Styles\",\"description\":\"Explore OHZI Interactive Studio / Dive into digital magic.'s dark Agency design system: Pure White #ffffff, Void Black #000000 colors, Unbounded typography,...\",\"url\":\"https://styles.refero.design/style/03e03554-d7aa-40da-9764-79320ecfa1d0\",\"mainEntityOfPage\":\"https://styles.refero.design/style/03e03554-d7aa-40da-9764-79320ecfa1d0\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"OHZI Interactive Studio / Dive into digital magic.\",\"url\":\"https://ohzi.io\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/03e03554-d7aa-40da-9764-79320ecfa1d0#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/66daa2e1-ed49-4e33-bdab-e3660b6cb8d3.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/66daa2e1-ed49-4e33-bdab-e3660b6cb8d3.jpg\",\"caption\":\"Screenshot of OHZI Interactive Studio / Dive into digital magic.\"},\"image\":\"https://images.refero.design/styles/refero.design/image/66daa2e1-ed49-4e33-bdab-e3660b6cb8d3.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"OHZI Interactive Studio / Dive into digital magic. design system\",\"OHZI Interactive Studio / Dive into digital magic. website design\",\"OHZI Interactive Studio / Dive into digital magic. colors\",\"OHZI Interactive Studio / Dive into digital magic. typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Agency design system\",\"Pure White\",\"Void Black\",\"Carbon\",\"Fog\",\"Unbounded\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"OHZI Interactive Studio / Dive into digital magic. design system\"},{\"@type\":\"Thing\",\"name\":\"OHZI Interactive Studio / Dive into digital magic. website design\"},{\"@type\":\"Thing\",\"name\":\"OHZI Interactive Studio / Dive into digital magic. colors\"},{\"@type\":\"Thing\",\"name\":\"OHZI Interactive Studio / Dive into digital magic. typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Agency design system\"}],\"datePublished\":\"2026-04-30T02:24:01.347Z\",\"dateModified\":\"2026-04-30T02:24:01.347Z\"}]}"
+  "agentPromptGuide": null
 }

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Common operates on a graphite-and-paper economy: the canvas is near-white, structure is near-black, and everything meaningful is signalled by one of two narrow chromatic accents or a single full-spectrum gradient. Type is compact and uniform (NeueHaasUnica, tabular figures, whisper-wide tracking) so the page reads as a ledger rather than a brochure. The 6px radius is the system's only bend — nothing is fully pill, nothing is sharp. Color is rationed: blue and violet appear as thin borders, link strokes, and icon dots; the vivid spectrum is reserved for the launch card and the launch button, which together form a single ceremonial moment on an otherwise quiet page. Elevation is barely there (a 1px/5% shadow) — depth is created by hairline borders on a stacked gray surface, not by floating cards.
 
 ## Tokens — Colors
@@ -43,15 +45,15 @@ Common operates on a graphite-and-paper economy: the canvas is near-white, struc
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | 0.14px | `--text-caption` |
-| body | 16px | 1.5 | 0.16px | `--text-body` |
-| subheading | 20px | 1.4 | 0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.43 | 0.24px | `--text-heading-sm` |
-| heading | 28px | 1.17 | 0.56px | `--text-heading` |
-| heading-lg | 32px | 1.15 | 0.64px | `--text-heading-lg` |
-| display | 36px | 1 | 0.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0.14px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.43 | 0.24px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.17 | 0.56px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.15 | 0.64px | `--text-heading-lg` |
+| display | — | — | 36px | 1 | 0.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

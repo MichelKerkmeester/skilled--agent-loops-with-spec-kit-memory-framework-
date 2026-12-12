@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Stryds is a poster-scale health manifesto: a near-black void ringed by a segmented spectrum gradient, with display typography that pushes past 100px to feel like a billboard, not a dashboard. The entire palette is monochrome — one canvas tone, one text tone, one border tone — broken only by Electric Lime, the single chromatic voice that makes CTAs and active states feel switched on. A massive circular gradient frame is the signature visual gesture, reappearing around hero text and content blocks like a health aura. Components are minimal and pill-shaped; the design has almost no elevation, no photography, and no illustration beyond the spectrum ring itself and a floating avatar. The result is an editorial, late-night broadcast feel: bold, confrontational, and deeply opinionated about digital wellness.
 
 ## Tokens — Colors
@@ -39,17 +41,17 @@ Stryds is a poster-scale health manifesto: a near-black void ringed by a segment
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | -0.48px | `--text-caption` |
-| body | 16px | 1.25 | 0.43px | `--text-body` |
-| subheading | 21px | 1.25 | -0.15px | `--text-subheading` |
-| heading-sm | 36px | 1.2 | -0.36px | `--text-heading-sm` |
-| heading | 44px | 1.1 | -0.53px | `--text-heading` |
-| heading-lg | 78px | 1 | -1.79px | `--text-heading-lg` |
-| display | 109px | 1 | -2.83px | `--text-display` |
-| display-lg | 148px | 1 | -4px | `--text-display-lg` |
-| display-xl | 184px | 0.95 | -6.26px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | -0.48px | `--text-caption` |
+| body | — | — | 16px | 1.25 | 0.43px | `--text-body` |
+| subheading | — | — | 21px | 1.25 | -0.15px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.2 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.1 | -0.53px | `--text-heading` |
+| heading-lg | — | — | 78px | 1 | -1.79px | `--text-heading-lg` |
+| display | — | — | 109px | 1 | -2.83px | `--text-display` |
+| display-lg | — | — | 148px | 1 | -4px | `--text-display-lg` |
+| display-xl | — | — | 184px | 0.95 | -6.26px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

@@ -59,7 +59,8 @@
         "fontFamily": "Fira Mono",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -69,7 +70,8 @@
         "fontFamily": "Fira Mono",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0.182em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 11px"
@@ -79,7 +81,8 @@
         "fontFamily": "Fira Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.183em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -89,7 +92,8 @@
         "fontFamily": "Fira Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.167em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -99,7 +103,8 @@
         "fontFamily": "Fira Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -109,7 +114,8 @@
         "fontFamily": "Fira Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.008em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -119,7 +125,8 @@
         "fontFamily": "Gill Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -129,7 +136,8 @@
         "fontFamily": "Gill Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -139,7 +147,8 @@
         "fontFamily": "Fira Mono",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.007em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -149,7 +158,8 @@
         "fontFamily": "Gill Sans MT Pro",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -159,7 +169,8 @@
         "fontFamily": "Fira Mono",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.071em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -169,7 +180,8 @@
         "fontFamily": "Gill Sans",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -179,7 +191,8 @@
         "fontFamily": "Gill Sans MT Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -189,7 +202,8 @@
         "fontFamily": "Gill Sans MT Pro",
         "fontSize": "21px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -199,7 +213,8 @@
         "fontFamily": "Gill Sans MT Pro",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -209,7 +224,8 @@
         "fontFamily": "Gill Sans MT Pro",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -219,7 +235,8 @@
         "fontFamily": "Gill Sans",
         "fontSize": "33px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 33px"
@@ -229,7 +246,8 @@
         "fontFamily": "Gill Sans MT Pro",
         "fontSize": "64px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 64px"

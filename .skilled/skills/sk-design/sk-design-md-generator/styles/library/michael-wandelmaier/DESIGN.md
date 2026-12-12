@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A designer's portfolio reads as an after-hours editorial gallery: an almost-black canvas hosts oversized hairline serif headlines (Canela Web at weight 100) that fill the viewport like poster type, while three candy-coloured pill shapes — coral, apricot, grass green — sit alongside the words like adhesive labels on a curator's wall. The sans counterpart (PolySans, also weight 100) is reserved for small all-caps tags and UI chrome, set with an unusually wide 0.2em tracking that makes even 12px labels feel like printed specimen text. The page is deliberately monochrome and quiet everywhere except for those three filled pills, which function as the only bursts of colour on the entire site — used as category labels, not as actions. The only true interactive surface is a green pill with a down-arrow. There are no shadows, no gradients, no decorative borders; hierarchy is built entirely through type scale, white space, and the contrast between vast dark areas and tight white text blocks.
 
 ## Tokens — Colors
@@ -45,15 +47,15 @@ A designer's portfolio reads as an after-hours editorial gallery: an almost-blac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 2.4px | `--text-caption` |
-| body | 16px | 1.2 | — | `--text-body` |
-| subheading | 24px | 1 | — | `--text-subheading` |
-| heading-sm | 32px | 1 | 6.4px | `--text-heading-sm` |
-| heading | 40px | 1.3 | — | `--text-heading` |
-| heading-lg | 50px | 1.2 | — | `--text-heading-lg` |
-| display | 80px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 2.4px | `--text-caption` |
+| body | — | — | 16px | 1.2 | — | `--text-body` |
+| subheading | — | — | 24px | 1 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 1 | 6.4px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.3 | — | `--text-heading` |
+| heading-lg | — | — | 50px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 80px | 1.2 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

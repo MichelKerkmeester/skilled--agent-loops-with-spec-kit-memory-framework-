@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Switch-Lit is an editorial brutalist system printed on warm cream paper. Every structural element is drawn in a single black hairline — card edges, dividers, icon strokes, button outlines — so the page reads like a typeset manuscript where the grid itself is inked. Typography carries the personality: heavy condensed display type sits next to whisper-light flared serifs, and body copy uses a wide-tracked grotesque that feels typeset rather than typed. Accent color appears as highlighter punctuation — electric lime, cornflower, spring green — used in small swatches on cards and tags rather than as backgrounds for hero sections. The whole effect is closer to a printed literary quarterly than a SaaS product: restrained, opinionated, and deeply typographic.
 
 ## Tokens — Colors
@@ -75,15 +77,15 @@ Switch-Lit is an editorial brutalist system printed on warm cream paper. Every s
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1 | 0.363px | `--text-caption` |
-| body | 15px | 1.18 | 0.6px | `--text-body` |
-| body-lg | 18px | 1.27 | 1.206px | `--text-body-lg` |
-| subheading | 20px | 1.15 | 0.5px | `--text-subheading` |
-| heading-sm | 28px | 1.07 | -0.056px | `--text-heading-sm` |
-| heading | 57px | 1.04 | 0.114px | `--text-heading` |
-| display | 68px | 0.74 | -0.068px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1 | 0.363px | `--text-caption` |
+| body | — | — | 15px | 1.18 | 0.6px | `--text-body` |
+| body-lg | — | — | 18px | 1.27 | 1.206px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.15 | 0.5px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.07 | -0.056px | `--text-heading-sm` |
+| heading | — | — | 57px | 1.04 | 0.114px | `--text-heading` |
+| display | — | — | 68px | 0.74 | -0.068px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

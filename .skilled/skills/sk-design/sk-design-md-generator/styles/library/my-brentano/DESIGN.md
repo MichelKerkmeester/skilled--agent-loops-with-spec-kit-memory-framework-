@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 My Brentano channels a Swiss-editorial pharmacy aesthetic: warm cream canvas, one typewriter-serif display face at monumental sizes, and a single near-black ink for almost everything. The design is radical in its restraint — no shadows, no rounded cards, no accent colors, no gradient washes. Hierarchy is built through typographic scale (60px display down to 15px body) and generous negative space, not through color or elevation. Imagery is the only chromatic moment: warm product photography with beige, mustard, and burgundy tones that bleed off-frame. Components feel like printed editorial: thin horizontal rules, circular outlined arrows, and text-aligned links with no fills. Every surface sits on the same flat plane; the design is a typographic object, not a digital interface.
 
 ## Tokens — Colors
@@ -38,14 +40,14 @@ My Brentano channels a Swiss-editorial pharmacy aesthetic: warm cream canvas, on
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 15px | 1.67 | — | `--text-body-sm` |
-| body | 18px | 2.08 | — | `--text-body` |
-| subheading | 25px | 2.5 | — | `--text-subheading` |
-| heading-sm | 30px | 1.2 | — | `--text-heading-sm` |
-| display | 60px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 15px | 1.67 | — | `--text-body-sm` |
+| body | — | — | 18px | 2.08 | — | `--text-body` |
+| subheading | — | — | 25px | 2.5 | — | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | — | `--text-heading-sm` |
+| display | — | — | 60px | 1.2 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

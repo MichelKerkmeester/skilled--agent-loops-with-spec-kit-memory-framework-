@@ -22,10 +22,13 @@
   --tracking-caption: 0.04px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-heading-sm: 26px;
   --leading-heading-sm: 1;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;

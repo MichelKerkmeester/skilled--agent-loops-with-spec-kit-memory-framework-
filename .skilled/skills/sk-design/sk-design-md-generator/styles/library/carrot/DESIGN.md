@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Carrot commits to a radical single-color canvas — an electric chartreuse field that saturates the entire page and makes the brand impossible to misread. The rest of the system is deliberately stripped: black ink for type and structural elements, white for surfaces and button text, and a dark olive reserved for quiet secondary marks. Typography draws a sharp line between editorial and functional — a light-weight custom serif (Signifier at 300) carries the hero voice while DM Sans handles everything utilitarian at conversational weights. The result reads like a printed sustainability manifesto rendered as a web product: confident color, generous breathing room, zero ornament, and an almost rebellious refusal to use shadows, gradients, or rounded softness.
 
 ## Tokens — Colors
@@ -36,14 +38,14 @@ Carrot commits to a radical single-color canvas — an electric chartreuse field
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.4 | -0.16px | `--text-body-sm` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.24px | `--text-heading-sm` |
-| heading | 29px | 1.25 | -0.29px | `--text-heading` |
-| display-sm | 50px | 1.15 | -0.5px | `--text-display-sm` |
-| display | 72px | 1.15 | -0.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.4 | -0.16px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 29px | 1.25 | -0.29px | `--text-heading` |
+| display-sm | — | — | 50px | 1.15 | -0.5px | `--text-display-sm` |
+| display | — | — | 72px | 1.15 | -0.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

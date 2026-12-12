@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Foodnoms presents a sunlit nutrition-tracker marketing language: pure white canvas, oversized phone mockups as the visual anchor, and a playful chromatic vocabulary where color codes nutrients and progress. The two-tone headline convention (one color for the win word, dark graphite for the rest) makes the value proposition scannable in a glance. The system leans on a single custom display face (Aquawax Pro) with a distinctly rounded, geometric character that softens the dense data-heavy app screens. Most surfaces are flat and shadowless; a uniform 26px corner radius gives buttons, cards, and tags a friendly, pillow-like feel that makes health tracking feel approachable rather than clinical.
 
 ## Tokens — Colors
@@ -57,15 +59,15 @@ Foodnoms presents a sunlit nutrition-tracker marketing language: pure white canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| tiny | 12px | 1.2 | — | `--text-tiny` |
-| caption | 14px | 1.2 | — | `--text-caption` |
-| body-sm | 16px | 1.4 | — | `--text-body-sm` |
-| subheading | 20px | 1.8 | — | `--text-subheading` |
-| heading-sm | 22px | 1.2 | — | `--text-heading-sm` |
-| heading | 30px | 1.2 | — | `--text-heading` |
-| display | 60px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| tiny | — | — | 12px | 1.2 | — | `--text-tiny` |
+| caption | — | — | 14px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.4 | — | `--text-body-sm` |
+| subheading | — | — | 20px | 1.8 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | — | `--text-heading` |
+| display | — | — | 60px | 1.2 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

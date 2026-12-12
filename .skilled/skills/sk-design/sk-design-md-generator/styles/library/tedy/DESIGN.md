@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tedy operates in a soft pastel universe built on one disciplined trick: a near-white canvas flooded with candy-colored surface washes (lavender, mint, butter, sky) and a single hot raspberry (#fd1774) doing all the urgent work. The pink is the only saturated color in the entire system — every CTA, every action surface, every tension point comes from that one hue, with a signature raspberry-tinted shadow extending 18px below it. Typography is where the system gets unexpectedly loud: Montreal Neue hits 104px at line-height 0.90 with tracking pulled to -6.5%, producing poster-etched density that contradicts the soft surroundings — headlines are set almost on top of themselves. Radii are uniformly generous (32px on cards, 999px on buttons, nothing sharp anywhere), and the atmosphere is amplified by colored radial-gradient glows that make the white space feel lit rather than empty.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Tedy operates in a soft pastel universe built on one disciplined trick: a near-w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.45 | -0.07px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.08px | `--text-body-sm` |
-| subheading | 23px | 1.38 | -0.12px | `--text-subheading` |
-| heading-sm | 28px | 1.05 | -0.56px | `--text-heading-sm` |
-| heading | 56px | 0.98 | -1.4px | `--text-heading` |
-| heading-lg | 64px | 0.96 | -2.56px | `--text-heading-lg` |
-| display | 80px | 0.92 | -4px | `--text-display` |
-| display-xl | 104px | 0.9 | -6.76px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.45 | -0.07px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.08px | `--text-body-sm` |
+| subheading | — | — | 23px | 1.38 | -0.12px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.05 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 56px | 0.98 | -1.4px | `--text-heading` |
+| heading-lg | — | — | 64px | 0.96 | -2.56px | `--text-heading-lg` |
+| display | — | — | 80px | 0.92 | -4px | `--text-display` |
+| display-xl | — | — | 104px | 0.9 | -6.76px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

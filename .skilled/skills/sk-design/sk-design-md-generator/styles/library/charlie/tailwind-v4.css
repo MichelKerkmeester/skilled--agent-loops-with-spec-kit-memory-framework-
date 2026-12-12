@@ -13,8 +13,10 @@
   /* Typography — Scale */
   --text-body-sm: 19px;
   --leading-body-sm: 1.32;
+  --tracking-body-sm: 0px;
   --text-subheading: 40px;
   --leading-subheading: 1.08;
+  --tracking-subheading: 0px;
   --text-display: 145px;
   --leading-display: 0.7;
   --tracking-display: -29px;

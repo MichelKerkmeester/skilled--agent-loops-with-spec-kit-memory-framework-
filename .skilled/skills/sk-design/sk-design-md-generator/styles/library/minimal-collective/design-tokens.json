@@ -29,7 +29,8 @@
         "fontFamily": "PolySans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -39,7 +40,8 @@
         "fontFamily": "PolySans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -49,7 +51,8 @@
         "fontFamily": "PolySans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -59,7 +62,8 @@
         "fontFamily": "PolySans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -69,7 +73,8 @@
         "fontFamily": "PolySans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.056em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -79,7 +84,8 @@
         "fontFamily": "PolySans",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.044em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 23px"
@@ -89,7 +95,8 @@
         "fontFamily": "PolySans",
         "fontSize": "27px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.037em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 27px"
@@ -99,7 +106,8 @@
         "fontFamily": "PolySans",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.032em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -109,7 +117,8 @@
         "fontFamily": "PolySans",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -119,7 +128,8 @@
         "fontFamily": "PolySans",
         "fontSize": "50px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 50px"
@@ -129,7 +139,8 @@
         "fontFamily": "PolySans",
         "fontSize": "50px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 50px"
@@ -139,7 +150,8 @@
         "fontFamily": "PolySans",
         "fontSize": "77px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.029em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 77px"

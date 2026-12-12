@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Sunlit fruit market on white porcelain — warm orange, fresh green, and generous rounded forms"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/18944cde-ce05-46db-b6d3-b92b28388baf.jpg)
 - **Style UUID:** `1e7dae3b-cb34-4fcf-8c32-051152aebbab`
-- **Captured:** 2026-07-18T08:30:00.587Z
+- **Captured:** 2026-12-12T09:00:15.337Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `foodnoms-canonical.json`

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Zoox presents a serene, gallery-like interface where a soft sage canvas (#d3e4df) carries the entire experience, broken only by a single dark forest-green section that acts as a dramatic contrast moment. The typography system is built on two weights of a custom neo-grotesque family — a compact sans for UI and body, and a display cut for oversized headlines that stretch to 120px with near-zero letter-spacing. A single vivid teal (#64d5b3) punctuates the system: it is the only chromatic color used as a filled surface, appearing on CTA buttons and key accent zones. Everything else stays desaturated — grays, near-blacks, and that signature sage. Components feel weightless: cards use large 36px radii, shadows are nearly absent, and borders are hairline. The mood is calm futurism — a showroom, not a dashboard.
 
 ## Tokens — Colors
@@ -41,17 +43,17 @@ Zoox presents a serene, gallery-like interface where a soft sage canvas (#d3e4df
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.6px | `--text-caption` |
-| body-sm | 14px | 1.4 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.16px | `--text-body` |
-| subheading | 20px | 1.3 | -0.02px | `--text-subheading` |
-| heading-sm | 23px | 1.28 | -0.023px | `--text-heading-sm` |
-| heading | 30px | 1.25 | -0.03px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -0.04px | `--text-heading-lg` |
-| display-sm | 56px | 1.1 | — | `--text-display-sm` |
-| display | 120px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.6px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 23px | 1.28 | -0.023px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.25 | -0.03px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -0.04px | `--text-heading-lg` |
+| display-sm | — | — | 56px | 1.1 | 0px | `--text-display-sm` |
+| display | — | — | 120px | 1.1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -283,8 +285,10 @@ The conic gradient (rgb(52, 255, 197) → rgb(199, 198, 255) → rgb(167, 207, 2
   --tracking-heading-lg: -0.04px;
   --text-display-sm: 56px;
   --leading-display-sm: 1.1;
+  --tracking-display-sm: 0px;
   --text-display: 120px;
   --leading-display: 1.1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -384,8 +388,10 @@ The conic gradient (rgb(52, 255, 197) → rgb(199, 198, 255) → rgb(167, 207, 2
   --tracking-heading-lg: -0.04px;
   --text-display-sm: 56px;
   --leading-display-sm: 1.1;
+  --tracking-display-sm: 0px;
   --text-display: 120px;
   --leading-display: 1.1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

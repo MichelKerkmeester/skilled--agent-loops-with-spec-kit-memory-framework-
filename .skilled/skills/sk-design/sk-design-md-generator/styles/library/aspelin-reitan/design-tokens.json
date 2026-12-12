@@ -49,7 +49,8 @@
         "fontFamily": "ModernEra",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -59,7 +60,8 @@
         "fontFamily": "ModernEra",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -69,7 +71,8 @@
         "fontFamily": "ModernEra",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -79,7 +82,8 @@
         "fontFamily": "ModernEra",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -89,7 +93,8 @@
         "fontFamily": "ModernEra",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -99,7 +104,8 @@
         "fontFamily": "ModernEra",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -109,7 +115,8 @@
         "fontFamily": "ModernEra",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"

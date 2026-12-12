@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dia's visual language is editorial and cinematic: a pitch-black hero that erupts into a screaming human face gives way to a calm, magazine-like expanse of white space, serif display headlines, and whisper-thin type. The system lives almost entirely in black and white (4% colorfulness) with surgical chromatic accents — lime wash, golden yellow, and a sweeping spectrum gradient that reads like a rainbow scar through the page. Components are floating and weightless: glassmorphic nav pills, 9999px-radius buttons that hover above their content, 20px-radius cards with barely-there shadows. Typography does the heavy emotional work — the ultra-condensed Exposure Variable at 112px with 0.85 line-height creates headline impact through vertical compression rather than weight, while ABC Oracle at 300-400 carries body copy with editorial calm. The page breathes: 80px section gaps, generous line-heights (2.19 for body), and asymmetric layouts that refuse the standard SaaS card grid.
 
 ## Tokens — Colors
@@ -65,18 +67,18 @@ Dia's visual language is editorial and cinematic: a pitch-black hero that erupts
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| eyebrow | 13px | 1.23 | 1.3px | `--text-eyebrow` |
-| body-sm | 16px | 2.19 | — | `--text-body-sm` |
-| body | 18px | 1.5 | -0.36px | `--text-body` |
-| body-lg | 20px | 1.5 | — | `--text-body-lg` |
-| subheading | 22px | 1.36 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.72px | `--text-heading-sm` |
-| heading | 48px | 1.17 | -2.4px | `--text-heading` |
-| heading-lg | 54px | 1.11 | -2.16px | `--text-heading-lg` |
-| display | 112px | 0.85 | -3.36px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | — | `--text-caption` |
+| eyebrow | — | — | 13px | 1.23 | 1.3px | `--text-eyebrow` |
+| body-sm | — | — | 16px | 2.19 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.36px | `--text-body` |
+| body-lg | — | — | 20px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 22px | 1.36 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.17 | -2.4px | `--text-heading` |
+| heading-lg | — | — | 54px | 1.11 | -2.16px | `--text-heading-lg` |
+| display | — | — | 112px | 0.85 | -3.36px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

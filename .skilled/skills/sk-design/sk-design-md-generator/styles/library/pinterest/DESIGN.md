@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pinterest operates as a bright, gallery-lit scrapbook: white canvas, near-black text in a custom geometric sans, and one unmistakable red that acts as the only functional signal in an otherwise quiet interface. The visual rhythm is built on oversized rounded corners (16-40px), generous breathing room between elements (16-32px gaps), and a typography attitude that uses size and italic weight — not color — to create hierarchy. Secondary hues (violet, orange, blue) appear as small decorative punctuation inside illustrated cards and image treatments, never on chrome or controls. Components feel lightweight and playful: tilted photo cards, pill-shaped search and filters, a flat red CTA, and a single high-contrast accent for emphasis. The system reads as approachable discovery, not utility — surfaces stay matte, elevation stays minimal, and personality comes from layout composition rather than decoration.
 
 ## Tokens — Colors
@@ -34,16 +36,16 @@ Pinterest operates as a bright, gallery-lit scrapbook: white canvas, near-black 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | -0.44px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.52px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.59px | `--text-body` |
-| subheading | 20px | 1.4 | -0.74px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -1.18px | `--text-heading-sm` |
-| heading | 38px | 1.2 | -1.41px | `--text-heading` |
-| heading-lg | 50px | 1.1 | -1.85px | `--text-heading-lg` |
-| display | 70px | 1 | -2.59px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | -0.44px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.52px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.59px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.74px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -1.18px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.2 | -1.41px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.1 | -1.85px | `--text-heading-lg` |
+| display | — | — | 70px | 1 | -2.59px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

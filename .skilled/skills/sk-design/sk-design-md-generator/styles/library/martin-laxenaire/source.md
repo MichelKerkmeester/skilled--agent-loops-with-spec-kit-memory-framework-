@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"kinetic poster crashing through liquid color waves"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/f7a25a8c-1cb5-48b5-ac8f-412a14d8d07e.jpg)
 - **Style UUID:** `0e8db8d0-4d8f-48ac-a8e7-aaea9601e3ce`
-- **Captured:** 2026-07-18T07:30:27.009Z
+- **Captured:** 2026-12-12T08:08:23.251Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `martin-laxenaire-canonical.json`

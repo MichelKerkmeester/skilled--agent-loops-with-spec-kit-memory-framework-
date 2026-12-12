@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Lightdash operates as a calm, developer-first command center: a near-white canvas populated by slate-gray typography, subtle hairline borders, and one saturated violet (#5e4cff) that powers every interactive moment. The brand voice is confident and quiet — headlines are set in a custom geometric sans (Britti Sans) at 48–76px with aggressively tight tracking (-0.025em), making them feel architectural rather than decorative. Body copy uses Inter at 14–18px with slightly negative letter-spacing, keeping dense information readable without feeling heavy. Surfaces layer gently from #ffffff canvas to #f6f8fa sections to 12px-rounded cards, and a pixel-art violet mosaic in the hero is the only ornamental gesture — a deliberate nod to the 'code-native' identity. Components are flat and borderless-by-default; elevation is borrowed from layered rgba shadows tinted with the brand's slate (#272835) rather than neutral gray, which keeps every card visually on-brand.
 
 ## Tokens — Colors
@@ -88,16 +90,16 @@ Lightdash operates as a calm, developer-first command center: a near-white canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.14px | `--text-caption` |
-| body-sm | 14px | 1.63 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.3 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.64px | `--text-heading` |
-| heading-lg | 48px | 1.05 | -1px | `--text-heading-lg` |
-| display | 76px | 0.95 | -1.9px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.14px | `--text-caption` |
+| body-sm | — | — | 14px | 1.63 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.05 | -1px | `--text-heading-lg` |
+| display | — | — | 76px | 0.95 | -1.9px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -44,7 +44,8 @@
         "fontFamily": "Diatype",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 9px"
@@ -54,7 +55,8 @@
         "fontFamily": "Times",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -64,7 +66,8 @@
         "fontFamily": "Diatype",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 19px"
@@ -74,7 +77,8 @@
         "fontFamily": "Diatype Variable",
         "fontSize": "26px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -84,7 +88,8 @@
         "fontFamily": "Diatype Variable",
         "fontSize": "26px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"

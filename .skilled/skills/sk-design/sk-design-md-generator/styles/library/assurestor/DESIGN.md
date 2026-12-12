@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Assurestor operates as a dark-mode command console: a deep forest-green canvas (#203400) swallows the viewport while a single electric lime (#bdff00) acts as the only signal of action or emphasis — like phosphor readouts on a military terminal. The custom "Denim Ink" typeface dominates with extreme size jumps (64→86→94px) and aggressive negative tracking, producing headlines that feel carved rather than written. Surfaces layer subtly within the green family (#1b2d00 cards, #335400 elevated panels) rather than introducing grays, keeping the system chromatically disciplined. Components stay lightweight: ghost outlines replace heavy fills, generous corner radii (32px cards, 9999px pills) soften the dark density, and lime is rationed to CTAs, active dots, and one large illustrative block.
 
 ## Tokens — Colors
@@ -37,14 +39,14 @@ Assurestor operates as a dark-mode command console: a deep forest-green canvas (
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.5 | -0.32px | `--text-body-sm` |
-| body | 20px | 1.5 | -0.4px | `--text-body` |
-| subheading | 32px | 1.2 | -0.7px | `--text-subheading` |
-| heading-sm | 40px | 1.1 | -0.88px | `--text-heading-sm` |
-| heading | 64px | 1 | -1.35px | `--text-heading` |
-| display | 94px | 1 | -4.23px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.5 | -0.32px | `--text-body-sm` |
+| body | — | — | 20px | 1.5 | -0.4px | `--text-body` |
+| subheading | — | — | 32px | 1.2 | -0.7px | `--text-subheading` |
+| heading-sm | — | — | 40px | 1.1 | -0.88px | `--text-heading-sm` |
+| heading | — | — | 64px | 1 | -1.35px | `--text-heading` |
+| display | — | — | 94px | 1 | -4.23px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

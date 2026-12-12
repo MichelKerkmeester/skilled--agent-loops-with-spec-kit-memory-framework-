@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 IKEA's interface reads as a high-contrast editorial spread: near-black type on warm white, punctuated by flat yellow panels that function as built-in call-to-action zones. The system is deliberately sparse — one custom sans-serif (Noto IKEA) at just two weights (400 and 700), one 8px corner radius across every component, zero shadows, no gradients. The tightness is structural, not minimalism-as-trend: the negative letter-spacing (-0.029em at display, -0.027em at body) makes even 13px captions feel architectural. Cards are large and media-led, arranged in generous two-column blocks with gradient-to-black text overlays for legibility. The yellow #ffdb00 does all the interface work — it never decorates, it only activates.
 
 ## Tokens — Colors
@@ -31,13 +33,13 @@ IKEA's interface reads as a high-contrast editorial spread: near-black type on w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.4 | — | `--text-caption` |
-| body | 16px | 1.57 | — | `--text-body` |
-| subheading | 20px | 1.2 | -0.54px | `--text-subheading` |
-| heading | 36px | 1.08 | -0.97px | `--text-heading` |
-| display | 51px | 1 | -1.48px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.4 | — | `--text-caption` |
+| body | — | — | 16px | 1.57 | — | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.54px | `--text-subheading` |
+| heading | — | — | 36px | 1.08 | -0.97px | `--text-heading` |
+| display | — | — | 51px | 1 | -1.48px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

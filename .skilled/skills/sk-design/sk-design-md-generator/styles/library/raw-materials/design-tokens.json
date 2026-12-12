@@ -169,7 +169,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -179,7 +180,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -189,7 +191,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -199,7 +202,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -209,7 +213,8 @@
         "fontFamily": "courier new",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.07em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -219,7 +224,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -229,7 +235,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -239,7 +246,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -249,7 +257,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "14px",
         "fontWeight": 100,
-        "lineHeight": 14.69
+        "lineHeight": 14.69,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -259,7 +268,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 14.69
+        "lineHeight": 14.69,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -269,7 +279,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -279,7 +290,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -289,7 +301,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -299,7 +312,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 6.66
+        "lineHeight": 6.66,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -309,7 +323,8 @@
         "fontFamily": "Optimistic Text",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.112em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -319,7 +334,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.69
+        "lineHeight": 1.69,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 19px"
@@ -329,7 +345,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 2.08
+        "lineHeight": 2.08,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-6 at 19px"
@@ -339,7 +356,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -349,7 +367,8 @@
         "fontFamily": "KlarheitKurrent",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -359,7 +378,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -369,7 +389,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 20px"
@@ -379,7 +400,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 22px"
@@ -389,7 +411,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-6 at 23px"
@@ -399,7 +422,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl-7 at 23px"
@@ -409,7 +433,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "23px",
         "fontWeight": 500,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl-8 at 23px"
@@ -419,7 +444,8 @@
         "fontFamily": "Optimistic Text",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl-9 at 23px"
@@ -429,7 +455,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -439,7 +466,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -449,7 +477,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -459,7 +488,8 @@
         "fontFamily": "Moderat",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.084em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 24px"
@@ -469,7 +499,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-5 at 24px"
@@ -479,7 +510,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-6 at 28px"
@@ -489,7 +521,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-7 at 29px"
@@ -499,7 +532,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-8 at 29px"
@@ -509,7 +543,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-9 at 29px"
@@ -519,7 +554,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -529,7 +565,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -539,7 +576,8 @@
         "fontFamily": "KlarheitKurrent",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -549,7 +587,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 40px"
@@ -559,7 +598,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "46px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 46px"
@@ -569,7 +609,8 @@
         "fontFamily": "KlarheitKurrent",
         "fontSize": "79px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 79px"
@@ -579,7 +620,8 @@
         "fontFamily": "Optimistic Text",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 80px"
@@ -589,7 +631,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "95px",
         "fontWeight": 400,
-        "lineHeight": 1.04
+        "lineHeight": 1.04,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 95px"
@@ -599,7 +642,8 @@
         "fontFamily": "Optimistic Text",
         "fontSize": "95px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 95px"
@@ -609,7 +653,8 @@
         "fontFamily": "HTQ-Waldenburg-FettSchmal",
         "fontSize": "95px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 95px"
@@ -619,7 +664,8 @@
         "fontFamily": "RightGrotesk",
         "fontSize": "98px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 98px"
@@ -629,7 +675,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "99px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 99px"
@@ -639,7 +686,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "100px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 100px"
@@ -649,7 +697,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "100px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 100px"
@@ -659,7 +708,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "101px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-10 at 101px"
@@ -669,7 +719,8 @@
         "fontFamily": "KlarheitKurrent",
         "fontSize": "107px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-11 at 107px"
@@ -679,7 +730,8 @@
         "fontFamily": "Moderat",
         "fontSize": "120px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-12 at 120px"
@@ -689,7 +741,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "140px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-13 at 140px"
@@ -699,7 +752,8 @@
         "fontFamily": "Optimistic Text",
         "fontSize": "193px",
         "fontWeight": 100,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-14 at 193px"
@@ -709,7 +763,8 @@
         "fontFamily": "HTQ-Waldenburg-FettSchmal",
         "fontSize": "193px",
         "fontWeight": 500,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-15 at 193px"
@@ -719,7 +774,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "199px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-16 at 199px"
@@ -729,7 +785,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "199px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-17 at 199px"
@@ -739,7 +796,8 @@
         "fontFamily": "RightGrotesk",
         "fontSize": "199px",
         "fontWeight": 700,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-18 at 199px"
@@ -749,7 +807,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "200px",
         "fontWeight": 400,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-19 at 200px"
@@ -759,7 +818,8 @@
         "fontFamily": "KlarheitKurrent",
         "fontSize": "200px",
         "fontWeight": 500,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-20 at 200px"
@@ -769,7 +829,8 @@
         "fontFamily": "StabilGrotesk",
         "fontSize": "200px",
         "fontWeight": 400,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-21 at 200px"
@@ -779,7 +840,8 @@
         "fontFamily": "KlarheitKurrent",
         "fontSize": "259px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-22 at 259px"

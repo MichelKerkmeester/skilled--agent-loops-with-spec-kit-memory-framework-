@@ -109,7 +109,8 @@
         "fontFamily": "SOEHNE",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -119,7 +120,8 @@
         "fontFamily": "SOEHNE",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -129,7 +131,8 @@
         "fontFamily": "SOEHNE_IKON",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -139,7 +142,8 @@
         "fontFamily": "SOEHNE",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -149,7 +153,8 @@
         "fontFamily": "SOEHNE_IKON",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -159,7 +164,8 @@
         "fontFamily": "SOEHNE_IKON",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -169,7 +175,8 @@
         "fontFamily": "SOEHNE",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.19
+        "lineHeight": 1.19,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -179,7 +186,8 @@
         "fontFamily": "SOEHNE",
         "fontSize": "36px",
         "fontWeight": 700,
-        "lineHeight": 0.98
+        "lineHeight": 0.98,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"

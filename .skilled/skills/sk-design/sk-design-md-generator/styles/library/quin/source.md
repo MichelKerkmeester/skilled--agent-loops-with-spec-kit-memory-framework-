@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"warm cream notebook with stamped yellow ink"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/5af4d830-93e0-40a8-a4e5-02edb1db7dbc.jpg)
 - **Style UUID:** `5dc8ca28-26fe-41f2-979a-cda2669c262a`
-- **Captured:** 2026-07-18T08:40:14.723Z
+- **Captured:** 2026-12-12T09:09:15.301Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `quin-canonical.json`

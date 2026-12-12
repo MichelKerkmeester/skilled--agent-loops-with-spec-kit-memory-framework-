@@ -114,7 +114,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -124,7 +125,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -134,7 +136,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -144,7 +147,8 @@
         "fontFamily": "IBM Plex Mono",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.69
+        "lineHeight": 1.69,
+        "letterSpacing": "0.038em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -154,7 +158,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.46
+        "lineHeight": 1.46,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -164,7 +169,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -174,7 +180,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -184,7 +191,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -194,7 +202,8 @@
         "fontFamily": "IBM Plex Mono",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -204,7 +213,8 @@
         "fontFamily": "IBM Plex Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -214,7 +224,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0.043em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -224,7 +235,8 @@
         "fontFamily": "IBM Plex Mono",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 2.76
+        "lineHeight": 2.76,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -234,7 +246,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -244,7 +257,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -254,7 +268,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -264,7 +279,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -274,7 +290,8 @@
         "fontFamily": "IBM Plex Mono",
         "fontSize": "17px",
         "fontWeight": 600,
-        "lineHeight": 2.24
+        "lineHeight": 2.24,
+        "letterSpacing": "0.059em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -284,7 +301,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -294,7 +312,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "-0.009em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -304,7 +323,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -314,7 +334,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 18px"
@@ -324,7 +345,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.53
+        "lineHeight": 1.53,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-6 at 19px"
@@ -334,7 +356,8 @@
         "fontFamily": "IBM Plex Mono",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -344,7 +367,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -354,7 +378,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "22px",
         "fontWeight": 700,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 22px"
@@ -364,7 +389,8 @@
         "fontFamily": "sofia-pro",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -374,7 +400,8 @@
         "fontFamily": "p22-mackinac-pro",
         "fontSize": "30px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -384,7 +411,8 @@
         "fontFamily": "P 22 Mackinac italic",
         "fontSize": "30px",
         "fontWeight": 700,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 30px"
@@ -394,7 +422,8 @@
         "fontFamily": "P 22 Mackinac italic",
         "fontSize": "36px",
         "fontWeight": 700,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -404,7 +433,8 @@
         "fontFamily": "p22-mackinac-pro",
         "fontSize": "44px",
         "fontWeight": 400,
-        "lineHeight": 1.32
+        "lineHeight": 1.32,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 44px"
@@ -414,7 +444,8 @@
         "fontFamily": "p22-mackinac-pro",
         "fontSize": "50px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 50px"
@@ -424,7 +455,8 @@
         "fontFamily": "P 22 Mackinac italic",
         "fontSize": "50px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 50px"
@@ -434,7 +466,8 @@
         "fontFamily": "p22-mackinac-pro",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 64px"

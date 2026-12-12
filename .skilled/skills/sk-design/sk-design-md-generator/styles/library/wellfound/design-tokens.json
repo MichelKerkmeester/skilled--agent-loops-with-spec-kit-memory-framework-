@@ -74,7 +74,8 @@
         "fontFamily": "Graphik",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -84,7 +85,8 @@
         "fontFamily": "Graphik",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -94,7 +96,8 @@
         "fontFamily": "Aeonik Fono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -104,7 +107,8 @@
         "fontFamily": "Graphik",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -114,7 +118,8 @@
         "fontFamily": "Graphik",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -124,7 +129,8 @@
         "fontFamily": "Graphik",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -134,7 +140,8 @@
         "fontFamily": "Graphik",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -144,7 +151,8 @@
         "fontFamily": "Graphik",
         "fontSize": "21px",
         "fontWeight": 500,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -154,7 +162,8 @@
         "fontFamily": "Graphik",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -164,7 +173,8 @@
         "fontFamily": "Graphik",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 22px"
@@ -174,7 +184,8 @@
         "fontFamily": "Graphik",
         "fontSize": "22px",
         "fontWeight": 600,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 22px"
@@ -184,7 +195,8 @@
         "fontFamily": "Graphik",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 0.82
+        "lineHeight": 0.82,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -194,7 +206,8 @@
         "fontFamily": "Graphik",
         "fontSize": "30px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.013em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -204,7 +217,8 @@
         "fontFamily": "Graphik",
         "fontSize": "40px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -214,7 +228,8 @@
         "fontFamily": "Aeonikfono",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -224,7 +239,8 @@
         "fontFamily": "Aeonikfono",
         "fontSize": "40px",
         "fontWeight": 700,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 40px"
@@ -234,7 +250,8 @@
         "fontFamily": "Graphik",
         "fontSize": "72px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 72px"
@@ -244,7 +261,8 @@
         "fontFamily": "Graphik",
         "fontSize": "100px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 100px"

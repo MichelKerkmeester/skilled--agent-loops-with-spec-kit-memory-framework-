@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Minimal Collective operates as a pitch-black editorial canvas where every element earns its presence through restraint rather than decoration. A single geometric sans-serif at weight 400 — never heavier — carries all hierarchy; even 77px display headlines whisper instead of shout, with letter-spacing compressed to -0.056em that pulls letters into sculptural, almost overlapping forms. The interface is colorlessly austere: true black #000000 as the void, hairline white borders as the only structural language, and bordered category pills (EDITORIAL, PREMIERE, CULTURE) that function as ghost labels rather than UI affordances. Content arrives as an overlapping photographic mosaic — event documentation, art installations, studio interiors — layered against the black field without shadows, gradients, or card elevation to separate them from the canvas. The aesthetic is closer to a contemporary art publication at midnight than a typical product UI.
 
 ## Tokens — Colors
@@ -25,16 +27,16 @@ Minimal Collective operates as a pitch-black editorial canvas where every elemen
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body | 16px | 1.43 | — | `--text-body` |
-| subheading | 18px | 1.2 | -0.36px | `--text-subheading` |
-| heading-sm | 23px | 1.2 | -0.67px | `--text-heading-sm` |
-| heading | 27px | 1.2 | -0.86px | `--text-heading` |
-| heading-lg | 32px | 1 | -1.18px | `--text-heading-lg` |
-| display | 50px | 1 | -2.2px | `--text-display` |
-| display-xl | 77px | 0.9 | -4.31px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.43 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.2 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 23px | 1.2 | -0.67px | `--text-heading-sm` |
+| heading | — | — | 27px | 1.2 | -0.86px | `--text-heading` |
+| heading-lg | — | — | 32px | 1 | -1.18px | `--text-heading-lg` |
+| display | — | — | 50px | 1 | -2.2px | `--text-display` |
+| display-xl | — | — | 77px | 0.9 | -4.31px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -174,8 +176,10 @@ primary action: no distinct CTA color
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.43;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.36px;
@@ -246,8 +250,10 @@ primary action: no distinct CTA color
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.43;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.36px;

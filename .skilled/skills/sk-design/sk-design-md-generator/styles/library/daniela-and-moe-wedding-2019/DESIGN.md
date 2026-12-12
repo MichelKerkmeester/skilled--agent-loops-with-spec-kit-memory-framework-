@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A warm, editorial wedding invitation language: a blush peach canvas, two-font system (delicate serif display + clean geometric sans), and oversized organic botanical illustrations that bleed off every edge. The palette is earthy and natural — deep navy ink for text, coral-vermillion as the single warm accent for borders and interactive moments, and muted greens, mustards, and dusty pinks living inside the foliage artwork. Layout is centered, generous, and almost magazine-like, with wide tracking on small-caps labels that whisper rather than shout. Every interactive element is a full pill (200px radius), every text block breathes with 32-48px vertical rhythm, and the overall feeling is hand-illustrated, sunlit, and unhurried.
 
 ## Tokens — Colors
@@ -41,16 +43,16 @@ A warm, editorial wedding invitation language: a blush peach canvas, two-font sy
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | 2.4px | `--text-caption` |
-| body-sm | 16px | 2 | — | `--text-body-sm` |
-| body | 20px | 1.6 | — | `--text-body` |
-| subheading | 24px | 1.4 | — | `--text-subheading` |
-| heading-sm | 28px | 1.3 | — | `--text-heading-sm` |
-| heading | 36px | 1.4 | — | `--text-heading` |
-| heading-lg | 48px | 1.2 | — | `--text-heading-lg` |
-| display | 120px | 0.85 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | 2.4px | `--text-caption` |
+| body-sm | — | — | 16px | 2 | — | `--text-body-sm` |
+| body | — | — | 20px | 1.6 | — | `--text-body` |
+| subheading | — | — | 24px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.4 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 120px | 0.85 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

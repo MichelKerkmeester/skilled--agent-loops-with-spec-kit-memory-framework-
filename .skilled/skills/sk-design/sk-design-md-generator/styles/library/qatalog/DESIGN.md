@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Qatalog operates as a near-monochrome productivity canvas: white background, dark slate ink, and a restrained two-violet accent system that appears as small functional punctuation rather than broad washes. Typography is compact and confident — Plus Jakarta Sans at weights 650-700 carries headlines with tight negative tracking, while Inter handles body and UI chrome at smaller sizes. Surfaces stay flat; depth comes from dark filled cards and 9px radii, never from drop shadows. The single vivid moment is a rainbow gradient that crowns the final dark CTA section, acting as the only chromatic release across an otherwise quiet, architectural layout.
 
 ## Tokens — Colors
@@ -50,16 +52,16 @@ Qatalog operates as a near-monochrome productivity canvas: white background, dar
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| badge | 12px | 1.14 | -0.132px | `--text-badge` |
-| body-sm | 14px | 1.43 | -0.196px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.288px | `--text-body` |
-| subheading | 18px | 1.38 | -0.36px | `--text-subheading` |
-| heading-sm | 34px | 1.2 | -1.19px | `--text-heading-sm` |
-| heading | 40px | 1.15 | -1.4px | `--text-heading` |
-| heading-lg | 48px | 1.15 | -1.92px | `--text-heading-lg` |
-| display | 60px | 1.1 | -2.82px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| badge | — | — | 12px | 1.14 | -0.132px | `--text-badge` |
+| body-sm | — | — | 14px | 1.43 | -0.196px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.288px | `--text-body` |
+| subheading | — | — | 18px | 1.38 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 34px | 1.2 | -1.19px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.15 | -1.4px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.15 | -1.92px | `--text-heading-lg` |
+| display | — | — | 60px | 1.1 | -2.82px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

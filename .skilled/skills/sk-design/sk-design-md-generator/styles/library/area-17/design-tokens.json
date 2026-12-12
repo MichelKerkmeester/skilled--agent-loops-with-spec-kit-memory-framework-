@@ -74,7 +74,8 @@
         "fontFamily": "SuisseIntl",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.004em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -84,7 +85,8 @@
         "fontFamily": "ui-sans-serif",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -94,7 +96,8 @@
         "fontFamily": "SuisseIntl",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -104,7 +107,8 @@
         "fontFamily": "SuisseIntl",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -114,7 +118,8 @@
         "fontFamily": "SuisseIntl",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.013em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -124,7 +129,8 @@
         "fontFamily": "SuisseIntl",
         "fontSize": "42px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 42px"
@@ -134,7 +140,8 @@
         "fontFamily": "SuisseIntl",
         "fontSize": "55px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 55px"

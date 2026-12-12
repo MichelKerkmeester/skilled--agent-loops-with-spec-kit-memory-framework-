@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Origin presents personal finance as a nocturnal gallery: near-black canvases, whisper-weight serif display headlines at 80-96px (Lyon Display at weight 300), and chromatic feature cards that hover like illuminated color panels. Most surfaces stay quiet and monochromatic, with saturated color appearing only as full-bleed category tiles for spending, investing, and forecasting modules, and as data signals (chart lines, sparklines). Typography splits into three distinct voices: a high-contrast serif for emotive statements, a neo-grotesque sans for UI, and a monospace for uppercase technical labels and data, producing an editorial-meets-precision feel. White-on-black is the only primary action; the rest of the interface recedes into the dark.
 
 ## Tokens — Colors
@@ -75,15 +77,15 @@ Origin presents personal finance as a nocturnal gallery: near-black canvases, wh
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| mono-label | 12px | 2 | — | `--text-mono-label` |
-| body-sm | 14px | 1.67 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-lg | 38px | 0.9 | — | `--text-heading-lg` |
-| display-sm | 80px | 1 | — | `--text-display-sm` |
-| display | 96px | 0.9 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| mono-label | — | — | 12px | 2 | — | `--text-mono-label` |
+| body-sm | — | — | 14px | 1.67 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 0px | `--text-subheading` |
+| heading-lg | — | — | 38px | 0.9 | — | `--text-heading-lg` |
+| display-sm | — | — | 80px | 1 | — | `--text-display-sm` |
+| display | — | — | 96px | 0.9 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -338,6 +340,7 @@ The 800× prevalence of plain 'ease' timing for short transitions confirms the s
   --leading-body: 1.5;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-lg: 38px;
   --leading-heading-lg: 0.9;
   --text-display-sm: 80px;
@@ -444,6 +447,7 @@ The 800× prevalence of plain 'ease' timing for short transitions confirms the s
   --leading-body: 1.5;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-lg: 38px;
   --leading-heading-lg: 0.9;
   --text-display-sm: 80px;

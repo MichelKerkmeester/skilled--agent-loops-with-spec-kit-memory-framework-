@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Invisible Tech reads as an editorial sketchbook laid over graph paper: a near-pure white canvas dotted with a faint grid, scattered with loose hand-drawn vignettes (basketball players, overhead cars, a globe), and anchored by a tight two-column content rhythm. The typographic system is a deliberate duet between two custom faces — Apk Galeria carries everything human (body, headlines, quotes) with a serif-influenced rhythm and progressively tighter tracking as type scales up, while Apkpraktikal handles everything categorical as wide-tracked small caps (section eyebrows, navigation labels, tab names). The color system is almost entirely achromatic — black, graphite, and a stack of grays do 98% of the work — with exactly two chromatic accents that carry meaning: a vivid cobalt blue for wayfinding dots and a lime-chartreuse green reserved exclusively for the primary conversion action. Components are pill-shaped, borders are 1px hairlines, and the page never raises its voice with shadows or gradients — it whispers, then lets the two-tone headline (one phrase in near-black, the following phrase in mid-gray) do the dramatic work.
 
 ## Tokens — Colors
@@ -52,16 +54,16 @@ Invisible Tech reads as an editorial sketchbook laid over graph paper: a near-pu
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.48px | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.4 | -0.16px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.24px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.5px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -0.86px | `--text-heading-lg` |
-| display | 64px | 1 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.48px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.16px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.5px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -0.86px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -276,6 +278,7 @@ The two-font pairing is the brand's most distinctive choice and must be preserve
   --tracking-caption: 0.48px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --text-subheading: 18px;
@@ -375,6 +378,7 @@ The two-font pairing is the brand's most distinctive choice and must be preserve
   --tracking-caption: 0.48px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --text-subheading: 18px;

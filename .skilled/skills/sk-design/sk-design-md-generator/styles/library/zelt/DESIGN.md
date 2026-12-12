@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Zelt is a warm, editorial HR platform rendered in the register of a sunlit reading room rather than a cold enterprise dashboard. Its entire visual system rests on a cream-and-charcoal monochrome — page canvas, cards, dividers, and typography all live in desaturated warm neutrals — while a single honey-amber accent (#ffcd6d) punctuates the interface at decision points: the demo button, the get-started button, the webinar banner. Components are pill-shaped and weightless, surfaces are flat with hairline borders, and display type is set in a confident geometric sans with aggressively tight tracking. The result feels closer to a magazine spread or a design studio's landing page than to typical HR/IT software, and that warmth is the entire brand.
 
 ## Tokens — Colors
@@ -31,16 +33,16 @@ Zelt is a warm, editorial HR platform rendered in the register of a sunlit readi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | -0.03px | `--text-caption` |
-| body-sm | 14px | 1.35 | -0.05px | `--text-body-sm` |
-| body | 16px | 1.4 | -0.05px | `--text-body` |
-| subheading | 18px | 1.35 | -0.05px | `--text-subheading` |
-| heading-sm | 24px | 1.24 | -0.17px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.38px | `--text-heading` |
-| heading-lg | 43px | 1.16 | -0.86px | `--text-heading-lg` |
-| display | 76px | 1.02 | -2.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | -0.03px | `--text-caption` |
+| body-sm | — | — | 14px | 1.35 | -0.05px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | -0.05px | `--text-body` |
+| subheading | — | — | 18px | 1.35 | -0.05px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.24 | -0.17px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.38px | `--text-heading` |
+| heading-lg | — | — | 43px | 1.16 | -0.86px | `--text-heading-lg` |
+| display | — | — | 76px | 1.02 | -2.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

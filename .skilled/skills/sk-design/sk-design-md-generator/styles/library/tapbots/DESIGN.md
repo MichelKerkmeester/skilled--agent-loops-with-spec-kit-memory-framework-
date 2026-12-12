@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tapbots Ivory is a cosmic product showcase rendered in violet dusk: a near-black canvas hosts floating 3D mascots and illuminated spacecraft, with a single saturated violet threading through every interactive element. The interface is deliberately flat — no drop shadows, no card elevations, no gradients on UI surfaces — letting the 3D hero illustrations carry all visual weight while the UI itself stays quiet and spacious. Typography is exclusively the Apple system stack, which signals the product's iOS-first heritage and avoids any web-font loading delay. The layout is a single centered column that breathes generously between sections, with content maxing out well before the viewport edges. Color is used surgically: violet for links, icons, and emphasis; green and red as functional punctuation for feature headings.
 
 ## Tokens — Colors
@@ -42,15 +44,15 @@ Tapbots Ivory is a cosmic product showcase rendered in violet dusk: a near-black
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.7 | — | `--text-body` |
-| body-lg | 18px | 1.6 | — | `--text-body-lg` |
-| subheading | 21px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.3 | — | `--text-heading-sm` |
-| heading | 28px | 1.2 | — | `--text-heading` |
-| heading-lg | 32px | 1.2 | — | `--text-heading-lg` |
-| display | 36px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.7 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.6 | — | `--text-body-lg` |
+| subheading | — | — | 21px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 32px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 36px | 1.1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

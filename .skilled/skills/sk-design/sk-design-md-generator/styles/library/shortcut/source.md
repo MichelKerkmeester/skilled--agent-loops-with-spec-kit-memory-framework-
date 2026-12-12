@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"indigo ink on white paper — A whiteboard surface where one confident violet stroke does all the work."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/1ec1b3db-b11d-41c6-9229-ffc5bf0708a3.jpg)
 - **Style UUID:** `7c984a81-a08f-41a3-b790-8d4a9ed92031`
-- **Captured:** 2026-07-18T09:41:57.262Z
+- **Captured:** 2026-12-12T12:08:35.224Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `shortcut-canonical.json`

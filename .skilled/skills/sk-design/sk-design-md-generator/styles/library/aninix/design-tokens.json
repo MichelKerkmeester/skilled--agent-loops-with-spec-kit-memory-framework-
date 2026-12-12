@@ -79,7 +79,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -89,7 +90,8 @@
         "fontFamily": "system-ui",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -99,7 +101,8 @@
         "fontFamily": "P22 Mackinac Pro Medium Italic",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -109,7 +112,8 @@
         "fontFamily": "Euclid Circular A Bold",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -119,7 +123,8 @@
         "fontFamily": "system-ui",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -129,7 +134,8 @@
         "fontFamily": "Euclid Circular A Bold",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -139,7 +145,8 @@
         "fontFamily": "P22 Mackinac Pro Medium",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"

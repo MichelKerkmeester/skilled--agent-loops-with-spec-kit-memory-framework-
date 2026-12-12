@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Better Stack operates as a midnight SRE console: a near-black canvas with monochrome surfaces, hairline borders doing the work that elevation does elsewhere, and a single violet-blue accent that surfaces only on actions, links, and gradients. Typography is Helvetica Now with stylistic alternates enabled, giving headlines a crisp, engineered feel — tight tracking, medium weights, and no decorative flourishes. The interface reads like a dark IDE: borders define shapes, inset white highlights suggest depth without drop shadows, and color appears as a scarce resource to mark interactivity. Components are light, flat, and confident — rounded 16px cards, 9999px pill buttons, no heavy panels or skeuomorphic depth.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ Better Stack operates as a midnight SRE console: a near-black canvas with monoch
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.55 | -0.1px | `--text-caption` |
-| body-sm | 14px | 1.55 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.6 | -0.16px | `--text-body` |
-| subheading | 20px | 1.45 | -0.2px | `--text-subheading` |
-| heading-sm | 28px | 1.45 | -0.28px | `--text-heading-sm` |
-| heading | 36px | 1.17 | -0.36px | `--text-heading` |
-| heading-lg | 40px | 1.1 | -0.4px | `--text-heading-lg` |
-| display | 53px | 1.08 | -0.53px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.55 | -0.1px | `--text-caption` |
+| body-sm | — | — | 14px | 1.55 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.45 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.45 | -0.28px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.17 | -0.36px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | -0.4px | `--text-heading-lg` |
+| display | — | — | 53px | 1.08 | -0.53px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

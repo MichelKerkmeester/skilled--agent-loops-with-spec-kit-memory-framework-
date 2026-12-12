@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Flowmapp uses a bright, airy, almost lab-notebook language: near-pure white canvas, oversized bold black headlines, pill-shaped blue CTAs, and a constellation of small floating product mockups that act as proof rather than decoration. The system relies on a single vivid blue (#0080ff) as the only saturated signal, with everything else staying achromatic or near-gray so that color reads as action, not as noise. Shapes are aggressively rounded — cards arc at 20–32px, buttons and tags become full pills at 1600px, and the hero CTA even has a hand-drawn wavy tail that makes the primary action feel sketched rather than templated. Layout is max-width contained with generous breathing room; content is broken by small product screenshots, floating UI fragments, and a row of pastel circular icon badges that punctuate long-form copy.
 
 ## Tokens — Colors
@@ -31,17 +33,17 @@ Flowmapp uses a bright, airy, almost lab-notebook language: near-pure white canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.015px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.015px | `--text-body` |
-| subheading | 18px | 1.4 | -0.02px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.02px | `--text-heading-sm` |
-| heading | 36px | 1.14 | -0.03px | `--text-heading` |
-| heading-lg | 48px | 1.09 | -0.036px | `--text-heading-lg` |
-| display | 72px | 1 | -0.053px | `--text-display` |
-| display-xl | 118px | 0.94 | -0.06px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.015px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.015px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.14 | -0.03px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.09 | -0.036px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -0.053px | `--text-display` |
+| display-xl | — | — | 118px | 0.94 | -0.06px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -269,6 +271,7 @@ The signature button geometry is the 1600px-radius pill, but the hero CTA takes 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
   --tracking-body-sm: -0.015px;
@@ -375,6 +378,7 @@ The signature button geometry is the 1600px-radius pill, but the hero CTA takes 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
   --tracking-body-sm: -0.015px;

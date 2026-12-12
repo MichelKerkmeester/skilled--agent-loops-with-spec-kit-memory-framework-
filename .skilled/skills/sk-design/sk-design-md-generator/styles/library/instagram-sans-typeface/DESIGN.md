@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Instagram's brand/type page treats the custom Instagram Sans typeface as a physical specimen on display, not as interface chrome. The visual system alternates between two modes: full-bleed solid color panels (hot magenta and lavender) where oversized black letterforms act as both content and hero artwork, and white gallery-style text blocks with warm near-black type at comfortable sizes. The Instagram brand gradient — signal pink through plasma magenta into ultraviolet — appears once or twice as the sole decorative mark, never as a background wash. Everything breathes: 51px lateral gutters, 48–64px vertical section padding, and a 4px base unit enforce generous spacing. The design language is confident, editorial, and monochromatic where it isn't loud — color is deployed as full-bleed band, never as tint or wash.
 
 ## Tokens — Colors
@@ -47,18 +49,18 @@ Instagram's brand/type page treats the custom Instagram Sans typeface as a physi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.34 | — | `--text-caption` |
-| body | 16px | 1.34 | -0.32px | `--text-body` |
-| subheading | 24px | 1.2 | -0.48px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -0.96px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -1.2px | `--text-heading` |
-| display | 62px | 1.05 | -2.17px | `--text-display` |
-| display-lg | 72px | 1.05 | -2.52px | `--text-display-lg` |
-| display-xl | 121px | 1.05 | -4.24px | `--text-display-xl` |
-| specimen | 224px | 1 | -7.84px | `--text-specimen` |
-| specimen-mega | 389px | 1 | -13.62px | `--text-specimen-mega` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.34 | — | `--text-caption` |
+| body | — | — | 16px | 1.34 | -0.32px | `--text-body` |
+| subheading | — | — | 24px | 1.2 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -1.2px | `--text-heading` |
+| display | — | — | 62px | 1.05 | -2.17px | `--text-display` |
+| display-lg | — | — | 72px | 1.05 | -2.52px | `--text-display-lg` |
+| display-xl | — | — | 121px | 1.05 | -4.24px | `--text-display-xl` |
+| specimen | — | — | 224px | 1 | -7.84px | `--text-specimen` |
+| specimen-mega | — | — | 389px | 1 | -13.62px | `--text-specimen-mega` |
 
 ## Tokens — Spacing & Shapes
 

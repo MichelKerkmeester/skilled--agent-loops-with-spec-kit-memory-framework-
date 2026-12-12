@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apple's MacBook Pro page operates as a cinematic dark canvas: pure black backgrounds swallow everything except product photography, oversized type, and one precise blue accent. The visual grammar is restraint at extreme scale — headlines up to 80px in SF Pro Display weight 600 with negative tracking, body copy at 17px in SF Pro Text, and generous vertical breathing between sections. Color is rationed: blue (#0071e3) appears only on the primary purchase button; links adopt lighter blue (#2997ff) as functional punctuation; everything else is monochrome white-to-gray-on-black. Surfaces are defined by a 28px corner radius and zero shadows — elevation is achieved through photographic content and tonal contrast, not depth effects. The page reads like a product film: dark voids, luminous hardware, typographic calm.
 
 ## Tokens — Colors
@@ -72,16 +74,16 @@ Apple's MacBook Pro page operates as a cinematic dark canvas: pure black backgro
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.12px | `--text-caption` |
-| body-sm | 17px | 1.47 | -0.374px | `--text-body-sm` |
-| body | 21px | 1.19 | 0.231px | `--text-body` |
-| subheading | 28px | 1.14 | 0.196px | `--text-subheading` |
-| heading-sm | 40px | 1.1 | — | `--text-heading-sm` |
-| heading | 56px | 1.07 | -0.28px | `--text-heading` |
-| heading-lg | 64px | 1.06 | -0.576px | `--text-heading-lg` |
-| display | 80px | 1.05 | -1.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.12px | `--text-caption` |
+| body-sm | — | — | 17px | 1.47 | -0.374px | `--text-body-sm` |
+| body | — | — | 21px | 1.19 | 0.231px | `--text-body` |
+| subheading | — | — | 28px | 1.14 | 0.196px | `--text-subheading` |
+| heading-sm | — | — | 40px | 1.1 | 0px | `--text-heading-sm` |
+| heading | — | — | 56px | 1.07 | -0.28px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.06 | -0.576px | `--text-heading-lg` |
+| display | — | — | 80px | 1.05 | -1.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -315,6 +317,7 @@ Letter-spacing follows an inverse-size relationship: the larger the type, the mo
   --tracking-subheading: 0.196px;
   --text-heading-sm: 40px;
   --leading-heading-sm: 1.1;
+  --tracking-heading-sm: 0px;
   --text-heading: 56px;
   --leading-heading: 1.07;
   --tracking-heading: -0.28px;
@@ -419,6 +422,7 @@ Letter-spacing follows an inverse-size relationship: the larger the type, the mo
   --tracking-subheading: 0.196px;
   --text-heading-sm: 40px;
   --leading-heading-sm: 1.1;
+  --tracking-heading-sm: 0px;
   --text-heading: 56px;
   --leading-heading: 1.07;
   --tracking-heading: -0.28px;

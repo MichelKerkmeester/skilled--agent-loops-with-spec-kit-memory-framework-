@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 La puce à l'oreille reads like a children's storybook spread across warm peach paper — a playful podcast platform where chunky black slab-serif headlines anchor the page while vivid color accents and floating line-art illustrations dance around them. The visual rhythm is generous and unhurried: a soft peach canvas (#f6e0db) holds scattered doodles, pill-shaped containers float with thick black borders, and a single oversized headline (Alfa Slab One at near-120px) does the heavy lifting for brand voice. Components feel handmade rather than engineered — black-outlined white cards, 47px pill radii, no shadows, no gradients. Color is treated as a palette of crayons pulled from a single box: every hue is saturated and flat, used as decorative punctuation on surfaces, icons, and section backgrounds rather than as functional UI states. The contrast between the type's serious slab-serif weight and the whimsical illustrations creates the site's identity tension — authoritative voice, childlike delivery.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@ La puce à l'oreille reads like a children's storybook spread across warm peach 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.6 | — | `--text-body` |
-| heading-sm | 25px | 1.24 | — | `--text-heading-sm` |
-| subheading | 34px | 1.16 | — | `--text-subheading` |
-| heading | 46px | 1.09 | — | `--text-heading` |
-| heading-lg | 50px | 1.12 | — | `--text-heading-lg` |
-| display | 120px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.6 | 0px | `--text-body` |
+| heading-sm | — | — | 25px | 1.24 | 0px | `--text-heading-sm` |
+| subheading | — | — | 34px | 1.16 | 0px | `--text-subheading` |
+| heading | — | — | 46px | 1.09 | 0px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.12 | 0px | `--text-heading-lg` |
+| display | — | — | 120px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -252,18 +254,25 @@ The page is full-bleed with no fixed max-width container — content breathes fr
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-heading-sm: 25px;
   --leading-heading-sm: 1.24;
+  --tracking-heading-sm: 0px;
   --text-subheading: 34px;
   --leading-subheading: 1.16;
+  --tracking-subheading: 0px;
   --text-heading: 46px;
   --leading-heading: 1.09;
+  --tracking-heading: 0px;
   --text-heading-lg: 50px;
   --leading-heading-lg: 1.12;
+  --tracking-heading-lg: 0px;
   --text-display: 120px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -339,18 +348,25 @@ The page is full-bleed with no fixed max-width container — content breathes fr
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-heading-sm: 25px;
   --leading-heading-sm: 1.24;
+  --tracking-heading-sm: 0px;
   --text-subheading: 34px;
   --leading-subheading: 1.16;
+  --tracking-subheading: 0px;
   --text-heading: 46px;
   --leading-heading: 1.09;
+  --tracking-heading: 0px;
   --text-heading-lg: 50px;
   --leading-heading-lg: 1.12;
+  --tracking-heading-lg: 0px;
   --text-display: 120px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

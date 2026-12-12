@@ -39,7 +39,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -49,7 +50,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -59,7 +61,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -69,7 +72,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -79,7 +83,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -89,7 +94,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -99,7 +105,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -109,7 +116,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -119,7 +127,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "58px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 58px"
@@ -129,7 +138,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "115px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 115px"
@@ -139,7 +149,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "225px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 225px"
@@ -149,7 +160,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "317px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 317px"

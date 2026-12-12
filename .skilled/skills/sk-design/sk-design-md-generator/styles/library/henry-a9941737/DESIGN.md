@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Henry operates in a near-monochrome dark world: a coal-black canvas interrupted by a single dramatic landscape photograph in the hero, and absolutely nothing else competing for attention. Typography does the heavy lifting — NB International Pro at whisper-light 300 weight for headlines (including a staggering 204px display) creates editorial confidence that monochrome palettes usually can't achieve, while tight -0.02em tracking keeps even the giant display sizes from feeling loose. The interface language is deliberately quiet: pill-shaped white CTA against black, hairline warm-gray borders (the #d4d0c9 family is the only chromatic deviation from pure neutral), translucent dark surfaces stacked in barely-perceptible layers. Color is rationed — appearing only as small functional punctuation in stat numbers and product UI cards. Components are flat, border-driven, and dense rather than spacious. The whole system feels like a high-end editorial magazine that happens to sell enterprise software.
 
 ## Tokens — Colors
@@ -79,16 +81,16 @@ Henry operates in a near-monochrome dark world: a coal-black canvas interrupted 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 20px | 1.33 | -0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.64px | `--text-heading` |
-| heading-lg | 64px | 1 | -1.28px | `--text-heading-lg` |
-| display | 96px | 1 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.33 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 64px | 1 | -1.28px | `--text-heading-lg` |
+| display | — | — | 96px | 1 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -291,6 +293,7 @@ Full-bleed hero with centered text overlay on landscape photograph, then a max-w
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
   --tracking-body-sm: -0.28px;
@@ -402,6 +405,7 @@ Full-bleed hero with centered text overlay on landscape photograph, then a max-w
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
   --tracking-body-sm: -0.28px;

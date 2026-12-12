@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aptos presents a warm, editorial take on blockchain infrastructure — full-bleed color sections in muted sage, khaki, sand, and powder blue replace the typical dark-and-neon crypto visual language. A single custom serif (Season Serif) with fractional weights from 335–444 carries the entire voice, from 120px display headlines to 9px captions, with negative tracking on display and positive tracking on micro type. Layout is split-composition: left-aligned text, right-side decorative geometry. Components are flat, borderless, and weightless — 1px hairlines drawn as inset shadows do the work of dividers, and pill-shaped buttons (9999px) are the only rounded form. The aesthetic reads like a terracotta-tinted monograph about distributed systems, not a dashboard.
 
 ## Tokens — Colors
@@ -34,15 +36,15 @@ Aptos presents a warm, editorial take on blockchain infrastructure — full-blee
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.3 | -0.2px | `--text-subheading` |
-| heading | 24px | 1.25 | -0.24px | `--text-heading` |
-| heading-lg | 55px | 1.1 | -1.1px | `--text-heading-lg` |
-| display-sm | 90px | 1 | -2.7px | `--text-display-sm` |
-| display | 120px | 1 | -3.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.2px | `--text-subheading` |
+| heading | — | — | 24px | 1.25 | -0.24px | `--text-heading` |
+| heading-lg | — | — | 55px | 1.1 | -1.1px | `--text-heading-lg` |
+| display-sm | — | — | 90px | 1 | -2.7px | `--text-display-sm` |
+| display | — | — | 120px | 1 | -3.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -255,8 +257,10 @@ Sections rotate through four background colors in a deliberate sequence: Sage (#
   /* Typography — Scale */
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.2px;
@@ -347,8 +351,10 @@ Sections rotate through four background colors in a deliberate sequence: Sage (#
   /* Typography — Scale */
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.2px;

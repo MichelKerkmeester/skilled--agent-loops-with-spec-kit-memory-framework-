@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Function reads like a premium editorial wellness journal printed on warm cream paper: a serif display voice (Financier) delivers headlines with quiet authority while a humanist sans (Ftbase) carries the body language of a calm clinician. The canvas is never sterile white — every surface sits in a warm parchment range from #fef9ef to #f5eee1, and a single terracotta accent (#b05a36) punctuates actions, badges, and icon strokes like a wax seal on an apothecary label. Components are rounded generously (24px cards, 40px buttons, 9999px pills) but never feel toy-like because shadows are used sparingly and only at two elevations. Italic serif words mixed with roman serif in the same headline create a typographic rhythm that's the system's strongest signature — health tech that trusts the reader to slow down.
 
 ## Tokens — Colors
@@ -47,18 +49,18 @@ Function reads like a premium editorial wellness journal printed on warm cream p
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 12px | 1.4 | -0.28px | `--text-eyebrow` |
-| body-sm | 14px | 1.5 | -0.32px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.37px | `--text-body` |
-| body-lg | 18px | 1.4 | -0.41px | `--text-body-lg` |
-| subheading | 20px | 1.3 | -0.46px | `--text-subheading` |
-| heading | 34px | 1.15 | — | `--text-heading` |
-| heading-lg | 45px | 1.1 | — | `--text-heading-lg` |
-| display | 64px | 1 | — | `--text-display` |
-| hero | 80px | 0.95 | — | `--text-hero` |
-| display-xl | 88px | 0.9 | — | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 12px | 1.4 | -0.28px | `--text-eyebrow` |
+| body-sm | — | — | 14px | 1.5 | -0.32px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.37px | `--text-body` |
+| body-lg | — | — | 18px | 1.4 | -0.41px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.3 | -0.46px | `--text-subheading` |
+| heading | — | — | 34px | 1.15 | — | `--text-heading` |
+| heading-lg | — | — | 45px | 1.1 | — | `--text-heading-lg` |
+| display | — | — | 64px | 1 | — | `--text-display` |
+| hero | — | — | 80px | 0.95 | — | `--text-hero` |
+| display-xl | — | — | 88px | 0.9 | — | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

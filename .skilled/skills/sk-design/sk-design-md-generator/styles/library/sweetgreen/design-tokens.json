@@ -74,7 +74,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -84,7 +85,8 @@
         "fontFamily": "SweetSansText-Regular",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -94,7 +96,8 @@
         "fontFamily": "SweetSansText-Regular",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -104,7 +107,8 @@
         "fontFamily": "SweetSansText-Regular",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -114,7 +118,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 2.64
+        "lineHeight": 2.64,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -124,7 +129,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -134,7 +140,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -144,7 +151,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -154,7 +162,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -164,7 +173,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -174,7 +184,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -184,7 +195,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -194,7 +206,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -204,7 +217,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -214,7 +228,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -224,7 +239,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -234,7 +250,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -244,7 +261,8 @@
         "fontFamily": "SweetSansText",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 2.21
+        "lineHeight": 2.21,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 24px"
@@ -254,7 +272,8 @@
         "fontFamily": "SweetSans",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -264,7 +283,8 @@
         "fontFamily": "Grenette",
         "fontSize": "48px",
         "fontWeight": 200,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.047em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -274,7 +294,8 @@
         "fontFamily": "SweetSans",
         "fontSize": "70px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 70px"
@@ -284,7 +305,8 @@
         "fontFamily": "SweetSans",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 80px"

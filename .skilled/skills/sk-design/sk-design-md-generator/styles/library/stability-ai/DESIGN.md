@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Stability AI is a dark-canvas creative platform with a single electric lavender accent cutting through near-black surfaces. Full-bleed editorial photography dominates the hero, with floating product UI composited over models and flora to fuse tool and output into one image. Typography is Archivo in confident weights, with display sizes tightened at low line-heights (≈0.98–1.07) so headlines stack as compact editorial blocks rather than airy marketing copy. Interaction is signaled almost entirely by the violet pulse — pill-shaped CTAs, underlined links, arrow affordances, and even footer social icons all read as the same lavender frequency. Surfaces layer subtly (#1e1e1 → #383838 → #000000) with zero decorative shadow, so depth comes from tonal shifts and generous negative space rather than elevation. Components are lightweight and confident: pill buttons, thin dividers, and muted-violet body text (#725d91) that recedes while keeping the page tonally unified.
 
 ## Tokens — Colors
@@ -47,17 +49,17 @@ Stability AI is a dark-canvas creative platform with a single electric lavender 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.56 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading-sm | 25px | 1.29 | — | `--text-heading-sm` |
-| heading | 32px | 1.2 | — | `--text-heading` |
-| heading-lg | 42px | 1.07 | — | `--text-heading-lg` |
-| display-lg | 50px | 1.05 | — | `--text-display-lg` |
-| display | 72px | 0.98 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.56 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.29 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 42px | 1.07 | — | `--text-heading-lg` |
+| display-lg | — | — | 50px | 1.05 | — | `--text-display-lg` |
+| display | — | — | 72px | 0.98 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

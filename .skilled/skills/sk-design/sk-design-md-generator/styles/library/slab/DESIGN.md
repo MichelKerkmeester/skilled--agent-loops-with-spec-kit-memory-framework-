@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Slab reads like a curated library wrapped in a midnight-wine storefront: a deep plum hero cradles white serif headlines, then opens into bright, spacious editorial layouts where serif display type meets a quiet Whitney sans-serif system. Color is rationed — nearly all of the interface is grayscale — but the single coral-red action and the wine hero create a two-temperature palette: warm authority at the edges, cool utility in the middle. The aesthetic borrows from print publishing: Sentinel's 300-weight serif whispers rather than shouts, generous whitespace around each section feels like a magazine spread, and the 6px corner radius on inputs/buttons is restrained enough to feel editorial rather than soft. Decorative circles, organic blobs, and illustrated document cards float alongside flat UI — the visual language is human and craft-forward, not corporate.
 
 ## Tokens — Colors
@@ -38,15 +40,15 @@ Slab reads like a curated library wrapped in a midnight-wine storefront: a deep 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 2px | `--text-caption` |
-| body-sm | 16px | 1.6 | — | `--text-body-sm` |
-| body | 18px | 1.67 | — | `--text-body` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 42px | 1.14 | -0.8px | `--text-heading` |
-| display | 53px | 1.24 | -5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 2px | `--text-caption` |
+| body-sm | — | — | 16px | 1.6 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.67 | — | `--text-body` |
+| subheading | — | — | 20px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 42px | 1.14 | -0.8px | `--text-heading` |
+| display | — | — | 53px | 1.24 | -5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

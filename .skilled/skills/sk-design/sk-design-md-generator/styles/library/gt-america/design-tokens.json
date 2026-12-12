@@ -79,7 +79,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -89,7 +90,8 @@
         "fontFamily": "GT America Intl Latin Subset",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -99,7 +101,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -109,7 +112,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -119,7 +123,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 0.33
+        "lineHeight": 0.33,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -129,7 +134,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -139,7 +145,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -149,7 +156,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -159,7 +167,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -169,7 +178,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -179,7 +189,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -189,7 +200,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -199,7 +211,8 @@
         "fontFamily": "GT America Japanese",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -209,7 +222,8 @@
         "fontFamily": "GT America Thai Loopless",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -219,7 +233,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -229,7 +244,8 @@
         "fontFamily": "GT America Contrast",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -239,7 +255,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -249,7 +266,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -259,7 +277,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -269,7 +288,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -279,7 +299,8 @@
         "fontFamily": "GT America Thai Looped",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 18px"
@@ -289,7 +310,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-6 at 18px"
@@ -299,7 +321,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-7 at 18px"
@@ -309,7 +332,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -319,7 +343,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -329,7 +354,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -339,7 +365,8 @@
         "fontFamily": "GT America Intl Italic",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -349,7 +376,8 @@
         "fontFamily": "GT America Japanese",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -359,7 +387,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 32px"
@@ -369,7 +398,8 @@
         "fontFamily": "GT America TradChinese",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-4 at 32px"
@@ -379,7 +409,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -389,7 +420,8 @@
         "fontFamily": "GT America Thai Looped",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 36px"
@@ -399,7 +431,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "39px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 39px"
@@ -409,7 +442,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "54px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 54px"
@@ -419,7 +453,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "58px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 58px"
@@ -429,7 +464,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 60px"
@@ -439,7 +475,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 60px"
@@ -449,7 +486,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 60px"
@@ -459,7 +497,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "65px",
         "fontWeight": 400,
-        "lineHeight": 0.22
+        "lineHeight": 0.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 65px"
@@ -469,7 +508,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "65px",
         "fontWeight": 400,
-        "lineHeight": 0.22
+        "lineHeight": 0.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 65px"
@@ -479,7 +519,8 @@
         "fontFamily": "GT America Japanese",
         "fontSize": "65px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 65px"
@@ -489,7 +530,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "65px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 65px"
@@ -499,7 +541,8 @@
         "fontFamily": "GT America SimpChinese",
         "fontSize": "65px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-10 at 65px"
@@ -509,7 +552,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "79px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-11 at 79px"
@@ -519,7 +563,8 @@
         "fontFamily": "GT America Intl Italic",
         "fontSize": "86px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-12 at 86px"
@@ -529,7 +574,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "88px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-13 at 88px"
@@ -539,7 +585,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "101px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-14 at 101px"
@@ -549,7 +596,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "101px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-15 at 101px"
@@ -559,7 +607,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "101px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-16 at 101px"
@@ -569,7 +618,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "101px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-17 at 101px"
@@ -579,7 +629,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "101px",
         "fontWeight": 400,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-18 at 101px"
@@ -589,7 +640,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "101px",
         "fontWeight": 400,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-19 at 101px"
@@ -599,7 +651,8 @@
         "fontFamily": "GT America Thai Looped",
         "fontSize": "101px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-20 at 101px"
@@ -609,7 +662,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "108px",
         "fontWeight": 400,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-21 at 108px"
@@ -619,7 +673,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "108px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-22 at 108px"
@@ -629,7 +684,8 @@
         "fontFamily": "GT America Thai Looped",
         "fontSize": "108px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-23 at 108px"
@@ -639,7 +695,8 @@
         "fontFamily": "GT America Thai Loopless",
         "fontSize": "108px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-24 at 108px"
@@ -649,7 +706,8 @@
         "fontFamily": "GT America SimpChinese",
         "fontSize": "108px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-25 at 108px"
@@ -659,7 +717,8 @@
         "fontFamily": "GT America TradChinese",
         "fontSize": "108px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-26 at 108px"
@@ -669,7 +728,8 @@
         "fontFamily": "GT America Japanese",
         "fontSize": "108px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-27 at 108px"
@@ -679,7 +739,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "115px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-28 at 115px"
@@ -689,7 +750,8 @@
         "fontFamily": "GT America Thai Looped",
         "fontSize": "115px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-29 at 115px"
@@ -699,7 +761,8 @@
         "fontFamily": "GT America Thai Loopless",
         "fontSize": "121px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-30 at 121px"
@@ -709,7 +772,8 @@
         "fontFamily": "GT America Japanese",
         "fontSize": "130px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-31 at 130px"
@@ -719,7 +783,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "130px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-32 at 130px"
@@ -729,7 +794,8 @@
         "fontFamily": "GT America TradChinese",
         "fontSize": "130px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-33 at 130px"
@@ -739,7 +805,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "135px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-34 at 135px"
@@ -749,7 +816,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "144px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-35 at 144px"
@@ -759,7 +827,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "158px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-36 at 158px"
@@ -769,7 +838,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "171px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-37 at 171px"
@@ -779,7 +849,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "171px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-38 at 171px"
@@ -789,7 +860,8 @@
         "fontFamily": "GT America Contrast",
         "fontSize": "195px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-39 at 195px"
@@ -799,7 +871,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "230px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-40 at 230px"
@@ -809,7 +882,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "255px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-41 at 255px"
@@ -819,7 +893,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "287px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-42 at 287px"
@@ -829,7 +904,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "338px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-43 at 338px"
@@ -839,7 +915,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "338px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-44 at 338px"
@@ -849,7 +926,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "338px",
         "fontWeight": 400,
-        "lineHeight": 0.74
+        "lineHeight": 0.74,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-45 at 338px"
@@ -859,7 +937,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "346px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-46 at 346px"
@@ -869,7 +948,8 @@
         "fontFamily": "GT America Intl Mono",
         "fontSize": "346px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-47 at 346px"
@@ -879,7 +959,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "346px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-48 at 346px"
@@ -889,7 +970,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "346px",
         "fontWeight": 400,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-49 at 346px"
@@ -899,7 +981,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "346px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-50 at 346px"
@@ -909,7 +992,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "346px",
         "fontWeight": 400,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-51 at 346px"
@@ -919,7 +1003,8 @@
         "fontFamily": "GT America Thai Looped",
         "fontSize": "346px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-52 at 346px"
@@ -929,7 +1014,8 @@
         "fontFamily": "GT America Thai Loopless",
         "fontSize": "346px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-53 at 346px"
@@ -939,7 +1025,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "346px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-54 at 346px"
@@ -949,7 +1036,8 @@
         "fontFamily": "GT America Japanese",
         "fontSize": "900px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-55 at 900px"
@@ -959,7 +1047,8 @@
         "fontFamily": "GT America Intl",
         "fontSize": "900px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-56 at 900px"

@@ -89,7 +89,8 @@
         "fontFamily": "bryant",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -99,7 +100,8 @@
         "fontFamily": "Geist",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -109,7 +111,8 @@
         "fontFamily": "bryant",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -119,7 +122,8 @@
         "fontFamily": "Geist",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -129,7 +133,8 @@
         "fontFamily": "Geist",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -139,7 +144,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -149,7 +155,8 @@
         "fontFamily": "Bryant",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.057em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -159,7 +166,8 @@
         "fontFamily": "Geist",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -169,7 +177,8 @@
         "fontFamily": "bryant",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -179,7 +188,8 @@
         "fontFamily": "Geist",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -189,7 +199,8 @@
         "fontFamily": "Geist",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -199,7 +210,8 @@
         "fontFamily": "Bryant",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.038em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -209,7 +221,8 @@
         "fontFamily": "Geist",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -219,7 +232,8 @@
         "fontFamily": "bryant",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -229,7 +243,8 @@
         "fontFamily": "Geist",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -239,7 +254,8 @@
         "fontFamily": "Geist",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -249,7 +265,8 @@
         "fontFamily": "Bryant",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -259,7 +276,8 @@
         "fontFamily": "Bryant",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -269,7 +287,8 @@
         "fontFamily": "Bryant",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -279,7 +298,8 @@
         "fontFamily": "Exposure-10",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -289,7 +309,8 @@
         "fontFamily": "Exposure-10",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -299,7 +320,8 @@
         "fontFamily": "Exposure-10",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 80px"

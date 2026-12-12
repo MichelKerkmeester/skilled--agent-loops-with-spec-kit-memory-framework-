@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Rainbow uses a sky-bright, toy-store visual language: pillowy rounded letterforms, candy-saturated accents, and 3D rainbow mascots floating against pastel sky backgrounds. The system is light-mode with a near-black (#0f101a) for all type and iconography, keeping a single high-contrast ink against airy white and lavender surfaces. Two chromatic CTAs — tangerine orange (#ff8a00) and hot pink (#ff54bb) — carry every primary action, paired with full-bleed multi-hue gradients in feature sections that dissolve mint, coral, lavender, and sky-blue into white. Components lean playful and chunky: 40-50px pill radii on buttons, 32px corner radii on device frames, heavy rounded display type at 80-100px with tight -0.03em tracking. The rule is bold-but-soft: large confident shapes, rounded edges everywhere, no harsh shadows or fine borders — depth comes from inset highlights and pastel washes rather than elevation.
 
 ## Tokens — Colors
@@ -73,16 +75,16 @@ Rainbow uses a sky-bright, toy-store visual language: pillowy rounded letterform
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 16px | 1.2 | -0.01px | `--text-body` |
-| body-lg | 20px | 1.2 | -0.031px | `--text-body-lg` |
-| subheading | 24px | 1.2 | -0.031px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -0.031px | `--text-heading-sm` |
-| heading | 42px | 1.1 | -0.031px | `--text-heading` |
-| heading-lg | 56px | 1.1 | -0.028px | `--text-heading-lg` |
-| display | 100px | 1 | -0.03px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body | — | — | 16px | 1.2 | -0.01px | `--text-body` |
+| body-lg | — | — | 20px | 1.2 | -0.031px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | -0.031px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -0.031px | `--text-heading-sm` |
+| heading | — | — | 42px | 1.1 | -0.031px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.1 | -0.028px | `--text-heading-lg` |
+| display | — | — | 100px | 1 | -0.03px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Deezer's visual system is a dramatic concert-poster language: a sunlit white hero dominated by a single ultra-condensed display headline, followed by dark arena sections where content floats on light card surfaces against near-black backgrounds. Typography carries the entire brand voice — a custom 700-800 weight display face with absurdly tight line-heights (0.71–0.90) that makes the hero feel like a music festival flyer, not a SaaS page. One vivid violet (#a238ff) is the only chromatic note across the system, used with discipline: filled CTAs, pill badges, and the top promotional banner. The palette is otherwise near-monochrome — stark black on white for the hero, near-black with white text for the lower arena, and a single soft lilac for subtle washes. Components are light, flat, and confident: pill-shaped buttons, thin dividers, no decorative shadows, no gradients. The rhythm alternates light/dark bands vertically to create contrast between marketing drama and product clarity.
 
 ## Tokens — Colors
@@ -40,17 +42,17 @@ Deezer's visual system is a dramatic concert-poster language: a sunlit white her
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 18 | 0.16px | `--text-caption` |
-| body-sm | 14px | 21 | — | `--text-body-sm` |
-| body | 16px | 24 | — | `--text-body` |
-| subheading | 20px | 27 | — | `--text-subheading` |
-| heading-sm | 24px | 29 | 0.1px | `--text-heading-sm` |
-| heading | 35px | 32 | 0.18px | `--text-heading` |
-| heading-lg | 56px | 67 | 0.11px | `--text-heading-lg` |
-| display | 120px | 108 | 0.48px | `--text-display` |
-| display-xl | 140px | 99 | 0.28px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 18 | 0.16px | `--text-caption` |
+| body-sm | — | — | 14px | 21 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 24 | 0px | `--text-body` |
+| subheading | — | — | 20px | 27 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 29 | 0.1px | `--text-heading-sm` |
+| heading | — | — | 35px | 32 | 0.18px | `--text-heading` |
+| heading-lg | — | — | 56px | 67 | 0.11px | `--text-heading-lg` |
+| display | — | — | 120px | 108 | 0.48px | `--text-display` |
+| display-xl | — | — | 140px | 99 | 0.28px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -258,10 +260,13 @@ The system uses exactly one chromatic color: #a238ff Signal Violet. Every other 
   --tracking-caption: 0.16px;
   --text-body-sm: 14px;
   --leading-body-sm: 21;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 24;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 27;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 29;
   --tracking-heading-sm: 0.1px;
@@ -352,10 +357,13 @@ The system uses exactly one chromatic color: #a238ff Signal Violet. Every other 
   --tracking-caption: 0.16px;
   --text-body-sm: 14px;
   --leading-body-sm: 21;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 24;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 27;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 29;
   --tracking-heading-sm: 0.1px;

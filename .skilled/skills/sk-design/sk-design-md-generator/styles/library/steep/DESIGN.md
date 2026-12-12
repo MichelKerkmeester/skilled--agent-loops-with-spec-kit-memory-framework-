@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Steep renders analytics as editorial — serif Signifier headlines float over a near-monochrome white canvas while a single warm peach accent (#fbe1d1) punctuates an otherwise achromatic system. The page reads like a product magazine spread: oversized italicized display type, generous breathing room, large soft-edged cards at 24px radius, and pill-shaped controls that sit flat against the surface. Components feel quiet and weightless — shadows are barely-there, borders are hairline, and color is rationed to functional emphasis (a peach callout card, a dark brown label on peach). The product surfaces (region tables, activation charts, AI composers) are presented as floating artifacts around the headline, not nested in a dashboard shell.
 
 ## Tokens — Colors
@@ -39,16 +41,16 @@ Steep renders analytics as editorial — serif Signifier headlines float over a 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 15px | 1.5 | — | `--text-caption` |
-| body | 17px | 1.35 | — | `--text-body` |
-| body-lg | 20px | 1.35 | — | `--text-body-lg` |
-| subheading | 22px | 1.5 | — | `--text-subheading` |
-| heading-sm | 26px | 1.18 | -0.23px | `--text-heading-sm` |
-| heading | 44px | 1.3 | -0.66px | `--text-heading` |
-| heading-lg | 64px | 1.3 | -0.96px | `--text-heading-lg` |
-| display | 90px | 1.3 | -2.25px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 15px | 1.5 | — | `--text-caption` |
+| body | — | — | 17px | 1.35 | — | `--text-body` |
+| body-lg | — | — | 20px | 1.35 | — | `--text-body-lg` |
+| subheading | — | — | 22px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.18 | -0.23px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.3 | -0.66px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.3 | -0.96px | `--text-heading-lg` |
+| display | — | — | 90px | 1.3 | -2.25px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

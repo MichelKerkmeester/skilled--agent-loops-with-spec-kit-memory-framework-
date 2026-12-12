@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apple (España) operates on a gallery principle: the product is the hero, the page is the pedestal. The system rests on a near-white canvas (#f5f5f7) that reads as infinite light, interrupted only by soft gradient washes per product section (pale blue, pale gray) that visually separate campaigns without resorting to borders. Typography is restrained, centered, and almost conversational — weight 600 headlines at 40-56px paired with weight 400 subheads create a quiet authority. The only chromatic color is a vivid blue (#0071e3) used exclusively for the filled primary action button; everything else is monochrome. Components are minimal: a 44px nav bar, pill-shaped buttons (980px radius), text links, and large product imagery that floats on the canvas with no card or shadow treatment.
 
 ## Tokens — Colors
@@ -48,15 +50,15 @@ Apple (España) operates on a gallery principle: the product is the hero, the pa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.12px | `--text-caption` |
-| body | 17px | 1.47 | -0.37px | `--text-body` |
-| subheading | 21px | 1.19 | 0.23px | `--text-subheading` |
-| heading-sm | 26px | 1.47 | -0.39px | `--text-heading-sm` |
-| heading | 34px | 1.47 | -0.37px | `--text-heading` |
-| heading-lg | 40px | 1.1 | — | `--text-heading-lg` |
-| display | 56px | 1.07 | -0.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.12px | `--text-caption` |
+| body | — | — | 17px | 1.47 | -0.37px | `--text-body` |
+| subheading | — | — | 21px | 1.19 | 0.23px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.47 | -0.39px | `--text-heading-sm` |
+| heading | — | — | 34px | 1.47 | -0.37px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | 0px | `--text-heading-lg` |
+| display | — | — | 56px | 1.07 | -0.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -288,6 +290,7 @@ Every product hero contains exactly one button pair, always centered, always in 
   --tracking-heading: -0.37px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.1;
+  --tracking-heading-lg: 0px;
   --text-display: 56px;
   --leading-display: 1.07;
   --tracking-display: -0.28px;
@@ -379,6 +382,7 @@ Every product hero contains exactly one button pair, always centered, always in 
   --tracking-heading: -0.37px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.1;
+  --tracking-heading-lg: 0px;
   --text-display: 56px;
   --leading-display: 1.07;
   --tracking-display: -0.28px;

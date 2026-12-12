@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pipe runs on a midnight editorial language: pitch-black canvas, a single warm orange brand accent, and one large-format photograph anchoring each section. The system is deliberately sparse — only one chromatic color in the entire palette, used sparingly as a switch-on signal for action and brand identity. Typography is a single-family geometric grotesque at one weight (400) doing all the work, with display sizes set at extremely tight line-heights (0.70) to feel sculpted rather than typeset. Surfaces are flat with no shadows; elevation is communicated through the single half-step from #000000 to #1a1a1a. Components are small, light, and bordered rather than filled — orange appears only when something must be acted upon. The overall effect is a darkroom where a single ember glows against graphite.
 
 ## Tokens — Colors
@@ -29,14 +31,14 @@ Pipe runs on a midnight editorial language: pitch-black canvas, a single warm or
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.06px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 32px | 1.25 | — | `--text-heading` |
-| display | 80px | 0.7 | -0.56px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.06px | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | — | `--text-heading` |
+| display | — | — | 80px | 0.7 | -0.56px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

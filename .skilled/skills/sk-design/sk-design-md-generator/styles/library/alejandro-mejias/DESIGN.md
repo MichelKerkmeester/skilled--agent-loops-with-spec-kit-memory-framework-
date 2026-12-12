@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Alejandro Mejias operates as a brutalist editorial portfolio: near-total monochrome canvases (white and deep black sections alternate) are interrupted by a single electric lime accent (#ebff00) that only appears on contact actions, time stamps, and avatar CTAs. Typography is the identity — a custom wide-compact grotesque (FK Raster Grotesk) at 32–48px carries every section heading, while IBM Plex Mono at 10–18px with aggressive positive tracking handles every label, tag, and metadata string. The signature element is a glossy 3D-rendered abstract 'A' sculpture that anchors major sections like a sculptural logo-mascot. Layout is edge-to-edge with very tight gutters, a fixed three-zone top bar (left brand, center nav, right status pill), and floating corner CTAs. Components feel architectural: sharp 4px button corners, soft 24px image corners, and occasional oversized pill radii up to 84px create deliberate contrast. The overall atmosphere is a high-design atelier's workshop log — restrained, opinionated, and unapologetically loud where it matters.
 
 ## Tokens — Colors
@@ -58,13 +60,13 @@ Alejandro Mejias operates as a brutalist editorial portfolio: near-total monochr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | 0.86px | `--text-caption` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 18px | 1.4 | -0.9px | `--text-subheading` |
-| heading-sm | 32px | 1 | 1.344px | `--text-heading-sm` |
-| heading | 48px | 1 | 2.016px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | 0.86px | `--text-caption` |
+| body | — | — | 16px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.9px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1 | 1.344px | `--text-heading-sm` |
+| heading | — | — | 48px | 1 | 2.016px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -281,6 +283,7 @@ Full-bleed edge-to-edge layout with no centered max-width container. Top bar spa
   --tracking-caption: 0.86px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.9px;
@@ -368,6 +371,7 @@ Full-bleed edge-to-edge layout with no centered max-width container. Top bar spa
   --tracking-caption: 0.86px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.9px;

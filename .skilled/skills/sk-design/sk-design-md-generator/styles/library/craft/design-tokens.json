@@ -64,7 +64,8 @@
         "fontFamily": "ABC Arizona Flare Variable",
         "fontSize": "12px",
         "fontWeight": 350,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -74,7 +75,8 @@
         "fontFamily": "ABC Arizona Flare Variable",
         "fontSize": "13px",
         "fontWeight": 350,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -84,7 +86,8 @@
         "fontFamily": "ABC Arizona Flare Variable",
         "fontSize": "15px",
         "fontWeight": 350,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -94,7 +97,8 @@
         "fontFamily": "ABC Arizona Flare Variable",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -104,7 +108,8 @@
         "fontFamily": "ABC Arizona Flare Variable",
         "fontSize": "16px",
         "fontWeight": 350,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -114,7 +119,8 @@
         "fontFamily": "ABC Arizona Flare Variable",
         "fontSize": "16px",
         "fontWeight": 350,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -124,7 +130,8 @@
         "fontFamily": "ABC Arizona Flare Variable",
         "fontSize": "16px",
         "fontWeight": 350,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -134,7 +141,8 @@
         "fontFamily": "ABC Arizona Flare Variable",
         "fontSize": "18px",
         "fontWeight": 350,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -144,7 +152,8 @@
         "fontFamily": "ABC Arizona Flare Condensed Variable",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -154,7 +163,8 @@
         "fontFamily": "ABC Arizona Flare Condensed Variable",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -164,7 +174,8 @@
         "fontFamily": "ABC Arizona Flare Condensed Variable",
         "fontSize": "26px",
         "fontWeight": 300,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -174,7 +185,8 @@
         "fontFamily": "ABC Arizona Flare Variable",
         "fontSize": "32px",
         "fontWeight": 350,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -184,7 +196,8 @@
         "fontFamily": "ABC Arizona Flare Condensed Variable",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -194,7 +207,8 @@
         "fontFamily": "ABC Arizona Flare Condensed Variable",
         "fontSize": "48px",
         "fontWeight": 300,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 48px"
@@ -204,7 +218,8 @@
         "fontFamily": "ABC Arizona Flare Condensed Variable",
         "fontSize": "48px",
         "fontWeight": 300,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 48px"
@@ -214,7 +229,8 @@
         "fontFamily": "ABC Arizona Flare Condensed Variable",
         "fontSize": "48px",
         "fontWeight": 300,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 48px"
@@ -224,7 +240,8 @@
         "fontFamily": "ABC Arizona Flare Condensed Variable",
         "fontSize": "104px",
         "fontWeight": 300,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 104px"
@@ -234,7 +251,8 @@
         "fontFamily": "ABC Arizona Flare Condensed Variable",
         "fontSize": "180px",
         "fontWeight": 300,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 180px"
@@ -244,7 +262,8 @@
         "fontFamily": "ABC Arizona Flare Condensed Variable",
         "fontSize": "180px",
         "fontWeight": 300,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 180px"

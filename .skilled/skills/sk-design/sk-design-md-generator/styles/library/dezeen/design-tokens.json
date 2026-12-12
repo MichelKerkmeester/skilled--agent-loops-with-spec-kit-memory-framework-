@@ -74,7 +74,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -84,7 +85,8 @@
         "fontFamily": "Chronicle Text G1 A",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -94,7 +96,8 @@
         "fontFamily": "Arial",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -104,7 +107,8 @@
         "fontFamily": "Chronicle Text G1 A",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -114,7 +118,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -124,7 +129,8 @@
         "fontFamily": "Chronicle Text G1 A",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -134,7 +140,8 @@
         "fontFamily": "Chronicle Text G1 A",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -144,7 +151,8 @@
         "fontFamily": "Chronicle Text G1 A",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -154,7 +162,8 @@
         "fontFamily": "Arial",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -164,7 +173,8 @@
         "fontFamily": "StandardCT",
         "fontSize": "19px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 19px"
@@ -174,7 +184,8 @@
         "fontFamily": "StandardCT",
         "fontSize": "19px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 19px"
@@ -184,7 +195,8 @@
         "fontFamily": "StandardCT",
         "fontSize": "19px",
         "fontWeight": 700,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -194,7 +206,8 @@
         "fontFamily": "StandardCT",
         "fontSize": "19px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 19px"
@@ -204,7 +217,8 @@
         "fontFamily": "StandardCT",
         "fontSize": "19px",
         "fontWeight": 700,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 19px"
@@ -214,7 +228,8 @@
         "fontFamily": "StandardCT",
         "fontSize": "27px",
         "fontWeight": 700,
-        "lineHeight": 1.37
+        "lineHeight": 1.37,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 27px"
@@ -224,7 +239,8 @@
         "fontFamily": "StandardCT",
         "fontSize": "27px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 27px"
@@ -234,7 +250,8 @@
         "fontFamily": "StandardCT",
         "fontSize": "27px",
         "fontWeight": 700,
-        "lineHeight": 0.63
+        "lineHeight": 0.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 27px"
@@ -244,7 +261,8 @@
         "fontFamily": "StandardCT",
         "fontSize": "40px",
         "fontWeight": 700,
-        "lineHeight": 0.45
+        "lineHeight": 0.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"

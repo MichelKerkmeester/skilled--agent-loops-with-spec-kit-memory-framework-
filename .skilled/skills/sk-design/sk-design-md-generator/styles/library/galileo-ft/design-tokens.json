@@ -94,7 +94,8 @@
         "fontFamily": "Plain Light",
         "fontSize": "7px",
         "fontWeight": 300,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 7px"
@@ -104,7 +105,8 @@
         "fontFamily": "Plain",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.25em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -114,7 +116,8 @@
         "fontFamily": "Plain Light",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -124,7 +127,8 @@
         "fontFamily": "Plain",
         "fontSize": "13px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -134,7 +138,8 @@
         "fontFamily": "Plain",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -144,7 +149,8 @@
         "fontFamily": "Plain",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -154,7 +160,8 @@
         "fontFamily": "Plain Light",
         "fontSize": "14px",
         "fontWeight": 300,
-        "lineHeight": 1.8
+        "lineHeight": 1.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -164,7 +171,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -174,7 +182,8 @@
         "fontFamily": "Plain",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -184,7 +193,8 @@
         "fontFamily": "Plain Ultralight",
         "fontSize": "28px",
         "fontWeight": 100,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -194,7 +204,8 @@
         "fontFamily": "Plain Ultrathin",
         "fontSize": "42px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 42px"
@@ -204,7 +215,8 @@
         "fontFamily": "Plain Ultrathin",
         "fontSize": "56px",
         "fontWeight": 100,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"
@@ -214,7 +226,8 @@
         "fontFamily": "Plain Ultrathin",
         "fontSize": "83px",
         "fontWeight": 100,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 83px"
@@ -224,7 +237,8 @@
         "fontFamily": "Plain Ultrathin",
         "fontSize": "147px",
         "fontWeight": 100,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 147px"

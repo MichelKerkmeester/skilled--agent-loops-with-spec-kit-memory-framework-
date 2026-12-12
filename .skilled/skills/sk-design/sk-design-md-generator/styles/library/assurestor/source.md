@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Electric terminal in a deep forest vault — lime phosphor on midnight olive."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/b97b75e0-3370-456a-a8ec-e8d1a08788d3.jpg)
 - **Style UUID:** `0ed40a3a-2541-4ffa-acdd-f1170858bc5d`
-- **Captured:** 2026-07-18T09:12:30.861Z
+- **Captured:** 2026-12-12T11:33:50.736Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `assurestor-canonical.json`

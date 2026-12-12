@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Scandinavian atelier on raw linen — one violet stroke of urgency inside an otherwise bone-white room."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/2f718806-ac38-4d55-b271-5f5cccf66d75.jpg)
 - **Style UUID:** `f1a690c7-234d-4ee9-9806-5790934e7043`
-- **Captured:** 2026-07-18T08:53:18.939Z
+- **Captured:** 2026-12-12T09:20:46.634Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `graf-lantz-canonical.json`

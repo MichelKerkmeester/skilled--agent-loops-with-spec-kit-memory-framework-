@@ -39,7 +39,8 @@
         "fontFamily": "BMWTypeNextLatin",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -49,7 +50,8 @@
         "fontFamily": "BMWTypeNextLatin",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -59,7 +61,8 @@
         "fontFamily": "BMWTypeNextLatin",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -69,7 +72,8 @@
         "fontFamily": "BMWTypeNextLatin",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -79,7 +83,8 @@
         "fontFamily": "BMWTypeNextLatin",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -89,7 +94,8 @@
         "fontFamily": "BMWTypeNextLatin",
         "fontSize": "18px",
         "fontWeight": 900,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -99,7 +105,8 @@
         "fontFamily": "BMWTypeNextLatin Light",
         "fontSize": "60px",
         "fontWeight": 300,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"

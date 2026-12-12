@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Superlocal reads as a printed festival poster translated to the web. The canvas is a warm eggshell cream (#fbf5e7), never clinical white — every default surface carries that risograph paper warmth. A single full-bleed electric cobalt band (#1673ff) detonates the first screen and acts as the brand's signature anchor, while a deep coffee-brown band (#3d2800) carries schedule content. Typography is dominated by a custom geometric display face (RST Reactor) that swings from a massive 172px headline with brutally tight -0.06em tracking down to 14-17px body, then jumps to positively-tracked uppercase eyebrows for the nav and captions. Controls are flat pill shapes (99px radius), the sponsor system is a sharp-cornered 6-column grid divided by hairlines, and color is rationed: most screens stay cream and monochrome, letting blue and orange erupt only on the hero and the single sunburst illustration.
 
 ## Tokens — Colors
@@ -47,14 +49,14 @@ Superlocal reads as a printed festival poster translated to the web. The canvas 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.2 | 0.5px | `--text-micro` |
-| eyebrow | 12px | 1.2 | 0.264px | `--text-eyebrow` |
-| caption | 14px | 1.41 | -0.28px | `--text-caption` |
-| body-sm | 16px | 1.6 | -0.32px | `--text-body-sm` |
-| heading | 64px | 0.9 | -3.2px | `--text-heading` |
-| display | 172px | 1 | -10.32px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.2 | 0.5px | `--text-micro` |
+| eyebrow | — | — | 12px | 1.2 | 0.264px | `--text-eyebrow` |
+| caption | — | — | 14px | 1.41 | -0.28px | `--text-caption` |
+| body-sm | — | — | 16px | 1.6 | -0.32px | `--text-body-sm` |
+| heading | — | — | 64px | 0.9 | -3.2px | `--text-heading` |
+| display | — | — | 172px | 1 | -10.32px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

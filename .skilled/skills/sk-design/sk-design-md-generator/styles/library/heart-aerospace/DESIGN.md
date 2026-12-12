@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Heart Aerospace uses a monumental-typography-over-atmospheric-sky language: the brand communicates through oversized type and full-bleed aviation photography, with almost no decorative UI chrome. The palette is nearly monochrome — a muted stratosphere purple-gray anchors atmospheric sections, a deep jetstream blue punctuates outlined actions, and black/white carry all structural weight. Every screen should feel like a single composition: type the subject, photography the environment, negative space the luxury. There are no cards, no shadows, no rounded surfaces, no gradients beyond the sky atmosphere — the design earns its restraint by letting a 156px display headline and a photograph do all the work.
 
 ## Tokens — Colors
@@ -48,11 +50,11 @@ Heart Aerospace uses a monumental-typography-over-atmospheric-sky language: the 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 18px | 1.3 | -0.18px | `--text-body` |
-| heading-sm | 46px | 1 | -0.92px | `--text-heading-sm` |
-| display | 156px | 1 | -3.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 18px | 1.3 | -0.18px | `--text-body` |
+| heading-sm | — | — | 46px | 1 | -0.92px | `--text-heading-sm` |
+| display | — | — | 156px | 1 | -3.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

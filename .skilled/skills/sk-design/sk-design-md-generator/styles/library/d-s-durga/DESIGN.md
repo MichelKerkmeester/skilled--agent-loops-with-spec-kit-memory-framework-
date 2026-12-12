@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 D.S. & Durga reads as an indie perfumery broadsheet printed on bone-white paper. The entire system is monochrome-warm: a single warm cream canvas, black ink for all type and rules, and a dusty rose secondary surface that only appears as quiet tonal shifts between bands. Typography does the heavy lifting — Sofia Pro is pushed to its extremes, with a chunky weight-800 display face at 120px serving as editorial hero headlines and a whisper-thin weight-400 for utility labels, creating dramatic size contrast that feels like a fashion magazine spread. Photography is the dominant visual element: full-bleed product shots on dark moody backdrops, torn-paper collages, and oversized object crops sit directly on the cream canvas with no card chrome or borders. Components are stripped to absolute minimum — no buttons with backgrounds, no rounded containers, no shadows; the only interactive affordance is a thin black arrow and uppercase tracked text. The site feels more like an art object or printed catalog than a typical e-commerce experience.
 
 ## Tokens — Colors
@@ -25,15 +27,15 @@ D.S. & Durga reads as an indie perfumery broadsheet printed on bone-white paper.
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.43 | 0.05px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.05px | `--text-body-sm` |
-| body | 16px | 1.27 | — | `--text-body` |
-| subheading | 18px | 1.25 | — | `--text-subheading` |
-| heading-sm | 30px | 1.22 | -0.05px | `--text-heading-sm` |
-| heading | 60px | 0.92 | -0.05px | `--text-heading` |
-| display | 120px | 0.83 | -0.05px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.43 | 0.05px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.05px | `--text-body-sm` |
+| body | — | — | 16px | 1.27 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.25 | 0px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.22 | -0.05px | `--text-heading-sm` |
+| heading | — | — | 60px | 0.92 | -0.05px | `--text-heading` |
+| display | — | — | 120px | 0.83 | -0.05px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -225,8 +227,10 @@ The type scale is deliberately bimodal: a tight cluster of small sizes (12, 14, 
   --tracking-body-sm: 0.05px;
   --text-body: 16px;
   --leading-body: 1.27;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.25;
+  --tracking-subheading: 0px;
   --text-heading-sm: 30px;
   --leading-heading-sm: 1.22;
   --tracking-heading-sm: -0.05px;
@@ -300,8 +304,10 @@ The type scale is deliberately bimodal: a tight cluster of small sizes (12, 14, 
   --tracking-body-sm: 0.05px;
   --text-body: 16px;
   --leading-body: 1.27;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.25;
+  --tracking-subheading: 0px;
   --text-heading-sm: 30px;
   --leading-heading-sm: 1.22;
   --tracking-heading-sm: -0.05px;

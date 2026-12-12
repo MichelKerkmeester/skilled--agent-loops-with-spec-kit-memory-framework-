@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 GT-America is a type specimen for its own typeface — a site that treats the letterform as the primary interface. The canvas is pure white; the navigation is a single line of black micro-type. The whole page is structured around display-size typography (up to 900px) that swallows the viewport, with the brand's signature duotone — electric blue (#0000ff) and hot orange-red (#ff3500) — used to create product illustrations, test strips, and section dividers. Everything else (spacing, components, shadows) is suppressed in favor of the type. Components are functional minimums: pill buttons, hairline inputs, no card elevation. The system feels like a type foundry press sheet printed on white stock — the letters are loud, the chrome is invisible.
 
 ## Tokens — Colors
@@ -95,18 +97,18 @@ GT-America is a type specimen for its own typeface — a site that treats the le
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.17 | 0.42px | `--text-caption` |
-| body-sm | 14px | 1.45 | 0.42px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.08px | `--text-body` |
-| body-lg | 18px | 1.6 | 0.09px | `--text-body-lg` |
-| subheading | 22px | 1.22 | -0.55px | `--text-subheading` |
-| heading-sm | 32px | 1.15 | -0.8px | `--text-heading-sm` |
-| heading | 54px | 1.11 | -1.35px | `--text-heading` |
-| heading-lg | 88px | 1 | -2.2px | `--text-heading-lg` |
-| display | 346px | 0.8 | -13.84px | `--text-display` |
-| display-xl | 900px | 0.74 | -36px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.17 | 0.42px | `--text-caption` |
+| body-sm | — | — | 14px | 1.45 | 0.42px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.08px | `--text-body` |
+| body-lg | — | — | 18px | 1.6 | 0.09px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.22 | -0.55px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.15 | -0.8px | `--text-heading-sm` |
+| heading | — | — | 54px | 1.11 | -1.35px | `--text-heading` |
+| heading-lg | — | — | 88px | 1 | -2.2px | `--text-heading-lg` |
+| display | — | — | 346px | 0.8 | -13.84px | `--text-display` |
+| display-xl | — | — | 900px | 0.74 | -36px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

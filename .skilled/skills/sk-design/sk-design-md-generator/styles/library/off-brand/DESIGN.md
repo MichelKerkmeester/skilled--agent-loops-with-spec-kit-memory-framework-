@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 OFF+BRAND. operates as a typographic architecture on warm parchment: a near-monochrome canvas (#e5e4e0) where a single custom geometric sans-serif (Ataero Retina OB) carries nearly all the expressive weight. Headlines are monumentally large (up to 103px) with tight line-height (0.80) and whisper-wide tracking, while a singular iridescent gradient sphere — yellow bleeding into pink, then blue, then dissolving into white — anchors the hero as the only chromatic event on an otherwise achromatic page. Interfaces should feel like an editorial spread: thin concentric circle ornaments, a precise 2×5 client logo grid, grid-paper project cards, and label text that tracks wide like museum signage. There are no shadows, no fills, no buttons heavier than a ghost link with a 10px radius — restraint is the entire design language.
 
 ## Tokens — Colors
@@ -28,16 +30,16 @@ OFF+BRAND. operates as a typographic architecture on warm parchment: a near-mono
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | 0.55px | `--text-caption` |
-| body-sm | 15px | 1.4 | 0.15px | `--text-body-sm` |
-| body | 18px | 1.4 | 0.23px | `--text-body` |
-| subheading | 34px | 1 | 0.44px | `--text-subheading` |
-| heading-sm | 46px | 1 | 0.6px | `--text-heading-sm` |
-| heading | 70px | 0.8 | 0.91px | `--text-heading` |
-| heading-lg | 76px | 0.8 | 0.99px | `--text-heading-lg` |
-| display | 103px | 0.8 | 1.34px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | 0.55px | `--text-caption` |
+| body-sm | — | — | 15px | 1.4 | 0.15px | `--text-body-sm` |
+| body | — | — | 18px | 1.4 | 0.23px | `--text-body` |
+| subheading | — | — | 34px | 1 | 0.44px | `--text-subheading` |
+| heading-sm | — | — | 46px | 1 | 0.6px | `--text-heading-sm` |
+| heading | — | — | 70px | 0.8 | 0.91px | `--text-heading` |
+| heading-lg | — | — | 76px | 0.8 | 0.99px | `--text-heading-lg` |
+| display | — | — | 103px | 0.8 | 1.34px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

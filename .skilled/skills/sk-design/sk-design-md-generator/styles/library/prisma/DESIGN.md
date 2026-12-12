@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Prisma uses a disciplined developer-workbench language: pure white canvas, hairline borders, and one quiet teal accent that signals action without shouting. Typography carries the brand — Mona Sans displays at 64px with 0.1em tracking create an engineered, almost blueprint-like authority, while Inter's character variants (cv01–cv10) give body text a custom-cut feel inside an otherwise standard sans. Surfaces are nearly weightless: no decorative gradients, no drop-shadow stacks, just a single 1px border at #e2e8f0 separating regions. Components are compact and functional — code blocks sit next to CTA buttons, terminal panels replace marketing illustrations, and brand color appears only when something should be clicked. The result is a page that feels like documentation and product wrapped in one surface: quiet, precise, and trusting that code speaks louder than decoration.
 
 ## Tokens — Colors
@@ -62,18 +64,18 @@ Prisma uses a disciplined developer-workbench language: pure white canvas, hairl
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 11px | 1.45 | 0.33px | `--text-micro` |
-| caption | 14px | 1.43 | 0.32px | `--text-caption` |
-| body-sm | 16px | 1.5 | 0.48px | `--text-body-sm` |
-| body | 18px | 1.39 | 0.36px | `--text-body` |
-| body-lg | 22px | 1.33 | 0.44px | `--text-body-lg` |
-| subheading | 24px | 1.33 | 0.72px | `--text-subheading` |
-| heading-sm | 30px | 1.2 | 3px | `--text-heading-sm` |
-| heading | 36px | 1.13 | 3.6px | `--text-heading` |
-| heading-lg | 40px | 1.2 | 4px | `--text-heading-lg` |
-| display | 64px | 1.13 | 6.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 11px | 1.45 | 0.33px | `--text-micro` |
+| caption | — | — | 14px | 1.43 | 0.32px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0.48px | `--text-body-sm` |
+| body | — | — | 18px | 1.39 | 0.36px | `--text-body` |
+| body-lg | — | — | 22px | 1.33 | 0.44px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.33 | 0.72px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | 3px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.13 | 3.6px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | 4px | `--text-heading-lg` |
+| display | — | — | 64px | 1.13 | 6.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

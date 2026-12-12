@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Kinfolk translates a printed art-magazine to the web: bone-white canvases, full-bleed editorial photography, and serif type that does the heavy lifting while the interface stays nearly invisible. The entire palette is monochromatic — black ink on warm off-white paper, with a single warm sage-gray (#dbded5) used as a paper-tinted section break. There are no accent colors, no filled buttons, no decorative gradients; hierarchy is built through typographic scale, whitespace, and the rhythm of image-to-text transitions. Display serif at 50–60px with -0.025em tracking carries the editorial gravitas; a single weight (400) across all families creates a deliberately quiet, consistent voice. The result is less a website than a gallery wall — the photographs and headlines are the exhibits, and the UI is the white wall around them.
 
 ## Tokens — Colors
@@ -57,15 +59,15 @@ Kinfolk translates a printed art-magazine to the web: bone-white canvases, full-
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | 0.78px | `--text-caption` |
-| body-sm | 15px | 1.5 | — | `--text-body-sm` |
-| subheading | 20px | 1.33 | — | `--text-subheading` |
-| heading-sm | 25px | 1.19 | 0.25px | `--text-heading-sm` |
-| heading | 32px | 1.16 | -0.32px | `--text-heading` |
-| heading-lg | 50px | 1.04 | -0.5px | `--text-heading-lg` |
-| display | 60px | 1 | -1.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0.78px | `--text-caption` |
+| body-sm | — | — | 15px | 1.5 | 0px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.33 | 0px | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.19 | 0.25px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.16 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.04 | -0.5px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -1.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -251,8 +253,10 @@ Every type family ships with a single registered weight (400). Visual differenti
   --tracking-caption: 0.78px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-sm: 25px;
   --leading-heading-sm: 1.19;
   --tracking-heading-sm: 0.25px;
@@ -327,8 +331,10 @@ Every type family ships with a single registered weight (400). Visual differenti
   --tracking-caption: 0.78px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-sm: 25px;
   --leading-heading-sm: 1.19;
   --tracking-heading-sm: 0.25px;

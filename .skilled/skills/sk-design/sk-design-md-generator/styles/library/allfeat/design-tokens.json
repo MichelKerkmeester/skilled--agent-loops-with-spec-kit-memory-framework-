@@ -54,7 +54,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -64,7 +65,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -74,7 +76,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -84,7 +87,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -94,7 +98,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -104,7 +109,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -114,7 +120,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -124,7 +131,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -134,7 +142,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "19px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -144,7 +153,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -154,7 +164,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -164,7 +175,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "25px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 25px"
@@ -174,7 +186,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "40px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -184,7 +197,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "54px",
         "fontWeight": 600,
-        "lineHeight": 0.87
+        "lineHeight": 0.87,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 54px"
@@ -194,7 +208,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "54px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 54px"
@@ -204,7 +219,8 @@
         "fontFamily": "TASA Orbiter",
         "fontSize": "56px",
         "fontWeight": 600,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 56px"

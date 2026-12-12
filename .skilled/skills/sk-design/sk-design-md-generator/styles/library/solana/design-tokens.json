@@ -74,7 +74,8 @@
         "fontFamily": "Dsemi",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -84,7 +85,8 @@
         "fontFamily": "DSemi",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -94,7 +96,8 @@
         "fontFamily": "Diatype",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -104,7 +107,8 @@
         "fontFamily": "Diatype",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -114,7 +118,8 @@
         "fontFamily": "Diatype",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -124,7 +129,8 @@
         "fontFamily": "Diatype",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.31
+        "lineHeight": 1.31,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -134,7 +140,8 @@
         "fontFamily": "Diatype",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -144,7 +151,8 @@
         "fontFamily": "Diatype",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -154,7 +162,8 @@
         "fontFamily": "Diatype",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -164,7 +173,8 @@
         "fontFamily": "Diatype",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -174,7 +184,8 @@
         "fontFamily": "Diatype",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -184,7 +195,8 @@
         "fontFamily": "Diatype",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -194,7 +206,8 @@
         "fontFamily": "Diatype",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 21px"
@@ -204,7 +217,8 @@
         "fontFamily": "ui-sans-serif",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 21px"
@@ -214,7 +228,8 @@
         "fontFamily": "Diatype",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -224,7 +239,8 @@
         "fontFamily": "Diatype",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -234,7 +250,8 @@
         "fontFamily": "Diatype",
         "fontSize": "28px",
         "fontWeight": 500,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 28px"
@@ -244,7 +261,8 @@
         "fontFamily": "Diatype",
         "fontSize": "36px",
         "fontWeight": 500,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -254,7 +272,8 @@
         "fontFamily": "Diatype",
         "fontSize": "40px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -264,7 +283,8 @@
         "fontFamily": "Diatype",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 40px"
@@ -274,7 +294,8 @@
         "fontFamily": "Diatype",
         "fontSize": "64px",
         "fontWeight": 500,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 64px"
@@ -284,7 +305,8 @@
         "fontFamily": "Diatype",
         "fontSize": "64px",
         "fontWeight": 300,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -294,7 +316,8 @@
         "fontFamily": "Diatype",
         "fontSize": "88px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 88px"
@@ -304,7 +327,8 @@
         "fontFamily": "Diatype",
         "fontSize": "88px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 88px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ddna is a warm earth-toned luxury system built on a single temperature of pigment: cream canvas, stone beige surfaces, dark warm-charcoal text. There is no accent color — the brand speaks through material, texture, and generous silence. Typography is uniformly weight 400 across every level, with wide tracking on small text that makes even body copy feel like a museum label. The hero is a composition of iridescent floating orbs against a peach-cream field, the only chromatic event in an otherwise monochrome world. Surfaces are flat and shadowless; depth comes from tonal layering, not elevation. Components are quiet to the point of absence — text links replace buttons, labels replace cards, and the product photography does the work that chrome would normally do.
 
 ## Tokens — Colors
@@ -34,12 +36,12 @@ ddna is a warm earth-toned luxury system built on a single temperature of pigmen
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | 0.99px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.92px | `--text-body-sm` |
-| body-lg | 17px | 1.5 | 1.12px | `--text-body-lg` |
-| heading | 30px | 1.3 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | 0.99px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.92px | `--text-body-sm` |
+| body-lg | — | — | 17px | 1.5 | 1.12px | `--text-body-lg` |
+| heading | — | — | 30px | 1.3 | 0px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -215,6 +217,7 @@ Full-bleed Warm Sand canvas, no max-width container. The hero is a viewport-heig
   --tracking-body-lg: 1.12px;
   --text-heading: 30px;
   --leading-heading: 1.3;
+  --tracking-heading: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -274,6 +277,7 @@ Full-bleed Warm Sand canvas, no max-width container. The hero is a viewport-heig
   --tracking-body-lg: 1.12px;
   --text-heading: 30px;
   --leading-heading: 1.3;
+  --tracking-heading: 0px;
 
   /* Spacing */
   --spacing-20: 20px;

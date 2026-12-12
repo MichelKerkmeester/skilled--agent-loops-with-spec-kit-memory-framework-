@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Clase bcn is an editorial gallery on a white wall: a branding agency whose portfolio reads like a museum catalogue. The interface is almost invisible — text, hairline dividers, and full-bleed project imagery do all the work. A single sans-serif (Suisse Int'l) at one weight (400) carries every element, from navigation labels to oversized project titles. Whitespace is generous and structural: project cards span the full viewport with titles and subtitles overlaid directly on photography. The only interactions are text links with arrow indicators; there are no buttons, no fills, no shadows, no decorative UI chrome. Color appears as content — individual project case studies bring their own palettes as background fills — while the chrome stays achromatic and quiet.
 
 ## Tokens — Colors
@@ -37,11 +39,11 @@ Clase bcn is an editorial gallery on a white wall: a branding agency whose portf
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 24px | 1.17 | — | `--text-caption` |
-| subheading | 28px | 1.21 | — | `--text-subheading` |
-| heading | 45px | 1.11 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 24px | 1.17 | — | `--text-caption` |
+| subheading | — | — | 28px | 1.21 | — | `--text-subheading` |
+| heading | — | — | 45px | 1.11 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

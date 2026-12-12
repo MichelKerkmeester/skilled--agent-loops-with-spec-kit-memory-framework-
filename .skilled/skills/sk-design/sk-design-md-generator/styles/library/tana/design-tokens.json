@@ -59,7 +59,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -69,7 +70,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -79,7 +81,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -89,7 +92,8 @@
         "fontFamily": "Arial",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -99,7 +103,8 @@
         "fontFamily": "tanaClassic",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -109,7 +114,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 17px"
@@ -119,7 +125,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -129,7 +136,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 18px"
@@ -139,7 +147,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-6 at 19px"
@@ -149,7 +158,8 @@
         "fontFamily": "tanaClassic",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-7 at 19px"
@@ -159,7 +169,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -169,7 +180,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -179,7 +191,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -189,7 +202,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "26px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -199,7 +213,8 @@
         "fontFamily": "SF Pro",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 29px"
@@ -209,7 +224,8 @@
         "fontFamily": "tanaClassic",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -219,7 +235,8 @@
         "fontFamily": "tanaClassic",
         "fontSize": "42px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 42px"
@@ -229,7 +246,8 @@
         "fontFamily": "tanaClassic",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -239,7 +257,8 @@
         "fontFamily": "tanaClassic",
         "fontSize": "84px",
         "fontWeight": 350,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.045em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 84px"

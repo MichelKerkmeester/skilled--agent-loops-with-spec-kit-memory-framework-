@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tracky reads like a creative's bullet journal that became a product: a warm light canvas (#f2f2f2) carries a near-black navy (#151b31) workhorse for text, borders, and primary actions, while coral red (#ff5858) and mint green (#86e0c1) appear as small functional punctuation for emphasis and live states. GRIFTER supplies the brand's voice at display scale — chunky, hand-printed, slightly loosened tracking — while Inter handles all UI and body work at compact, tightly-tracked sizes. Components sit on soft 8px and 16px radii with whisper-light shadows, generous section breathing, and hand-drawn illustration accents (doodles, organic blobs, bunny mascot) that make project management feel like doodling in a notebook rather than filing a ticket.
 
 ## Tokens — Colors
@@ -40,18 +42,18 @@ Tracky reads like a creative's bullet journal that became a product: a warm ligh
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.55 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.55 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.18px | `--text-body-lg` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.24px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.36px | `--text-heading` |
-| heading-lg | 48px | 1.16 | 1.44px | `--text-heading-lg` |
-| display | 64px | 1.1 | 1.92px | `--text-display` |
-| display-xl | 108px | 1 | -1.08px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.55 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.55 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.36px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.16 | 1.44px | `--text-heading-lg` |
+| display | — | — | 64px | 1.1 | 1.92px | `--text-display` |
+| display-xl | — | — | 108px | 1 | -1.08px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

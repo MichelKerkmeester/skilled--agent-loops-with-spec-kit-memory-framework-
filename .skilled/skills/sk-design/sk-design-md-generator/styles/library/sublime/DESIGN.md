@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sublime operates as a digital atelier: vast white walls, a single monumental headline anchoring each view, and collected objects (text snippets, vintage images, 3D renders) that feel curated rather than organized. The palette is 98% achromatic — black on white carries the entire interface, with two whisper-soft washes (pale blue, pale green) and one vivid moss green that punctuates moments of intent. Typography does the structural work: a custom geometric sans at extreme sizes and tight tracking creates headline gravity, while Times New Roman supplies a literary counterpoint for body copy and quotes — the serif/sans collision is deliberate editorial tension, not a system oversight. Layout breathes aggressively — centered compositions, floating collaged elements that overlap and ignore grid lines, generous vertical rhythm. Radii split into two modes: crisp 5px for functional controls, 999px pill for tags and special actions.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Sublime operates as a digital atelier: vast white walls, a single monumental hea
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.39 | 0.096px | `--text-caption` |
-| body-sm | 14px | 1.39 | -0.21px | `--text-body-sm` |
-| body | 16px | 1.39 | -0.32px | `--text-body` |
-| body-lg | 18px | 1.39 | -0.36px | `--text-body-lg` |
-| subheading | 24px | 1.16 | -0.48px | `--text-subheading` |
-| heading-sm | 28px | 1.13 | -0.56px | `--text-heading-sm` |
-| heading | 64px | 1 | -1.28px | `--text-heading` |
-| display | 142px | 0.9 | -2.84px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.39 | 0.096px | `--text-caption` |
+| body-sm | — | — | 14px | 1.39 | -0.21px | `--text-body-sm` |
+| body | — | — | 16px | 1.39 | -0.32px | `--text-body` |
+| body-lg | — | — | 18px | 1.39 | -0.36px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.16 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.13 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 64px | 1 | -1.28px | `--text-heading` |
+| display | — | — | 142px | 0.9 | -2.84px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

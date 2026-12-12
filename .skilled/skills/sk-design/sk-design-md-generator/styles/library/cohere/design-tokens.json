@@ -99,7 +99,8 @@
         "fontFamily": "CohereMono",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 8px"
@@ -109,7 +110,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -119,7 +121,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -129,7 +132,8 @@
         "fontFamily": "CohereMono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -139,7 +143,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -149,7 +154,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -159,7 +165,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -169,7 +176,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -179,7 +187,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -189,7 +198,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -199,7 +209,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -209,7 +220,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -219,7 +231,8 @@
         "fontFamily": "Unica77 Cohere Web",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -229,7 +242,8 @@
         "fontFamily": "CohereText",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 60px"
@@ -239,7 +253,8 @@
         "fontFamily": "CohereText",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 72px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Maneken's visual system is gallery-first: a near-white canvas lets photographic mockup work dominate while a single saturated blue acts as the only chromatic voice in the interface. Typography does the heavy lifting — a custom display face (TWKEverett) towers over the page in oversized 77–110px headlines with tight 1.0–1.2 leading, creating an editorial magazine feel rather than a typical SaaS dashboard. Inter handles everything functional at compact 14–18px sizes, creating a deliberate tension between theatrical display type and utilitarian UI. Surfaces stay flat with 10px radii, borders lean heavily on pure black hairlines, and elevation is reserved for the image content itself via soft, multi-layer drop shadows.
 
 ## Tokens — Colors
@@ -45,17 +47,17 @@ Maneken's visual system is gallery-first: a near-white canvas lets photographic 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body-lg | 18px | 1.4 | — | `--text-body-lg` |
-| subheading | 22px | 1.2 | — | `--text-subheading` |
-| heading-sm | 28px | 1.2 | — | `--text-heading-sm` |
-| heading | 40px | 1.25 | — | `--text-heading` |
-| heading-lg | 55px | 1.1 | — | `--text-heading-lg` |
-| display | 77px | 1 | — | `--text-display` |
-| display-xl | 110px | 1 | — | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | — | `--text-body-sm` |
+| body-lg | — | — | 18px | 1.4 | — | `--text-body-lg` |
+| subheading | — | — | 22px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1.25 | — | `--text-heading` |
+| heading-lg | — | — | 55px | 1.1 | — | `--text-heading-lg` |
+| display | — | — | 77px | 1 | — | `--text-display` |
+| display-xl | — | — | 110px | 1 | — | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

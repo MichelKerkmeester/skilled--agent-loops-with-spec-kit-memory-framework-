@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Kraken is a light-mode crypto exchange interface that reads like a precise financial ledger: a near-white canvas (#ffffff, #f6f5f9), near-black typography (#101114) at very high contrast, and one signature violet (#7132f5) that appears sparingly as brand punctuation on headlines, icons, links, and the primary action. Surfaces stay almost weightless — cards float on a barely-there 3% black shadow with 4px/24px blur rather than hard borders, so the whole UI feels printed rather than boxed. The system uses two custom typefaces: Kraken-Product (400/500) for all UI and body text from 10–16px, and Kraken-Brand (400/700) for 20–48px display with tight negative tracking (-0.0210em to -0.0140em) that compresses headlines into a confident, compact block. Information density is high and deliberately so: nav bars, asset tickers, stat grids, and news cards pack together with 12px gutters, letting the white space between sections do the breathing.
 
 ## Tokens — Colors
@@ -50,14 +52,14 @@ Kraken is a light-mode crypto exchange interface that reads like a precise finan
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | — | `--text-caption` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| subheading | 20px | 1.33 | -0.28px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.34px | `--text-heading-sm` |
-| heading | 36px | 1.22 | -0.76px | `--text-heading` |
-| display | 48px | 1.17 | -1.01px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | 0px | `--text-caption` |
+| body-lg | — | — | 16px | 1.5 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.33 | -0.28px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.34px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.22 | -0.76px | `--text-heading` |
+| display | — | — | 48px | 1.17 | -1.01px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -277,8 +279,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.28px;
@@ -373,8 +377,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.28px;

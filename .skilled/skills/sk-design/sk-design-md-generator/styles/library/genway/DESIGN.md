@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Genway operates in a deep-indigo-and-lavender atmosphere: a near-white canvas that dissolves into a vivid violet gradient wash, then returns to paper-white further down the page. The visual language is built on three forces — a single dominant indigo (#0a0449) that owns every headline, a soft lavender gradient (#e2e0f9 → #cfccf5) that provides atmospheric depth, and generous white space that makes both elements feel premium rather than loud. Typography is massive and geometric (Geist Bold at 88px for display with -0.04em tracking), creating a research-terminal authority that contrasts with the dreamy purple wash beneath. Surfaces stay feather-light — white cards with 12-32px radii, hairline violet-tinted borders, and shadows that bleed the brand's own indigo into the canvas rather than using generic gray drops. The overall effect is an AI research workspace that feels both scientifically precise and softly inviting, like a observatory at violet dawn.
 
 ## Tokens — Colors
@@ -67,17 +69,17 @@ Genway operates in a deep-indigo-and-lavender atmosphere: a near-white canvas th
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| body-lg | 20px | 1.3 | -0.4px | `--text-body-lg` |
-| subheading | 24px | 1.3 | -0.48px | `--text-subheading` |
-| heading-sm | 36px | 1.2 | -0.72px | `--text-heading-sm` |
-| heading | 56px | 1 | -2.24px | `--text-heading` |
-| heading-lg | 68px | 1 | -2.72px | `--text-heading-lg` |
-| display | 88px | 0.9 | -3.52px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| body-lg | — | — | 20px | 1.3 | -0.4px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.3 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.2 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 56px | 1 | -2.24px | `--text-heading` |
+| heading-lg | — | — | 68px | 1 | -2.72px | `--text-heading-lg` |
+| display | — | — | 88px | 0.9 | -3.52px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

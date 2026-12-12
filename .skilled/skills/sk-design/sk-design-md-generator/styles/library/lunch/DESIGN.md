@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 LUNCH CONCEPT reads as a printed fashion editorial dropped onto the web: one full-bleed dark photographic hero where the brand wordmark appears as oversized 3D chrome text, followed by a calm, catalog-like product gallery on warm parchment. The page alternates between cinematic confrontation and quiet restraint — the hero assaults, the body section whispers. A single muted lavender surfaces only on the announcement bar, the 'Sold Out' state, and the footer, acting as a brand period rather than a shout. Typography is overwhelmingly one custom sans-serif (Good Sans) at modest sizes, with the hero wordmark as the singular moment of typographic spectacle. Interaction is text-link only: no filled buttons, no gradients, no decorative chrome beyond the hero's 3D logotype.
 
 ## Tokens — Colors
@@ -34,13 +36,13 @@ LUNCH CONCEPT reads as a printed fashion editorial dropped onto the web: one ful
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1 | 0.6px | `--text-caption` |
-| body | 16px | 1.8 | 0.08px | `--text-body` |
-| subheading | 24px | 1.8 | 0.12px | `--text-subheading` |
-| heading | 32px | 1.8 | 0.16px | `--text-heading` |
-| display | 72px | 1.8 | 0.144px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1 | 0.6px | `--text-caption` |
+| body | — | — | 16px | 1.8 | 0.08px | `--text-body` |
+| subheading | — | — | 24px | 1.8 | 0.12px | `--text-subheading` |
+| heading | — | — | 32px | 1.8 | 0.16px | `--text-heading` |
+| display | — | — | 72px | 1.8 | 0.144px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

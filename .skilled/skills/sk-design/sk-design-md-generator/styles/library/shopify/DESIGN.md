@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Shopify's design system is a midnight workshop for commerce: an almost-black canvas tinted with deep teal-green, broad confident sans-serif type, and one electric mint accent that activates interactive moments. The interface feels like a darkroom where products and brands are the light source — photography and merchant storefronts glow against the near-black surfaces while chrome recedes. Components are geometric but soft: 12px-radius cards with hairline borders, pill buttons, and weight-330 display type that whispers scale rather than shouting. A single chromatic punctuation (#36f4a4) appears sparingly on links, tags, and focus states, reserving color for functional moments so the merchant stories stay the visual focus.
 
 ## Tokens — Colors
@@ -47,16 +49,16 @@ Shopify's design system is a midnight workshop for commerce: an almost-black can
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.72px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.32px | `--text-body` |
-| subheading | 20px | 1.4 | 0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | 0.48px | `--text-heading-sm` |
-| heading | 28px | 1.16 | 0.56px | `--text-heading` |
-| heading-lg | 48px | 1.14 | 1.92px | `--text-heading-lg` |
-| display | 70px | 0.96 | 2.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.72px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | 0.48px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.16 | 0.56px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.14 | 1.92px | `--text-heading-lg` |
+| display | — | — | 70px | 0.96 | 2.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

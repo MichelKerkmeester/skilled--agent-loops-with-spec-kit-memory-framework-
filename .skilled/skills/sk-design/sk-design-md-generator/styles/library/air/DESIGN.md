@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Air uses a dark, atmospheric canvas with full-bleed cloud photography and sculptural glass-like 3D forms as its primary visual mode. The type system is the brand: a single sans-serif at moderate weights carries everything from nav to body, while compressed and cursive display cuts break in for emphasis — one italic word ("AI") in cursive sets a confident, slightly playful tone against the otherwise restrained UI. Components are lightweight — minimal elevation, thin borders, small radii, and near-transparent surfaces — letting the imagery carry emotion while the interface stays functional and fast.
 
 ## Tokens — Colors
@@ -48,14 +50,14 @@ Air uses a dark, atmospheric canvas with full-bleed cloud photography and sculpt
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading | 32px | 1.1 | — | `--text-heading` |
-| heading-lg | 56px | 1 | — | `--text-heading-lg` |
-| display | 259px | 0.85 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | — | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading | — | — | 32px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 56px | 1 | — | `--text-heading-lg` |
+| display | — | — | 259px | 0.85 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

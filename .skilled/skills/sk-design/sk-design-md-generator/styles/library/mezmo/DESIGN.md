@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mezmo uses a quiet observatory language: warm off-white canvases, generous whitespace, and a single confident violet as the sole chromatic voice. The interface is typographically driven — thin weight 300 Onest headlines, compact monospace for telemetry values — with color appearing sparingly as semantic punctuation (violet for emphasis, muted teal for primary action, amber/green for data states). Components are flat and border-defined rather than elevated; 5–8px radii and 1px hairline borders create a low-noise, instrument-panel feel. Density is compact but the overall rhythm is unhurried, with wide section gaps and an emphasis on data density within calm containers.
 
 ## Tokens — Colors
@@ -52,17 +54,17 @@ Mezmo uses a quiet observatory language: warm off-white canvases, generous white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 11px | 1.55 | 0.06px | `--text-micro` |
-| caption | 13px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.45 | — | `--text-body` |
-| subheading | 20px | 1.33 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.24px | `--text-heading-sm` |
-| heading | 30px | 1.2 | -0.3px | `--text-heading` |
-| heading-lg | 36px | 1.13 | -0.36px | `--text-heading-lg` |
-| display | 48px | 1.05 | -0.48px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 11px | 1.55 | 0.06px | `--text-micro` |
+| caption | — | — | 13px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.45 | — | `--text-body` |
+| subheading | — | — | 20px | 1.33 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | -0.3px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.13 | -0.36px | `--text-heading-lg` |
+| display | — | — | 48px | 1.05 | -0.48px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

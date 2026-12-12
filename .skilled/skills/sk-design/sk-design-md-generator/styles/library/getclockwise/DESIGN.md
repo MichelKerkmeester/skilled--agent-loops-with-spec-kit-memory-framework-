@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Clockwise speaks in a warm, paper-like voice: cream canvas, deep forest-green ink, and generous white space that lets short paragraphs breathe. The design is editorial rather than product-UI — think a well-typeset letter rather than a dashboard. A single custom display face (PP Mori) carries every heading at 52–66px with tight line-heights, while Inter handles body text with a subtle -0.03em tracking. The palette is ruthlessly restrained: nearly every visual element is either warm off-white, deep green ink, or a hairline border. Pill-shaped radii (800px) wrap around tags, buttons, and logo containers, giving every rounded element the same soft capsule form. Interactivity is whisper-quiet — no filled CTA buttons, no heavy shadows, no gradients — just a vivid emerald accent (#039861) that appears on ghost-style links and section rules.
 
 ## Tokens — Colors
@@ -36,15 +38,15 @@ Clockwise speaks in a warm, paper-like voice: cream canvas, deep forest-green in
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.4 | -0.48px | `--text-body` |
-| body-lg | 18px | 1.4 | -0.54px | `--text-body-lg` |
-| subheading | 20px | 1.3 | -0.6px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.72px | `--text-heading-sm` |
-| heading | 52px | 1 | — | `--text-heading` |
-| heading-lg | 64px | 1 | — | `--text-heading-lg` |
-| display | 66px | 0.95 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.4 | -0.48px | `--text-body` |
+| body-lg | — | — | 18px | 1.4 | -0.54px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.3 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 52px | 1 | 0px | `--text-heading` |
+| heading-lg | — | — | 64px | 1 | 0px | `--text-heading-lg` |
+| display | — | — | 66px | 0.95 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -235,10 +237,13 @@ Single-column, centered, max-width ~1200px page container with body text constra
   --tracking-heading-sm: -0.72px;
   --text-heading: 52px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-heading-lg: 64px;
   --leading-heading-lg: 1;
+  --tracking-heading-lg: 0px;
   --text-display: 66px;
   --leading-display: 0.95;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -315,10 +320,13 @@ Single-column, centered, max-width ~1200px page container with body text constra
   --tracking-heading-sm: -0.72px;
   --text-heading: 52px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-heading-lg: 64px;
   --leading-heading-lg: 1;
+  --tracking-heading-lg: 0px;
   --text-display: 66px;
   --leading-display: 0.95;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

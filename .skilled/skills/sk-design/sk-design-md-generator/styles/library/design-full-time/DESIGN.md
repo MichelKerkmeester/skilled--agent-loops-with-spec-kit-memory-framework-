@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Design Full-Time runs a black-box cinema: pure #000000 canvas, white type, and one concentrated warm gradient (amber → ember → red) reserved for conversion surfaces and savings moments. The page is almost entirely achromatic — video thumbnails, course metadata, and navigation live in monochrome gray scale, letting the single gradient banner function as a stage spotlight. Components are flat and rectangular with hairline borders, minimal rounding, and zero shadows; hierarchy comes from type weight, whitespace, and the rare chromatic punctuation. Inter at 700/800 carries the brand's confident, instructor-led voice while body text stays at 400/600 in muted grays.
 
 ## Tokens — Colors
@@ -32,12 +34,12 @@ Design Full-Time runs a black-box cinema: pure #000000 canvas, white type, and o
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 15px | 21 | — | `--text-caption` |
-| body-lg | 18px | 28 | — | `--text-body-lg` |
-| subheading | 20px | 28 | — | `--text-subheading` |
-| heading | 24px | 32 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 15px | 21 | — | `--text-caption` |
+| body-lg | — | — | 18px | 28 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 28 | — | `--text-subheading` |
+| heading | — | — | 24px | 32 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SavvyCal runs on a two-zone editorial system: a forest-green hero stage and a warm cream-paper body. The personality is magazine-meets-product: a condensed display serif (GT Alpina) headlines with editorial weight, while a grotesk workhorse (GT America) carries body and UI. A single lime-sprout green punctuates every interactive moment, and a coral red lives only as decorative punctuation — wavy underlines, hand-drawn doodles, thin frame borders. The aesthetic borrows from print: warm neutrals, serif voice, generous whitespace, and handcrafted accents that soften the scheduling-tool utility. Screens should alternate between the dark stage (used sparingly for hero, feature spotlights) and the cream canvas (the default for features, pricing, content), never blending the two in one view. Surfaces stay matte and flat — no glassmorphism, no heavy elevation. Color appears as small functional dots, not washes.
 
 ## Tokens — Colors
@@ -72,16 +74,16 @@ SavvyCal runs on a two-zone editorial system: a forest-green hero stage and a wa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.007px | `--text-body` |
-| subheading | 20px | 1.5 | -0.14px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.17px | `--text-heading-sm` |
-| heading | 30px | 1.38 | -0.21px | `--text-heading` |
-| heading-lg | 38px | 1.38 | -0.95px | `--text-heading-lg` |
-| display | 96px | 1.08 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.007px | `--text-body` |
+| subheading | — | — | 20px | 1.5 | -0.14px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.17px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.38 | -0.21px | `--text-heading` |
+| heading-lg | — | — | 38px | 1.38 | -0.95px | `--text-heading-lg` |
+| display | — | — | 96px | 1.08 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -296,8 +298,10 @@ The site operates on two color zones that must not bleed: ZONE A (Forest Stage) 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.007px;
@@ -315,6 +319,7 @@ The site operates on two color zones that must not bleed: ZONE A (Forest Stage) 
   --tracking-heading-lg: -0.95px;
   --text-display: 96px;
   --leading-display: 1.08;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -384,8 +389,10 @@ The site operates on two color zones that must not bleed: ZONE A (Forest Stage) 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.007px;
@@ -403,6 +410,7 @@ The site operates on two color zones that must not bleed: ZONE A (Forest Stage) 
   --tracking-heading-lg: -0.95px;
   --text-display: 96px;
   --leading-display: 1.08;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

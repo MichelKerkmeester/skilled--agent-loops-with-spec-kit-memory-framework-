@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Trawelt is a high-contrast, editorial luxury system that alternates between dramatic black canvases and warm cream surfaces, stitched together by a single saturated forest-green accent. The typography pairing is deliberate tension: a sharp neo-grotesk (Labour Grotesk) carries all functional text at one voice — weight 400, tight tracking, no italics — while an ultra-light contemporary serif (Reckless Neue at 250) appears only on large display headings to whisper rather than shout. The mint-green pill navigation bar acts as a constant brand anchor, persisting across both dark and light sections like a boarding-pass stub. Surfaces are flat and paper-like; elevation is replaced by border weight (predominantly 1px black) and generous whitespace, giving the system a print-magazine logic rather than a typical app-dashboard logic.
 
 ## Tokens — Colors
@@ -38,17 +40,17 @@ Trawelt is a high-contrast, editorial luxury system that alternates between dram
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.5 | 0.01px | `--text-caption` |
-| body-sm | 20px | 1.5 | — | `--text-body-sm` |
-| body | 23px | 1.3 | — | `--text-body` |
-| subheading | 28px | 1.2 | — | `--text-subheading` |
-| heading-sm | 31px | 1.2 | — | `--text-heading-sm` |
-| heading | 39px | 1.1 | -0.01px | `--text-heading` |
-| heading-lg | 43px | 1.1 | -0.01px | `--text-heading-lg` |
-| display | 53px | 1 | -0.01px | `--text-display` |
-| mega-display | 435px | 0.8 | -0.072px | `--text-mega-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.5 | 0.01px | `--text-caption` |
+| body-sm | — | — | 20px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 23px | 1.3 | — | `--text-body` |
+| subheading | — | — | 28px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 31px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 39px | 1.1 | -0.01px | `--text-heading` |
+| heading-lg | — | — | 43px | 1.1 | -0.01px | `--text-heading-lg` |
+| display | — | — | 53px | 1 | -0.01px | `--text-display` |
+| mega-display | — | — | 435px | 0.8 | -0.072px | `--text-mega-display` |
 
 ## Tokens — Spacing & Shapes
 

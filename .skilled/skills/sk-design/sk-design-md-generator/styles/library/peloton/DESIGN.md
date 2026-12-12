@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Peloton runs a disciplined two-mode visual system: cinematic charcoal hero surfaces that make product photography glow, followed by bright white product grids that let the merchandise speak. The palette is almost entirely achromatic — gunmetal, white, and warm grays — with one vivid red accent that acts as the only chromatic punctuation on the page, reserved exclusively for primary actions, brand marks, and the persistent chat widget. Inter carries the entire typographic voice at a wide range of weights, from whisper-light 300 display headlines to confident 500 nav labels, creating a calm, premium fitness-retail atmosphere. Components are generous: 28px pill buttons, 6px inputs, 24px image corners, and minimal elevation — surfaces do the structural work, shadows stay absent or near-invisible.
 
 ## Tokens — Colors
@@ -32,16 +34,16 @@ Peloton runs a disciplined two-mode visual system: cinematic charcoal hero surfa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.69 | 0.3px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.38 | — | `--text-subheading` |
-| heading-sm | 26px | 1.33 | -0.104px | `--text-heading-sm` |
-| heading | 32px | 1.3 | -0.192px | `--text-heading` |
-| heading-lg | 36px | 1.25 | -0.288px | `--text-heading-lg` |
-| display | 48px | 1.2 | -0.384px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.69 | 0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.38 | — | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.33 | -0.104px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.3 | -0.192px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.25 | -0.288px | `--text-heading-lg` |
+| display | — | — | 48px | 1.2 | -0.384px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

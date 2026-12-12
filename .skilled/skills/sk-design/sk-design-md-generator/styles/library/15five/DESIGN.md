@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 15Five pairs warm sunset-toned gradient washes with crisp white product surfaces, producing a brand that feels both human and data-driven. Deep violet headlines set in an editorial serif anchor sections with magazine-like authority, while a geometric sans carries UI chrome and body copy — the two faces create a quiet tension between editorial warmth and operational precision. The palette is deliberately restrained: violet for primary action and emphasis, a peach-to-coral gradient as atmospheric background, and white as the default surface, with chart accents (teal, coral, amber) appearing only inside product screenshots. Buttons are fully pill-shaped, cards use gentle 10–16px radii, and shadows are nearly absent — depth comes from background washes and surface contrast rather than elevation.
 
 ## Tokens — Colors
@@ -37,15 +39,15 @@
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 20 | 5.25px | `--text-caption` |
-| body | 16px | 26 | — | `--text-body` |
-| subheading | 18px | 28 | — | `--text-subheading` |
-| heading-sm | 22px | 34 | — | `--text-heading-sm` |
-| heading | 24px | 32 | — | `--text-heading` |
-| heading-lg | 40px | 48 | — | `--text-heading-lg` |
-| display | 66px | 76 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 20 | 5.25px | `--text-caption` |
+| body | — | — | 16px | 26 | — | `--text-body` |
+| subheading | — | — | 18px | 28 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 34 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 32 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 48 | — | `--text-heading-lg` |
+| display | — | — | 66px | 76 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

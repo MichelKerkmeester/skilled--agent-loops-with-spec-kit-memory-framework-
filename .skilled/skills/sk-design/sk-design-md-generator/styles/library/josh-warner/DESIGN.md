@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Josh Warner's portfolio operates as a near-pure black gallery wall: the interface recedes so that 3D renders, product mockups, and photographic compositions can dominate every viewport. Typography is whisper-thin and uniformly weighted at 400 across the scale, using a single sans-serif family that refuses to shout — hierarchy is built through size and generous letter-spacing (0.04em) rather than weight contrast. The entire palette is achromatic except for a single electric green status dot (#08ff00), which functions as the site's only living signal against the void. Surfaces are flat or near-flat; depth is borrowed entirely from the artwork, not from drop shadows or gradients. Components are sparse, pill-shaped, and almost weightless — ghost buttons, hairline borders on #000, circular avatars, and pill nav items. The system is a frame, not a subject.
 
 ## Tokens — Colors
@@ -38,14 +40,14 @@ Josh Warner's portfolio operates as a near-pure black gallery wall: the interfac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.48px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.56px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.64px | `--text-body` |
-| subheading | 20px | 1.4 | 0.8px | `--text-subheading` |
-| heading | 32px | 1.25 | 1.28px | `--text-heading` |
-| display | 40px | 1.2 | 1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.48px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.56px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.64px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 0.8px | `--text-subheading` |
+| heading | — | — | 32px | 1.25 | 1.28px | `--text-heading` |
+| display | — | — | 40px | 1.2 | 1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

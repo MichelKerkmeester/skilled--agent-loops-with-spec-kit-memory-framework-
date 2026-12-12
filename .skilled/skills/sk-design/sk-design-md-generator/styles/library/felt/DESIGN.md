@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Felt renders as a cartographer's field journal at dusk: a deep mossy-green canvas carries oversized editorial serif headlines that feel pulled from a vintage atlas, while a grotesque sans handles utility text. The warm amber accent appears sparingly — a compass needle against the green — punctuating CTAs, links, and interactive borders without ever flooding the surface. Layout is centered, magazine-like, with generous breathing room and full-width product reveals that feel like fold-out map spreads. The visual rhythm alternates between typographic hero zones and embedded product UI, creating a sense of a working tool rather than a marketing site.
 
 ## Tokens — Colors
@@ -54,16 +56,16 @@ Felt renders as a cartographer's field journal at dusk: a deep mossy-green canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.43 | 0.4px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.46px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.53px | `--text-body` |
-| subheading | 19px | 1.33 | — | `--text-subheading` |
-| heading-sm | 28px | 1.11 | -0.92px | `--text-heading-sm` |
-| heading | 36px | 1 | -1.19px | `--text-heading` |
-| heading-lg | 50px | 0.96 | -1.65px | `--text-heading-lg` |
-| display | 86px | 0.88 | -3.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.43 | 0.4px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.46px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.53px | `--text-body` |
+| subheading | — | — | 19px | 1.33 | 0px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.11 | -0.92px | `--text-heading-sm` |
+| heading | — | — | 36px | 1 | -1.19px | `--text-heading` |
+| heading-lg | — | — | 50px | 0.96 | -1.65px | `--text-heading-lg` |
+| display | — | — | 86px | 0.88 | -3.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -277,6 +279,7 @@ The visual voice is editorial-cartographic: think National Geographic meets a mo
   --tracking-body: 0.53px;
   --text-subheading: 19px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-sm: 28px;
   --leading-heading-sm: 1.11;
   --tracking-heading-sm: -0.92px;
@@ -378,6 +381,7 @@ The visual voice is editorial-cartographic: think National Geographic meets a mo
   --tracking-body: 0.53px;
   --text-subheading: 19px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-sm: 28px;
   --leading-heading-sm: 1.11;
   --tracking-heading-sm: -0.92px;

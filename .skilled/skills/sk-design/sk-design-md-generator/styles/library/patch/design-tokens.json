@@ -59,7 +59,8 @@
         "fontFamily": "Archivo",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -69,7 +70,8 @@
         "fontFamily": "Archivo",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -79,7 +81,8 @@
         "fontFamily": "Archivo",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 11px"
@@ -89,7 +92,8 @@
         "fontFamily": "PP Right",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.85
+        "lineHeight": 1.85,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -99,7 +103,8 @@
         "fontFamily": "PP Right",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -109,7 +114,8 @@
         "fontFamily": "PP Right",
         "fontSize": "13px",
         "fontWeight": 800,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -119,7 +125,8 @@
         "fontFamily": "Archivo",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -129,7 +136,8 @@
         "fontFamily": "Archivo",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -139,7 +147,8 @@
         "fontFamily": "Archivo",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -149,7 +158,8 @@
         "fontFamily": "PP Right",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -159,7 +169,8 @@
         "fontFamily": "PP Right",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -169,7 +180,8 @@
         "fontFamily": "Archivo",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -179,7 +191,8 @@
         "fontFamily": "Archivo",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -189,7 +202,8 @@
         "fontFamily": "Archivo",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -199,7 +213,8 @@
         "fontFamily": "Archivo",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -209,7 +224,8 @@
         "fontFamily": "Archivo",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 17px"
@@ -219,7 +235,8 @@
         "fontFamily": "Archivo",
         "fontSize": "17px",
         "fontWeight": 600,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 17px"
@@ -229,7 +246,8 @@
         "fontFamily": "PP Right",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 19px"
@@ -239,7 +257,8 @@
         "fontFamily": "PP Right",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step lg-6 at 19px"
@@ -249,7 +268,8 @@
         "fontFamily": "Archivo",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-7 at 19px"
@@ -259,7 +279,8 @@
         "fontFamily": "PP Right",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-8 at 19px"
@@ -269,7 +290,8 @@
         "fontFamily": "PP Right",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -279,7 +301,8 @@
         "fontFamily": "Archivo",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 23px"
@@ -289,7 +312,8 @@
         "fontFamily": "PP Right",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -299,7 +323,8 @@
         "fontFamily": "PP Right",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -309,7 +334,8 @@
         "fontFamily": "PP Right",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 2.32
+        "lineHeight": 2.32,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -319,7 +345,8 @@
         "fontFamily": "Archivo",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 24px"
@@ -329,7 +356,8 @@
         "fontFamily": "Archivo",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 3.4
+        "lineHeight": 3.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-5 at 24px"
@@ -339,7 +367,8 @@
         "fontFamily": "Archivo",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-6 at 24px"
@@ -349,7 +378,8 @@
         "fontFamily": "PP Right",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-7 at 29px"
@@ -359,7 +389,8 @@
         "fontFamily": "Archivo",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-8 at 29px"
@@ -369,7 +400,8 @@
         "fontFamily": "PP Right",
         "fontSize": "33px",
         "fontWeight": 400,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 33px"
@@ -379,7 +411,8 @@
         "fontFamily": "PP Right",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -389,7 +422,8 @@
         "fontFamily": "Archivo",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1.58
+        "lineHeight": 1.58,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 38px"
@@ -399,7 +433,8 @@
         "fontFamily": "PP Right",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 38px"
@@ -409,7 +444,8 @@
         "fontFamily": "PP Right",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 38px"
@@ -419,7 +455,8 @@
         "fontFamily": "PP Right",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -429,7 +466,8 @@
         "fontFamily": "PP Right",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 48px"
@@ -439,7 +477,8 @@
         "fontFamily": "PP Right",
         "fontSize": "62px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.029em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 62px"
@@ -449,7 +488,8 @@
         "fontFamily": "PP Right",
         "fontSize": "67px",
         "fontWeight": 400,
-        "lineHeight": 0.86
+        "lineHeight": 0.86,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 67px"
@@ -459,7 +499,8 @@
         "fontFamily": "PP Right",
         "fontSize": "90px",
         "fontWeight": 400,
-        "lineHeight": 0.79
+        "lineHeight": 0.79,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 90px"
@@ -469,7 +510,8 @@
         "fontFamily": "PP Right",
         "fontSize": "90px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 90px"
@@ -479,7 +521,8 @@
         "fontFamily": "PP Right",
         "fontSize": "95px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 95px"
@@ -489,7 +532,8 @@
         "fontFamily": "PP Right",
         "fontSize": "133px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 133px"
@@ -499,7 +543,8 @@
         "fontFamily": "PP Right",
         "fontSize": "133px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 133px"
@@ -509,7 +554,8 @@
         "fontFamily": "PP Right",
         "fontSize": "133px",
         "fontWeight": 400,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-10 at 133px"
@@ -519,7 +565,8 @@
         "fontFamily": "PP Right",
         "fontSize": "152px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-11 at 152px"
@@ -529,7 +576,8 @@
         "fontFamily": "PP Right",
         "fontSize": "152px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-12 at 152px"
@@ -539,7 +587,8 @@
         "fontFamily": "PP Right",
         "fontSize": "200px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-13 at 200px"
@@ -549,7 +598,8 @@
         "fontFamily": "Archivo",
         "fontSize": "333px",
         "fontWeight": 300,
-        "lineHeight": 0.5
+        "lineHeight": 0.5,
+        "letterSpacing": "0.031em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-14 at 333px"
@@ -559,7 +609,8 @@
         "fontFamily": "PP Right",
         "fontSize": "524px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-15 at 524px"

@@ -119,7 +119,8 @@
         "fontFamily": "SF Mono",
         "fontSize": "9px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 9px"
@@ -129,7 +130,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "10px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -139,7 +141,8 @@
         "fontFamily": "-apple-system",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.48
+        "lineHeight": 1.48,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 11px"
@@ -149,7 +152,8 @@
         "fontFamily": "-apple-system",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.48
+        "lineHeight": 1.48,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 11px"
@@ -159,7 +163,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -169,7 +174,8 @@
         "fontFamily": "-apple-system",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -179,7 +185,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -189,7 +196,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -199,7 +207,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -209,7 +218,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.444em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -219,7 +229,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -229,7 +240,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -239,7 +251,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 18px"
@@ -249,7 +262,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -259,7 +273,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -269,7 +284,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -279,7 +295,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -289,7 +306,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "28px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 28px"
@@ -299,7 +317,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "36px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -309,7 +328,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "38px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 38px"
@@ -319,7 +339,8 @@
         "fontFamily": "Hanken Grotesk",
         "fontSize": "52px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 52px"

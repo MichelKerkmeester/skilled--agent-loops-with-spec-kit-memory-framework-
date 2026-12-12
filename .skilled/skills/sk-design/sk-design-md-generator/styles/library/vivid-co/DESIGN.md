@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Vivid+Co operates in a cinematic dark void: near-black canvas at #101010–#495764, punctuated by a single near-white off-white (#fffdf9) used for nearly all type and UI chrome. Typography is overwhelmingly Neue Montreal weight 400 — a deliberate refusal of bold, where authority comes from sheer scale (136px and 105px display) rather than weight. The signature device is the chromatic-prism hero rendering: RGB-split blocks of saturated red/green/blue light bleeding through glass cubes, breaking an otherwise monochrome surface. Layout is centered and roomy; nav, body, and links all wear the same #fffdf9 color with no separate accent button, no fills, and zero shadows — differentiation happens through spacing, scale, and the rainbow artifact that acts as the brand's only chromatic voice.
 
 ## Tokens — Colors
@@ -32,17 +34,17 @@ Vivid+Co operates in a cinematic dark void: near-black canvas at #101010–#4957
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 15px | 1.2 | 0.15px | `--text-caption` |
-| body-sm | 18px | 1.5 | — | `--text-body-sm` |
-| body | 20px | 1.2 | -0.2px | `--text-body` |
-| body-lg | 22px | 1.2 | -0.22px | `--text-body-lg` |
-| heading-sm | 33px | 1.2 | -0.33px | `--text-heading-sm` |
-| heading | 36px | 1.5 | — | `--text-heading` |
-| heading-lg | 56px | 1.13 | -0.56px | `--text-heading-lg` |
-| display-sm | 105px | 1.01 | -2.1px | `--text-display-sm` |
-| display | 136px | 1 | -2.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 15px | 1.2 | 0.15px | `--text-caption` |
+| body-sm | — | — | 18px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 20px | 1.2 | -0.2px | `--text-body` |
+| body-lg | — | — | 22px | 1.2 | -0.22px | `--text-body-lg` |
+| heading-sm | — | — | 33px | 1.2 | -0.33px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.5 | 0px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.13 | -0.56px | `--text-heading-lg` |
+| display-sm | — | — | 105px | 1.01 | -2.1px | `--text-display-sm` |
+| display | — | — | 136px | 1 | -2.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -231,6 +233,7 @@ Expressive but restrained. Default duration 0.5s with ease for most transitions,
   --tracking-caption: 0.15px;
   --text-body-sm: 18px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 20px;
   --leading-body: 1.2;
   --tracking-body: -0.2px;
@@ -242,6 +245,7 @@ Expressive but restrained. Default duration 0.5s with ease for most transitions,
   --tracking-heading-sm: -0.33px;
   --text-heading: 36px;
   --leading-heading: 1.5;
+  --tracking-heading: 0px;
   --text-heading-lg: 56px;
   --leading-heading-lg: 1.13;
   --tracking-heading-lg: -0.56px;
@@ -315,6 +319,7 @@ Expressive but restrained. Default duration 0.5s with ease for most transitions,
   --tracking-caption: 0.15px;
   --text-body-sm: 18px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 20px;
   --leading-body: 1.2;
   --tracking-body: -0.2px;
@@ -326,6 +331,7 @@ Expressive but restrained. Default duration 0.5s with ease for most transitions,
   --tracking-heading-sm: -0.33px;
   --text-heading: 36px;
   --leading-heading: 1.5;
+  --tracking-heading: 0px;
   --text-heading-lg: 56px;
   --leading-heading-lg: 1.13;
   --tracking-heading-lg: -0.56px;

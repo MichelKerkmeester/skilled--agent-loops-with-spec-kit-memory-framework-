@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"ink-and-pencil gallery wall — a designer's portfolio rendered as monochrome exhibition panels on white, where structure is drawn not filled"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/fb0bc082-1e92-4d56-b9c5-9914897e8b91.jpg)
 - **Style UUID:** `c8ca6c83-3197-4b19-af1c-b29d6f829c5f`
-- **Captured:** 2026-07-18T08:23:31.865Z
+- **Captured:** 2026-12-12T08:54:38.905Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `dul-zorigoo-canonical.json`

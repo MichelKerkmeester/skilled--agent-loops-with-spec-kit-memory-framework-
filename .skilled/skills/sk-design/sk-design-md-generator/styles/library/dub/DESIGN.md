@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dub's visual system is a quiet, almost editorial SaaS aesthetic — a near-white canvas held together by hairline borders rather than elevation, with dense monochrome typography doing the structural work and one electric blue (#2563eb) doing the talking. Surfaces stay flat and borderless-looking at a glance, but every container carries a 1px #e5e5e5 edge that creates a printed-document feel. The personality comes from a small vocabulary of colored 'feature pill' accents (orange, green, violet) that float above the otherwise neutral palette, and from Satoshi-weight-500 display headlines that read as confident and contemporary without being loud. Components are compact and dense: 8px gaps, 12px card radius, pill-shaped tags at 9999px, and ghost controls instead of heavy filled buttons.
 
 ## Tokens — Colors
@@ -56,17 +58,17 @@ Dub's visual system is a quiet, almost editorial SaaS aesthetic — a near-white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | — | `--text-caption` |
-| body | 14px | 1.43 | — | `--text-body` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| body-xl | 18px | 1.56 | — | `--text-body-xl` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 30px | 1.38 | — | `--text-heading` |
-| heading-lg | 36px | 1.11 | — | `--text-heading-lg` |
-| display | 48px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | — | `--text-caption` |
+| body | — | — | 14px | 1.43 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | — | `--text-body-lg` |
+| body-xl | — | — | 18px | 1.56 | — | `--text-body-xl` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.38 | — | `--text-heading` |
+| heading-lg | — | — | 36px | 1.11 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

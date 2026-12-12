@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Studio Oker presents a darkened gallery aesthetic where pure black canvases frame white typography and project showcases with monastic restraint. The system speaks through negative space — generous 120–264px section breaks, hairline borders, and tight letter-spacing that pulls type into whisper-thin compositions. A single vivid scarlet acts as punctuation rather than decoration, surfacing only in project-specific contexts and a single 'Think Big' hero moment. Photography dominates the surface, displayed in asymmetric tile grids that let the work carry visual weight without decorative chrome. The rhythm is slow, considered, and confident — a portfolio that trusts silence over spectacle and treats every margin as a deliberate composition choice.
 
 ## Tokens — Colors
@@ -36,12 +38,12 @@ Studio Oker presents a darkened gallery aesthetic where pure black canvases fram
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.25 | -0.16px | `--text-body-sm` |
-| subheading | 24px | 1.13 | -0.24px | `--text-subheading` |
-| heading-sm | 32px | 1 | -0.64px | `--text-heading-sm` |
-| display | 80px | 1 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.25 | -0.16px | `--text-body-sm` |
+| subheading | — | — | 24px | 1.13 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1 | -0.64px | `--text-heading-sm` |
+| display | — | — | 80px | 1 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

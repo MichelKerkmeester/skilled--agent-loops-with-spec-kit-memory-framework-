@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Farfetch operates as a white-cube gallery for fashion: the interface is a near-total absence of color, letting editorial photography carry every visual decision. Typography does all the structural work — a custom geometric sans-serif (Farfetch Basis) at weights 400 and 700, with section titles and the wordmark set in a serif display treatment that treats text as composition. Layout is architectural: centered full-width content, rigid 3- and 4-column product grids, generous 48–72px section breathing room, and zero decorative chrome. Components are unornamented — thin underlines for search, ghost navigation links, uppercase category labels beneath imagery, flat product tiles with no shadows or borders. The only color in the system is the photography itself; the interface is the frame, never the picture.
 
 ## Tokens — Colors
@@ -28,11 +30,11 @@ Farfetch operates as a white-cube gallery for fashion: the interface is a near-t
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.33 | — | `--text-caption` |
-| heading-sm | 22px | 1.31 | — | `--text-heading-sm` |
-| heading-lg | 30px | 1.2 | -0.3px | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.33 | 0px | `--text-caption` |
+| heading-sm | — | — | 22px | 1.31 | 0px | `--text-heading-sm` |
+| heading-lg | — | — | 30px | 1.2 | -0.3px | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -214,8 +216,10 @@ The system has been architected so that the interface provides zero chromatic in
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.31;
+  --tracking-heading-sm: 0px;
   --text-heading-lg: 30px;
   --leading-heading-lg: 1.2;
   --tracking-heading-lg: -0.3px;
@@ -271,8 +275,10 @@ The system has been architected so that the interface provides zero chromatic in
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.31;
+  --tracking-heading-sm: 0px;
   --text-heading-lg: 30px;
   --leading-heading-lg: 1.2;
   --tracking-heading-lg: -0.3px;

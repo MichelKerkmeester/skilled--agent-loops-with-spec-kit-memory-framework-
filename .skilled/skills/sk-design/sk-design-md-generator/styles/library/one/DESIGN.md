@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ONE is an editorial gallery: warm paper-white canvas, hairline-thin type, and black ink that does all the work. The interface disappears so that dark cinematic video plates and a slowly cycling manifesto can carry the page. Almost everything is monochrome — a single warm off-white background, true black for text and rules, and one soft gray for muted states. Pill-shaped ghost controls float at the edges, the wordmark sits top-left as a quiet signature, and the right edge holds a single contact affordance. Components are thin: 1px borders, generous padding, 999px buttons, and no shadows or gradients. The mood is curated, unhurried, book-like — the type does not shout, it annotates.
 
 ## Tokens — Colors
@@ -25,11 +27,11 @@ ONE is an editorial gallery: warm paper-white canvas, hairline-thin type, and bl
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 18px | 1.4 | -0.18px | `--text-body` |
-| subheading | 20px | 1.2 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1 | -0.24px | `--text-heading-sm` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 18px | 1.4 | -0.18px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1 | -0.24px | `--text-heading-sm` |
 
 ## Tokens — Spacing & Shapes
 

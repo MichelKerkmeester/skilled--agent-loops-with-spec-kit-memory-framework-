@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Maze operates as an editorial research workspace: a warm cream canvas (#f5f4f0) that behaves like off-white paper rather than cold digital white, paired with Phonic — a sharp humanist serif set aggressively tight at large sizes. The interface is overwhelmingly monochromatic (near-black ink on warm bone), with a single chartreuse accent (#dbf570) that functions as highlighter rather than decoration. Screens are calm, generous, and content-led: product surfaces (report cards, study cards, video tiles) sit flat on the canvas with 8–16px radii and hairline borders, never floating on heavy shadow stacks. Sections break rhythm with full-bleed color washes (lavender, lime) and a large pixel-globe motif that signals research-at-scale. Buttons are quiet — either a dark filled rectangle or a thin outlined ghost — never glossy. The overall language is closer to a research journal than a SaaS dashboard.
 
 ## Tokens — Colors
@@ -47,16 +49,16 @@ Maze operates as an editorial research workspace: a warm cream canvas (#f5f4f0) 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | 0.36px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.14px | `--text-body-sm` |
-| heading-sm | 22px | 1.15 | -0.66px | `--text-heading-sm` |
-| heading | 28px | 1.1 | -1.12px | `--text-heading` |
-| heading-lg | 46px | 1.1 | -2.3px | `--text-heading-lg` |
-| display | 58px | 1.05 | -3.48px | `--text-display` |
-| display-lg | 90px | 1 | -6.3px | `--text-display-lg` |
-| hero | 130px | 1 | -11.7px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | 0.36px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.14px | `--text-body-sm` |
+| heading-sm | — | — | 22px | 1.15 | -0.66px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.1 | -1.12px | `--text-heading` |
+| heading-lg | — | — | 46px | 1.1 | -2.3px | `--text-heading-lg` |
+| display | — | — | 58px | 1.05 | -3.48px | `--text-display` |
+| display-lg | — | — | 90px | 1 | -6.3px | `--text-display-lg` |
+| hero | — | — | 130px | 1 | -11.7px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

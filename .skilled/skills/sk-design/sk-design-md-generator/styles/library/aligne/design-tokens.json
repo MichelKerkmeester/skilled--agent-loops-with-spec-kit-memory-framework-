@@ -49,7 +49,8 @@
         "fontFamily": "GTAmericaMonoRegular",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.68
+        "lineHeight": 1.68,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -59,7 +60,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -69,7 +71,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "10px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.15em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -79,7 +82,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "11px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 11px"
@@ -89,7 +93,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -99,7 +104,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0.071em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -109,7 +115,8 @@
         "fontFamily": "GTAmericaMonoRegular",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -119,7 +126,8 @@
         "fontFamily": "GTAmericaMonoRegular",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -129,7 +137,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -139,7 +148,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -149,7 +159,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.7
+        "lineHeight": 1.7,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -159,7 +170,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.011em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -169,7 +181,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0.071em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -179,7 +192,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -189,7 +203,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -199,7 +214,8 @@
         "fontFamily": "GTAmericaMonoRegular",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -209,7 +225,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0.071em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -219,7 +236,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -229,7 +247,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.093em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -239,7 +258,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.093em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -249,7 +269,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 15px"
@@ -259,7 +280,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "15px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.067em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 15px"
@@ -269,7 +291,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 15px"
@@ -279,7 +302,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.133em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 15px"
@@ -289,7 +313,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.133em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 15px"
@@ -299,7 +324,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.28
+        "lineHeight": 1.28,
+        "letterSpacing": "0.011em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 15px"
@@ -309,7 +335,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 0.97
+        "lineHeight": 0.97,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base-10 at 15px"
@@ -319,7 +346,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.011em"
       },
       "$type": "typography",
       "$description": "Typography step base-11 at 15px"
@@ -329,7 +357,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base-12 at 15px"
@@ -339,7 +368,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base-13 at 15px"
@@ -349,7 +379,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-14 at 16px"
@@ -359,7 +390,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-15 at 16px"
@@ -369,7 +401,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-16 at 16px"
@@ -379,7 +412,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-17 at 16px"
@@ -389,7 +423,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-18 at 16px"
@@ -399,7 +434,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.062em"
       },
       "$type": "typography",
       "$description": "Typography step base-19 at 16px"
@@ -409,7 +445,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-20 at 16px"
@@ -419,7 +456,8 @@
         "fontFamily": "GTAmericaMonoRegular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-21 at 16px"
@@ -429,7 +467,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-22 at 16px"
@@ -439,7 +478,8 @@
         "fontFamily": "GT America Mono",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0.063em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -449,7 +489,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 0.7
+        "lineHeight": 0.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -459,7 +500,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "25px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.08em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 25px"
@@ -469,7 +511,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "25px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.048em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 25px"
@@ -479,7 +522,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "25px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.08em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-5 at 25px"
@@ -489,7 +533,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "40px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -499,7 +544,8 @@
         "fontFamily": "nimbus-sans-extended",
         "fontSize": "60px",
         "fontWeight": 700,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"

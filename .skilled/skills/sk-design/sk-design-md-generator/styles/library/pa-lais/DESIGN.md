@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pa'lais reads like a hand-illustrated artisan cookbook dropped into a modern food-magazine layout. The canvas is a warm cream paper (#fbf9f6) with pure white cards layered on top, anchored by a single deep-indigo brand voice (#234386) that owns every headline, link, and primary button. That indigo is intentionally the only saturated cool in the system; everything else is warm and edible — honey-gold (#ffc400), burnt orange (#ed7328), warm sand (#d2b68c), mint sage (#a2d3a6) — and those warms appear almost exclusively as organic flowing blob shapes and botanical line-art, never as flat fills. Typography splits into two loud voices: bold condensed display fonts in all-caps navy for headlines, and widely-tracked geometric sans (Axiforma / ITC Avant Garde) for labels and UI chrome with letter-spacing up to 0.27em. A handwritten script carries emotional taglines ('The future of cooking – today'). Components stay lightweight — soft 8px cards, generous 32px-radius pill buttons, hairline borders — letting the illustrations and photography do the storytelling.
 
 ## Tokens — Colors
@@ -84,16 +86,16 @@ Pa'lais reads like a hand-illustrated artisan cookbook dropped into a modern foo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | 1.67px | `--text-caption` |
-| body-sm | 14px | 1.67 | 0.99px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.5px | `--text-body` |
-| subheading | 24px | 1 | 6.4px | `--text-subheading` |
-| heading-sm | 32px | 0.9 | 1.38px | `--text-heading-sm` |
-| heading | 46px | 1.18 | 1.98px | `--text-heading` |
-| heading-lg | 56px | 1.14 | 1.74px | `--text-heading-lg` |
-| display | 88px | 0.82 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | 1.67px | `--text-caption` |
+| body-sm | — | — | 14px | 1.67 | 0.99px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.5px | `--text-body` |
+| subheading | — | — | 24px | 1 | 6.4px | `--text-subheading` |
+| heading-sm | — | — | 32px | 0.9 | 1.38px | `--text-heading-sm` |
+| heading | — | — | 46px | 1.18 | 1.98px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.14 | 1.74px | `--text-heading-lg` |
+| display | — | — | 88px | 0.82 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -334,6 +336,7 @@ Botanical line-art illustrations should never sit in a contained box — they sh
   --tracking-heading-lg: 1.74px;
   --text-display: 88px;
   --leading-display: 0.82;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -435,6 +438,7 @@ Botanical line-art illustrations should never sit in a contained box — they sh
   --tracking-heading-lg: 1.74px;
   --text-display: 88px;
   --leading-display: 0.82;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

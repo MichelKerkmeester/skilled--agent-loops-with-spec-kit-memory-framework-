@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The Beams is an editorial monolith: pure black ink on pure white paper, where typography does all the heavy lifting. A single weight 400 sans-serif scales from 19px body copy to 160px display, with line-heights that compress dramatically at large sizes (0.90 at display) to let letterforms overlap and collide — the signature visual. No shadows, no rounded corners, no gradients, no accent color: the design system strips UI to ink, paper, and an occasional full-bleed photograph. Density is generous and unhurried, sections separated by vast whitespace rather than dividers. The only interaction is text on text, cursor on canvas — a cultural venue that presents itself as a magazine spread rather than a website.
 
 ## Tokens — Colors
@@ -24,12 +26,12 @@ The Beams is an editorial monolith: pure black ink on pure white paper, where ty
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 19px | 2.9 | -0.57px | `--text-body` |
-| subheading | 29px | 1.95 | -0.87px | `--text-subheading` |
-| heading-sm | 38px | 1.1 | -1.14px | `--text-heading-sm` |
-| display | 160px | 0.9 | -4.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 19px | 2.9 | -0.57px | `--text-body` |
+| subheading | — | — | 29px | 1.95 | -0.87px | `--text-subheading` |
+| heading-sm | — | — | 38px | 1.1 | -1.14px | `--text-heading-sm` |
+| display | — | — | 160px | 0.9 | -4.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

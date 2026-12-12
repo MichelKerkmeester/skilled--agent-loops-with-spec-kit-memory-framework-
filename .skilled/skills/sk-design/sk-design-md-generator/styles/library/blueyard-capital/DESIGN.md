@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 BlueYard Capital reads as a printed editorial object disguised as a venture capital homepage: a vast white canvas anchored by one warm peach atmospheric wash, a single oversized Instrument Sans headline, and a rendered spherical artwork that behaves like a magazine cover image. The palette is 98% achromatic — a warm near-black (#3a3a3e) does all the textual heavy lifting against pure white — with three pale chromatic tints (peach, lavender, pink) appearing only as card backgrounds and hairlines, never as functional buttons. Cards are flat, borderless or hairline-bordered, and float on whitespace rather than sitting in shadow wells. Navigation is barely there: a tiny two-line wordmark and a hamburger square. The whole site earns attention through restraint and scale, not chrome.
 
 ## Tokens — Colors
@@ -30,12 +32,12 @@ BlueYard Capital reads as a printed editorial object disguised as a venture capi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.36px | `--text-caption` |
-| body | 24px | 1.5 | -0.24px | `--text-body` |
-| heading | 48px | 1.2 | -0.54px | `--text-heading` |
-| display | 54px | 1 | -1.62px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.36px | `--text-caption` |
+| body | — | — | 24px | 1.5 | -0.24px | `--text-body` |
+| heading | — | — | 48px | 1.2 | -0.54px | `--text-heading` |
+| display | — | — | 54px | 1 | -1.62px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

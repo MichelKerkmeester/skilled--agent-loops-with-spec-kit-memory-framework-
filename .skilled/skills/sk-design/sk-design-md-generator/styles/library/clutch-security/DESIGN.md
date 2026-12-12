@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Clutch Security operates in a gallery-white minimalism: a bright, almost paper-like canvas where typography carries the entire visual weight and a single electric blue does all the chromatic talking. The signature typographic move is PP Radio Grotesk display headlines where key words shift between weight 400 and 600 within the same sentence, creating a call-and-response rhythm that feels like a conversation rather than a declaration. The interface is nearly flat — 6px corners, hairline 1px borders in cool gray, and no decorative shadows — so the occasional 3D orbital illustration or 3D brand mark feels like a found object on a clean table. Everything is centered, spacious, and confident; the 80px section breaks and generous internal padding give each element room to assert itself without competing.
 
 ## Tokens — Colors
@@ -48,15 +50,15 @@ Clutch Security operates in a gallery-white minimalism: a bright, almost paper-l
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.3 | 0.16px | `--text-caption` |
-| body | 16px | 1.5 | -0.02px | `--text-body` |
-| subheading | 20px | 1.4 | -0.01px | `--text-subheading` |
-| heading-sm | 26px | 1.3 | -0.01px | `--text-heading-sm` |
-| heading | 38px | 1.2 | -0.01px | `--text-heading` |
-| heading-lg | 56px | 1.1 | -0.01px | `--text-heading-lg` |
-| display | 68px | 1.1 | -0.01px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.3 | 0.16px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.02px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.3 | -0.01px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.2 | -0.01px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.1 | -0.01px | `--text-heading-lg` |
+| display | — | — | 68px | 1.1 | -0.01px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -5,6 +5,8 @@ A vivid blue ocean where oversized white type is pierced by editorial product st
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Swwim is a full-bleed, blue-saturated agency site where the hero IS the brand: a massive all-caps Baton Turbo display at 151px sits on a vivid cobalt field, scattered with floating product crops (a diamond ring, a Givenchy sandal, a megaphone) that overlap the letterforms. The rest of the system stays disciplined — white canvas pages, hairline #e5e7eb borders, pill-shaped controls with 9999px radius, Greycliff for everything readable. The color palette is nearly monochromatic: one hero blue (#1658b3) carries the page, with deeper #0d3c88 and darkest #01295f as gradient depth inside decorative graphics, and a single warm #eee1d9 flesh-tone accent peeking through illustration fills. Components are flat, borderless against the blue, and almost borderless against white — elevation comes from typography weight, not shadow stacks.
 
 ## Tokens — Colors
@@ -39,17 +41,17 @@ Swwim is a full-bleed, blue-saturated agency site where the hero IS the brand: a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.56 | — | `--text-body-lg` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 30px | 1.25 | — | `--text-heading` |
-| heading-lg | 36px | 1.2 | — | `--text-heading-lg` |
-| display | 48px | 1.11 | — | `--text-display` |
-| hero | 151px | 1 | — | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.56 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | 0px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.25 | 0px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.2 | 0px | `--text-heading-lg` |
+| display | — | — | 48px | 1.11 | 0px | `--text-display` |
+| hero | — | — | 151px | 1 | 0px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -232,22 +234,31 @@ Full-bleed cobalt hero dominates the first viewport with a centered-but-asymmetr
   /* Typography — Scale */
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.56;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 30px;
   --leading-heading: 1.25;
+  --tracking-heading: 0px;
   --text-heading-lg: 36px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 48px;
   --leading-display: 1.11;
+  --tracking-display: 0px;
   --text-hero: 151px;
   --leading-hero: 1;
+  --tracking-hero: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -313,22 +324,31 @@ Full-bleed cobalt hero dominates the first viewport with a centered-but-asymmetr
   /* Typography — Scale */
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.56;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 30px;
   --leading-heading: 1.25;
+  --tracking-heading: 0px;
   --text-heading-lg: 36px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 48px;
   --leading-display: 1.11;
+  --tracking-display: 0px;
   --text-hero: 151px;
   --leading-hero: 1;
+  --tracking-hero: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

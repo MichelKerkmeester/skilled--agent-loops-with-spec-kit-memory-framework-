@@ -12,8 +12,10 @@
   /* Typography — Scale */
   --text-body: 24px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-display: 72px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;

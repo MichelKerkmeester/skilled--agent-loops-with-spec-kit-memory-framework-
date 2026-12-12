@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Eddie operates in a soft-canvas product world: a warm off-white stage (#f7f4f2) where generous rounded cards float on lavender-tinted shadows. The color story is split — the structural skeleton is near-black on cream for maximum clarity, while content cards burst into pastel lavender, vivid lime, and sky blue, making each section feel like a distinct room rather than a uniform scroll. Typography is confident and loud at the top (66–119px bold display), then shrinks into a tight compact body system. Components are heavily rounded (30–40px radii), relying on colored fill rather than outline for hierarchy, with floating action buttons that are solid black pills. The robot mascot icon is a recurring brand stamp — a rounded square with a face — used inside soft lavender badges as a visual signature throughout.
 
 ## Tokens — Colors
@@ -66,16 +68,16 @@ Eddie operates in a soft-canvas product world: a warm off-white stage (#f7f4f2) 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 18 | — | `--text-caption` |
-| body-sm | 16px | 21 | — | `--text-body-sm` |
-| body | 18px | 23 | — | `--text-body` |
-| subheading | 22px | 24 | — | `--text-subheading` |
-| heading-sm | 26px | 29 | — | `--text-heading-sm` |
-| heading | 30px | 33 | — | `--text-heading` |
-| heading-lg | 66px | 53 | — | `--text-heading-lg` |
-| display | 119px | 83 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 18 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 21 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 23 | 0px | `--text-body` |
+| subheading | — | — | 22px | 24 | 0px | `--text-subheading` |
+| heading-sm | — | — | 26px | 29 | 0px | `--text-heading-sm` |
+| heading | — | — | 30px | 33 | 0px | `--text-heading` |
+| heading-lg | — | — | 66px | 53 | 0px | `--text-heading-lg` |
+| display | — | — | 119px | 83 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -300,20 +302,28 @@ The radius system is strictly tiered: 2px for small inline elements, 15px for na
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 18;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 21;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 23;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 24;
+  --tracking-subheading: 0px;
   --text-heading-sm: 26px;
   --leading-heading-sm: 29;
+  --tracking-heading-sm: 0px;
   --text-heading: 30px;
   --leading-heading: 33;
+  --tracking-heading: 0px;
   --text-heading-lg: 66px;
   --leading-heading-lg: 53;
+  --tracking-heading-lg: 0px;
   --text-display: 119px;
   --leading-display: 83;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -397,20 +407,28 @@ The radius system is strictly tiered: 2px for small inline elements, 15px for na
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 18;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 21;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 23;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 24;
+  --tracking-subheading: 0px;
   --text-heading-sm: 26px;
   --leading-heading-sm: 29;
+  --tracking-heading-sm: 0px;
   --text-heading: 30px;
   --leading-heading: 33;
+  --tracking-heading: 0px;
   --text-heading-lg: 66px;
   --leading-heading-lg: 53;
+  --tracking-heading-lg: 0px;
   --text-display: 119px;
   --leading-display: 83;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

@@ -19,20 +19,28 @@
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 18;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 21;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 23;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 24;
+  --tracking-subheading: 0px;
   --text-heading-sm: 26px;
   --leading-heading-sm: 29;
+  --tracking-heading-sm: 0px;
   --text-heading: 30px;
   --leading-heading: 33;
+  --tracking-heading: 0px;
   --text-heading-lg: 66px;
   --leading-heading-lg: 53;
+  --tracking-heading-lg: 0px;
   --text-display: 119px;
   --leading-display: 83;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

@@ -104,7 +104,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "10px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -114,7 +115,8 @@
         "fontFamily": "inter",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.008em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -124,7 +126,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -134,7 +137,8 @@
         "fontFamily": "inter",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -144,7 +148,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -154,7 +159,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -164,7 +170,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -174,7 +181,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.13em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -184,7 +192,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -194,7 +203,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 12px"
@@ -204,7 +214,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.083em"
       },
       "$type": "typography",
       "$description": "Typography step xs-11 at 12px"
@@ -214,7 +225,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.08em"
       },
       "$type": "typography",
       "$description": "Typography step xs-12 at 12px"
@@ -224,7 +236,8 @@
         "fontFamily": "Inter",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -234,7 +247,8 @@
         "fontFamily": "inter",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -244,7 +258,8 @@
         "fontFamily": "inter",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -254,7 +269,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -264,7 +280,8 @@
         "fontFamily": "Inter",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 13px"
@@ -274,7 +291,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -284,7 +302,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -294,7 +313,8 @@
         "fontFamily": "inter",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -304,7 +324,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -314,7 +335,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-10 at 14px"
@@ -324,7 +346,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step sm-11 at 14px"
@@ -334,7 +357,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-12 at 14px"
@@ -344,7 +368,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-13 at 14px"
@@ -354,7 +379,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-14 at 14px"
@@ -364,7 +390,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "15px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -374,7 +401,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -384,7 +412,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -394,7 +423,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -404,7 +434,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -414,7 +445,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -424,7 +456,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -434,7 +467,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -444,7 +478,8 @@
         "fontFamily": "inter",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -454,7 +489,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-10 at 16px"
@@ -464,7 +500,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base-11 at 16px"
@@ -474,7 +511,8 @@
         "fontFamily": "rift-soft",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.063em"
       },
       "$type": "typography",
       "$description": "Typography step base-12 at 16px"
@@ -484,7 +522,8 @@
         "fontFamily": "inter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-13 at 16px"
@@ -494,7 +533,8 @@
         "fontFamily": "inter",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-14 at 16px"
@@ -504,7 +544,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.115em"
       },
       "$type": "typography",
       "$description": "Typography step base-15 at 16px"
@@ -514,7 +555,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.8
+        "lineHeight": 1.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-16 at 16px"
@@ -524,7 +566,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-17 at 16px"
@@ -534,7 +577,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-18 at 16px"
@@ -544,7 +588,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -554,7 +599,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -564,7 +610,8 @@
         "fontFamily": "Montserrat",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -574,7 +621,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "22px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 22px"
@@ -584,7 +632,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -594,7 +643,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "28px",
         "fontWeight": 500,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -604,7 +654,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "32px",
         "fontWeight": 600,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -614,7 +665,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -624,7 +676,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "36px",
         "fontWeight": 500,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -634,7 +687,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "44px",
         "fontWeight": 600,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 44px"
@@ -644,7 +698,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "48px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -654,7 +709,8 @@
         "fontFamily": "new-kansas",
         "fontSize": "48px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 48px"

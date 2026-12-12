@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"editorial gallery on warm paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/45ddd07a-f591-40d9-be4f-bcf9a6f1ceb0.jpg)
 - **Style UUID:** `2c18e573-0ffb-4f0d-848c-ff72a5839fd3`
-- **Captured:** 2026-07-18T08:29:13.985Z
+- **Captured:** 2026-12-12T08:59:35.376Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `cori-corinne-canonical.json`

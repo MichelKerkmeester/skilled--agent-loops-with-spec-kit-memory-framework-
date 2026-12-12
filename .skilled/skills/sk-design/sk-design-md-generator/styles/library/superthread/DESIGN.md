@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Superthread runs on a whiteboard-meets-editorial visual logic: a near-white canvas, one warm amber accent that feels like a highlighter swipe, and a very heavy reliance on hard 1px dark borders to define structure instead of shadows or fills. The dark slate (#1d2939) carries almost all type and iconography, giving the system a confident, ink-on-paper weight; the amber only appears as a functional accent on the primary CTA and as the underline brushstroke beneath the italic word in the headline. Components are compact and border-driven: cards and buttons share a 10px radius, surfaces stay nearly flat with minimal elevation, and the yellow→gold gradient on the CTA creates a single source of warmth in an otherwise monochromatic page. Typography carries the personality — Vela Sans at 80px display weight with slight negative tracking, the word "done" set in italic with a hand-drawn yellow underline as the brand's signature gesture. Density is compact, gaps hover around 10–15px between elements, and the page breathes in large 64–80px section bands.
 
 ## Tokens — Colors
@@ -60,16 +62,16 @@ Superthread runs on a whiteboard-meets-editorial visual logic: a near-white canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.24px | `--text-caption` |
-| body-sm | 14px | 1.7 | 0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 20px | 1.4 | — | `--text-heading-sm` |
-| heading | 24px | 1.33 | — | `--text-heading` |
-| heading-lg | 32px | 1.2 | -0.32px | `--text-heading-lg` |
-| display | 80px | 1.1 | -0.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.7 | 0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | 0px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | 0px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.33 | 0px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.2 | -0.32px | `--text-heading-lg` |
+| display | — | — | 80px | 1.1 | -0.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -285,12 +287,16 @@ The page follows a centered, max-width contained layout at 1200px with a full-wi
   --tracking-body-sm: 0.28px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.4;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 1.33;
+  --tracking-heading: 0px;
   --text-heading-lg: 32px;
   --leading-heading-lg: 1.2;
   --tracking-heading-lg: -0.32px;
@@ -383,12 +389,16 @@ The page follows a centered, max-width contained layout at 1200px with a full-wi
   --tracking-body-sm: 0.28px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.4;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 1.33;
+  --tracking-heading: 0px;
   --text-heading-lg: 32px;
   --leading-heading-lg: 1.2;
   --tracking-heading-lg: -0.32px;

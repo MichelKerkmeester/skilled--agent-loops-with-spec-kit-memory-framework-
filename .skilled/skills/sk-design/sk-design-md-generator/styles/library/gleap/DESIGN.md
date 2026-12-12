@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Gleap operates in a warm-paper product language: a slightly cream canvas carries flat, low-elevation surfaces in sage-tinted stone, with almost no chromatic presence — one vivid green dot punctuates an otherwise fully achromatic system. The whole product reads as architectural: weight 400 headlines, tight -0.01em tracking, and pill-shaped controls feel drawn rather than printed. Color is rationed to functional punctuation (status dots, active nav dots, gradient-free product screenshots) while the primary CTA is a matte black capsule, not a brand-colored button. Surfaces stack from canvas → white card → sage tile → glass overlay without ever using shadows as decoration; depth is communicated through color temperature shifts from cool gray to warm stone.
 
 ## Tokens — Colors
@@ -47,18 +49,18 @@ Gleap operates in a warm-paper product language: a slightly cream canvas carries
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| small | 12px | 1.77 | — | `--text-small` |
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 19px | 1.4 | -0.19px | `--text-body` |
-| body-lg | 23px | 1.35 | -0.23px | `--text-body-lg` |
-| subheading | 27px | 1.3 | -0.27px | `--text-subheading` |
-| heading-sm | 32px | 1.3 | -0.32px | `--text-heading-sm` |
-| heading | 45px | 1.2 | -0.45px | `--text-heading` |
-| heading-lg | 64px | 0.8 | -0.64px | `--text-heading-lg` |
-| display | 80px | 1 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| small | — | — | 12px | 1.77 | 0px | `--text-small` |
+| caption | — | — | 14px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 19px | 1.4 | -0.19px | `--text-body` |
+| body-lg | — | — | 23px | 1.35 | -0.23px | `--text-body-lg` |
+| subheading | — | — | 27px | 1.3 | -0.27px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.3 | -0.32px | `--text-heading-sm` |
+| heading | — | — | 45px | 1.2 | -0.45px | `--text-heading` |
+| heading-lg | — | — | 64px | 0.8 | -0.64px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -279,10 +281,13 @@ Gleap's chromatic budget is exactly one color: #4cc02b Lime Pulse. This discipli
   /* Typography — Scale */
   --text-small: 12px;
   --leading-small: 1.77;
+  --tracking-small: 0px;
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 19px;
   --leading-body: 1.4;
   --tracking-body: -0.19px;
@@ -386,10 +391,13 @@ Gleap's chromatic budget is exactly one color: #4cc02b Lime Pulse. This discipli
   /* Typography — Scale */
   --text-small: 12px;
   --leading-small: 1.77;
+  --tracking-small: 0px;
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 19px;
   --leading-body: 1.4;
   --tracking-body: -0.19px;

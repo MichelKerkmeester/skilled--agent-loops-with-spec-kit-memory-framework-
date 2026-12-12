@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Rows presents a near-monochrome workspace where black type on a vast white canvas does almost all the work, and a single warm marigold accent (used once per screen, never as fill) signals where attention belongs. The interface feels like a spreadsheet that learned to be a product: tabular density, hairline dividers, compact 8px gaps, and typographic restraint rather than chrome to organize information. Components are nearly borderless — the visual structure comes from whitespace, alignment, and the occasional thin 1px rule. Color never decorates; it only points. The single gradient (coral to marigold) exists as a brand mark, not as surface treatment.
 
 ## Tokens — Colors
@@ -34,11 +36,11 @@ Rows presents a near-monochrome workspace where black type on a vast white canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | 0.21px | `--text-caption` |
-| heading-sm | 18px | 1.45 | -0.774px | `--text-heading-sm` |
-| heading | 24px | 1 | -1.032px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | 0.21px | `--text-caption` |
+| heading-sm | — | — | 18px | 1.45 | -0.774px | `--text-heading-sm` |
+| heading | — | — | 24px | 1 | -1.032px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

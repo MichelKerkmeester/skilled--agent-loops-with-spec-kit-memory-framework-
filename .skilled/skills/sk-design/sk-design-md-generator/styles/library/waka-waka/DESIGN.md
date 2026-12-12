@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Waka Waka treats its website like a printed exhibition catalog: a warm bone-colored paper canvas, one near-black ink, and a custom grotesk typeface deployed at both 10px footnote size and 560px monumental scale. The system is essentially monoline and monochromatic — there are no accents, no secondary hues, no gradients, and almost no decorative chrome. Visual hierarchy is created entirely through typographic weight, scale, and whitespace, with the brand's own name acting as the dominant graphic device on every screen. Components are flat, borderless or hairline-bordered, and feel curated rather than interactive — the page reads as a gallery wall of objects and oversized letterforms, not a software interface.
 
 ## Tokens — Colors
@@ -25,13 +27,13 @@ Waka Waka treats its website like a printed exhibition catalog: a warm bone-colo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.6 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| body | 18px | 1.2 | -0.36px | `--text-body` |
-| subheading | 24px | 1 | -0.72px | `--text-subheading` |
-| display | 560px | 0.8 | -50.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.6 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.2 | -0.36px | `--text-body` |
+| subheading | — | — | 24px | 1 | -0.72px | `--text-subheading` |
+| display | — | — | 560px | 0.8 | -50.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -193,6 +195,7 @@ Max-width 1200px centered on the bone canvas with generous outer margins that cr
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.6;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.2;
   --text-body: 18px;
@@ -250,6 +253,7 @@ Max-width 1200px centered on the bone canvas with generous outer margins that cr
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.6;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.2;
   --text-body: 18px;

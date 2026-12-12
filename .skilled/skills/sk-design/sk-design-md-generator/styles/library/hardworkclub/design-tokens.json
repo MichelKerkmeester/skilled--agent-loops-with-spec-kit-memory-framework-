@@ -39,7 +39,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -49,7 +50,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -59,7 +61,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -69,7 +72,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -79,7 +83,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 0.78
+        "lineHeight": 0.78,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -89,7 +94,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "22px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -99,7 +105,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "22px",
         "fontWeight": 300,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -109,7 +116,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "31px",
         "fontWeight": 300,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 31px"
@@ -119,7 +127,8 @@
         "fontFamily": "Maligna",
         "fontSize": "31px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 31px"
@@ -129,7 +138,8 @@
         "fontFamily": "Maligna",
         "fontSize": "31px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 31px"
@@ -139,7 +149,8 @@
         "fontFamily": "Maligna",
         "fontSize": "61px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 61px"

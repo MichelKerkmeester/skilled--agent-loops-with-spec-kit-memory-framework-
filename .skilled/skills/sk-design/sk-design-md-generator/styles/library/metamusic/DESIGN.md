@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 MetaMusic speaks in a paper-warm, editorial tone: a cream canvas (#f4f1ea) hosts oversized display headlines (up to 120px) that read like a museum wall label, while one vivid blue (#0066cc) and one deep indigo (#0e2575) carry all functional weight. Surfaces stack from cream → white → light-blue wash → indigo panel, creating a gentle warm-to-cool gradient as the eye scrolls. The defining texture is a hard 4px solid black offset shadow (zero blur) — a flat, almost sticker-like treatment that gives buttons and cards a tactile, printed feel rather than a soft Material elevation. Typography is monolinear and quiet: Maison Neue at every UI role, Spoof reserved for a single 22px accent heading, all set tight with negative tracking at display sizes. Components stay spacious (24px card radius, 40px internal padding) and never compete with the massive hero type; illustrated document and music icons float on warm peach circles as the only decorative voice.
 
 ## Tokens — Colors
@@ -40,18 +42,18 @@ MetaMusic speaks in a paper-warm, editorial tone: a cream canvas (#f4f1ea) hosts
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 19px | 1.4 | — | `--text-subheading` |
-| heading-sm | 22px | 1.2 | -0.2px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.32px | `--text-heading` |
-| heading-lg | 40px | 1.1 | -0.4px | `--text-heading-lg` |
-| display-sm | 56px | 1.05 | -1.12px | `--text-display-sm` |
-| display | 80px | 1.05 | -1.6px | `--text-display` |
-| display-lg | 120px | 0.95 | -3.6px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | — | `--text-body` |
+| subheading | — | — | 19px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | -0.2px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | -0.4px | `--text-heading-lg` |
+| display-sm | — | — | 56px | 1.05 | -1.12px | `--text-display-sm` |
+| display | — | — | 80px | 1.05 | -1.6px | `--text-display` |
+| display-lg | — | — | 120px | 0.95 | -3.6px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -268,8 +270,10 @@ Maison Neue is the entire voice of the interface — it carries from 12px helper
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
   --text-subheading: 19px;
@@ -369,8 +373,10 @@ Maison Neue is the entire voice of the interface — it carries from 12px helper
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
   --text-subheading: 19px;

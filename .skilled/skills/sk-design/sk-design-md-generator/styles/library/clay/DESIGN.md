@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Clay uses a bright, tactile workspace language: white canvas with weighty black type, pill-shaped controls, and a vivid violet accent (#3859f9) that powers links, key callouts, and inline emphasis. Most surfaces stay monochrome — warm cream (#f9f8f6) cards on pure white with soft beige borders (#dad4c8) — while chromatic moments arrive as full-bleed colored testimonial cards in lime, orange, cyan, and magenta, like individual clay sculptures placed on a clean table. Components feel hand-shaped rather than pixel-perfect: generous border radii (12–40px), near-zero elevation, and tight negative tracking on large display sizes. The overall feel is energetic and confident without being decorative — color is reserved for social proof and brand moments, not for functional UI.
 
 ## Tokens — Colors
@@ -57,16 +59,16 @@ Clay uses a bright, tactile workspace language: white canvas with weighty black 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.09px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.6 | — | `--text-body` |
-| subheading | 20px | 1.4 | -0.16px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -0.32px | `--text-heading-sm` |
-| heading | 44px | 1.1 | -0.88px | `--text-heading` |
-| heading-lg | 60px | 1.1 | -1.8px | `--text-heading-lg` |
-| display | 80px | 1 | -3.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.09px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.16px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -0.32px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.1 | -0.88px | `--text-heading` |
+| heading-lg | — | — | 60px | 1.1 | -1.8px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -3.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -287,8 +289,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.09px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.16px;
@@ -400,8 +404,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.09px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.16px;

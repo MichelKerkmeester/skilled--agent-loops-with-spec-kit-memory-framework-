@@ -59,7 +59,8 @@
         "fontFamily": "Times",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -69,7 +70,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.013em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -79,7 +81,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -89,7 +92,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 19px"
@@ -99,7 +103,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -109,7 +114,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "52px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 52px"
@@ -119,7 +125,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.024em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -129,7 +136,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "162px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 162px"

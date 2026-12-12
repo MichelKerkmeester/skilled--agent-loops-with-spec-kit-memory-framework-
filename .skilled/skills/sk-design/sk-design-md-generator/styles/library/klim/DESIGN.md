@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Klim Type Foundry presents its library as a typographic gallery: each typeface gets its own full-bleed band, set in itself, with no ornament. The site alternates between a matte black gallery mode and a pale studio-gray mode, letting the letterforms carry all the visual weight. UI chrome is reduced to a thin black header strip and small orange label tags; everything else is type. The accent system is deliberately loud — vivid orange-red, electric blue, mint teal — used as tiny color punches against an otherwise neutral monochrome canvas.
 
 ## Tokens — Colors
@@ -60,14 +62,14 @@ Klim Type Foundry presents its library as a typographic gallery: each typeface g
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.3 | — | `--text-heading-sm` |
-| heading | 36px | 1.19 | — | `--text-heading` |
-| display | 56px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.19 | — | `--text-heading` |
+| display | — | — | 56px | 1.1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

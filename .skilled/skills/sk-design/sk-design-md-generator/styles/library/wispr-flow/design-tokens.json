@@ -64,7 +64,8 @@
         "fontFamily": "Figtree",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -74,7 +75,8 @@
         "fontFamily": "Figtree",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -84,7 +86,8 @@
         "fontFamily": "Figtree",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -94,7 +97,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -104,7 +108,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -114,7 +119,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -124,7 +130,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -134,7 +141,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -144,7 +152,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -154,7 +163,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -164,7 +174,8 @@
         "fontFamily": "Figtree",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -174,7 +185,8 @@
         "fontFamily": "Figtree",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -184,7 +196,8 @@
         "fontFamily": "Figtree",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -194,7 +207,8 @@
         "fontFamily": "Figtree",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 20px"
@@ -204,7 +218,8 @@
         "fontFamily": "Figtree",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 22px"
@@ -214,7 +229,8 @@
         "fontFamily": "Figtree",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -224,7 +240,8 @@
         "fontFamily": "Figtree",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -234,7 +251,8 @@
         "fontFamily": "Figtree",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -244,7 +262,8 @@
         "fontFamily": "Eb garamond",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -254,7 +273,8 @@
         "fontFamily": "Figtree",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -264,7 +284,8 @@
         "fontFamily": "Eb garamond",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -274,7 +295,8 @@
         "fontFamily": "Eb garamond",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 48px"
@@ -284,7 +306,8 @@
         "fontFamily": "Eb garamond",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 48px"
@@ -294,7 +317,8 @@
         "fontFamily": "Eb garamond",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 48px"
@@ -304,7 +328,8 @@
         "fontFamily": "Eb garamond",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 64px"
@@ -314,7 +339,8 @@
         "fontFamily": "Eb garamond",
         "fontSize": "120px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 120px"
@@ -324,7 +350,8 @@
         "fontFamily": "Eb garamond",
         "fontSize": "120px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.07em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 120px"
@@ -334,7 +361,8 @@
         "fontFamily": "Eb garamond",
         "fontSize": "120px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.13em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 120px"
@@ -344,7 +372,8 @@
         "fontFamily": "Eb garamond",
         "fontSize": "120px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 120px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Substack reads like a well-worn newsroom dashboard — white canvas, warm near-black text, and one loud signal-orange that marks every act of creation. The visual hierarchy is built from density rather than decoration: thin gray rules separate feed items, avatars are small, metadata is muted, and the reader's eye is trained to find the orange CTA, the orange logo, the orange 'Subscribe' link, the orange 'Create' button. Surfaces stay flat and unbounded — no card shadows, no panel chrome — letting the typography (a compact system-ui chrome paired with a custom serif headline face) carry the editorial weight. The signature gesture is restraint in chrome and loudness in one color: a reading app that looks like a publishing tool.
 
 ## Tokens — Colors
@@ -59,13 +61,13 @@ Substack reads like a well-worn newsroom dashboard — white canvas, warm near-b
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 15px | 1.54 | — | `--text-body` |
-| subheading | 20px | 1.6 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | — | `--text-heading-sm` |
-| heading | 32px | 1.24 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body | — | — | 15px | 1.54 | — | `--text-body` |
+| subheading | — | — | 20px | 1.6 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.24 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

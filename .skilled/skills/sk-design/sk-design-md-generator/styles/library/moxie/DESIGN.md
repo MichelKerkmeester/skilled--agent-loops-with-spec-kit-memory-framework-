@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Moxie's design system operates as an editorial PR-agency darkroom: deep black canvas, warm cream typography, and a single vivid periwinkle accent that lights up interactions like a stage spotlight. The pairing of IBM Plex Serif (for headlines) with IBM Plex Sans (for everything else) creates a magazine-meets-product tension — the serif whispers authority and editorial polish, while the sans keeps functional UI grounded and modern. Layout breathes generously with large centered serif hero statements, asymmetric card grids for work showcases, and horizontal scrolling case-study carousels. Color is used sparingly: the cream (#f4efd4) does the heavy lifting for text and hairline borders on cards, the periwinkle blue (#84acfb) acts as a singular accent for italic emphasis, active states, and the sole filled CTA, and deeper warm grays layer card-on-card depth. There are no shadows, no gradients, no decorative chrome — the system relies on generous spacing, type contrast, and selective color punctuation to create hierarchy.
 
 ## Tokens — Colors
@@ -32,14 +34,14 @@ Moxie's design system operates as an editorial PR-agency darkroom: deep black ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body-lg | 17px | 1.5 | — | `--text-body-lg` |
-| subheading | 24px | 1.2 | — | `--text-subheading` |
-| heading-sm | 28px | 1.2 | — | `--text-heading-sm` |
-| heading | 43px | 1.1 | — | `--text-heading` |
-| display | 55px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | — | `--text-caption` |
+| body-lg | — | — | 17px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 43px | 1.1 | — | `--text-heading` |
+| display | — | — | 55px | 1.1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

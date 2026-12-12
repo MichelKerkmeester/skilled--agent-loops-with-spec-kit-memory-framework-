@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Superhuman sits at the intersection of editorial photography and software UI — a warm parchment canvas (never pure white) frames deep-maroon brand moments and vivid violet accents. Headlines whisper at weight 460 rather than shout, letting the cinematic full-bleed hero photograph do the emotional heavy lifting while translucent product UI cards float like glass over the image. The palette stays quiet and editorial most of the time: cream surfaces, charcoal text, hairline warm-gray borders, and generous spacing, with color reserved for deliberate brand punctuation — a single maroon CTA, violet links, a light-lilac secondary button. The system deliberately avoids heavy shadows and gradients on UI surfaces; depth comes from layered photography and subtle backdrop blur on the header, not from elevation stacks.
 
 ## Tokens — Colors
@@ -32,16 +34,16 @@ Superhuman sits at the intersection of editorial photography and software UI —
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.2 | — | `--text-body` |
-| label-bold | 19px | 1.5 | — | `--text-label-bold` |
-| subheading | 26px | 1.3 | — | `--text-subheading` |
-| heading-sm | 28px | 1.14 | -0.62px | `--text-heading-sm` |
-| heading-lg | 49px | 1.2 | -1.32px | `--text-heading-lg` |
-| display | 64px | 0.96 | -1.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.2 | — | `--text-body` |
+| label-bold | — | — | 19px | 1.5 | — | `--text-label-bold` |
+| subheading | — | — | 26px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.14 | -0.62px | `--text-heading-sm` |
+| heading-lg | — | — | 49px | 1.2 | -1.32px | `--text-heading-lg` |
+| display | — | — | 64px | 0.96 | -1.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

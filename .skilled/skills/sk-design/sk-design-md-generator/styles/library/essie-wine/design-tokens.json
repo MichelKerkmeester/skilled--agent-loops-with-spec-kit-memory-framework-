@@ -64,7 +64,8 @@
         "fontFamily": "Elementa",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -74,7 +75,8 @@
         "fontFamily": "BasicCommercial LT Com Roman",
         "fontSize": "19px",
         "fontWeight": 300,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0.026em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 19px"
@@ -84,7 +86,8 @@
         "fontFamily": "Elementa",
         "fontSize": "19px",
         "fontWeight": 300,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0.008em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 19px"
@@ -94,7 +97,8 @@
         "fontFamily": "BasicCommercial LT Com Roman",
         "fontSize": "19px",
         "fontWeight": 300,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0.008em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -104,7 +108,8 @@
         "fontFamily": "Elementa",
         "fontSize": "19px",
         "fontWeight": 300,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 19px"
@@ -114,7 +119,8 @@
         "fontFamily": "Elementa",
         "fontSize": "19px",
         "fontWeight": 300,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0.042em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 19px"
@@ -124,7 +130,8 @@
         "fontFamily": "BasicCommercial LT Com Roman",
         "fontSize": "38px",
         "fontWeight": 300,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0.004em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -134,7 +141,8 @@
         "fontFamily": "BasicCommercial LT Com Roman",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 38px"
@@ -144,7 +152,8 @@
         "fontFamily": "BasicCommercial LT Com Roman",
         "fontSize": "49px",
         "fontWeight": 300,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0.003em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 49px"
@@ -154,7 +163,8 @@
         "fontFamily": "AdobeCaslon",
         "fontSize": "49px",
         "fontWeight": 300,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0.003em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 49px"

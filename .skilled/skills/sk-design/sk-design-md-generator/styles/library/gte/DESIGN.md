@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 GTE operates on a high-contrast split-personality canvas: a near-black hero stage gives way to a stark white content body, with a single vivid orange accent acting as the connective tissue between the two. Typography carries the brand identity more than color does — a thin, high-contrast serif (Ogg Text Light) handles every headline while a humanist sans (Inter) and a custom geometric monospace (PP Supply Mono) handle UI and data, creating a editorial-meets-terminal feel. Surfaces are flat and unshadowed; depth is achieved through tonal layering (white → soft gray → near-black) and generous border-radius on cards (12–24px) rather than drop shadows. The orange is deployed sparingly and surgically: CTA fills, small tag pills, and accent strokes — never as a wash or gradient. Density leans compact (10px gaps, 16px card padding) with breathing room reserved for section transitions (40px+). The visual rhythm is: dark dramatic hero → clean white feature grid → dark CTA band — a structure that reads as confident, editorial, and trading-desk serious.
 
 ## Tokens — Colors
@@ -68,15 +70,15 @@ GTE operates on a high-contrast split-personality canvas: a near-black hero stag
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.3 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.3 | -0.32px | `--text-body` |
-| subheading | 18px | 1.3 | -0.36px | `--text-subheading` |
-| heading-sm | 28px | 1.1 | -0.56px | `--text-heading-sm` |
-| heading | 40px | 1.05 | -0.8px | `--text-heading` |
-| display | 80px | 0.95 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.3 | -0.32px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.1 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.05 | -0.8px | `--text-heading` |
+| display | — | — | 80px | 0.95 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

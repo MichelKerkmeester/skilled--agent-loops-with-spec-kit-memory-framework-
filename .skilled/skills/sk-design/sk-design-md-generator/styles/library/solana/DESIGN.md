@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Solana operates in a midnight void: a near-black canvas punctuated by flowing neon aurora graphics in violet, magenta, and green. The system is deliberately monochromatic — white and warm-gray typography carry all communication weight, while the only chromatic presence comes from the brand's signature flowing wave illustrations, never from interface chrome. Components are whisper-thin: 1px hairline borders, pill-shaped controls at 9999px radius, and cards that float on barely-distinguishable dark surfaces. The custom Diatype typeface, with its tightly negative letter-spacing that tightens further at display sizes, gives every headline a compressed, futuristic confidence. Buttons achieve a subtle 3D embossed effect through a layered shadow stack that pairs a soft drop shadow with inset white highlights — the chrome looks pressed into the surface rather than floating above it. Density is comfortable, never packed; the page breathes with generous section gaps and lets the aurora graphics do the visual heavy lifting.
 
 ## Tokens — Colors
@@ -45,17 +47,17 @@ Solana operates in a midnight void: a near-black canvas punctuated by flowing ne
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.56 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.18px | `--text-body-lg` |
-| subheading | 21px | 1.4 | -0.21px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.48px | `--text-heading-sm` |
-| heading | 36px | 1.22 | -1.08px | `--text-heading` |
-| heading-lg | 64px | 1.13 | -2.56px | `--text-heading-lg` |
-| display | 88px | 1 | -3.52px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.56 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 21px | 1.4 | -0.21px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.22 | -1.08px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.13 | -2.56px | `--text-heading-lg` |
+| display | — | — | 88px | 1 | -3.52px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SSENSE operates as a digital fashion editorial: pristine white canvas, razor-thin sans-serif navigation, and oversized serif headlines that behave like magazine cover titles rather than web UI. The visual system is deliberately monochrome — no accent colors, no filled CTAs, no decorative gradients — letting editorial photography and typography do all the expressive work. Hierarchy is achieved through extreme scale contrast (95px display down to 11px meta labels) and tight negative letter-spacing on serif faces that pulls letterforms into elegant, compressed shapes. Components are minimal and ghost-like: outlined buttons, hairline borders, near-invisible dividers. The site reads less like a store and more like a curated print publication that happens to sell things.
 
 ## Tokens — Colors
@@ -52,15 +54,15 @@ SSENSE operates as a digital fashion editorial: pristine white canvas, razor-thi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1 | — | `--text-caption` |
-| body-sm | 14px | 1.37 | -0.056px | `--text-body-sm` |
-| subheading | 20px | 1.2 | -0.06px | `--text-subheading` |
-| heading-sm | 29px | 1.19 | -0.522px | `--text-heading-sm` |
-| heading | 38px | 1.16 | -1.254px | `--text-heading` |
-| heading-lg | 56px | 1.07 | -2.24px | `--text-heading-lg` |
-| display | 95px | 0.99 | -4.465px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.37 | -0.056px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.2 | -0.06px | `--text-subheading` |
+| heading-sm | — | — | 29px | 1.19 | -0.522px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.16 | -1.254px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.07 | -2.24px | `--text-heading-lg` |
+| display | — | — | 95px | 0.99 | -4.465px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -243,6 +245,7 @@ Photography is the sole source of color and visual energy in this system. Editor
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.37;
   --tracking-body-sm: -0.056px;
@@ -327,6 +330,7 @@ Photography is the sole source of color and visual energy in this system. Editor
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.37;
   --tracking-body-sm: -0.056px;

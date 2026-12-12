@@ -69,7 +69,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -79,7 +80,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -89,7 +91,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -99,7 +102,8 @@
         "fontFamily": "Inter",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -109,7 +113,8 @@
         "fontFamily": "system-ui",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -119,7 +124,8 @@
         "fontFamily": "Inter",
         "fontSize": "28px",
         "fontWeight": 800,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -129,7 +135,8 @@
         "fontFamily": "Inter",
         "fontSize": "40px",
         "fontWeight": 800,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -139,7 +146,8 @@
         "fontFamily": "Inter",
         "fontSize": "60px",
         "fontWeight": 800,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"

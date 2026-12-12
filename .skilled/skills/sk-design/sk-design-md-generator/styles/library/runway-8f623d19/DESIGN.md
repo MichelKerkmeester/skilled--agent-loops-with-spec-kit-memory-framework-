@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Runway operates as a precision research lab on white canvas — almost entirely monochrome, with a single deep cobalt accent reserved for promotional banners and the occasional highlight. Typography does the heavy lifting: a neo-grotesque sans with tightly tracked headlines carries editorial weight, reading as research statements rather than marketing copy. Components are deliberately minimal — ghost buttons, hairline dividers, image cards that sit flat against the page, no decorative elevation. The page breathes like a long-form magazine spread where AI-generated research output is the visual content itself. Every interface decision is in service of letting the work speak: no gradients, no shadows, no ornament.
 
 ## Tokens — Colors
@@ -32,15 +34,15 @@ Runway operates as a precision research lab on white canvas — almost entirely 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.43 | 0.28px | `--text-caption` |
-| body-lg | 16px | 1.5 | -0.1px | `--text-body-lg` |
-| subheading | 20px | 1.3 | -0.12px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.24px | `--text-heading-sm` |
-| heading | 36px | 1.1 | -0.6px | `--text-heading` |
-| heading-lg | 40px | 1.1 | -0.96px | `--text-heading-lg` |
-| display | 48px | 1 | -1.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.43 | 0.28px | `--text-caption` |
+| body-lg | — | — | 16px | 1.5 | -0.1px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.3 | -0.12px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.1 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | -0.96px | `--text-heading-lg` |
+| display | — | — | 48px | 1 | -1.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

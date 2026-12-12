@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Brex is a white concrete financial workbench lit by a single orange ember. The interface lives on a near-pure white canvas with tight, almost compressed Inter type and a custom Flecha display face, and the only chromatic voice in the system is #ff5900 — a vivid ember that marks every primary action, link, and tab indicator without ever becoming decorative. Dark surfaces (#000710 footer, #15191 announcement bar) frame the bright body, creating a hard light/dark bookend that makes the white sections feel taller. Components are flat with a 12px radius, minimal shadows, hairline borders, and generous 48px section gaps — the system is designed to feel like a precision instrument for finance teams, not a marketing site.
 
 ## Tokens — Colors
@@ -41,16 +43,16 @@ Brex is a white concrete financial workbench lit by a single orange ember. The i
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.01px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.01px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.01px | `--text-body` |
-| subheading | 20px | 1.4 | -0.01px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.01px | `--text-heading-sm` |
-| heading | 36px | 1.21 | -0.02px | `--text-heading` |
-| heading-lg | 48px | 1.2 | -0.025px | `--text-heading-lg` |
-| display | 72px | 1 | -0.03px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.01px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.01px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.01px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.01px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.21 | -0.02px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -0.025px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -0.03px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

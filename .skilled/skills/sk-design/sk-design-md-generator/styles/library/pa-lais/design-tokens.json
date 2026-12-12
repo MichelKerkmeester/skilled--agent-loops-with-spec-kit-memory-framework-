@@ -99,7 +99,8 @@
         "fontFamily": "Times",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 8px"
@@ -109,7 +110,8 @@
         "fontFamily": "Sonder Sans Black Rough",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.16em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -119,7 +121,8 @@
         "fontFamily": "Sonder Sans Black Rough",
         "fontSize": "10px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.2em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -129,7 +132,8 @@
         "fontFamily": "Sonder Sans Black Rough",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.133em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -139,7 +143,8 @@
         "fontFamily": "Sonder Sans Black Rough",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.067em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -149,7 +154,8 @@
         "fontFamily": "Sonder Sans Black Rough",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.133em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -159,7 +165,8 @@
         "fontFamily": "Axiforma",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 2.17
+        "lineHeight": 2.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -169,7 +176,8 @@
         "fontFamily": "Axiforma",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.267em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -179,7 +187,8 @@
         "fontFamily": "Axiforma",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0.267em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -189,7 +198,8 @@
         "fontFamily": "ITC Avant Garde Std Bk",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.267em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 12px"
@@ -199,7 +209,8 @@
         "fontFamily": "Sonder Sans Black Rough",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.12em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -209,7 +220,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -219,7 +231,8 @@
         "fontFamily": "Axiforma",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.139em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -229,7 +242,8 @@
         "fontFamily": "Axiforma",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0.071em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -239,7 +253,8 @@
         "fontFamily": "Axiforma",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -249,7 +264,8 @@
         "fontFamily": "Delivery Note DEMO",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -259,7 +275,8 @@
         "fontFamily": "Axiforma",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "0.063em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -269,7 +286,8 @@
         "fontFamily": "ITC Avant Garde Std Bk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.2em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -279,7 +297,8 @@
         "fontFamily": "Sonder Sans Black Rough",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -289,7 +308,8 @@
         "fontFamily": "ITC Avant Garde Std Bk",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.133em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -299,7 +319,8 @@
         "fontFamily": "Delivery Note DEMO",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -309,7 +330,8 @@
         "fontFamily": "hwt-artz",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -319,7 +341,8 @@
         "fontFamily": "Delivery Note DEMO",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 0.91
+        "lineHeight": 0.91,
+        "letterSpacing": "0.031em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -329,7 +352,8 @@
         "fontFamily": "hwt-artz",
         "fontSize": "33px",
         "fontWeight": 400,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 33px"
@@ -339,7 +363,8 @@
         "fontFamily": "hwt-artz",
         "fontSize": "46px",
         "fontWeight": 400,
-        "lineHeight": 0.87
+        "lineHeight": 0.87,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 46px"
@@ -349,7 +374,8 @@
         "fontFamily": "hwt-artz",
         "fontSize": "46px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.043em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 46px"
@@ -359,7 +385,8 @@
         "fontFamily": "Delivery Note DEMO",
         "fontSize": "56px",
         "fontWeight": 400,
-        "lineHeight": 0.86
+        "lineHeight": 0.86,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"
@@ -369,7 +396,8 @@
         "fontFamily": "Delivery Note DEMO",
         "fontSize": "58px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 58px"
@@ -379,7 +407,8 @@
         "fontFamily": "Sandman_Fill",
         "fontSize": "86px",
         "fontWeight": 400,
-        "lineHeight": 0.73
+        "lineHeight": 0.73,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 86px"
@@ -389,7 +418,8 @@
         "fontFamily": "Sandman_Fill",
         "fontSize": "88px",
         "fontWeight": 400,
-        "lineHeight": 0.82
+        "lineHeight": 0.82,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 88px"
@@ -399,7 +429,8 @@
         "fontFamily": "Sandman_Fill",
         "fontSize": "88px",
         "fontWeight": 400,
-        "lineHeight": 0.66
+        "lineHeight": 0.66,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 88px"

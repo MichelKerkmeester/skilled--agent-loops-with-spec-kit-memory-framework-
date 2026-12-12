@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Kalstore is a paper atelier rendered as a quiet editorial spread: warm off-white canvas, sparse generous breathing room, large-scale lifestyle photography, and one warm mustard accent that interrupts the monochrome calm like a sticky note on a drafting table. Typography is the loudest element — a single editorial sans at multiple registers, from whisper-thin 19px body copy to 140px display treatments with aggressively tight tracking. Chromatic color appears almost entirely as editorial art (the ALESAL typographic block uses a palette of terracotta, sage, cobalt, and rust) rather than functional UI, keeping the interface itself disciplined. Components are small, flat, and almost unstyled — thin hairline borders, 8px corners, 6px button padding, barely-there shadows. The overall feel is less e-commerce and more independent magazine.
 
 ## Tokens — Colors
@@ -45,17 +47,17 @@ Kalstore is a paper atelier rendered as a quiet editorial spread: warm off-white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 1.2px | `--text-caption` |
-| body-sm | 14px | 1.3 | — | `--text-body-sm` |
-| body | 16px | 1.35 | — | `--text-body` |
-| subheading | 19px | 1.3 | — | `--text-subheading` |
-| heading-sm | 21px | 1.25 | -0.42px | `--text-heading-sm` |
-| heading-lg | 25px | 1.2 | -0.5px | `--text-heading-lg` |
-| display | 71px | 1 | -2.13px | `--text-display` |
-| display-lg | 82px | 0.95 | -2.46px | `--text-display-lg` |
-| display-xl | 140px | 0.93 | -5.6px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 1.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.35 | 0px | `--text-body` |
+| subheading | — | — | 19px | 1.3 | 0px | `--text-subheading` |
+| heading-sm | — | — | 21px | 1.25 | -0.42px | `--text-heading-sm` |
+| heading-lg | — | — | 25px | 1.2 | -0.5px | `--text-heading-lg` |
+| display | — | — | 71px | 1 | -2.13px | `--text-display` |
+| display-lg | — | — | 82px | 0.95 | -2.46px | `--text-display-lg` |
+| display-xl | — | — | 140px | 0.93 | -5.6px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -266,10 +268,13 @@ Max-width ~1200px centered content, but hero and art sections break to full-blee
   --tracking-caption: 1.2px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.3;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.35;
+  --tracking-body: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading-sm: 21px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.42px;
@@ -370,10 +375,13 @@ Max-width ~1200px centered content, but hero and art sections break to full-blee
   --tracking-caption: 1.2px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.3;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.35;
+  --tracking-body: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading-sm: 21px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.42px;

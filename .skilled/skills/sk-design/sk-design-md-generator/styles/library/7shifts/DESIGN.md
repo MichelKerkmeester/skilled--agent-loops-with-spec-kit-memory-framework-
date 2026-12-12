@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 7shifts is a light, air-kissed SaaS canvas with a single punchy indigo as the call-to-action and a small cast of warm accents doing the personality work. The page reads like a clean restaurant counter: white surface, warm bone secondary panels, soft pastel card variants, and the occasional full-bleed black band that makes everything around it feel brighter. Orange is the signature flourish — it underlines hero words in a hand-drawn stroke, floods feature backgrounds, and marks tabbed content — while a lime-green acts as highlighter text inside dark sections. Components are generous and rounded (pill buttons, 20px cards, 40px hero plates) with a compact vertical rhythm. The lone script typeface, Nanum Pen Script, shows up only as a personality accent under hero copy and never on body or UI controls.
 
 ## Tokens — Colors
@@ -67,16 +69,16 @@
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | -0.2px | `--text-caption` |
-| body | 14px | 1.5 | -0.28px | `--text-body` |
-| body-lg | 16px | 1.5 | -0.32px | `--text-body-lg` |
-| subheading | 18px | 1.4 | -0.36px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.6px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.9px | `--text-heading` |
-| heading-lg | 48px | 1.14 | -1.2px | `--text-heading-lg` |
-| display | 64px | 1.11 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | -0.2px | `--text-caption` |
+| body | — | — | 14px | 1.5 | -0.28px | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | -0.32px | `--text-body-lg` |
+| subheading | — | — | 18px | 1.4 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.9px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.14 | -1.2px | `--text-heading-lg` |
+| display | — | — | 64px | 1.11 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

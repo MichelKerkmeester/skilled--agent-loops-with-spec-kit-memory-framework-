@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 CLOU architects operates in a radical two-color universe: warm cream (#fffffc) and absolute black (#000000). Nothing else is allowed in the interface — every other hue comes from architectural photography bleeding into the layout. The system is built on one geometric sans-serif (Circular Std) pushed to extremes: headlines reach 200px+, letter-spacing tightens aggressively at scale, and line-heights compress to 0.80 for display copy. The cream background is deliberately off-white (not #ffffff), which prevents harshness against the dominant black typography and gives the page a paper-like, gallery-wall warmth. Navigation is a dense black bar; the body is expansive cream; the only "decoration" is the photography itself — full-bleed, unframed, the actual project. This is a design system that says almost nothing visually so the architecture can say everything.
 
 ## Tokens — Colors
@@ -24,18 +26,18 @@ CLOU architects operates in a radical two-color universe: warm cream (#fffffc) a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | — | `--text-caption` |
-| body-sm | 17px | 1.5 | — | `--text-body-sm` |
-| body | 20px | 1.5 | — | `--text-body` |
-| subheading | 25px | 1.15 | — | `--text-subheading` |
-| heading-sm | 34px | 1.1 | -0.34px | `--text-heading-sm` |
-| heading | 50px | 1.06 | -0.6px | `--text-heading` |
-| heading-lg | 109px | 1 | -3.27px | `--text-heading-lg` |
-| display | 134px | 1 | -4.02px | `--text-display` |
-| display-lg | 166px | 0.8 | -8.3px | `--text-display-lg` |
-| display-xl | 201px | 0.8 | -14.07px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 17px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 20px | 1.5 | — | `--text-body` |
+| subheading | — | — | 25px | 1.15 | — | `--text-subheading` |
+| heading-sm | — | — | 34px | 1.1 | -0.34px | `--text-heading-sm` |
+| heading | — | — | 50px | 1.06 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 109px | 1 | -3.27px | `--text-heading-lg` |
+| display | — | — | 134px | 1 | -4.02px | `--text-display` |
+| display-lg | — | — | 166px | 0.8 | -8.3px | `--text-display-lg` |
+| display-xl | — | — | 201px | 0.8 | -14.07px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -207,6 +209,7 @@ Circular Std is the entire voice of the system. The type scale is not gradual �
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 17px;
   --leading-body-sm: 1.5;
   --text-body: 20px;
@@ -287,6 +290,7 @@ Circular Std is the entire voice of the system. The type scale is not gradual �
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 17px;
   --leading-body-sm: 1.5;
   --text-body: 20px;

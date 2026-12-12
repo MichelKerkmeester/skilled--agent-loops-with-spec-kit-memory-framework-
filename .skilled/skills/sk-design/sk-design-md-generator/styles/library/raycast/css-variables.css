@@ -30,20 +30,25 @@
   --tracking-eyebrow: 0.8px;
   --text-body: 16px;
   --leading-body: 1.15;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.15;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: 0.2px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.15;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.15;
+  --tracking-heading: 0px;
   --text-heading-lg: 56px;
   --leading-heading-lg: 1.17;
   --tracking-heading-lg: 0.22px;
   --text-display: 64px;
   --leading-display: 1.1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;

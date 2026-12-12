@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Promova is a midnight-magazine language learning surface: near-black canvas, white type, a single electric yellow (#fff050) used as functional punctuation for the primary action and icon highlights. Headlines are set in Nekst, a custom display face used exclusively at oversized scales (40–140px) — never as UI text — giving every screen a confident editorial weight. Body and interface type run on Manrope from 200 to 700, with weight 200 doing the work most sites assign to 300. The system is ruthlessly monochromatic (1% colorfulness) and the visual rhythm comes from oversized type, generous 30px corner radii, and the yellow accent appearing only where action or attention is required. Components feel like magazine spreads rather than dashboard widgets: flat, rounded, low-elevation, with cards that read as paper inserts against the black page.
 
 ## Tokens — Colors
@@ -36,18 +38,18 @@ Promova is a midnight-magazine language learning surface: near-black canvas, whi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body-lg | 16px | 1.67 | — | `--text-body-lg` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| subheading-lg | 20px | 1.44 | — | `--text-subheading-lg` |
-| heading-sm | 24px | 1.42 | — | `--text-heading-sm` |
-| heading | 40px | 1.2 | — | `--text-heading` |
-| heading-lg | 60px | 1.2 | — | `--text-heading-lg` |
-| display | 100px | 1 | — | `--text-display` |
-| display-xl | 140px | 1 | — | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body-lg | — | — | 16px | 1.67 | — | `--text-body-lg` |
+| subheading | — | — | 18px | 1.5 | — | `--text-subheading` |
+| subheading-lg | — | — | 20px | 1.44 | — | `--text-subheading-lg` |
+| heading-sm | — | — | 24px | 1.42 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 60px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 100px | 1 | — | `--text-display` |
+| display-xl | — | — | 140px | 1 | — | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

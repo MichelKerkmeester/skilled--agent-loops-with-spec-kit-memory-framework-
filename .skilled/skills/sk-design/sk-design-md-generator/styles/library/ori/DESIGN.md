@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Radiant (formerly Ori) operates in a dark infrastructure-at-night language: pure black canvas, bright white typography at whisper-light weight, and a single saturated orange that ignites action and full-bleed statements. The visual grammar borrows from data-center photography — server racks, neon edge-lights, and hard architectural lines — and translates that into UI: zero border-radius on interactive elements, hairline borders, and monospaced labels that feel like terminal readouts. Headlines in TWK Everett at weight 300 create a cool, confident scale that never shouts; orange is rationed for CTAs, one full-bleed band, and accent details, making it feel like a power-on indicator rather than decoration. The system is text-forward and cinematic — large type breathes against dark voids, sections alternate between black and orange with no gradients or shadows to soften transitions.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Radiant (formerly Ori) operates in a dark infrastructure-at-night language: pure
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | — | `--text-caption` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.26px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.4px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -0.53px | `--text-heading-lg` |
-| display | 72px | 1 | -0.79px | `--text-display` |
-| display-lg | 96px | 0.95 | -1.06px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.26px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.4px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -0.53px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -0.79px | `--text-display` |
+| display-lg | — | — | 96px | 0.95 | -1.06px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -239,10 +241,13 @@ All interactive elements and containers use 0px border-radius. The system is int
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.3;
   --tracking-heading-sm: -0.26px;
@@ -314,10 +319,13 @@ All interactive elements and containers use 0px border-radius. The system is int
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.3;
   --tracking-heading-sm: -0.26px;

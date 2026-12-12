@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ChatGPT uses a graphite-on-paper language: near-white canvas (#f9f9f9 sidebar) with the main conversation surface staying white, near-black ink for all primary text and icons, and zero chromatic accents. The entire UI is achromatic — meaning is carried by weight (600 headings, 400 body, 500 for emphasis) and spatial rhythm rather than color. Surfaces stay flat; elevation comes from a single hairline border at 1px rgba(0,0,0,0.05) rather than shadow. Controls are small, square-ish (10px radius), and chrome-light so the written response dominates. The system reads as restrained utility software — every pixel earns its place.
 
 ## Tokens — Colors
@@ -32,11 +34,11 @@ ChatGPT uses a graphite-on-paper language: near-white canvas (#f9f9f9 sidebar) w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| heading | 24px | 1.33 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| heading | — | — | 24px | 1.33 | 0px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -216,10 +218,13 @@ Two-column shell: a fixed-width sidebar (260-280px) on the left with a 52px head
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading: 24px;
   --leading-heading: 1.33;
+  --tracking-heading: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -280,10 +285,13 @@ Two-column shell: a fixed-width sidebar (260-280px) on the left with a 52px head
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading: 24px;
   --leading-heading: 1.33;
+  --tracking-heading: 0px;
 
   /* Spacing */
   --spacing-6: 6px;

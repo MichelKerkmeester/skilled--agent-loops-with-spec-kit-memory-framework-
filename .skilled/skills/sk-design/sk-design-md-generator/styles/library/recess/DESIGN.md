@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Recess lives in a daydream of pastel skies: soft periwinkle canvases, peach-pink horizon glows, and floating cloud shapes create an atmosphere of deliberate calm rather than commerce. The brand speaks through one confident geometric sans-serif (Sharp Grotesk) paired with a script logo lockup — the contrast between structural type and hand-drawn mark defines the personality. Color is mood, not decoration: deep navy ink carries all text, a single vivid blue punctuates emphasis, and the rest of the palette is washed-out lavender, cream, and coral that feel like the inside of a sunset. Components are low-elevation and quietly rounded — borders and soft fills do the work, not shadows. The layout is centered, generous, and breathing-room heavy, with a horizontal marquee banner at the very top and content that always feels like it could be a magazine spread.
 
 ## Tokens — Colors
@@ -43,14 +45,14 @@ Recess lives in a daydream of pastel skies: soft periwinkle canvases, peach-pink
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.38 | — | `--text-caption` |
-| body | 16px | 1.63 | — | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 20px | 1.33 | — | `--text-heading-sm` |
-| heading | 24px | 1.25 | — | `--text-heading` |
-| display | 60px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.38 | — | `--text-caption` |
+| body | — | — | 16px | 1.63 | — | `--text-body` |
+| subheading | — | — | 18px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.25 | — | `--text-heading` |
+| display | — | — | 60px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

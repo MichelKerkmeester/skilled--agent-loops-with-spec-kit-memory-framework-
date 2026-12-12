@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SoundCloud is a dark-stage media environment: near-black canvas (#121212) sets the venue, album artwork and photography carry the color, and a single cool blue (#699fff) punctuates links and interactive moments. The interface stays flat and almost shadowless — definition comes from inset hairlines and gray scale shifts rather than elevation, which keeps the focus on the visuals (artists, track artwork, lifestyle photography). Typography is a custom geometric sans (Söhne) with an unusually wide weight range including a 100-weight for whisper-thin display moments, paired with comfortable 8–16px padding and squared 4px corners that feel utilitarian and unfussy. Components are rectangular and content-dense — buttons are flat fills, cards are bare containers for cover art, inputs are minimal — letting the music content be the visual hero.
 
 ## Tokens — Colors
@@ -29,15 +31,15 @@ SoundCloud is a dark-stage media environment: near-black canvas (#121212) sets t
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.41 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 17px | 1.41 | — | `--text-body` |
-| subheading | 22px | 1.27 | — | `--text-subheading` |
-| heading-sm | 28px | 1.29 | — | `--text-heading-sm` |
-| heading | 36px | 1.33 | — | `--text-heading` |
-| display | 60px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.41 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 17px | 1.41 | — | `--text-body` |
+| subheading | — | — | 22px | 1.27 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.29 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.33 | — | `--text-heading` |
+| display | — | — | 60px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ghost speaks at full volume through typography alone: monumental Inter Display headlines (72–96px, weight 600, tracking -0.025em) command the white canvas, then drop to InterVariable for compact, functional body text. The page alternates between two distinct modes — bright white editorial sections with massive headlines and product/dashboard sections rendered in near-black (#15171a) with vivid purple-pink chart gradients. A single chromatic accent — electric lime (#d1ff19) — punctuates links and emphasis against the achromatic backbone, while a warm amber pill (#fec137) handles announcement chips. Components stay soft and approachable: 24px radius on primary controls, 8px on cards, layered 0.1-alpha shadows that hint at elevation without weight. The rhythm is editorial — enormous headlines, generous vertical breathing room, centered or left-aligned stacks, with dark product cards providing visual counterpoint to the white marketing canvas.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Ghost speaks at full volume through typography alone: monumental Inter Display h
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 1.2px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| subheading | 18px | 1.35 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.6px | `--text-heading-sm` |
-| heading | 36px | 1.25 | -0.9px | `--text-heading` |
-| heading-lg | 48px | 1.15 | -1.2px | `--text-heading-lg` |
-| display | 72px | 1 | -1.8px | `--text-display` |
-| hero | 96px | 0.9 | -2.4px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 1.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| subheading | — | — | 18px | 1.35 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.25 | -0.9px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.15 | -1.2px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -1.8px | `--text-display` |
+| hero | — | — | 96px | 0.9 | -2.4px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

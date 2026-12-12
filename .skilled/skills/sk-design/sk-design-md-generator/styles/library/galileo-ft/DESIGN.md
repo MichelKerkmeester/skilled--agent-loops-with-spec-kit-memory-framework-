@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Galileo operates in a deep-space financial observatory: near-black navy canvases, whisper-thin type at display weights, and a single electric cobalt-blue accent that lights the interface like circuit current. Surfaces stack as dark on dark, separated by hairline lavender-tinted borders rather than elevation, giving the page a flat, architectural depth. The brand voice is restrained and premium — generous radii, oversized 3D glass sculpture photography as the hero motif, and color used sparingly so the blue accent always reads as intentional and high-stakes. Type is the signature: weight 100 headlines on a custom geometric face float above the page rather than commanding it, creating authority through restraint.
 
 ## Tokens — Colors
@@ -64,16 +66,16 @@ Galileo operates in a deep-space financial observatory: near-black navy canvases
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 10px | 1.2 | 2.5px | `--text-eyebrow` |
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.3 | — | `--text-body` |
-| subheading | 28px | 1.3 | -0.56px | `--text-subheading` |
-| heading-sm | 42px | 1.1 | -0.84px | `--text-heading-sm` |
-| heading | 56px | 1.1 | -1.12px | `--text-heading` |
-| heading-lg | 83px | 1 | -1.66px | `--text-heading-lg` |
-| display | 147px | 0.8 | -2.94px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 10px | 1.2 | 2.5px | `--text-eyebrow` |
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body | — | — | 16px | 1.3 | — | `--text-body` |
+| subheading | — | — | 28px | 1.3 | -0.56px | `--text-subheading` |
+| heading-sm | — | — | 42px | 1.1 | -0.84px | `--text-heading-sm` |
+| heading | — | — | 56px | 1.1 | -1.12px | `--text-heading` |
+| heading-lg | — | — | 83px | 1 | -1.66px | `--text-heading-lg` |
+| display | — | — | 147px | 0.8 | -2.94px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

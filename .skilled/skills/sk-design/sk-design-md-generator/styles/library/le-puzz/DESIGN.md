@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Le Puzz is a maximalist boutique e-commerce system built on a two-color foundation: an aggressively saturated honeycomb yellow paired with pure black, floated on a cool pearl-gray canvas. The personality is vintage-newspaper-meets-puzzle-box — Times serif for body copy and a custom display serif (Times Now) for headlines, deliberately bucking the sans-serif e-commerce convention. The interface itself stays quiet and grid-driven so the photographed product packaging (dense, illustrated, toy-stuffed compositions) can carry the visual drama. UI controls are weighty: black-bordered buttons on yellow fills, pill-shaped badges, 12px-radius cards, and generous letter-spacing on small caps that gives even a "QUICK ADD" button editorial swagger.
 
 ## Tokens — Colors
@@ -50,14 +52,14 @@ Le Puzz is a maximalist boutique e-commerce system built on a two-color foundati
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.15 | 0.8px | `--text-caption` |
-| body | 16px | 1.15 | — | `--text-body` |
-| subheading | 23px | 1.15 | — | `--text-subheading` |
-| heading-sm | 27px | 0.9 | — | `--text-heading-sm` |
-| heading | 40px | 0.9 | — | `--text-heading` |
-| display | 47px | 0.87 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.15 | 0.8px | `--text-caption` |
+| body | — | — | 16px | 1.15 | 0px | `--text-body` |
+| subheading | — | — | 23px | 1.15 | 0px | `--text-subheading` |
+| heading-sm | — | — | 27px | 0.9 | 0px | `--text-heading-sm` |
+| heading | — | — | 40px | 0.9 | 0px | `--text-heading` |
+| display | — | — | 47px | 0.87 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -261,14 +263,19 @@ Classic e-commerce grid with a strong editorial frame. The header is a full-blee
   --tracking-caption: 0.8px;
   --text-body: 16px;
   --leading-body: 1.15;
+  --tracking-body: 0px;
   --text-subheading: 23px;
   --leading-subheading: 1.15;
+  --tracking-subheading: 0px;
   --text-heading-sm: 27px;
   --leading-heading-sm: 0.9;
+  --tracking-heading-sm: 0px;
   --text-heading: 40px;
   --leading-heading: 0.9;
+  --tracking-heading: 0px;
   --text-display: 47px;
   --leading-display: 0.87;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-thin: 100;
@@ -346,14 +353,19 @@ Classic e-commerce grid with a strong editorial frame. The header is a full-blee
   --tracking-caption: 0.8px;
   --text-body: 16px;
   --leading-body: 1.15;
+  --tracking-body: 0px;
   --text-subheading: 23px;
   --leading-subheading: 1.15;
+  --tracking-subheading: 0px;
   --text-heading-sm: 27px;
   --leading-heading-sm: 0.9;
+  --tracking-heading-sm: 0px;
   --text-heading: 40px;
   --leading-heading: 0.9;
+  --tracking-heading: 0px;
   --text-display: 47px;
   --leading-display: 0.87;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

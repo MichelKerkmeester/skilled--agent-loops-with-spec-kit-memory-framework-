@@ -20,6 +20,7 @@
   /* Typography — Scale */
   --text-micro: 11px;
   --leading-micro: 1.45;
+  --tracking-micro: 0px;
   --text-caption: 13px;
   --leading-caption: 1.2;
   --text-body: 16px;

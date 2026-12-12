@@ -13,8 +13,10 @@
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.31;
+  --tracking-heading-sm: 0px;
   --text-heading-lg: 30px;
   --leading-heading-lg: 1.2;
   --tracking-heading-lg: -0.3px;

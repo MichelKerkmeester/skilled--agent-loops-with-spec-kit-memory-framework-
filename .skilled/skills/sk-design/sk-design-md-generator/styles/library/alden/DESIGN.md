@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Alden operates on an editorial healthcare register: a near-white canvas warmed by a single cream parchment surface, deep near-black typography, and exactly two chromatic accents — a whisper-soft sky blue used like a highlighter on chosen words, and a muted sage green reserved for the primary action. The system is 98% achromatic and feels intentionally clinical-but-warm, closer to a premium health magazine than a SaaS dashboard. Type mixes a geometric sans for UI with a contemporary serif for the biggest headlines, tightened by consistently negative tracking so the type sits dense and confident rather than airy. Surfaces are flat with very soft card edges (16px), buttons are fully pill-shaped, and the only decorative motion is the subtle blue wash at section edges. An AI agent should treat color as punctuation, not decoration — silence is the default state.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Alden operates on an editorial healthcare register: a near-white canvas warmed b
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.24px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 18px | 1.4 | -0.36px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.64px | `--text-heading` |
-| heading-lg | 48px | 1.2 | -1.44px | `--text-heading-lg` |
-| display | 56px | 1 | -2.24px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -1.44px | `--text-heading-lg` |
+| display | — | — | 56px | 1 | -2.24px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

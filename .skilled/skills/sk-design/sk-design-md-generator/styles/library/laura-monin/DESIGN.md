@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Laura Monin is an editorial fashion portfolio built on absolute chromatic restraint: pure white canvas, black ink, and a single custom display serif that carries the entire brand voice. The layout behaves like a curated mood board — photographs scatter asymmetrically across generous negative space rather than aligning to a conventional grid, with overlay captions functioning as whispered labels rather than navigation. Typography carries all hierarchy: the massive display serif at 58–158px commands the center, while Neue Haas Grotesk at 12–22px serves as quiet scaffolding for navigation, metadata, and supporting text. There are no shadows, no rounded corners, no gradients, no color — the system achieves its luxury through what it removes, not what it adds. Every element should feel like it was placed by hand on a gallery wall: precise, unhurried, and never filling more of the frame than necessary.
 
 ## Tokens — Colors
@@ -31,14 +33,14 @@ Laura Monin is an editorial fashion portfolio built on absolute chromatic restra
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.15 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| body | 18px | 1.2 | — | `--text-body` |
-| subheading | 22px | 1.2 | — | `--text-subheading` |
-| heading | 58px | 1.2 | -1.04px | `--text-heading` |
-| display | 158px | 1.2 | -2.84px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.15 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 1.2 | 0px | `--text-body` |
+| subheading | — | — | 22px | 1.2 | 0px | `--text-subheading` |
+| heading | — | — | 58px | 1.2 | -1.04px | `--text-heading` |
+| display | — | — | 158px | 1.2 | -2.84px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -193,12 +195,16 @@ The system treats white space as a primary design material, not a byproduct. Rou
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.15;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.2;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading: 58px;
   --leading-heading: 1.2;
   --tracking-heading: -1.04px;
@@ -249,12 +255,16 @@ The system treats white space as a primary design material, not a byproduct. Rou
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.15;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.2;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading: 58px;
   --leading-heading: 1.2;
   --tracking-heading: -1.04px;

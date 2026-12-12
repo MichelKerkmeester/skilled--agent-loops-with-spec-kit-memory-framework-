@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Waabi reads as an editorial-tech manifesto: warm concrete canvas, oversized custom display type set in tight blocks, and a single molten-pink accent that makes every interactive surface unmistakable. The page breathes — most of the canvas is empty warm gray, then content lands as confident white panels or dramatic type. Everything monochrome until you need action, at which point #ff2c6b does the entire job. Components are sparse, pill-shaped, and prefer thin borders and flat surfaces over shadows or gradients. The rhythm is large-to-larger: hero headlines at 130–150px with 0.85 line-height, then a drop to 24–40px for body, creating a magazine-scale hierarchy rather than a UI scale.
 
 ## Tokens — Colors
@@ -39,14 +41,14 @@ Waabi reads as an editorial-tech manifesto: warm concrete canvas, oversized cust
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 0.1px | `--text-caption` |
-| heading-sm | 24px | 1.25 | -0.48px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -0.8px | `--text-heading` |
-| heading-lg | 60px | 1.1 | -1.8px | `--text-heading-lg` |
-| display | 80px | 0.9 | -3.2px | `--text-display` |
-| display-xl | 150px | 0.85 | -7.2px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 0.1px | `--text-caption` |
+| heading-sm | — | — | 24px | 1.25 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 60px | 1.1 | -1.8px | `--text-heading-lg` |
+| display | — | — | 80px | 0.9 | -3.2px | `--text-display` |
+| display-xl | — | — | 150px | 0.85 | -7.2px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

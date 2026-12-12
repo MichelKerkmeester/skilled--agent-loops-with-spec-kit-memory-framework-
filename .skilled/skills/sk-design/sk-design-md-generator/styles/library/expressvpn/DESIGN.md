@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ExpressVPN presents a light, spacious privacy interface that balances authority with approachability. The visual system pairs a deep midnight navy (#001d2f) for typography and structural borders with a warm forest teal (#0f866c) as the single decisive action color, creating a trust-through-restraint palette where chromatic color only appears as functional punctuation. Surfaces stay bright and flat with generous breathing room, and diffuse shadows on cards produce a gentle floating quality rather than hard elevation. The type system splits between a proprietary display face (FS Kim) for confident serif-leaning headlines and Inter for the entire UI vocabulary, producing a restrained tone: rounded cards in the 20–34px range, deeply pill-shaped CTAs, and soft pastel accent panels (peach, sand, mint) that occasionally surface warmth without disrupting the overall cool, protective mood.
 
 ## Tokens — Colors
@@ -54,16 +56,16 @@ ExpressVPN presents a light, spacious privacy interface that balances authority 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.8 | 1.4px | `--text-caption` |
-| badge | 12px | 1.2 | 1.32px | `--text-badge` |
-| body-sm | 14px | 1.72 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.44 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 32px | 1.25 | -0.51px | `--text-heading` |
-| display | 64px | 1.09 | -1.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.8 | 1.4px | `--text-caption` |
+| badge | — | — | 12px | 1.2 | 1.32px | `--text-badge` |
+| body-sm | — | — | 14px | 1.72 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.44 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | -0.51px | `--text-heading` |
+| display | — | — | 64px | 1.09 | -1.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

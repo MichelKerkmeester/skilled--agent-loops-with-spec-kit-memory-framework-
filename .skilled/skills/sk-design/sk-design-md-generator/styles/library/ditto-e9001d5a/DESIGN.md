@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ditto uses a sunlit, garden-inspired SaaS language: a warm cream canvas, organic decorative blobs in vivid greens, pinks, and yellows, and a confident pairing of a warm serif (Hedvig Letters) for headlines with a clean grotesque (Inter) for everything else. The deep navy-violet #130e30 carries all structural text and borders, while a single bright yellow #ffe228 powers every primary action — the contrast is so high it reads almost like a highlighter. Components stay lightweight: pill-shaped buttons (1440px radius), generously padded cards on a slightly green-tinted surface (#eff2e5), and minimal elevation. The mood is optimistic and approachable, not corporate or clinical — the floral backdrop shapes, serif headlines, and warm neutrals keep it human.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ Ditto uses a sunlit, garden-inspired SaaS language: a warm cream canvas, organic
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | -0.2px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 18px | 1.5 | -0.18px | `--text-subheading` |
-| heading-sm | 22px | 1.25 | -0.22px | `--text-heading-sm` |
-| heading | 32px | 1.15 | -0.32px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -0.48px | `--text-heading-lg` |
-| display | 64px | 1 | -0.64px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | -0.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.25 | -0.22px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.15 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -0.48px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -0.64px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

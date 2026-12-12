@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Riverside runs a near-monochrome light system anchored by white canvas and near-black text, with a single vivid violet accent (#9671ff) that functions as the only chromatic element in the entire interface. The visual rhythm alternates between pure white content bands and full-bleed dark sections (near-black backgrounds) that host feature lists and CTAs, creating a cinematic on/off cadence rather than a continuous light layout. Typography is exclusively Inter (with IBM Plex Sans 600 reserved for a narrow role), set with aggressive negative tracking and tight line-heights at large sizes — headlines feel compressed and intentional rather than airy. Components are lightweight: pill-shaped buttons at 300px radius, 8px card radii, hairline borders over soft tints, and almost no elevation. The violet accent is rationed — one filled CTA per screen, occasional icon strokes, soft wash backgrounds — which makes it feel like a deliberate switch being thrown rather than decoration.
 
 ## Tokens — Colors
@@ -43,17 +45,17 @@ Riverside runs a near-monochrome light system anchored by white canvas and near-
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.71 | -0.072px | `--text-caption` |
-| body-sm | 14px | 1.57 | -0.084px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.096px | `--text-body` |
-| subheading | 18px | 1.44 | -0.108px | `--text-subheading` |
-| heading-sm | 24px | 1.29 | -0.144px | `--text-heading-sm` |
-| heading | 30px | 1.22 | -0.18px | `--text-heading` |
-| heading-lg | 40px | 1.17 | -0.24px | `--text-heading-lg` |
-| display | 56px | 1.08 | -0.336px | `--text-display` |
-| display-xl | 80px | 1.04 | -0.48px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.71 | -0.072px | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | -0.084px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.096px | `--text-body` |
+| subheading | — | — | 18px | 1.44 | -0.108px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.29 | -0.144px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.22 | -0.18px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.17 | -0.24px | `--text-heading-lg` |
+| display | — | — | 56px | 1.08 | -0.336px | `--text-display` |
+| display-xl | — | — | 80px | 1.04 | -0.48px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

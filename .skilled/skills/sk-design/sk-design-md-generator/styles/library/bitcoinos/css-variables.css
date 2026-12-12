@@ -35,8 +35,10 @@
   --tracking-heading: 0.64px;
   --text-display: 72px;
   --leading-display: 0.8;
+  --tracking-display: 0px;
   --text-display-lg: 128px;
   --leading-display-lg: 0.8;
+  --tracking-display-lg: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;

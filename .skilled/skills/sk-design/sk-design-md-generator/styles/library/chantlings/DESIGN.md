@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Chantlings lives in near-total darkness — a cinematic, candlelit void where warm amber punctuations glow against deep charcoal. The entire interface is built from three near-black neutrals and one whisper-quiet serif (Mija) used exclusively at weights 100 and 300, which gives every word the quality of breath or breath-of-sound. Color appears only as a single warm flicker: the App Store badge border, the creature's eyes, the faintest hint of a button fill — never decoration, always a tiny signal of life. Layout breathes with extreme generosity (100–196px horizontal padding, 65–100px section gaps), and surfaces are essentially flat with hairline borders, never elevated by shadow. The result is an intimate, almost ceremonial product page that treats negative space as a primary material.
 
 ## Tokens — Colors
@@ -27,13 +29,13 @@ Chantlings lives in near-total darkness — a cinematic, candlelit void where wa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body | 20px | 1.42 | — | `--text-body` |
-| subheading | 24px | 1.33 | — | `--text-subheading` |
-| heading-lg | 32px | 1.06 | — | `--text-heading-lg` |
-| display | 56px | 0.83 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 20px | 1.42 | 0px | `--text-body` |
+| subheading | — | — | 24px | 1.33 | 0px | `--text-subheading` |
+| heading-lg | — | — | 32px | 1.06 | 0px | `--text-heading-lg` |
+| display | — | — | 56px | 0.83 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -204,14 +206,19 @@ Full-bleed dark sections stacked vertically, no visible section dividers. The he
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 20px;
   --leading-body: 1.42;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-lg: 32px;
   --leading-heading-lg: 1.06;
+  --tracking-heading-lg: 0px;
   --text-display: 56px;
   --leading-display: 0.83;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-thin: 100;
@@ -263,14 +270,19 @@ Full-bleed dark sections stacked vertically, no visible section dividers. The he
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 20px;
   --leading-body: 1.42;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-lg: 32px;
   --leading-heading-lg: 1.06;
+  --tracking-heading-lg: 0px;
   --text-display: 56px;
   --leading-display: 0.83;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-24: 24px;

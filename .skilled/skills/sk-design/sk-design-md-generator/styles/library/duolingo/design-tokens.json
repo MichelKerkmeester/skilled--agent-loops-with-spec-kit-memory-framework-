@@ -64,7 +64,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -74,7 +75,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -84,7 +86,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0.053em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -94,7 +97,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.053em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -104,7 +108,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.053em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -114,7 +119,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 1.47
+        "lineHeight": 1.47,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 15px"
@@ -124,7 +130,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -134,7 +141,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.41
+        "lineHeight": 1.41,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -144,7 +152,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "17px",
         "fontWeight": 700,
-        "lineHeight": 1.41
+        "lineHeight": 1.41,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 17px"
@@ -154,7 +163,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "17px",
         "fontWeight": 700,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 17px"
@@ -164,7 +174,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "19px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 19px"
@@ -174,7 +185,8 @@
         "fontFamily": "duolingo-sans",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -184,7 +196,8 @@
         "fontFamily": "feather",
         "fontSize": "48px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -194,7 +207,8 @@
         "fontFamily": "feather",
         "fontSize": "64px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"

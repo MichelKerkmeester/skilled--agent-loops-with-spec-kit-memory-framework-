@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Promly operates in a midnight-violet register: deep near-black canvas (#040723) bathed in purple gradient light, with a single cool blue action color that cuts through the darkness like a notification LED. The visual language is youth-documentary — rounded-corner photo collages of real teens dominate the right half of every hero, while confident Avenir type carries the narrative on the left. Components are soft and tactile: large corner radii (20–30px on imagery, 12px on controls), violet-tinted shadows, and pill buttons that feel like app controls rather than web CTAs. Color is restrained and functional — a vivid green accent appears only on links and highlight tags, purple lives on outlined actions, and the blue filled button is the single loudest element on each screen.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ Promly operates in a midnight-violet register: deep near-black canvas (#040723) 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.25 | 0.25px | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.69 | -0.9px | `--text-body` |
-| subheading | 20px | 1.43 | -0.94px | `--text-subheading` |
-| heading-sm | 25px | 1.4 | -0.78px | `--text-heading-sm` |
-| heading | 35px | 1.17 | -1.79px | `--text-heading` |
-| heading-lg | 45px | 1.11 | -2.3px | `--text-heading-lg` |
-| display | 60px | 1.07 | -4.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.25 | 0.25px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 1.69 | -0.9px | `--text-body` |
+| subheading | — | — | 20px | 1.43 | -0.94px | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.4 | -0.78px | `--text-heading-sm` |
+| heading | — | — | 35px | 1.17 | -1.79px | `--text-heading` |
+| heading-lg | — | — | 45px | 1.11 | -2.3px | `--text-heading-lg` |
+| display | — | — | 60px | 1.07 | -4.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -276,6 +278,7 @@ Example Component Prompts:
   --tracking-caption: 0.25px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.69;
   --tracking-body: -0.9px;
@@ -377,6 +380,7 @@ Example Component Prompts:
   --tracking-caption: 0.25px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.69;
   --tracking-body: -0.9px;

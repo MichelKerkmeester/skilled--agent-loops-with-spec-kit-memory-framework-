@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Obscura runs on a playful 8-bit arcade vocabulary pressed onto a soft, sky-toned paper canvas. The display type (Jersey 10) is the visual signature: chunky pixel letterforms that read like Game Boy subtitles, paired with the calm, modern geometry of Manrope for everything that needs to be read. A single vivid orange (#ff5e24) does the loud work — CTA fills, link hovers, hero emphasis, card borders — while the rest of the system stays in cream, sky-blue, and graphite. Surfaces float on a pale #e3f1fe cloud with hairline borders and whisper-soft shadows; the page feels like a pixel-art console wallpaper you actually want to live inside. The mood is privacy-as-playfulness, not privacy-as-fortress.
 
 ## Tokens — Colors
@@ -39,16 +41,16 @@ Obscura runs on a playful 8-bit arcade vocabulary pressed onto a soft, sky-toned
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.56 | — | `--text-subheading` |
-| heading-sm | 36px | 1.11 | -0.9px | `--text-heading-sm` |
-| heading | 48px | 0.85 | -1.2px | `--text-heading` |
-| heading-lg | 60px | 0.85 | -1.5px | `--text-heading-lg` |
-| display | 96px | 0.8 | -3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.56 | — | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.11 | -0.9px | `--text-heading-sm` |
+| heading | — | — | 48px | 0.85 | -1.2px | `--text-heading` |
+| heading-lg | — | — | 60px | 0.85 | -1.5px | `--text-heading-lg` |
+| display | — | — | 96px | 0.8 | -3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

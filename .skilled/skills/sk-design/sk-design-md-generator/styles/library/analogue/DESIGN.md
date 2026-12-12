@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Analogue presents as a black-box gallery: products float untethered against pure dark voids, lit like museum objects rather than marketed like commodities. The visual language is rigorously monochrome — black, white, and a single soft gray do all the work, with no chromatic accents competing for attention. Typography is a single custom family used at whisper-to-medium weights, carrying dramatic negative tracking that tightens aggressively as size increases. Components feel weighted and architectural: rounded card corners, generous breathing room, and the only 'action' surface is a clean white pill that reads as a beacon against the dark. Every screen should read as quiet and confident, letting the hardware itself be the spectacle.
 
 ## Tokens — Colors
@@ -28,16 +30,16 @@ Analogue presents as a black-box gallery: products float untethered against pure
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | -0.26px | `--text-caption` |
-| body-sm | 15px | 1.5 | -0.3px | `--text-body-sm` |
-| subheading-lg | 19px | 1.2 | -0.59px | `--text-subheading-lg` |
-| heading-sm | 21px | 1.15 | -0.61px | `--text-heading-sm` |
-| heading | 26px | 1.14 | -0.78px | `--text-heading` |
-| heading-lg | 35px | 1.11 | -1.16px | `--text-heading-lg` |
-| display | 47px | 1 | -2.35px | `--text-display` |
-| display-lg | 53px | 0.8 | -3.18px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | -0.26px | `--text-caption` |
+| body-sm | — | — | 15px | 1.5 | -0.3px | `--text-body-sm` |
+| subheading-lg | — | — | 19px | 1.2 | -0.59px | `--text-subheading-lg` |
+| heading-sm | — | — | 21px | 1.15 | -0.61px | `--text-heading-sm` |
+| heading | — | — | 26px | 1.14 | -0.78px | `--text-heading` |
+| heading-lg | — | — | 35px | 1.11 | -1.16px | `--text-heading-lg` |
+| display | — | — | 47px | 1 | -2.35px | `--text-display` |
+| display-lg | — | — | 53px | 0.8 | -3.18px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

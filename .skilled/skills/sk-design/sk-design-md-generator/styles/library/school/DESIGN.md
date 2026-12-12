@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 School treats its portfolio as a personal desktop: a light gray canvas (#dbdbdb) tiled with generously rounded white cards, each labeled with a tiny monospace caption in parentheses like (Y)our profile. or (Y)our weather. The entire interface speaks in IBM Plex Mono — body, headings, labels, buttons, timestamps — giving every surface the texture of a terminal session or a developer's scratchpad. Color is almost entirely suppressed: the palette is 99% achromatic, with the only warmth coming from a soft tan (#e2ceb8) and a cool blue-gray (#6a728e) used as background washes, and occasional yellow highlight blocks behind individual letters. There is no hero, no marketing band, no gradient — the grid IS the experience, and each card behaves like a widget on a calm, slightly retro operating system.
 
 ## Tokens — Colors
@@ -43,14 +45,14 @@ School treats its portfolio as a personal desktop: a light gray canvas (#dbdbdb)
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 25px | 1.4 | — | `--text-heading-sm` |
-| heading | 43px | 1.4 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | — | `--text-body` |
+| subheading | — | — | 18px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.4 | — | `--text-heading-sm` |
+| heading | — | — | 43px | 1.4 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

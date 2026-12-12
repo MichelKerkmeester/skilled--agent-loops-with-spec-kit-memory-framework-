@@ -79,7 +79,8 @@
         "fontFamily": "Sohne",
         "fontSize": "8px",
         "fontWeight": 600,
-        "lineHeight": 2.5
+        "lineHeight": 2.5,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 8px"
@@ -89,7 +90,8 @@
         "fontFamily": "Sohne",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -99,7 +101,8 @@
         "fontFamily": "Sohne",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.027em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -109,7 +112,8 @@
         "fontFamily": "Sohne",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -119,7 +123,8 @@
         "fontFamily": "Sohne",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -129,7 +134,8 @@
         "fontFamily": "Sohne",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -139,7 +145,8 @@
         "fontFamily": "Sohne",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -149,7 +156,8 @@
         "fontFamily": "Sohne",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.023em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -159,7 +167,8 @@
         "fontFamily": "Sohne",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -169,7 +178,8 @@
         "fontFamily": "Sohne",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -179,7 +189,8 @@
         "fontFamily": "Sohne",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -189,7 +200,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -199,7 +211,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -209,7 +222,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.039em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -219,7 +233,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -229,7 +244,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -239,7 +255,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -249,7 +266,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -259,7 +277,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -269,7 +288,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -279,7 +299,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-10 at 16px"
@@ -289,7 +310,8 @@
         "fontFamily": "Sohne",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.039em"
       },
       "$type": "typography",
       "$description": "Typography step base-11 at 16px"
@@ -299,7 +321,8 @@
         "fontFamily": "Sohne",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -309,7 +332,8 @@
         "fontFamily": "Sohne",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -319,7 +343,8 @@
         "fontFamily": "Sohne",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.012em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 22px"
@@ -329,7 +354,8 @@
         "fontFamily": "Sohne",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -339,7 +365,8 @@
         "fontFamily": "Sohne",
         "fontSize": "32px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -349,7 +376,8 @@
         "fontFamily": "Sohne",
         "fontSize": "48px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -359,7 +387,8 @@
         "fontFamily": "Ivar Display Condensed",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -369,7 +398,8 @@
         "fontFamily": "Sohne Schmal",
         "fontSize": "64px",
         "fontWeight": 500,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 64px"
@@ -379,7 +409,8 @@
         "fontFamily": "Sohne Schmal",
         "fontSize": "80px",
         "fontWeight": 500,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 80px"

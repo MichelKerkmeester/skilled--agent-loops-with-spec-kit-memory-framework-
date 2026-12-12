@@ -79,7 +79,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -89,7 +90,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 11px"
@@ -99,7 +101,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 11px"
@@ -109,7 +112,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -119,7 +123,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -129,7 +134,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -139,7 +145,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -149,7 +156,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -159,7 +167,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -169,7 +178,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -179,7 +189,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -189,7 +200,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -199,7 +211,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -209,7 +222,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -219,7 +233,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -229,7 +244,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -239,7 +255,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -249,7 +266,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -259,7 +277,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -269,7 +288,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -279,7 +299,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-10 at 16px"
@@ -289,7 +310,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -299,7 +321,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -309,7 +332,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -319,7 +343,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -329,7 +354,8 @@
         "fontFamily": "Font Awesome 5 Pro",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 18px"
@@ -339,7 +365,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -349,7 +376,8 @@
         "fontFamily": "GT Planar",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -359,7 +387,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -369,7 +398,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "34px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 34px"
@@ -379,7 +409,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "36px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -389,7 +420,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "40px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -399,7 +431,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "43px",
         "fontWeight": 500,
-        "lineHeight": 1.04
+        "lineHeight": 1.04,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 43px"
@@ -409,7 +442,8 @@
         "fontFamily": "Founders Grotesk",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1.04
+        "lineHeight": 1.04,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Altius operates in a volcanic-ember register: deep obsidian-brown surfaces warmed by coral and flare-orange highlights, like a blockchain control room rendered in molten glass and cooled lava. The page rhythm alternates between heavy dark sections and light peach breathing spaces, creating a thermal oscillation rather than the typical dark-mode-everywhere crypto UI. Typography is tight-tracked and weight-confident — Matter (sans) at weight 700 for display, with Fabrikatmono (monospace) as a technical accent for tags and labels. Components feel pressed-in rather than floating: buttons carry an inner ember-glow shadow, cards use hairline coral borders on dark, and the hero's vertical gradient bars suggest a sound wave or thermal spectrum. Color is the brand's primary voice — expect a dark, warm, confident system that treats coral-orange as functional punctuation across a near-black canvas.
 
 ## Tokens — Colors
@@ -41,14 +43,14 @@ Altius operates in a volcanic-ember register: deep obsidian-brown surfaces warme
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 21 | -0.14px | `--text-caption` |
-| body | 16px | 24 | -0.16px | `--text-body` |
-| subheading | 20px | 25 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 28 | -0.8px | `--text-heading-sm` |
-| heading | 48px | 54 | -1.92px | `--text-heading` |
-| display | 60px | 65 | -2.58px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 21 | -0.14px | `--text-caption` |
+| body | — | — | 16px | 24 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 25 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 28 | -0.8px | `--text-heading-sm` |
+| heading | — | — | 48px | 54 | -1.92px | `--text-heading` |
+| display | — | — | 60px | 65 | -2.58px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

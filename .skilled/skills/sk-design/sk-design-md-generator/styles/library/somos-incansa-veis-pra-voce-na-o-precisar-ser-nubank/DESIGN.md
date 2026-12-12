@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Nubank operates on a radical one-accent system: a white porcelain canvas, black ink typography, and a single vivid violet that functions as the only chromatic note in the entire interface. The visual grammar is built on pill shapes — buttons, inputs, and links all curve into 999px capsules, giving the system a soft, rounded, approachable personality that softens the severity of high-contrast black-on-white. Typography carries the authority: a custom geometric sans (Graphik) at weights 400-500 with aggressive negative tracking, creating tight, composed headlines that whisper rather than shout. The page breathes — generous 8px-based spacing, large display sizes (up to 56px), and dark photo sections that contrast with otherwise luminous white surfaces. Every interaction surface is a pill, every accent is violet, and every screen feels like a single page from a meticulously typeset magazine.
 
 ## Tokens — Colors
@@ -33,17 +35,17 @@ Nubank operates on a radical one-accent system: a white porcelain canvas, black 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 1.44 | -0.12px | `--text-micro` |
-| caption | 14px | 1.44 | -0.14px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.16px | `--text-body-sm` |
-| body | 18px | 1.5 | -0.18px | `--text-body` |
-| body-lg | 20px | 1.44 | -0.2px | `--text-body-lg` |
-| subheading | 24px | 1.3 | -0.24px | `--text-subheading` |
-| heading-sm | 36px | 1.2 | -0.648px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -0.96px | `--text-heading` |
-| display | 56px | 1.1 | -1.68px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 1.44 | -0.12px | `--text-micro` |
+| caption | — | — | 14px | 1.44 | -0.14px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.16px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.18px | `--text-body` |
+| body-lg | — | — | 20px | 1.44 | -0.2px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.3 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.2 | -0.648px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -0.96px | `--text-heading` |
+| display | — | — | 56px | 1.1 | -1.68px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Locomotive operates a strict two-color monochrome system — black ink on white paper, nothing else. The visual language is editorial and gallery-like: massive display type at 110px sets a museum-catalogue tone, while a single weight 400 across all text avoids the visual noise of bold or light variants, letting scale alone carry hierarchy. Full-bleed dramatic photography supplies all color and atmosphere; the interface itself never does. Generous vertical breathing room (150px section padding) and hairline horizontal dividers create a Swiss-style zine rhythm. The result feels like flipping through a high-end art monograph where typography is the architecture and images are the exhibits.
 
 ## Tokens — Colors
@@ -31,12 +33,12 @@ Locomotive operates a strict two-color monochrome system — black ink on white 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 15px | 1.3 | — | `--text-body` |
-| heading-sm | 26px | 1.2 | — | `--text-heading-sm` |
-| heading-lg | 70px | 1.1 | — | `--text-heading-lg` |
-| display | 110px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 15px | 1.3 | — | `--text-body` |
+| heading-sm | — | — | 26px | 1.2 | — | `--text-heading-sm` |
+| heading-lg | — | — | 70px | 1.1 | — | `--text-heading-lg` |
+| display | — | — | 110px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

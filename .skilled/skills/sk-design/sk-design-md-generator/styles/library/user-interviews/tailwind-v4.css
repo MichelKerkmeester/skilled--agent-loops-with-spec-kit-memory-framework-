@@ -30,8 +30,10 @@
   --tracking-caption: 0.52px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.2px;
@@ -40,10 +42,13 @@
   --tracking-heading-sm: -0.24px;
   --text-heading: 44px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 50px;
   --leading-heading-lg: 1.16;
+  --tracking-heading-lg: 0px;
   --text-display: 64px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

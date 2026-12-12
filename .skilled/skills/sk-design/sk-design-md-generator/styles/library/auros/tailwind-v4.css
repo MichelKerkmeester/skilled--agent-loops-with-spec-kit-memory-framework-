@@ -22,11 +22,13 @@
   --tracking-caption: 1.5px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.48px;
   --text-heading: 36px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-heading-lg: 61px;
   --leading-heading-lg: 1;
   --tracking-heading-lg: -2.44px;

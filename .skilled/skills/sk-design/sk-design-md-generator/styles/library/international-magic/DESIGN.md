@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 International Magic presents itself inside a near-black void where only the work is allowed to speak. The entire interface is achromatic — off-white type on charcoal canvas, with gray as the only variable — so attention collapses onto whatever the agency is showing. Layouts are sparse, centered, and vertical, with enormous breathing room between sections; navigation sits as three quiet words in a single line at the very top. Components are soft and rounded: 24px on device and work containers, 9999px on buttons and badges, and one large diffuse shadow that gently lifts content from the darkness rather than locking it down with sharp edges. The custom Wand UI Pro typeface carries almost the entire brand voice — its negative tracking at display sizes and slightly widened tracking on micro-labels create the same contrast as the page: quiet at scale, deliberate at small.
 
 ## Tokens — Colors
@@ -31,12 +33,12 @@ International Magic presents itself inside a near-black void where only the work
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 0.25px | `--text-caption` |
-| body-lg | 16px | 1.6 | -0.16px | `--text-body-lg` |
-| heading | 32px | 1.25 | -0.384px | `--text-heading` |
-| display | 96px | 1 | -1.632px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 0.25px | `--text-caption` |
+| body-lg | — | — | 16px | 1.6 | -0.16px | `--text-body-lg` |
+| heading | — | — | 32px | 1.25 | -0.384px | `--text-heading` |
+| display | — | — | 96px | 1 | -1.632px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

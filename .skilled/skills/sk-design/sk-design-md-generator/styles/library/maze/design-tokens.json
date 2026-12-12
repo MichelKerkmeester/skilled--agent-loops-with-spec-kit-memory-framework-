@@ -79,7 +79,8 @@
         "fontFamily": "Phonic",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -89,7 +90,8 @@
         "fontFamily": "Phonic",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -99,7 +101,8 @@
         "fontFamily": "Phonic",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -109,7 +112,8 @@
         "fontFamily": "Phonic",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -119,7 +123,8 @@
         "fontFamily": "ui-sans-serif",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -129,7 +134,8 @@
         "fontFamily": "Phonic",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.41
+        "lineHeight": 1.41,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -139,7 +145,8 @@
         "fontFamily": "Phonic",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -149,7 +156,8 @@
         "fontFamily": "Phonic",
         "fontSize": "22px",
         "fontWeight": 300,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -159,7 +167,8 @@
         "fontFamily": "Phonic",
         "fontSize": "28px",
         "fontWeight": 300,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -169,7 +178,8 @@
         "fontFamily": "Phonic",
         "fontSize": "28px",
         "fontWeight": 300,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -179,7 +189,8 @@
         "fontFamily": "Phonic",
         "fontSize": "46px",
         "fontWeight": 300,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 46px"
@@ -189,7 +200,8 @@
         "fontFamily": "Phonic",
         "fontSize": "58px",
         "fontWeight": 300,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 58px"
@@ -199,7 +211,8 @@
         "fontFamily": "Phonic",
         "fontSize": "90px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.07em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 90px"
@@ -209,7 +222,8 @@
         "fontFamily": "Phonic",
         "fontSize": "130px",
         "fontWeight": 300,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.09em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 130px"
@@ -219,7 +233,8 @@
         "fontFamily": "Phonic",
         "fontSize": "130px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.09em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 130px"

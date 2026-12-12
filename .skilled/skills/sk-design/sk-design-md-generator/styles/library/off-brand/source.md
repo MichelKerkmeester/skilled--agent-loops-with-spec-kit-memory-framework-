@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Iridescent sphere on warm parchment"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/ae9c9548-7397-4881-9d69-5ebf660d650d.jpg)
 - **Style UUID:** `6b667ffc-5158-4000-9252-3a107d5161ee`
-- **Captured:** 2026-07-18T08:32:22.400Z
+- **Captured:** 2026-12-12T09:02:17.678Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `off-brand-canonical.json`

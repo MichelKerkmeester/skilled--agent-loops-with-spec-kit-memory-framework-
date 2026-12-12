@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 thms.works is a monochrome dark-mode portfolio built on absolute restraint. The entire interface is three colors: a near-black canvas, white type, and one muted gray for secondary information. A single custom typeface — HelveticaNowDisplay-Light — carries every word on the site, with tight negative tracking that tightens further at display sizes. The layout is spacious and editorial: large left-aligned headlines, generous 120px section gaps, and a two-column project grid where full-bleed photography is the only chromatic content. There are no buttons, no shadows, no accent colors, no border radii — just type, image, and negative space doing all the work.
 
 ## Tokens — Colors
@@ -25,14 +27,14 @@ thms.works is a monochrome dark-mode portfolio built on absolute restraint. The 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.5 | -0.05px | `--text-body` |
-| subheading | 20px | 1.4 | -0.1px | `--text-subheading` |
-| heading-sm | 24px | 1.4 | -0.14px | `--text-heading-sm` |
-| heading | 28px | 1.2 | -0.2px | `--text-heading` |
-| heading-lg | 32px | 1.2 | -0.26px | `--text-heading-lg` |
-| display | 56px | 1 | -0.56px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.5 | -0.05px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.1px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | -0.14px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.2 | -0.2px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.2 | -0.26px | `--text-heading-lg` |
+| display | — | — | 56px | 1 | -0.56px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

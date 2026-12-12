@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 MDF Italia Contract uses an editorial Swiss-grid language: a pure white canvas interrupted by full-bleed photographic plates and stark black bands, with the only ornament coming from the type itself. Typography is the primary design material — a geometric sans (Plain) pushed to display sizes of 100px with aggressive negative tracking, creating a confident architectural voice that reads more like a design monograph than a product site. The palette is almost entirely achromatic: hairline #e5e7eb rules do all the structural work, replacing cards, boxes, and dividers with single-pixel lines; solid #000000 anchors headlines, nav text, and inverted panels. The sole chromatic accent is a single vivid blue used sparingly for link and active states, never for fills. Components are flat, borderless in the traditional sense, and almost shadowless — depth is communicated by alternating white-to-black bands rather than elevation. The result is a portfolio-grade editorial surface that treats furniture as fine art and lets the product photography carry all the warmth and color the chrome refuses to.
 
 ## Tokens — Colors
@@ -29,14 +31,14 @@ MDF Italia Contract uses an editorial Swiss-grid language: a pure white canvas i
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.56 | — | `--text-body` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.05px | `--text-heading-sm` |
-| heading | 30px | 1.13 | -0.75px | `--text-heading` |
-| heading-lg | 50px | 1.08 | -2px | `--text-heading-lg` |
-| display | 100px | 1 | -5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.56 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.05px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.13 | -0.75px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.08 | -2px | `--text-heading-lg` |
+| display | — | — | 100px | 1 | -5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -226,8 +228,10 @@ Max-width ~1440px centered, full-bleed bands within. Hero opens with a full-view
   /* Typography — Scale */
   --text-body: 16px;
   --leading-body: 1.56;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.05px;
@@ -301,8 +305,10 @@ Max-width ~1440px centered, full-bleed bands within. Hero opens with a full-view
   /* Typography — Scale */
   --text-body: 16px;
   --leading-body: 1.56;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.05px;

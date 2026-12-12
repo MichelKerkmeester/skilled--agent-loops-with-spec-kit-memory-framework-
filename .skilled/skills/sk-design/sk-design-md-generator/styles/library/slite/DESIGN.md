@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Slite uses a warm-parchment workspace language: the entire page sits on a cream paper canvas (#fdf9f4) rather than cold white, and a single vivid orange (#f67748) acts as ember — appearing only on the primary CTA, selected status pills, and card border highlights. Typography is split between Garnett (a custom serif-feeling display face with tight tracking) for headlines and a custom UniversalSans (geometric humanist) for everything else, giving the page the rhythm of a well-edited document: serif headlines that feel handwritten, sans-serif body that feels like typed notes. Components are pill-heavy and shadow-light: ghost and outlined pill buttons, 32px-rounded feature cards, dust-toned tag chips, and hand-drawn circle annotations around key phrases. The dominant motion is restrained (130ms ease) and the dominant structure is a centered column with comfortable 80–120px section gaps — never information-dense, always breathing.
 
 ## Tokens — Colors
@@ -46,18 +48,18 @@ Slite uses a warm-parchment workspace language: the entire page sits on a cream 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| label | 10px | 1.2 | — | `--text-label` |
-| caption | 13px | 1.2 | — | `--text-caption` |
-| body-sm | 15px | 1.5 | — | `--text-body-sm` |
-| button | 17px | 1 | — | `--text-button` |
-| body-lg | 19px | 1.4 | — | `--text-body-lg` |
-| heading-sm | 26px | 1.3 | — | `--text-heading-sm` |
-| heading | 28px | 1.25 | — | `--text-heading` |
-| heading-lg | 36px | 1.2 | — | `--text-heading-lg` |
-| hero | 50px | 1.5 | — | `--text-hero` |
-| display | 64px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| label | — | — | 10px | 1.2 | — | `--text-label` |
+| caption | — | — | 13px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 15px | 1.5 | — | `--text-body-sm` |
+| button | — | — | 17px | 1 | — | `--text-button` |
+| body-lg | — | — | 19px | 1.4 | — | `--text-body-lg` |
+| heading-sm | — | — | 26px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1.25 | — | `--text-heading` |
+| heading-lg | — | — | 36px | 1.2 | — | `--text-heading-lg` |
+| hero | — | — | 50px | 1.5 | — | `--text-hero` |
+| display | — | — | 64px | 1.2 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

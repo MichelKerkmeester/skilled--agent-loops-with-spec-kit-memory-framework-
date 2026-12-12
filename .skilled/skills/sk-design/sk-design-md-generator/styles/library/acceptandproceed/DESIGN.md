@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Accept & Proceed treats the browser as an editorial broadsheet: a single-weight sans-serif at nine sizes, a warm cream canvas, and an almost completely achromatic palette let photography and layout do the expressive work. Hierarchy is built from scale alone — weight 400 is used for everything from 8px captions to 72px display, so contrast comes from size jumps, not boldness. Surfaces are paper-warm: #f9f7f3 is the page, #ecebe7 the button fill, and the only structural chrome is a hairline 1px black border. Components are deliberately quiet — pill buttons at 100px radius, small badges with a 3.4px corner, 8px card radius — so the project imagery and long-form editorial content carry the page. The system feels like flipping through a thoughtfully typeset design annual rather than scrolling a SaaS dashboard.
 
 ## Tokens — Colors
@@ -35,16 +37,16 @@ Accept & Proceed treats the browser as an editorial broadsheet: a single-weight 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | -0.1px | `--text-caption` |
-| body-sm | 14px | 1.41 | -0.14px | `--text-body-sm` |
-| body | 17px | 1.43 | -0.17px | `--text-body` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.24px | `--text-heading-sm` |
-| heading | 34px | 1.29 | -0.34px | `--text-heading` |
-| heading-lg | 50px | 1.28 | -0.5px | `--text-heading-lg` |
-| display | 72px | 1 | -0.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | -0.1px | `--text-caption` |
+| body-sm | — | — | 14px | 1.41 | -0.14px | `--text-body-sm` |
+| body | — | — | 17px | 1.43 | -0.17px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 34px | 1.29 | -0.34px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.28 | -0.5px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -0.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

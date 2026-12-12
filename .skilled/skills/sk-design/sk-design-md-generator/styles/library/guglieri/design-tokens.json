@@ -64,7 +64,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -74,7 +75,8 @@
         "fontFamily": "Raveo Variable Variable",
         "fontSize": "12px",
         "fontWeight": 1000,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -84,7 +86,8 @@
         "fontFamily": "Raveo Variable Variable",
         "fontSize": "14px",
         "fontWeight": 1000,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -94,7 +97,8 @@
         "fontFamily": "Arial",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -104,7 +108,8 @@
         "fontFamily": "Raveo Variable Variable",
         "fontSize": "22px",
         "fontWeight": 1000,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -114,7 +119,8 @@
         "fontFamily": "Inter Display",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -124,7 +130,8 @@
         "fontFamily": "Raveo Variable Variable",
         "fontSize": "32px",
         "fontWeight": 1000,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -134,7 +141,8 @@
         "fontFamily": "Raveo Variable Variable",
         "fontSize": "64px",
         "fontWeight": 1000,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 64px"
@@ -144,7 +152,8 @@
         "fontFamily": "Raveo Variable Variable",
         "fontSize": "64px",
         "fontWeight": 1000,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"

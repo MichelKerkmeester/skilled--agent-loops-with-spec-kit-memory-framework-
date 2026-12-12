@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Workable uses a warm, editorial HR-platform language: off-white canvas with deep-ink typography and a single confident teal-green that doubles as the primary action and brand voice. Soft pastel cards (lavender, peach, butter, sky) create section-level color rhythm instead of flat gray alternation, giving every band a quiet identity without competing with copy. Typography is heavy at display sizes (700 weight, tight 1.14 line-height) and relaxes to a comfortable 400/1.56 for body — a clear editorial hierarchy that reads as confident rather than decorative. The teal CTA is the only saturated action color on the page; everything else is surface, illustration, or chrome, so buttons always feel switched on against the warm neutral field.
 
 ## Tokens — Colors
@@ -35,16 +37,16 @@ Workable uses a warm, editorial HR-platform language: off-white canvas with deep
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.67 | — | `--text-caption` |
-| body-sm | 16px | 1.38 | — | `--text-body-sm` |
-| body | 18px | 1.56 | — | `--text-body` |
-| subheading | 20px | 1.2 | — | `--text-subheading` |
-| heading-sm | 24px | 1.5 | — | `--text-heading-sm` |
-| heading | 32px | 1.13 | — | `--text-heading` |
-| heading-lg | 56px | 1.14 | — | `--text-heading-lg` |
-| display | 72px | 1.22 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.67 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.38 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.56 | — | `--text-body` |
+| subheading | — | — | 20px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.5 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.13 | — | `--text-heading` |
+| heading-lg | — | — | 56px | 1.14 | — | `--text-heading-lg` |
+| display | — | — | 72px | 1.22 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

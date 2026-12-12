@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Uniswap presents a light, airy swap terminal aesthetic: a near-white canvas where a single vivid magenta-pink brand color carries every interactive signal, surrounded by soft floating color orbs that lend the page a playful, weightless atmosphere. Typography is confident and tight — a single custom display face (Basel) at near-black weight, with an unusual 485 weight that sits between regular and medium, creating a subtly compressed, modern feel across both display and UI copy. Components stay compact and rounded — 20px radii on swap cards, 16px on buttons, pill shapes for tokens — with barely-there shadows that let the white surface breathe. The overall experience feels like a DeFi command center rendered in pastel air: structured enough to trust with money, colorful enough to feel alive.
 
 ## Tokens — Colors
@@ -37,16 +39,16 @@ Uniswap presents a light, airy swap terminal aesthetic: a near-white canvas wher
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.25 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.49 | -0.32px | `--text-body` |
-| subheading | 18px | 1.33 | -0.36px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.48px | `--text-heading-sm` |
-| heading | 36px | 1.15 | -0.72px | `--text-heading` |
-| heading-lg | 52px | 1 | -1.04px | `--text-heading-lg` |
-| display | 64px | 0.96 | -1.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.25 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.49 | -0.32px | `--text-body` |
+| subheading | — | — | 18px | 1.33 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.15 | -0.72px | `--text-heading` |
+| heading-lg | — | — | 52px | 1 | -1.04px | `--text-heading-lg` |
+| display | — | — | 64px | 0.96 | -1.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

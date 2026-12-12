@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Whop uses a high-contrast light canvas with a single saturated orange as the entire chromatic vocabulary. The system is typographically polarized: a custom geometric display face (acidGrotesk) at near-mega sizes for hero and section headlines, and Inter for all functional UI at 14-20px. Surfaces stay flat — no gradients, minimal shadows — with one signature move: the primary orange button carries a hard 3px offset shadow in a deeper burnt-orange rather than a soft drop shadow, giving the interface a slightly retro, almost sticker-like weight. Card corners are pillowy at 24px while buttons stay compact at 8px, creating a clear hierarchy of softness between content containers and interactive elements. The overall rhythm is spacious and confident: large display headlines, generous 64-80px section gaps, and white phone mockups floating on a near-white canvas.
 
 ## Tokens — Colors
@@ -47,13 +49,13 @@ Whop uses a high-contrast light canvas with a single saturated orange as the ent
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.4 | -0.32px | `--text-subheading` |
-| heading | 56px | 1 | -1.68px | `--text-heading` |
-| display | 128px | 1 | -3.84px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.32px | `--text-subheading` |
+| heading | — | — | 56px | 1 | -1.68px | `--text-heading` |
+| display | — | — | 128px | 1 | -3.84px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -245,6 +247,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;
@@ -330,6 +333,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;

@@ -4,6 +4,8 @@ Monumental type floats over muted landscape photography like exhibit labels in a
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aker speaks in the visual vocabulary of a premium real-estate developer: dramatic full-bleed photography anchoring each section, a single warm terracotta accent cutting through near-monochrome layouts, and typography that oscillates between whisper-light and monumental. The interface trusts white space and dark imagery to do the heavy lifting — chrome is minimal, borders are hairlines, and interactive elements are reduced to text-and-arrow pairs or subtly filled dark pills. The single most distinctive choice is the contrast between the 168px Proxima Nova at weight 300 for the brand mark and the 15–18px body copy at the same family — the same typeface carries both the shouting and the whispering, which makes the voice feel unified rather than hybrid.
 
 ## Tokens — Colors
@@ -47,14 +49,14 @@ Aker speaks in the visual vocabulary of a premium real-estate developer: dramati
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 15px | 1.5 | 0.15px | `--text-body` |
-| subheading | 18px | 1.5 | 0.18px | `--text-subheading` |
-| heading-sm | 22px | 1.25 | -0.44px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.72px | `--text-heading` |
-| heading-lg | 62px | 1.1 | -1.55px | `--text-heading-lg` |
-| display | 168px | 0.8 | -4.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 15px | 1.5 | 0.15px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 0.18px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.25 | -0.44px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.72px | `--text-heading` |
+| heading-lg | — | — | 62px | 1.1 | -1.55px | `--text-heading-lg` |
+| display | — | — | 168px | 0.8 | -4.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

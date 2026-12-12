@@ -109,7 +109,8 @@
         "fontFamily": "Geist",
         "fontSize": "10px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -119,7 +120,8 @@
         "fontFamily": "Geist",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -129,7 +131,8 @@
         "fontFamily": "Geist",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -139,7 +142,8 @@
         "fontFamily": "Geist",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -149,7 +153,8 @@
         "fontFamily": "Geist",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -159,7 +164,8 @@
         "fontFamily": "Geist",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -169,7 +175,8 @@
         "fontFamily": "Geist",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -179,7 +186,8 @@
         "fontFamily": "Geist",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -189,7 +197,8 @@
         "fontFamily": "Geist",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -199,7 +208,8 @@
         "fontFamily": "Geist",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -209,7 +219,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -219,7 +230,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -229,7 +241,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -239,7 +252,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -249,7 +263,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "72px",
         "fontWeight": 500,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"
@@ -259,7 +274,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "148px",
         "fontWeight": 500,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 148px"

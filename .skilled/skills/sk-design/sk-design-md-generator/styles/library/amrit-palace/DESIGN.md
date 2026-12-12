@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Amrit Palace treats the screen like a curated dining room: a warm beige parchment canvas (#d8cbb8) carries the entire interface, accented only by a single saffron-orange moment (#d49653) and grounded by deep warm-black type (#2c2c2c). Typography carries the luxury — whisper-weight 300 headlines reaching 115px in a serif display face, paired with confident 500-weight sans-serif for navigation, buttons, and body, set uppercase with tight negative tracking. Geometry is deliberately sharp: zero border-radius on cards, 1px hairline borders dividing sections like editorial column rules, 3px on interactive elements. Full-bleed atmospheric photography with dark overlays bookends the page, while the lower half unfolds as a wide editorial spread on the warm canvas.
 
 ## Tokens — Colors
@@ -38,16 +40,16 @@ Amrit Palace treats the screen like a curated dining room: a warm beige parchmen
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.3 | -0.143px | `--text-caption` |
-| body | 15px | 1.4 | -0.15px | `--text-body` |
-| body-lg | 26px | 1.2 | -0.156px | `--text-body-lg` |
-| subheading | 42px | 1 | -1.68px | `--text-subheading` |
-| heading-sm | 50px | 0.9 | -1.5px | `--text-heading-sm` |
-| heading | 65px | 0.85 | -2.6px | `--text-heading` |
-| heading-lg | 69px | 0.9 | -2.76px | `--text-heading-lg` |
-| display | 115px | 0.8 | -4.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.3 | -0.143px | `--text-caption` |
+| body | — | — | 15px | 1.4 | -0.15px | `--text-body` |
+| body-lg | — | — | 26px | 1.2 | -0.156px | `--text-body-lg` |
+| subheading | — | — | 42px | 1 | -1.68px | `--text-subheading` |
+| heading-sm | — | — | 50px | 0.9 | -1.5px | `--text-heading-sm` |
+| heading | — | — | 65px | 0.85 | -2.6px | `--text-heading` |
+| heading-lg | — | — | 69px | 0.9 | -2.76px | `--text-heading-lg` |
+| display | — | — | 115px | 0.8 | -4.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

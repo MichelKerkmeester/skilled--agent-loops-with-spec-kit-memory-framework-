@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A stark editorial identity system built on absolute monochrome — white canvas, black ink, gray echoes. The design reads like a printed architecture monograph: every element earns its space through generous whitespace, precise typographic control, and a refusal to use color for anything but information. Type does all the emotional work; a single custom grotesk carries both 73px display lines and 10px meta labels, unified by a stylistic alternate ('ss01') that gives the letterforms a distinctive editorial edge. Components stay flat, borders stay hairlines, radii stay generously rounded, and the entire surface stack moves from pure white through cool grays to ink black without any chromatic interruption.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ A stark editorial identity system built on absolute monochrome — white canvas,
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.3 | — | `--text-caption` |
-| body | 14px | 1.25 | — | `--text-body` |
-| body-lg | 16px | 1.25 | — | `--text-body-lg` |
-| subheading | 19px | 1.2 | — | `--text-subheading` |
-| heading-sm | 28px | 1.14 | — | `--text-heading-sm` |
-| heading | 35px | 1.14 | — | `--text-heading` |
-| heading-lg | 52px | 1 | — | `--text-heading-lg` |
-| display | 73px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.3 | — | `--text-caption` |
+| body | — | — | 14px | 1.25 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.25 | — | `--text-body-lg` |
+| subheading | — | — | 19px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.14 | — | `--text-heading-sm` |
+| heading | — | — | 35px | 1.14 | — | `--text-heading` |
+| heading-lg | — | — | 52px | 1 | — | `--text-heading-lg` |
+| display | — | — | 73px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

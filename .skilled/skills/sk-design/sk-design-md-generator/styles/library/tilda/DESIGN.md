@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tilda operates on a near-monochrome canvas with a single vivid coral accent doing all the emotional work. The aesthetic is editorial-illustration-meets-builder-tool: flat, hand-drawn line art fills the left side of heroes, generous whitespace breathes around light-weight headlines, and one orange-coral button is the only spot of color in an otherwise achromatic interface. Typography carries the personality — TildaSans at weight 300 whispers across 60-78px hero headlines, while the coral accent is rationed for primary actions, illustration fills, and icon highlights. Components are confident and pill-shaped: 100px radius buttons, flat surfaces with no shadows, thin black borders instead of elevation. The system should feel like a design magazine that accidentally became a product page.
 
 ## Tokens — Colors
@@ -44,15 +46,15 @@ Tilda operates on a near-monochrome canvas with a single vivid coral accent doin
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.4 | 0.071px | `--text-caption` |
-| body-sm | 15px | 1.45 | — | `--text-body-sm` |
-| subheading | 20px | 1.45 | — | `--text-subheading` |
-| heading-sm | 24px | 1.4 | — | `--text-heading-sm` |
-| heading | 34px | 1.35 | 0.038px | `--text-heading` |
-| heading-lg | 48px | 1.23 | — | `--text-heading-lg` |
-| display | 72px | 1.17 | 0.063px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.4 | 0.071px | `--text-caption` |
+| body-sm | — | — | 15px | 1.45 | — | `--text-body-sm` |
+| subheading | — | — | 20px | 1.45 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | — | `--text-heading-sm` |
+| heading | — | — | 34px | 1.35 | 0.038px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.23 | — | `--text-heading-lg` |
+| display | — | — | 72px | 1.17 | 0.063px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

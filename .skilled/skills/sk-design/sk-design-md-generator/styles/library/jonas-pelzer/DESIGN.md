@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A literary editorial portfolio rendered as a typographic broadsheet on white paper. The page reads like a magazine spread: a single weight-400 display headline mixes roman and italic to create rhythm without resorting to bold, every paragraph earns its place, and the entire chromatic system is reduced to a single violet ink. The brand violet (#3502ff) is rationed — appearing only as the active nav pill, an active border accent, and a single deep text link — while a softer lavender wash (#c2b3ff) provides surface variety on accent cards. Spacing is compact and the grid is opinionated, with hard-edged 12px radii everywhere and almost no shadow depth. The visual system rewards restraint: negative space, type weight, and a single accent color do the work that color, elevation, and decoration do elsewhere.
 
 ## Tokens — Colors
@@ -39,14 +41,14 @@ A literary editorial portfolio rendered as a typographic broadsheet on white pap
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | 0.47px | `--text-caption` |
-| body-sm | 15px | 1.2 | 0.3px | `--text-body-sm` |
-| body | 17px | 1.2 | 0.34px | `--text-body` |
-| subheading | 22px | 1.1 | 0.44px | `--text-subheading` |
-| heading | 25px | 1.1 | 0.5px | `--text-heading` |
-| display | 42px | 1 | 0.84px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0.47px | `--text-caption` |
+| body-sm | — | — | 15px | 1.2 | 0.3px | `--text-body-sm` |
+| body | — | — | 17px | 1.2 | 0.34px | `--text-body` |
+| subheading | — | — | 22px | 1.1 | 0.44px | `--text-subheading` |
+| heading | — | — | 25px | 1.1 | 0.5px | `--text-heading` |
+| display | — | — | 42px | 1 | 0.84px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 FORA presents as a Swiss editorial mosaic: a strict white grid broken by full-bleed panels of terracotta and lilac, each tile a self-contained statement. Typography carries the brand's authority — Theinhardt at generous sizes with consistently positive letter-spacing, giving headlines room to breathe and creating an anti-Silicon-Valley attitude where space signals confidence. Black is absolute and unsoftened; chromatic color never decorates, it claims entire zones. The interface feels like a printed design annual translated to web — bold rules, quiet type, and the conviction that two colors plus white can carry an entire brand system.
 
 ## Tokens — Colors
@@ -33,12 +35,12 @@ FORA presents as a Swiss editorial mosaic: a strict white grid broken by full-bl
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 15px | 1.33 | 0.15px | `--text-caption` |
-| body | 18px | 1.3 | 0.29px | `--text-body` |
-| subheading | 23px | 1.17 | 0.46px | `--text-subheading` |
-| display | 35px | 1.17 | 0.84px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 15px | 1.33 | 0.15px | `--text-caption` |
+| body | — | — | 18px | 1.3 | 0.29px | `--text-body` |
+| subheading | — | — | 23px | 1.17 | 0.46px | `--text-subheading` |
+| display | — | — | 35px | 1.17 | 0.84px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

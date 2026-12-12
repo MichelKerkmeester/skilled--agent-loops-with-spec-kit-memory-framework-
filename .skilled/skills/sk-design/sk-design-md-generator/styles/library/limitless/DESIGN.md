@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Limitless reads as a restrained editorial spread — white paper, a single neutral typeface doing all the talking, and almost no color anywhere. The interface depends on weight contrast inside one font family (Greycliff at 300 for display, 500–600 for body and UI) rather than color or ornament to create hierarchy. Surfaces are nearly invisible: the page is #f2f3f5, cards barely register above it at #ffffff or #e5e7eb tints, and the only true color in the system is a single small violet spark in the wordmark. The personality is funeral-formal-meets-product-page — wide left-aligned headlines at 60px, generous 48–80px vertical breathing room, and one subtle 16px corner radius to keep things from feeling boxy.
 
 ## Tokens — Colors
@@ -33,14 +35,14 @@ Limitless reads as a restrained editorial spread — white paper, a single neutr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.56 | — | `--text-body-lg` |
-| subheading | 30px | 1.2 | -0.75px | `--text-subheading` |
-| heading | 36px | 1.11 | -0.9px | `--text-heading` |
-| display | 60px | 1 | -1.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.56 | 0px | `--text-body-lg` |
+| subheading | — | — | 30px | 1.2 | -0.75px | `--text-subheading` |
+| heading | — | — | 36px | 1.11 | -0.9px | `--text-heading` |
+| display | — | — | 60px | 1 | -1.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -235,10 +237,13 @@ Limitless is a maximalist product housed in a minimalist site. Every visual deci
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.56;
+  --tracking-body-lg: 0px;
   --text-subheading: 30px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.75px;
@@ -318,10 +323,13 @@ Limitless is a maximalist product housed in a minimalist site. Every visual deci
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.56;
+  --tracking-body-lg: 0px;
   --text-subheading: 30px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.75px;

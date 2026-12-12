@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 VISIONNAIRE is an editorial streetwear shop rendered as a gallery on bone-white: large-format photography, heavy uppercase tracking, and a stripped-down achromatic palette that lets garment prints and color-block hero panels do the visual work. The interface avoids chrome — no shadows, no rounded card stacks, no gradient washes — relying on hard edges, hairline rules, and a single warm cream (#f7f5e8) to break the black-on-white monotony. Pill buttons (50px radius) and generous letter-spacing on every label give the system a fashion-magazine cadence rather than a retail-grid feel. Product tiles are dense and uniform (4 across), prioritising catalogue breadth over white-space breathing room, and the entire chrome reads as uppercase, tracked, and slightly shouted — like a runway programme.
 
 ## Tokens — Colors
@@ -28,15 +30,15 @@ VISIONNAIRE is an editorial streetwear shop rendered as a gallery on bone-white:
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 1px | `--text-caption` |
-| body | 14px | 1.5 | 0.4px | `--text-body` |
-| subheading | 18px | 1.3 | 0.5px | `--text-subheading` |
-| heading-sm | 21px | 1.2 | 0.34px | `--text-heading-sm` |
-| heading | 24px | 1.2 | 0.38px | `--text-heading` |
-| heading-lg | 33px | 1.15 | 0.53px | `--text-heading-lg` |
-| display | 45px | 1.15 | 0.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 1px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0.4px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | 0.5px | `--text-subheading` |
+| heading-sm | — | — | 21px | 1.2 | 0.34px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | 0.38px | `--text-heading` |
+| heading-lg | — | — | 33px | 1.15 | 0.53px | `--text-heading-lg` |
+| display | — | — | 45px | 1.15 | 0.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

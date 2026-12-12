@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fictional is a sticker-bombed tabletop for a display typeface: cream canvas, oversized rounded type, and saturated color blocks behaving like die-cut decals. The page refuses grid discipline — speech bubbles, starbursts, pills, and diagonal tags scatter across the hero at free angles, each carrying a short shout in a vivid solid fill. Cards and sections are full-bleed color fields; type sits directly on them with no shadows, no gradients, no neumorphism. The only depth cue is a 2px solid yellow outline wrapping certain controls, which doubles as the system's entire elevation vocabulary. Layout reads as a collage pinned to corkboard, not a dashboard.
 
 ## Tokens — Colors
@@ -35,18 +37,18 @@ Fictional is a sticker-bombed tabletop for a display typeface: cream canvas, ove
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.71 | 0.19px | `--text-caption` |
-| body-sm | 22px | 1.67 | 0.26px | `--text-body-sm` |
-| body | 29px | 1.4 | 0.35px | `--text-body` |
-| subheading | 36px | 1.3 | 0.43px | `--text-subheading` |
-| heading-sm | 43px | 1.2 | 0.52px | `--text-heading-sm` |
-| heading | 50px | 1.1 | 0.6px | `--text-heading` |
-| heading-lg | 72px | 1 | 0.86px | `--text-heading-lg` |
-| display | 115px | 1 | 1.38px | `--text-display` |
-| display-xl | 202px | 0.9 | 2.42px | `--text-display-xl` |
-| hero | 346px | 0.9 | 4.15px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.71 | 0.19px | `--text-caption` |
+| body-sm | — | — | 22px | 1.67 | 0.26px | `--text-body-sm` |
+| body | — | — | 29px | 1.4 | 0.35px | `--text-body` |
+| subheading | — | — | 36px | 1.3 | 0.43px | `--text-subheading` |
+| heading-sm | — | — | 43px | 1.2 | 0.52px | `--text-heading-sm` |
+| heading | — | — | 50px | 1.1 | 0.6px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | 0.86px | `--text-heading-lg` |
+| display | — | — | 115px | 1 | 1.38px | `--text-display` |
+| display-xl | — | — | 202px | 0.9 | 2.42px | `--text-display-xl` |
+| hero | — | — | 346px | 0.9 | 4.15px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

@@ -49,7 +49,8 @@
         "fontFamily": "Work Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -59,7 +60,8 @@
         "fontFamily": "Work Sans",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -69,7 +71,8 @@
         "fontFamily": "Work Sans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -79,7 +82,8 @@
         "fontFamily": "Work Sans",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -89,7 +93,8 @@
         "fontFamily": "Font Awesome 5 Brands",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -99,7 +104,8 @@
         "fontFamily": "Work Sans",
         "fontSize": "290px",
         "fontWeight": 900,
-        "lineHeight": 0.7
+        "lineHeight": 0.7,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 290px"
@@ -109,7 +115,8 @@
         "fontFamily": "Work Sans",
         "fontSize": "333px",
         "fontWeight": 900,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 333px"

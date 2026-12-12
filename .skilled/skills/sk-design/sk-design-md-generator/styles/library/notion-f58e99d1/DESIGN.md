@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Notion operates as a midnight workspace that hands you the keys to a clean editorial room. The first screen is a deep navy stage (#02093a) where a single bold headline commands attention, surrounded by subtle violet glows and product screenshots that float like objects under glass. Below the fold, the page lightens into a warm white editorial canvas (#f6f5f4) where product cards, testimonials, and feature blocks read like a well-designed magazine spread. Typography carries the personality: NotionInter does the utilitarian work at compact confident sizes, while Lyon Text appears as occasional editorial accent — a serif whisper that signals 'this is thoughtful, not just functional.' The color system is mostly cool blue and violet for the dark surfaces, with the brand's identity expressed through the midnight canvas itself rather than a single bright accent — a deliberate inversion of the typical SaaS color hierarchy.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Notion operates as a midnight workspace that hands you the keys to a clean edito
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.084px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.4 | -0.22px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.264px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -0.88px | `--text-heading` |
-| heading-lg | 54px | 1.04 | -1.89px | `--text-heading-lg` |
-| display | 64px | 1 | -2.3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.084px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.22px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.264px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -0.88px | `--text-heading` |
+| heading-lg | — | — | 54px | 1.04 | -1.89px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -2.3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

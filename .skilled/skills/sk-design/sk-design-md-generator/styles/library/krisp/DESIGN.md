@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Krisp uses a warm-cream-and-violet language built on a single geometric humanist sans (Plus Jakarta Sans). The canvas is a soft warm beige rather than sterile white, giving the entire surface a paper-like, approachable quality. Deep indigo violet (#131032) doubles as both the primary text color and a dramatic dark section background — the same hue reading as authoritative copy on light surfaces and as immersive night-mode on dark. Vivid violet (#614efa) is the lone saturated accent, used sparingly on filled buttons and link emphasis, while a violet-to-cyan gradient sweeps through hero display text to make 'Voice AI' feel like it is lit from within. The system stays calm: soft cards, pill-shaped tabs, thin hairlines, no heavy shadows, and color restricted to small functional moments rather than broad washes.
 
 ## Tokens — Colors
@@ -37,18 +39,18 @@ Krisp uses a warm-cream-and-violet language built on a single geometric humanist
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.6 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.63 | — | `--text-body` |
-| body-lg | 18px | 1.62 | — | `--text-body-lg` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading | 26px | 1.45 | — | `--text-heading` |
-| heading-lg | 36px | 1.33 | — | `--text-heading-lg` |
-| display-sm | 42px | 1.2 | — | `--text-display-sm` |
-| display | 48px | 1.17 | — | `--text-display` |
-| display-lg | 58px | 1.14 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.6 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.63 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.62 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.5 | — | `--text-subheading` |
+| heading | — | — | 26px | 1.45 | — | `--text-heading` |
+| heading-lg | — | — | 36px | 1.33 | — | `--text-heading-lg` |
+| display-sm | — | — | 42px | 1.2 | — | `--text-display-sm` |
+| display | — | — | 48px | 1.17 | — | `--text-display` |
+| display-lg | — | — | 58px | 1.14 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

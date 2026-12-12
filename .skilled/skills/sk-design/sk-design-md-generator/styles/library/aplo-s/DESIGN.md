@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aplós is an old-world apothecary rendered in warm monochrome: bone-white canvas, deep cocoa accents, and a single editorial serif (Goudy Old Style) that does the work a sans-serif system normally would. The page rhythm is slow and confident — dramatic dark hero slabs, generous cream sections, and tightly spaced type that reads more like a printed cocktail menu than a DTC storefront. The product itself is always the visual hero; the interface stays out of the way with minimal borders, one shared 5px radius, and almost no chromatic accent. Color appears only as tonal shift: bone → white → cocoa → ink, never as decorative hue.
 
 ## Tokens — Colors
@@ -36,15 +38,15 @@ Aplós is an old-world apothecary rendered in warm monochrome: bone-white canvas
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.3 | -0.2px | `--text-subheading` |
-| heading-sm | 26px | 1.08 | -0.31px | `--text-heading-sm` |
-| heading | 40px | 1.05 | -0.48px | `--text-heading` |
-| display | 56px | 1.05 | -0.67px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.08 | -0.31px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.05 | -0.48px | `--text-heading` |
+| display | — | — | 56px | 1.05 | -0.67px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -231,10 +233,13 @@ With zero chromatic color, depth is built entirely from four neutral surfaces in
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.2px;
@@ -302,10 +307,13 @@ With zero chromatic color, depth is built entirely from four neutral surfaces in
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.2px;

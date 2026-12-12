@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sandland Sleep uses a warm cream canvas as its foundation, creating a soft, restful atmosphere that reads like a linen-wrapped pharmacy rather than a cold e-commerce site. Deep navy (#1a365d) provides the nighttime counterpart — anchoring the hero gradient and dark data cards as moments of cool, clinical authority that contrast the otherwise warm palette. A single vivid yellow (#fae467) serves as the sole chromatic punctuation for primary actions, badges, and data highlights, making every CTA feel switched on against the muted surroundings. Typography stays restrained and even, with a custom sans (Sandland-550) at moderate weights and tight tracking on display sizes, letting generous spacing and soft 10-20px radii carry the calm. Components are pill-shaped and rounded, shadows are whisper-soft (0.1 opacity), and the overall feel is a sleep journal: warm paper, navy ink, one highlighter.
 
 ## Tokens — Colors
@@ -45,17 +47,17 @@ Sandland Sleep uses a warm cream canvas as its foundation, creating a soft, rest
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.3 | 0.4px | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| body-lg | 16px | 1.6 | — | `--text-body-lg` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.3 | — | `--text-heading-sm` |
-| heading | 28px | 1.2 | — | `--text-heading` |
-| heading-lg | 40px | 1.1 | — | `--text-heading-lg` |
-| display | 48px | 1.1 | -1.44px | `--text-display` |
-| hero | 72px | 1 | -2.16px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.3 | 0.4px | `--text-caption` |
+| body | — | — | 14px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.6 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.1 | -1.44px | `--text-display` |
+| hero | — | — | 72px | 1 | -2.16px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

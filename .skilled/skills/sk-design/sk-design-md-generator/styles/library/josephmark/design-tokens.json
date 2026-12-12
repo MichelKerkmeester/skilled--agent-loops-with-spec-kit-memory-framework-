@@ -49,7 +49,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -59,7 +60,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -69,7 +71,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "-0.027em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -79,7 +82,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -89,7 +93,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -99,7 +104,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "19px",
         "fontWeight": 300,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 19px"
@@ -109,7 +115,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "19px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 19px"
@@ -119,7 +126,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "19px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -129,7 +137,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "20px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -139,7 +148,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "20px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.019em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -149,7 +159,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "28px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -159,7 +170,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "36px",
         "fontWeight": 300,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -169,7 +181,8 @@
         "fontFamily": "Scto Grotesk A",
         "fontSize": "70px",
         "fontWeight": 300,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.035em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 70px"

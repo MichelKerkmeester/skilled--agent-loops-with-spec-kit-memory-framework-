@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Yinka Ilori Studio operates on a single dramatic rule: alternate between maximalist pattern explosions and vast, silent pink fields. The pale blush canvas (#f5e5e5) is the breath between visual shouts — full-bleed SVG compositions of wavy vertical stripes and grid-aligned circles in saturated magenta, orange, and green act as gallery walls for the wordmark. Typography is binary and extreme: a tiny 14px Haas Grotesk for navigation and body, then a sudden 120px custom display face (Yinka Sans Ultra) for the wordmark. The system refuses gradients, shadows, and rounded corners — everything is flat, editorial, and printed. The contrast between dense pattern and empty pink IS the brand voice.
 
 ## Tokens — Colors
@@ -32,11 +34,11 @@ Yinka Ilori Studio operates on a single dramatic rule: alternate between maximal
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 14px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| display | 120px | 1.1 | 4.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 14px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | 0px | `--text-subheading` |
+| display | — | — | 120px | 1.1 | 4.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -204,8 +206,10 @@ The site operates on a binary visual rhythm: full-bleed SVG pattern compositions
   /* Typography — Scale */
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-display: 120px;
   --leading-display: 1.1;
   --tracking-display: 4.8px;
@@ -254,8 +258,10 @@ The site operates on a binary visual rhythm: full-bleed SVG pattern compositions
   /* Typography — Scale */
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-display: 120px;
   --leading-display: 1.1;
   --tracking-display: 4.8px;

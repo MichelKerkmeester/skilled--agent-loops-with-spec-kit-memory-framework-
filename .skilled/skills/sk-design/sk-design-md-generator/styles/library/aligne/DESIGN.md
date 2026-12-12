@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ALIGNE operates in near-total monochrome — warm charcoal (#24170f) on warm white, with a single blue accent for badge punctuation. The visual language sits at the intersection of fashion editorial and architectural spec sheet: monospace body type, extended sans-serif headlines with dramatically wide tracking, almost zero border-radius, and photography that does the heavy lifting while UI chrome dissolves into thin lines and small uppercase labels. Layouts are grid-rigid and generous, with product cards sitting on bare white — the garments, not the interface, are the interface. The single chromatic event in the system is a vivid blue (#0073ff) reserved exclusively for 'NEW IN' badge outlines, functioning as functional punctuation rather than decoration.
 
 ## Tokens — Colors
@@ -44,13 +46,13 @@ ALIGNE operates in near-total monochrome — warm charcoal (#24170f) on warm whi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.6 | 0.93px | `--text-caption` |
-| body | 14px | 1.7 | 0.88px | `--text-body` |
-| heading-sm | 24px | 1.28 | 0.24px | `--text-heading-sm` |
-| heading | 40px | 1.13 | 4px | `--text-heading` |
-| display | 60px | 1.07 | 7.98px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.6 | 0.93px | `--text-caption` |
+| body | — | — | 14px | 1.7 | 0.88px | `--text-body` |
+| heading-sm | — | — | 24px | 1.28 | 0.24px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.13 | 4px | `--text-heading` |
+| display | — | — | 60px | 1.07 | 7.98px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"floating gallery in a black void — a dark editorial stage where one green accent is the only spot of light"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/2bd1088b-59f5-41f5-b86f-e68d3685fec3.jpg)
 - **Style UUID:** `6fd5c4e6-7003-4768-bc62-1b9c0c774054`
-- **Captured:** 2026-07-18T08:41:58.516Z
+- **Captured:** 2026-12-12T09:10:48.074Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `affinity-canonical.json`

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 GT Planar is a cockpit-HUD aesthetic deployed as a typeface showcase: pitch-black canvas, violet primary action, and an electric yellow-green border palette that reads like instrument-panel backlighting. Typography is the protagonist — the custom GT Planar face is the interface, not decoration on top of it. The visual system avoids depth entirely: no drop shadows, no gradients, no elevation. Instead, structure comes from 1px white hairline borders and chromatic outlines that act as glowing wireframes against the dark void. Density is high, padding is tight (1-5px range), and color appears as small, intentional function-driven punctuation rather than background wash. The result feels like looking through a pilot's heads-up display at lightspeed — every element is engineered, every line carries data, and the page itself is a working instrument rather than a marketing surface.
 
 ## Tokens — Colors
@@ -35,17 +37,17 @@ GT Planar is a cockpit-HUD aesthetic deployed as a typeface showcase: pitch-blac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.43 | 0.25px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.63 | -0.16px | `--text-body` |
-| subheading | 20px | 1.2 | 0.5px | `--text-subheading` |
-| heading-sm | 25px | 1.15 | 1.15px | `--text-heading-sm` |
-| heading | 37px | 1.1 | 2.59px | `--text-heading` |
-| heading-lg | 58px | 1 | 2.9px | `--text-heading-lg` |
-| display | 115px | 0.9 | 5.75px | `--text-display` |
-| display-xl | 187px | 0.85 | 130.9px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.43 | 0.25px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.63 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | 0.5px | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.15 | 1.15px | `--text-heading-sm` |
+| heading | — | — | 37px | 1.1 | 2.59px | `--text-heading` |
+| heading-lg | — | — | 58px | 1 | 2.9px | `--text-heading-lg` |
+| display | — | — | 115px | 0.9 | 5.75px | `--text-display` |
+| display-xl | — | — | 187px | 0.85 | 130.9px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -262,6 +264,7 @@ The most distinctive structural choice in this design system is that 1px white b
   --tracking-caption: 0.25px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.63;
   --tracking-body: -0.16px;
@@ -357,6 +360,7 @@ The most distinctive structural choice in this design system is that 1px white b
   --tracking-caption: 0.25px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.63;
   --tracking-body: -0.16px;

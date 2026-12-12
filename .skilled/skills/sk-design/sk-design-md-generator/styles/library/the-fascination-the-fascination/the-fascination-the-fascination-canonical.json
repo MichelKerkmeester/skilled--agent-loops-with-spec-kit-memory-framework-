@@ -3,7 +3,7 @@
   "uuid": "9c60e0a4-a702-49af-9fc1-52edbc9dd902",
   "name": "The Fascination The Fascination",
   "northStar": "Sunday lifestyle magazine on cream paper. Warm off-white canvas, editorial photography grid, quiet sans-serif body type interrupted by handwritten script accents, with one vivid electric blue doing all the interactive work as link color and border accent — never as filled buttons.",
-  "capturedAt": "2026-07-18T08:44:14.356Z",
+  "capturedAt": "2026-12-12T09:12:46.147Z",
   "meta": {
     "url": "https://thefascination.com",
     "siteName": "The Fascination The Fascination",
@@ -289,7 +289,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$2a"
+        "content": "$2d"
       }
     ]
   },
@@ -1464,5 +1464,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/4e912400-4313-497e-a5ca-40ec127bdfc4.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/3ac3b424-4890-4b49-ace2-dfd763d07540.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/9c60e0a4-a702-49af-9fc1-52edbc9dd902#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"The Fascination The Fascination design system\",\"item\":\"https://styles.refero.design/style/9c60e0a4-a702-49af-9fc1-52edbc9dd902\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/9c60e0a4-a702-49af-9fc1-52edbc9dd902#style-reference\",\"name\":\"The Fascination The Fascination design system reference\",\"headline\":\"The Fascination The Fascinatio design system | Refero Styles\",\"description\":\"Explore The Fascination The Fascination's light Media design system: Cream Paper #fbfbf7, Parchment #efe8dc colors, Graphik, Qwitcher Grypen typography, and...\",\"url\":\"https://styles.refero.design/style/9c60e0a4-a702-49af-9fc1-52edbc9dd902\",\"mainEntityOfPage\":\"https://styles.refero.design/style/9c60e0a4-a702-49af-9fc1-52edbc9dd902\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"The Fascination The Fascination\",\"url\":\"https://thefascination.com\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/9c60e0a4-a702-49af-9fc1-52edbc9dd902#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/3ac3b424-4890-4b49-ace2-dfd763d07540.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/3ac3b424-4890-4b49-ace2-dfd763d07540.jpg\",\"caption\":\"Screenshot of The Fascination The Fascination\"},\"image\":\"https://images.refero.design/styles/refero.design/image/3ac3b424-4890-4b49-ace2-dfd763d07540.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"The Fascination The Fascination design system\",\"The Fascination The Fascination website design\",\"The Fascination The Fascination colors\",\"The Fascination The Fascination typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Media design system\",\"Cream Paper\",\"Parchment\",\"Ink Black\",\"Stone Gray\",\"Graphik\",\"Qwitcher Grypen\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"The Fascination The Fascination design system\"},{\"@type\":\"Thing\",\"name\":\"The Fascination The Fascination website design\"},{\"@type\":\"Thing\",\"name\":\"The Fascination The Fascination colors\"},{\"@type\":\"Thing\",\"name\":\"The Fascination The Fascination typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Media design system\"}],\"datePublished\":\"2026-04-30T03:54:59.838Z\",\"dateModified\":\"2026-04-30T03:54:59.838Z\"}]}"
+  "agentPromptGuide": null
 }

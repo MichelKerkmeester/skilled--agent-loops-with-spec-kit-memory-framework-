@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Grove AI uses a clinical-credibility language: bright white canvas, restrained forest-green accents, and a deliberate typographic contrast between an editorial serif (Libre Caslon Text) for hero-level storytelling and a precise grotesque (Geist) for body and interface. The brand voice lives in a single green word — "Grace" — set in the serif and dropped into an otherwise monochrome headline, so the AI agent reads as the personality of the product rather than a feature. Surfaces are flat with a single light-gray card layer; elevation comes from soft inset shadows and hairline borders, never from heavy drop shadows. Component weight is lightweight: pill buttons, ghost controls, thin outlined tags, and tight small-caps section labels. Overall the system feels like a well-funded medical journal that also happens to be a product page — clinical authority expressed through restraint, not decoration.
 
 ## Tokens — Colors
@@ -58,16 +60,16 @@ Grove AI uses a clinical-credibility language: bright white canvas, restrained f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 1.2px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 20px | 1.25 | -0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.6px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.9px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -1.44px | `--text-heading-lg` |
-| display | 92px | 1.2 | -1.01px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 1.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.9px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -1.44px | `--text-heading-lg` |
+| display | — | — | 92px | 1.2 | -1.01px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

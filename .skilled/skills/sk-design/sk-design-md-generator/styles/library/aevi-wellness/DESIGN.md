@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aevi Wellness reads like a Nordic editorial spread translated into e-commerce: generous product photography overlapping a warm off-white canvas, whisper-weight typography that gives headlines room to breathe, and a single muted slate-blue accent that appears only where the brand needs to signal action or section shift. The palette is almost entirely achromatic — warm near-black text (#231f20), pure white surfaces, and a powder-blue band (#d5e0ea) that structures the page into editorial chapters. Components are barely-there: ultra-thin hairline borders, 2px corner radii on most elements, and 60px pill buttons for primary actions. The overall feel is clinical-luxury — the products themselves are the visual subject, and the interface stays out of their way.
 
 ## Tokens — Colors
@@ -67,16 +69,16 @@ Aevi Wellness reads like a Nordic editorial spread translated into e-commerce: g
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.29 | — | `--text-caption` |
-| body | 14px | 1.31 | — | `--text-body` |
-| body-lg | 16px | 1.33 | — | `--text-body-lg` |
-| heading-sm | 24px | 1.11 | — | `--text-heading-sm` |
-| heading | 28px | 1.1 | — | `--text-heading` |
-| heading-lg | 36px | 1.09 | — | `--text-heading-lg` |
-| heading-xl | 42px | 1.08 | — | `--text-heading-xl` |
-| display | 54px | 1.08 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.29 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.31 | 0px | `--text-body` |
+| body-lg | — | — | 16px | 1.33 | 0px | `--text-body-lg` |
+| heading-sm | — | — | 24px | 1.11 | 0px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.1 | 0px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.09 | 0px | `--text-heading-lg` |
+| heading-xl | — | — | 42px | 1.08 | 0px | `--text-heading-xl` |
+| display | — | — | 54px | 1.08 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -270,20 +272,28 @@ The most distinctive typographic choice is the exclusive use of weight 300 acros
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.29;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.31;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.33;
+  --tracking-body-lg: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.11;
+  --tracking-heading-sm: 0px;
   --text-heading: 28px;
   --leading-heading: 1.1;
+  --tracking-heading: 0px;
   --text-heading-lg: 36px;
   --leading-heading-lg: 1.09;
+  --tracking-heading-lg: 0px;
   --text-heading-xl: 42px;
   --leading-heading-xl: 1.08;
+  --tracking-heading-xl: 0px;
   --text-display: 54px;
   --leading-display: 1.08;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;
@@ -350,20 +360,28 @@ The most distinctive typographic choice is the exclusive use of weight 300 acros
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.29;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.31;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.33;
+  --tracking-body-lg: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.11;
+  --tracking-heading-sm: 0px;
   --text-heading: 28px;
   --leading-heading: 1.1;
+  --tracking-heading: 0px;
   --text-heading-lg: 36px;
   --leading-heading-lg: 1.09;
+  --tracking-heading-lg: 0px;
   --text-heading-xl: 42px;
   --leading-heading-xl: 1.08;
+  --tracking-heading-xl: 0px;
   --text-display: 54px;
   --leading-display: 1.08;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

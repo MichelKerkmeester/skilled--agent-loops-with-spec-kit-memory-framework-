@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A fintech site that lives in two registers: a near-black hero with wireframe geometry and whisper-light Alliance No.2 display headlines at 52–80px with aggressive negative tracking, then sections that snap to a white canvas and erupt with a single radioactive mint accent. The system is deliberately sharp — a 2px border radius governs almost every surface, rejecting softness in favor of an architectural, blueprint-like language. Typography carries the brand: custom display faces set tight and large, Geist Variable keeps the interface grounded, and Geist Mono at 12px with +0.06em tracking introduces an editorial eyebrow label used above every section. Color is surgical: black, white, and a near-black with a green undertone (#1e211e) do 90% of the work; the mint #90fc95 is reserved as a single bright punctuation mark for highlight bands and metric surfaces.
 
 ## Tokens — Colors
@@ -60,17 +62,17 @@ A fintech site that lives in two registers: a near-black hero with wireframe geo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.72px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.4 | -0.32px | `--text-body` |
-| body-lg | 19px | 1.5 | -0.38px | `--text-body-lg` |
-| subheading | 24px | 1.4 | -0.48px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | -1.12px | `--text-heading-sm` |
-| heading | 52px | 1.1 | -2.08px | `--text-heading` |
-| heading-lg | 58px | 1 | -2.32px | `--text-heading-lg` |
-| display | 80px | 1 | -4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.72px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | -0.32px | `--text-body` |
+| body-lg | — | — | 19px | 1.5 | -0.38px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.4 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | -1.12px | `--text-heading-sm` |
+| heading | — | — | 52px | 1.1 | -2.08px | `--text-heading` |
+| heading-lg | — | — | 58px | 1 | -2.32px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

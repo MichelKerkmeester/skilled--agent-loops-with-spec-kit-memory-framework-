@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Glide is a near-monochromatic, border-driven interface: black text, white canvas, and a single vivid teal that sparks to life only on primary actions. Typography is the main expressive instrument — a heavy workhorse sans for UI and a distinctive display face for headlines, both pulled tight with negative tracking. Components sit on hairline borders rather than shadows; the whole system reads like a precise drafting table where one electric accent is allowed to break the discipline.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ Glide is a near-monochromatic, border-driven interface: black text, white canvas
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 22px | 1.3 | -0.22px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.36px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -0.96px | `--text-heading-lg` |
-| display | 80px | 1.05 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.3 | -0.22px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.36px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -0.96px | `--text-heading-lg` |
+| display | — | — | 80px | 1.05 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -262,8 +264,10 @@ Borders are the primary structural device. Default border: 1px solid #000000. Se
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;
@@ -359,8 +363,10 @@ Borders are the primary structural device. Default border: 1px solid #000000. Se
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;

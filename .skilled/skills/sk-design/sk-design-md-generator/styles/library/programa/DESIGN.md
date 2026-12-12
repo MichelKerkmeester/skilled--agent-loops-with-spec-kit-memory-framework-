@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Programa operates in a Swiss-design vocabulary: near-pure white canvas, architectural sans-serif type at tightly tracked small-to-medium sizes, hairline borders, and a single saturated yellow-green accent that functions as a highlighter pen across an otherwise austere page. The entire palette is essentially four grays plus one chromatic signal — chromatic real estate is rationed, not distributed, so when yellow appears it reads as a switch flipped on. Components are slim and confident: 10px radii, thin 1px borders, generous white space, and zero shadow noise. The aesthetic is editorial-portfolio meets productivity tool — restrained enough to feel serious, bold enough to feel like a designer's tool.
 
 ## Tokens — Colors
@@ -33,13 +35,13 @@ Programa operates in a Swiss-design vocabulary: near-pure white canvas, architec
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.4 | -0.42px | `--text-caption` |
-| body-sm | 16px | 1.4 | -0.48px | `--text-body-sm` |
-| subheading | 20px | 1.4 | -0.6px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.72px | `--text-heading-sm` |
-| heading | 42px | 1.1 | -1.26px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.4 | -0.42px | `--text-caption` |
+| body-sm | — | — | 16px | 1.4 | -0.48px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.4 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 42px | 1.1 | -1.26px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

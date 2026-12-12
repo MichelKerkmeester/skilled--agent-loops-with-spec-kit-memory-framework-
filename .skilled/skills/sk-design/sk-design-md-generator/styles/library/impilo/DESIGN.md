@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Impilo operates in a deep midnight-violet universe where the canvas itself (#16165c) carries the brand — there is no white default, only progressively lighter violet surfaces stacking toward #f4f4f6 for inverted sections. A single typeface (Gilroy) speaks in two voices: weight 500 for running text and weight 600 for display, with aggressive negative tracking at large sizes that makes headlines feel engineered rather than written. The accent system is a clinical triad — cyan #00b1ff for data and links, mint #00ffaa for positive states, and a lighter violet #b1a6f6 for line-art illustration — so color never decorates, it always means something. Surfaces are pill-soft (1425px buttons, 24-32px cards) and float on ambient violet shadows rather than neutral grays, keeping every elevation on-brand.
 
 ## Tokens — Colors
@@ -37,17 +39,17 @@ Impilo operates in a deep midnight-violet universe where the canvas itself (#161
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.44 | 0.24px | `--text-caption` |
-| body-sm | 14px | 1.44 | 0.28px | `--text-body-sm` |
-| subheading | 18px | 1.44 | -0.54px | `--text-subheading` |
-| heading-sm | 24px | 1.44 | -0.72px | `--text-heading-sm` |
-| heading | 46px | 1 | -1.84px | `--text-heading` |
-| heading-lg | 54px | 1 | -2.16px | `--text-heading-lg` |
-| heading-xl | 66px | 1 | -2.64px | `--text-heading-xl` |
-| display | 92px | 0.92 | -6.9px | `--text-display` |
-| display-xl | 124px | 0.92 | -9.3px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.44 | 0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.44 | 0.28px | `--text-body-sm` |
+| subheading | — | — | 18px | 1.44 | -0.54px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.44 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 46px | 1 | -1.84px | `--text-heading` |
+| heading-lg | — | — | 54px | 1 | -2.16px | `--text-heading-lg` |
+| heading-xl | — | — | 66px | 1 | -2.64px | `--text-heading-xl` |
+| display | — | — | 92px | 0.92 | -6.9px | `--text-display` |
+| display-xl | — | — | 124px | 0.92 | -9.3px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

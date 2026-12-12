@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Deta Surf treats the web like a cumulus notebook — a pale blue sky gradient carries the hero, content cards tilt and float at the edges, and the interface itself feels weightless. The signature typographic tension sits between Gambarino serif headlines and Switzer geometric sans: the words feel handwritten, the UI feels engineered. Tanker appears sparingly as an all-caps accent (16-19px, +0.05em tracking) on tags and small display elements, breaking the otherwise clean system with a crafted, editorial touch. Components hover rather than sit: cards carry a single hairline shadow at 5% opacity, filled buttons gain depth from a #006dc8 inset highlight, and the single brand blue (#009afc) appears only where the user must act. The whole system breathes — 8px base, generous 32px section gaps, 30px rounded hero search bar, and pill-shaped controls everywhere signal a contemplative, low-friction product.
 
 ## Tokens — Colors
@@ -56,16 +58,16 @@ Deta Surf treats the web like a cumulus notebook — a pale blue sky gradient ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | -0.108px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.126px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.144px | `--text-body` |
-| subheading | 18px | 1.45 | -0.162px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | -0.2px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.36px | `--text-heading` |
-| heading-lg | 48px | 1.11 | -0.48px | `--text-heading-lg` |
-| display | 60px | 1 | -0.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | -0.108px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.126px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.144px | `--text-body` |
+| subheading | — | — | 18px | 1.45 | -0.162px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | -0.2px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.36px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.11 | -0.48px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -0.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

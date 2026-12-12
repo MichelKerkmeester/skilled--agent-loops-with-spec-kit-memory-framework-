@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 CQCM radiates civic confidence through oversized uppercase display type, vivid flat chromatic blocks, and generous white space. A custom wide-tracked display face (Athletics) gives French institutional weight, while Manrope handles reading at human sizes with slightly opened tracking. Black pill buttons are the only filled action element — every other color is a decorative block, not a control. The palette is unapologetically chromatic: a dominant electric green for the hero and key stats, a saturated blue for news surfaces, a coral orange for data emphasis, and a pale mint for quiet card surfaces. Dot patterns and circular image cutouts soften an otherwise orthogonal, grid-heavy layout. The overall feel is a Quebec cooperative movement's visual identity — bold, optimistic, and declarative without ever feeling corporate.
 
 ## Tokens — Colors
@@ -37,17 +39,17 @@ CQCM radiates civic confidence through oversized uppercase display type, vivid f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.3 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.4 | 0.16px | `--text-body` |
-| subheading | 18px | 1.3 | 0.18px | `--text-subheading` |
-| subheading-lg | 20px | 1.3 | 0.22px | `--text-subheading-lg` |
-| heading-sm | 22px | 1 | 0.88px | `--text-heading-sm` |
-| heading | 48px | 1 | 1.92px | `--text-heading` |
-| heading-lg | 59px | 1 | 2.36px | `--text-heading-lg` |
-| display | 78px | 1 | 3.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | 0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | 0.18px | `--text-subheading` |
+| subheading-lg | — | — | 20px | 1.3 | 0.22px | `--text-subheading-lg` |
+| heading-sm | — | — | 22px | 1 | 0.88px | `--text-heading-sm` |
+| heading | — | — | 48px | 1 | 1.92px | `--text-heading` |
+| heading-lg | — | — | 59px | 1 | 2.36px | `--text-heading-lg` |
+| display | — | — | 78px | 1 | 3.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

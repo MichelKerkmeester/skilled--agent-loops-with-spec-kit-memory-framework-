@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apple's iPad Air page is a gallery of negative space — vast white canvas interrupted by single-product hero photography and generous vertical breathing room. The visual system is monochrome at its core (#1d1d1f text on #ffffff surface) with one saturated blue (#0071e3) as the sole accent for the primary action, and never more than one chromatic moment per band. Typography does the heavy lifting: SF Pro Display at 80px weight 600 for hero, tightening to 56px and 48px for section headlines, always with negative letter-spacing — the headlines feel carved rather than typed. Cards float at 28px radius with zero shadow and no border; surfaces separate purely through tint shifts (white → #f3f6f6 → #e8e8ed). Buttons are pill-shaped (980px–9999px) or underlined text links — never boxes. Everything is airy, precise, and restrained.
 
 ## Tokens — Colors
@@ -52,16 +54,16 @@ Apple's iPad Air page is a gallery of negative space — vast white canvas inter
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.22px | `--text-body-sm` |
-| body | 17px | 1.47 | -0.37px | `--text-body` |
-| subheading | 21px | 1.38 | 0.23px | `--text-subheading` |
-| heading-sm | 28px | 1.14 | 0.2px | `--text-heading-sm` |
-| heading | 40px | 1.1 | -0.12px | `--text-heading` |
-| heading-lg | 56px | 1.07 | -0.28px | `--text-heading-lg` |
-| display | 80px | 1.05 | -1.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.22px | `--text-body-sm` |
+| body | — | — | 17px | 1.47 | -0.37px | `--text-body` |
+| subheading | — | — | 21px | 1.38 | 0.23px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.14 | 0.2px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.1 | -0.12px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.07 | -0.28px | `--text-heading-lg` |
+| display | — | — | 80px | 1.05 | -1.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

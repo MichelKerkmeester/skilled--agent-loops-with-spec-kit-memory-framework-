@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"dark spruce forest meeting cream paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/5ddd7803-78af-40f7-8c0e-1968eeeeea31.jpg)
 - **Style UUID:** `abbaa70a-5fe2-44a9-9c5f-272e68c450c3`
-- **Captured:** 2026-07-18T06:31:46.746Z
+- **Captured:** 2026-12-12T07:43:55.464Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `customer-io-canonical.json`

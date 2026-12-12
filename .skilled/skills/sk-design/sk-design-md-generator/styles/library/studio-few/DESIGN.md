@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Studio Few is a type foundry where the product is the alphabet, so the design recedes entirely. The interface is pure achromatic: white canvas, black ink, a single mid-gray for inactive controls, and almost no decorative chrome. Every screen is a vertical sequence of full-width specimen rows — a tiny label, two thin slider tracks for size and weight, an outlined Trial button, a solid black View button, and then enormous custom type rendered at 115–158px as the hero. The custom Sterling family carries all UI text at 12–14px, while the specimen displays use the foundry's own faces (Formative, Voyager, Anthro, Blok, ArbeitPro, Apex), each shown solo with no surrounding art. The result feels like a gallery wall: the only thing with visual weight is the letterform itself.
 
 ## Tokens — Colors
@@ -98,13 +100,13 @@ Studio Few is a type foundry where the product is the alphabet, so the design re
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.204px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.196px | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| display | 115px | 1.2 | — | `--text-display` |
-| display-lg | 158px | 1 | -3.16px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.204px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.196px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| display | — | — | 115px | 1.2 | 0px | `--text-display` |
+| display-lg | — | — | 158px | 1 | -3.16px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -302,8 +304,10 @@ Every showcase face is shown at a single canonical display size (115px for Blok,
   --tracking-body-sm: 0.196px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-display: 115px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
   --text-display-lg: 158px;
   --leading-display-lg: 1;
   --tracking-display-lg: -3.16px;
@@ -380,8 +384,10 @@ Every showcase face is shown at a single canonical display size (115px for Blok,
   --tracking-body-sm: 0.196px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-display: 115px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
   --text-display-lg: 158px;
   --leading-display-lg: 1;
   --tracking-display-lg: -3.16px;

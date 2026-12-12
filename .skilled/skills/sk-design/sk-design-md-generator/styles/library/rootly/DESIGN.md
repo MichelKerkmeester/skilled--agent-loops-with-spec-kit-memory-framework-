@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Rootly is a near-monochrome system with a single violet pulse running through it. The canvas is a barely-tinted off-white (#fbfaff) sitting under crisp white cards, with the near-black #100f12 doing almost all of the structural heavy-lifting — borders, text, filled CTAs. Violet (#8d6fde) and its lavender washes (#ebe5ff, #d9cffa) appear as small functional accents, never as decorative floods. Typography is the most opinionated choice: the custom Ppmori at weight 200 renders headlines as whisper-thin glyphs that feel almost handwritten, while body and UI lock to weight 500. Every interactive element is a full pill (1440px radius) — buttons, inputs, nav links, tags — sitting next to gently rounded cards (~17px). The hero is the one place the system breaks its own restraint: a dramatic violet-to-rose gradient over mountain photography that reads like dawn breaking above a cloud line. Everything else stays calm, high-contrast, and quiet.
 
 ## Tokens — Colors
@@ -35,12 +37,12 @@ Rootly is a near-monochrome system with a single violet pulse running through it
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | -0.09px | `--text-caption` |
-| body | 14px | 1.43 | -0.126px | `--text-body` |
-| heading | 31px | 1.3 | -0.403px | `--text-heading` |
-| display | 52px | 1.03 | -0.78px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | -0.09px | `--text-caption` |
+| body | — | — | 14px | 1.43 | -0.126px | `--text-body` |
+| heading | — | — | 31px | 1.3 | -0.403px | `--text-heading` |
+| display | — | — | 52px | 1.03 | -0.78px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hyer Aviation reads as a luxury travel editorial: a pale sky-bluish hero with a sculptural jet floats over a bright white canvas, anchored by near-black typography so heavy it feels cast in metal. The palette is deliberately austere — one warm terracotta accent punctuates an otherwise monochromatic system, appearing only in featured solution cards while the rest of the interface stays in deep ink and parchment. Typography is the brand's loudest voice: a single display face at 187px and 131px with extreme tight tracking dominates hero sections, while body text settles at 18px with generous 1.61 line-height for a calm, breathable rhythm. Every interactive element is a full pill (1000px+ radius) or a hard-edged panel, creating a tension between soft, inviting buttons and the architectural boldness of the headlines.
 
 ## Tokens — Colors
@@ -36,17 +38,17 @@ Hyer Aviation reads as a luxury travel editorial: a pale sky-bluish hero with a 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 17px | 17 | — | `--text-caption` |
-| nav | 20px | 20 | — | `--text-nav` |
-| subheading | 23px | 23 | -0.23px | `--text-subheading` |
-| heading-sm | 30px | 30 | — | `--text-heading-sm` |
-| heading | 37px | 37 | -0.37px | `--text-heading` |
-| heading-lg | 52px | 52 | -0.52px | `--text-heading-lg` |
-| display | 63px | 63 | -1.26px | `--text-display` |
-| display-xl | 131px | 131 | -2.62px | `--text-display-xl` |
-| hero | 187px | 150 | -3.74px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 17px | 17 | 0px | `--text-caption` |
+| nav | — | — | 20px | 20 | 0px | `--text-nav` |
+| subheading | — | — | 23px | 23 | -0.23px | `--text-subheading` |
+| heading-sm | — | — | 30px | 30 | 0px | `--text-heading-sm` |
+| heading | — | — | 37px | 37 | -0.37px | `--text-heading` |
+| heading-lg | — | — | 52px | 52 | -0.52px | `--text-heading-lg` |
+| display | — | — | 63px | 63 | -1.26px | `--text-display` |
+| display-xl | — | — | 131px | 131 | -2.62px | `--text-display-xl` |
+| hero | — | — | 187px | 150 | -3.74px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -249,13 +251,16 @@ Full-bleed sections that alternate between pale sky-tinged hero, white content b
   /* Typography — Scale */
   --text-caption: 17px;
   --leading-caption: 17;
+  --tracking-caption: 0px;
   --text-nav: 20px;
   --leading-nav: 20;
+  --tracking-nav: 0px;
   --text-subheading: 23px;
   --leading-subheading: 23;
   --tracking-subheading: -0.23px;
   --text-heading-sm: 30px;
   --leading-heading-sm: 30;
+  --tracking-heading-sm: 0px;
   --text-heading: 37px;
   --leading-heading: 37;
   --tracking-heading: -0.37px;
@@ -342,13 +347,16 @@ Full-bleed sections that alternate between pale sky-tinged hero, white content b
   /* Typography — Scale */
   --text-caption: 17px;
   --leading-caption: 17;
+  --tracking-caption: 0px;
   --text-nav: 20px;
   --leading-nav: 20;
+  --tracking-nav: 0px;
   --text-subheading: 23px;
   --leading-subheading: 23;
   --tracking-subheading: -0.23px;
   --text-heading-sm: 30px;
   --leading-heading-sm: 30;
+  --tracking-heading-sm: 0px;
   --text-heading: 37px;
   --leading-heading: 37;
   --tracking-heading: -0.37px;

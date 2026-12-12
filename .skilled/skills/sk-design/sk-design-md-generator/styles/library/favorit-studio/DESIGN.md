@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Favorit Studio is an editorial gallery in browser form: pure white canvas, near-absolute monochrome ink, and photography that does the emotional work. Two custom typefaces carry the entire visual language — a sharp serif (Favorit Times) reserved for monumental display, and a quiet grotesk (TWKLausanne) for everything utilitarian. Spacing breathes like a printed magazine spread; no shadows, no borders, no color, no gradients. Every element either sets type or shows an image, nothing else is allowed to exist.
 
 ## Tokens — Colors
@@ -32,13 +34,13 @@ Favorit Studio is an editorial gallery in browser form: pure white canvas, near-
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | -0.14px | `--text-caption` |
-| body | 23px | 1.2 | -0.39px | `--text-body` |
-| heading-sm | 44px | 1.2 | -1.1px | `--text-heading-sm` |
-| heading | 55px | 1.2 | -1.375px | `--text-heading` |
-| display | 179px | 1 | -4.475px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | -0.14px | `--text-caption` |
+| body | — | — | 23px | 1.2 | -0.39px | `--text-body` |
+| heading-sm | — | — | 44px | 1.2 | -1.1px | `--text-heading-sm` |
+| heading | — | — | 55px | 1.2 | -1.375px | `--text-heading` |
+| display | — | — | 179px | 1 | -4.475px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

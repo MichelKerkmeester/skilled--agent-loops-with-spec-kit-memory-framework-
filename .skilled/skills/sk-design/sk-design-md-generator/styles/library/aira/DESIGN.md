@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aira uses an editorial-monochrome language: warm photographic atmospherics over a near-achromatic UI built on a single off-white canvas and ink-black type. The signature move is the serif display face (Gestura) paired against Inter for everything functional — a serif headline at 56-72px makes a fintech-adjacent AI tool feel like a Sunday business paper, not a dashboard. The interface stays paper-quiet: pill buttons, hairline borders, one dark surface per section, and almost no chromatic accent — the single warm photographic hero carries all the emotional temperature. Color appears only as the absence of color, so contrast (white → near-black) and material (soft shadow, gentle radius) do the heavy lifting that a typical SaaS palette would.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ Aira uses an editorial-monochrome language: warm photographic atmospherics over 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.14px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.01px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.009px | `--text-body` |
-| subheading | 20px | 1.4 | -0.015px | `--text-subheading` |
-| heading-sm | 30px | 1.2 | -0.02px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.02px | `--text-heading` |
-| heading-lg | 48px | 1.15 | -0.015px | `--text-heading-lg` |
-| display | 66px | 1 | -0.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.14px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.01px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.009px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.015px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.02px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.15 | -0.015px | `--text-heading-lg` |
+| display | — | — | 66px | 1 | -0.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

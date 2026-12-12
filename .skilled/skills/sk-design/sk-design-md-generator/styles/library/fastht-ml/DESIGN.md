@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 FastHTML runs on a sticker-pack logic: monochrome type and pill-shaped controls float over alternating full-bleed color bands (light canvas, deep aubergine, periwinkle violet) while vivid green, yellow, pink, and violet shapes scatter like confetti in the margins. The signature is the button — a black pill with a two-layer shadow that stacks a bright white inner highlight on top of a dark drop shadow, making every control read as a physical sticker peeled from the page. Typography stays geometric and compact (Geist, tight tracking on large sizes, Geist Mono for code) so the saturated accents can do the emotional work. Cards are generously rounded (24–40px) but never feel soft — they sit on hard color blocks, not on layered neutrals.
 
 ## Tokens — Colors
@@ -56,15 +58,15 @@ FastHTML runs on a sticker-pack logic: monochrome type and pill-shaped controls 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.8 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| subheading | 20px | 1.4 | -0.1px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.12px | `--text-heading-sm` |
-| heading | 32px | 1.25 | -0.16px | `--text-heading` |
-| heading-lg | 60px | 1.22 | -0.6px | `--text-heading-lg` |
-| display | 72px | 1.1 | -1.08px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.8 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.4 | -0.1px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.12px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | -0.16px | `--text-heading` |
+| heading-lg | — | — | 60px | 1.22 | -0.6px | `--text-heading-lg` |
+| display | — | — | 72px | 1.1 | -1.08px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -274,8 +276,10 @@ Full-bleed alternating color bands — light canvas hero, Deep Aubergine code-de
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.8;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.1px;
@@ -377,8 +381,10 @@ Full-bleed alternating color bands — light canvas hero, Deep Aubergine code-de
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.8;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.1px;

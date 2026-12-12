@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Bōjka Studio operates on radical typographic confidence: a single custom display face blown up to poster dimensions, paired with a near-total absence of color until a saturated electric green detonates across the hero. The page reads as a printed art-poster dragged into a browser — oversized black wordmark, generous whitespace, a single chromatic explosion, then calm white again. Surfaces stay flat and unshadowed; weight comes from scale and contrast, never from elevation or gradients. Components are reduced to their typographic essence — nav is bare text on a white strip, cards are giant rounded rectangles, and decorative geometry is implied by oversized radii (68px) rather than by borders or shadows. An orange (#ff4600) accent threads through headings and rule lines as a warm counterpoint to the cold green, never enough to compete — it just keeps the eye moving.
 
 ## Tokens — Colors
@@ -42,13 +44,13 @@ Bōjka Studio operates on radical typographic confidence: a single custom displa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 16 | -0.128px | `--text-body` |
-| body-lg | 18px | 26 | — | `--text-body-lg` |
-| subheading | 22px | 22 | -0.176px | `--text-subheading` |
-| heading | 44px | 48 | 0.396px | `--text-heading` |
-| display | 157px | 157 | -1.256px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 16 | -0.128px | `--text-body` |
+| body-lg | — | — | 18px | 26 | 0px | `--text-body-lg` |
+| subheading | — | — | 22px | 22 | -0.176px | `--text-subheading` |
+| heading | — | — | 44px | 48 | 0.396px | `--text-heading` |
+| display | — | — | 157px | 157 | -1.256px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -219,6 +221,7 @@ The page is a vertical sequence of full-bleed horizontal bands: a tall Fluoresce
   --tracking-body: -0.128px;
   --text-body-lg: 18px;
   --leading-body-lg: 26;
+  --tracking-body-lg: 0px;
   --text-subheading: 22px;
   --leading-subheading: 22;
   --tracking-subheading: -0.176px;
@@ -280,6 +283,7 @@ The page is a vertical sequence of full-bleed horizontal bands: a tall Fluoresce
   --tracking-body: -0.128px;
   --text-body-lg: 18px;
   --leading-body-lg: 26;
+  --tracking-body-lg: 0px;
   --text-subheading: 22px;
   --leading-subheading: 22;
   --tracking-subheading: -0.176px;

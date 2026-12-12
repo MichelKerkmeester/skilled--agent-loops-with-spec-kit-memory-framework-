@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mercury operates in an alpine banking aesthetic: a near-black canvas (#171721) sets a cinematic, observatory-like atmosphere where content surfaces float as subtly lighter graphite cards. The interface is overwhelmingly monochromatic — ivory text on onyx, with a single vivid cobalt (#5266eb) acting as the only chromatic punctuation, reserved exclusively for the primary 'Open account' action. Typography carries the weight of expression: a custom display face at intermediate weight 480 (neither bold nor light) paired with a refined body face at weight 400, creating a voice that is confident but never loud. Components are flat and borderless, relying on the 12px-radius graphite card lift and pill-shaped controls to define structure rather than shadows. The full-bleed photographic hero — misty mountains with a solitary desk — establishes aspiration before the product UI takes over, and every subsequent surface maintains that hushed, premium darkness.
 
 ## Tokens — Colors
@@ -39,17 +41,17 @@ Mercury operates in an alpine banking aesthetic: a near-black canvas (#171721) s
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1 | 0.07px | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.35 | — | `--text-body-lg` |
-| subheading | 21px | 1.35 | — | `--text-subheading` |
-| heading-sm | 28px | 1.2 | 0.42px | `--text-heading-sm` |
-| heading | 32px | 1.15 | 0.48px | `--text-heading` |
-| heading-lg | 42px | 1.15 | 0.42px | `--text-heading-lg` |
-| display | 65px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1 | 0.07px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.35 | — | `--text-body-lg` |
+| subheading | — | — | 21px | 1.35 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | 0.42px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.15 | 0.48px | `--text-heading` |
+| heading-lg | — | — | 42px | 1.15 | 0.42px | `--text-heading-lg` |
+| display | — | — | 65px | 1.1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

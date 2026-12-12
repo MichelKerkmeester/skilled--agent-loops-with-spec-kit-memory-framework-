@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apple's product page is a cinematic dark-stage that lets hardware speak first: full-bleed near-black canvas, a single hero product floating in negative space, white SF Pro Display headlines at massive scale, and one vivid blue Buy button as the only saturated action color on the page. The page alternates between black feature stages and white detail bands, using generous 28px card radii and 36–980px pill buttons to feel premium and tactile. Color is used as functional punctuation: orange for category eyebrows, blue for links and the single CTA, violet/teal for other product categories. Typography is the only chrome — heavy negative letter-spacing, tight line-heights, and weight contrast between SF Pro Text body and SF Pro Display headlines carry all the hierarchy.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ Apple's product page is a cinematic dark-stage that lets hardware speak first: f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.83 | -0.37px | `--text-caption` |
-| body | 14px | 1.43 | -0.22px | `--text-body` |
-| heading-sm | 19px | 1.21 | -0.28px | `--text-heading-sm` |
-| heading | 24px | 1.17 | -0.24px | `--text-heading` |
-| heading-lg | 32px | 1.14 | -0.32px | `--text-heading-lg` |
-| display | 56px | 1.07 | -0.84px | `--text-display` |
-| hero | 80px | 1.05 | -0.24px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.83 | -0.37px | `--text-caption` |
+| body | — | — | 14px | 1.43 | -0.22px | `--text-body` |
+| heading-sm | — | — | 19px | 1.21 | -0.28px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.17 | -0.24px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.14 | -0.32px | `--text-heading-lg` |
+| display | — | — | 56px | 1.07 | -0.84px | `--text-display` |
+| hero | — | — | 80px | 1.05 | -0.24px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

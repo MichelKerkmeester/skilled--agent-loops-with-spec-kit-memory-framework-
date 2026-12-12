@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 UY operates as a monastic gallery: four warm grays, one weight of type, zero ornament. The entire interface speaks in a single 400-weight voice from 13px captions to 48px display lines, letting whitespace and grid alignment do what color and weight would in a louder system. The palette is almost geological — a limestone canvas, soot text, chalk surfaces, and a single graphite for the rare dark button — all warm-tinted to harmonize with the raw concrete and weathered plaster in the photography. Products are treated as still-life objects on white plinths, presented full-bleed against textured walls with no decorative chrome, UI patterns, or color to compete with the objects themselves.
 
 ## Tokens — Colors
@@ -32,12 +34,12 @@ UY operates as a monastic gallery: four warm grays, one weight of type, zero orn
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | 0.14px | `--text-caption` |
-| body-sm | 15px | 1.5 | 0.17px | `--text-body-sm` |
-| subheading | 30px | 1.2 | 1.17px | `--text-subheading` |
-| heading | 48px | 1.1 | 1.87px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0.14px | `--text-caption` |
+| body-sm | — | — | 15px | 1.5 | 0.17px | `--text-body-sm` |
+| subheading | — | — | 30px | 1.2 | 1.17px | `--text-subheading` |
+| heading | — | — | 48px | 1.1 | 1.87px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

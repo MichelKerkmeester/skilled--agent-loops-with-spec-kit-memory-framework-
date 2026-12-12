@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Vucko operates as a monochrome editorial canvas where the type is the architecture. Pure white surfaces meet pure black ink, with a single faint gray reserved for de-emphasized secondary text and ghost-list items in service lists. The custom Suisse typeface at display sizes — up to 211px — creates a monumental, almost architectural presence where the wordmark alone can fill a viewport. Chromatic color is absent from the system itself, appearing only inside project showcase content (vivid gradients, yellow cards) that punctuates the otherwise austere page. The interface is whisper-thin: hairline 1px borders, zero shadows, generous 58px section gaps, and pill-shaped nav elements. Every screen should read like a page in a high-end art book — restrained, confident, and anti-decoration.
 
 ## Tokens — Colors
@@ -28,14 +30,14 @@ Vucko operates as a monochrome editorial canvas where the type is the architectu
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 17px | 1.5 | — | `--text-body-sm` |
-| subheading | 19px | 1.5 | — | `--text-subheading` |
-| heading | 43px | 1.21 | -0.43px | `--text-heading` |
-| heading-lg | 55px | 1.13 | -1.1px | `--text-heading-lg` |
-| display | 120px | 1.05 | -6.84px | `--text-display` |
-| display-xl | 211px | 1 | -12.03px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 17px | 1.5 | 0px | `--text-body-sm` |
+| subheading | — | — | 19px | 1.5 | 0px | `--text-subheading` |
+| heading | — | — | 43px | 1.21 | -0.43px | `--text-heading` |
+| heading-lg | — | — | 55px | 1.13 | -1.1px | `--text-heading-lg` |
+| display | — | — | 120px | 1.05 | -6.84px | `--text-display` |
+| display-xl | — | — | 211px | 1 | -12.03px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -212,8 +214,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-body-sm: 17px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading: 43px;
   --leading-heading: 1.21;
   --tracking-heading: -0.43px;
@@ -284,8 +288,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-body-sm: 17px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading: 43px;
   --leading-heading: 1.21;
   --tracking-heading: -0.43px;

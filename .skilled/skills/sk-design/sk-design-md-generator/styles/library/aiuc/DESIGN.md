@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 AIUC operates as a Swiss-style editorial system: white canvas, near-achromatic palette, and one whisper of icy blue that lives only in the hero photograph and a single cool surface tint. Typography does the heavy lifting — Almarai at weight 300 with tight negative tracking carries every headline, while ABC Diatype Semi-Mono punctuates labels and links with quiet technicality. Components are flat, hairline-bordered, and 4px-rounded; the only chromatic surface is the landscape hero. The overall feel is the trust language of a law firm or underwriter: restrained, confident, almost print-like.
 
 ## Tokens — Colors
@@ -52,15 +54,15 @@ AIUC operates as a Swiss-style editorial system: white canvas, near-achromatic p
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| small-heading | 20px | 1.4 | — | `--text-small-heading` |
-| heading | 24px | 1.3 | -0.48px | `--text-heading` |
-| display | 40px | 1.2 | -0.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 0px | `--text-subheading` |
+| small-heading | — | — | 20px | 1.4 | 0px | `--text-small-heading` |
+| heading | — | — | 24px | 1.3 | -0.48px | `--text-heading` |
+| display | — | — | 40px | 1.2 | -0.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -261,14 +263,19 @@ Max-width ~1200px centered with generous left alignment. The hero is full-bleed,
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-small-heading: 20px;
   --leading-small-heading: 1.4;
+  --tracking-small-heading: 0px;
   --text-heading: 24px;
   --leading-heading: 1.3;
   --tracking-heading: -0.48px;
@@ -345,14 +352,19 @@ Max-width ~1200px centered with generous left alignment. The hero is full-bleed,
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-small-heading: 20px;
   --leading-small-heading: 1.4;
+  --tracking-small-heading: 0px;
   --text-heading: 24px;
   --leading-heading: 1.3;
   --tracking-heading: -0.48px;

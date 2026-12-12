@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mr. Pops reads like a sunlit ice cream parlor printed on cream cardstock: warm white canvas, massive condensed display type set tight over full-bleed lifestyle photography, and a single cherry-red used almost exclusively as outline and stroke. The dominant gesture is bold — Cervo display hits 144px with 0.75 line-height and 0.05em positive tracking, stacked four lines deep — but the chrome stays airy: thin red borders, pill buttons, 40px corners, and cream-tinted secondary surfaces instead of gray. Neutrals (black, white, warm cream) carry the structure while the red punctuates. Components should feel like a hand-stamped menu card: generous whitespace, confident borders, no drop shadows, and photography that bleeds to the edge of the screen.
 
 ## Tokens — Colors
@@ -34,15 +36,15 @@ Mr. Pops reads like a sunlit ice cream parlor printed on cream cardstock: warm w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 15px | 1.3 | — | `--text-body-sm` |
-| subheading | 18px | 1.3 | — | `--text-subheading` |
-| heading-sm | 22px | 1.2 | — | `--text-heading-sm` |
-| heading | 42px | 1 | 0.05px | `--text-heading` |
-| heading-lg | 64px | 0.9 | 0.05px | `--text-heading-lg` |
-| display | 144px | 0.75 | 0.05px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | — | `--text-caption` |
+| body-sm | — | — | 15px | 1.3 | — | `--text-body-sm` |
+| subheading | — | — | 18px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 42px | 1 | 0.05px | `--text-heading` |
+| heading-lg | — | — | 64px | 0.9 | 0.05px | `--text-heading-lg` |
+| display | — | — | 144px | 0.75 | 0.05px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

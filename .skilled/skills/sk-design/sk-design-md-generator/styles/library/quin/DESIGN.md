@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Quin reads like a warm, paper-textured productivity journal — cream canvases, heavy black type, and two accent hues (honey yellow and powder blue) that feel hand-stamped rather than digitally applied. The system is overwhelmingly achromatic; warmth comes from the ivory page color (#fffcf2) and a sandstone neutral palette, not from hue. Hierarchy is built through Instrument Sans at extreme size jumps — 96px display headlines compress to 0.75 line-height with aggressive negative tracking, while body text breathes at 1.5–1.71. Every interface surface sits flat or uses a single hairline border; elevation is implied by tonal shifts in the cream scale, never by drop shadows. Geist Mono with wide positive tracking labels every interactive element, turning nav items, buttons, and badges into typeset stamps rather than chrome.
 
 ## Tokens — Colors
@@ -54,18 +56,18 @@ Quin reads like a warm, paper-textured productivity journal — cream canvases, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.54px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.09px | `--text-body-sm` |
-| body | 16px | 1.71 | -0.14px | `--text-body` |
-| subheading | 20px | 1.35 | -0.18px | `--text-subheading` |
-| heading-sm | 26px | 1.2 | -0.52px | `--text-heading-sm` |
-| heading | 32px | 1.15 | -0.64px | `--text-heading` |
-| heading-lg | 44px | 1.1 | -0.88px | `--text-heading-lg` |
-| heading-xl | 56px | 1.05 | -1.12px | `--text-heading-xl` |
-| display | 80px | 0.92 | -2.32px | `--text-display` |
-| display-lg | 96px | 0.75 | -3.17px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.54px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.09px | `--text-body-sm` |
+| body | — | — | 16px | 1.71 | -0.14px | `--text-body` |
+| subheading | — | — | 20px | 1.35 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.2 | -0.52px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.15 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.1 | -0.88px | `--text-heading-lg` |
+| heading-xl | — | — | 56px | 1.05 | -1.12px | `--text-heading-xl` |
+| display | — | — | 80px | 0.92 | -2.32px | `--text-display` |
+| display-lg | — | — | 96px | 0.75 | -3.17px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

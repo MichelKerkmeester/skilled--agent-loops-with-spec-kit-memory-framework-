@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ilovecreatives is a monochrome editorial system for a Gen-Z creative community: every screen is a page from an indie print zine scaled to viewport. The palette is aggressively achromatic — deep ink black, soft charcoal, warm paper white, and one barely-there lime-cream surface — with zero chromatic accent. Photography carries the color: lush full-bleed color in the hero and course cards, then a deliberate pivot to high-contrast black & white in the profile grids. Typography is the only chrome: a Swiss grotesque (Suisse Regular) handles all UI, a custom Roman display serif (Romana) blasts the brand wordmark edge-to-edge across the hero, and aggressive negative letter-spacing ties everything to the page edges. Components are minimal: pill-shaped ghost buttons, pill-shaped location tags, 20px-radius photo cards, and almost no shadows. The feeling is warm, confident, editorial, community-first — never corporate SaaS.
 
 ## Tokens — Colors
@@ -41,15 +43,15 @@ ilovecreatives is a monochrome editorial system for a Gen-Z creative community: 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | -0.02px | `--text-caption` |
-| body | 15px | 1.4 | -0.018px | `--text-body` |
-| subheading | 20px | 1.17 | -0.02px | `--text-subheading` |
-| heading-sm | 22px | 1.2 | -0.022px | `--text-heading-sm` |
-| heading | 32px | 1.1 | -0.024px | `--text-heading` |
-| heading-lg | 49px | 1.05 | -0.04px | `--text-heading-lg` |
-| display | 59px | 0.95 | -0.06px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | -0.02px | `--text-caption` |
+| body | — | — | 15px | 1.4 | -0.018px | `--text-body` |
+| subheading | — | — | 20px | 1.17 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | -0.022px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -0.024px | `--text-heading` |
+| heading-lg | — | — | 49px | 1.05 | -0.04px | `--text-heading-lg` |
+| display | — | — | 59px | 0.95 | -0.06px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

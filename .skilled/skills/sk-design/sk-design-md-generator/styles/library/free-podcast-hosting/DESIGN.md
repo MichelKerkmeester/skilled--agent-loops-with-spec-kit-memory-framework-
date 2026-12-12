@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Buzzsprout's design language is a quiet, editorial command center for audio creators: a white canvas overlaid with a single deep botanical green (#214538) that carries every brand action and headline. The interface is deliberately sparse, leaning on generous whitespace, hairline #e4e5e6 borders, and soft 8px radii to build a sense of calm professionalism. Typography is the signature element — a condensed serif display face (Girott) shouting at 168px sits against the practical geometric sans (Graphik) handling everything else, creating a magazine-meets-dashboard tension. Color is used as punctuation, not decoration: green appears only on CTAs, active states, brand marks, and key links, while body text stays in a near-black green-tinted ink (#151e1b) and helper copy drops to #4d4d4f. The rhythm alternates between bright white product sections and a single dark photographic band, giving the page a focused, almost meditative feel rather than a marketing-firehose energy.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ Buzzsprout's design language is a quiet, editorial command center for audio crea
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.042px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.08px | `--text-body` |
-| subheading | 18px | 1.43 | -0.108px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.192px | `--text-heading-sm` |
-| heading | 30px | 1.2 | -0.3px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -0.576px | `--text-heading-lg` |
-| display | 168px | 1 | 13.9px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.042px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.08px | `--text-body` |
+| subheading | — | — | 18px | 1.43 | -0.108px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.192px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | -0.3px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -0.576px | `--text-heading-lg` |
+| display | — | — | 168px | 1 | 13.9px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -268,6 +270,7 @@ The page follows a max-width 1200px centered container with a single full-bleed 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
   --tracking-body-sm: -0.042px;
@@ -372,6 +375,7 @@ The page follows a max-width 1200px centered container with a single full-bleed 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
   --tracking-body-sm: -0.042px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Voicenotes operates as a quiet, editorial note-taking workspace: a warm cream canvas with nearly zero chroma, where the only vivid mark is a single green check used as a tiny trust signal. The visual identity is a conversation between a humanist display serif (Instrument Serif) and a utilitarian sans (Inter) — the serif sings the marketing headlines while the sans does all the interface labor. Components are low-elevation, generously rounded, and pill-shaped for actions, giving every screen the feel of paper notebook pages laid out on a desk rather than a chrome-heavy SaaS dashboard.
 
 ## Tokens — Colors
@@ -48,14 +50,14 @@ Voicenotes operates as a quiet, editorial note-taking workspace: a warm cream ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.5 | -0.048px | `--text-body` |
-| subheading | 18px | 1.47 | -0.054px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | -0.4px | `--text-heading-sm` |
-| heading | 60px | 1.17 | -1.2px | `--text-heading` |
-| display | 80px | 1 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.048px | `--text-body` |
+| subheading | — | — | 18px | 1.47 | -0.054px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | -0.4px | `--text-heading-sm` |
+| heading | — | — | 60px | 1.17 | -1.2px | `--text-heading` |
+| display | — | — | 80px | 1 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -258,6 +260,7 @@ The page follows a single-column, centered, max-width-1200px container pattern. 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.048px;
@@ -347,6 +350,7 @@ The page follows a single-column, centered, max-width-1200px container pattern. 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.048px;

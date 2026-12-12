@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Alison Roman's site is a warm, editorial cookbook author's atelier — cream-paper canvas, elegant serif typography, and a single near-black warm-brown that carries every text and action. The palette is almost entirely tonal: three creams layered from canvas to card, a whisper-pale yellow for link underlines, and a burgundy flash reserved for book-cover backgrounds. Layout is generous, magazine-paced, and asymmetric — book covers on the left, descriptive copy on the right, with the dark-brown filled 'Order' button as the sole structural punctuation. No shadows, no gradients, no decorative borders; hierarchy is built through type scale, generous whitespace, and the contrast between warm cream and warm black. The design reads like a printed cookbook spread translated faithfully to the web: confident, restrained, and food-warm without ever resorting to food clichés.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ Alison Roman's site is a warm, editorial cookbook author's atelier — cream-pap
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 18px | 1.5 | -0.18px | `--text-body-sm` |
-| body | 20px | 1.5 | — | `--text-body` |
-| subheading | 26px | 1.2 | -0.26px | `--text-subheading` |
-| subheading-lg | 29px | 1.5 | — | `--text-subheading-lg` |
-| heading-sm | 32px | 1.1 | -0.64px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -1.44px | `--text-heading` |
-| heading-lg | 80px | 1 | -2.4px | `--text-heading-lg` |
-| display | 120px | 1 | -3.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 18px | 1.5 | -0.18px | `--text-body-sm` |
+| body | — | — | 20px | 1.5 | — | `--text-body` |
+| subheading | — | — | 26px | 1.2 | -0.26px | `--text-subheading` |
+| subheading-lg | — | — | 29px | 1.5 | — | `--text-subheading-lg` |
+| heading-sm | — | — | 32px | 1.1 | -0.64px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -1.44px | `--text-heading` |
+| heading-lg | — | — | 80px | 1 | -2.4px | `--text-heading-lg` |
+| display | — | — | 120px | 1 | -3.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

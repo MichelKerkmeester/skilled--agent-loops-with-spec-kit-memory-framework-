@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Customer.io uses a deep forest palette anchored in near-black spruce greens, creating a page that feels like dark pine on warm paper. Typography is custom Saans at near-uniform weight 475 — an unusual medium-light voice that avoids the typical SaaS shout of bold headings, instead making 96px display text feel architectural and quietly authoritative. Color appears sparingly as functional punctuation: a vivid verdant green glow marks interactive elements, while warm cream surfaces and soft blue washes tint alternate sections. The system is built on thin 1px borders, minimal elevation, pill-shaped primary buttons, and 2px corner radii everywhere else — a flat, almost editorial product surface.
 
 ## Tokens — Colors
@@ -40,15 +42,15 @@ Customer.io uses a deep forest palette anchored in near-black spruce greens, cre
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.38 | 0.2px | `--text-caption` |
-| body | 16px | 1.38 | 0.21px | `--text-body` |
-| subheading | 20px | 1.13 | 0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.13 | 0.19px | `--text-heading-sm` |
-| heading | 30px | 1.13 | 0.21px | `--text-heading` |
-| heading-lg | 40px | 1.13 | 0.2px | `--text-heading-lg` |
-| display | 96px | 1 | 0.19px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.38 | 0.2px | `--text-caption` |
+| body | — | — | 16px | 1.38 | 0.21px | `--text-body` |
+| subheading | — | — | 20px | 1.13 | 0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.13 | 0.19px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.13 | 0.21px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.13 | 0.2px | `--text-heading-lg` |
+| display | — | — | 96px | 1 | 0.19px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

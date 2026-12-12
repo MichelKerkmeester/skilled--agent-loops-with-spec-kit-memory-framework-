@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Duolingo is a playful, gamified language-learning canvas: a white background dominated by a single saturated brand green that fills primary actions, with thick, colorful borders giving every interactive element a tactile, pressable quality. The interface pairs a friendly rounded sans-serif for body, nav, and links with a heavy display face for oversized feature headlines, creating a contrast between approachable daily-use type and confident, exclamation-point section headers. Color appears sparingly but decisively — green for primary actions and headings, blue for secondary highlights, and a lighter lime green used extensively as a link/button border for an outlined, glowing treatment. The visual mood is warm, educational, and game-like, with cartoon character illustrations that humanize every product surface.
 
 ## Tokens — Colors
@@ -41,13 +43,13 @@ Duolingo is a playful, gamified language-learning canvas: a white background dom
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.23 | 0.69px | `--text-caption` |
-| body | 15px | 1.47 | 0.8px | `--text-body` |
-| heading-sm | 19px | 1.33 | 1.01px | `--text-heading-sm` |
-| heading | 32px | 1.21 | 1.7px | `--text-heading` |
-| display | 64px | 1.2 | -1.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.23 | 0.69px | `--text-caption` |
+| body | — | — | 15px | 1.47 | 0.8px | `--text-body` |
+| heading-sm | — | — | 19px | 1.33 | 1.01px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.21 | 1.7px | `--text-heading` |
+| display | — | — | 64px | 1.2 | -1.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

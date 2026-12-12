@@ -34,7 +34,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -44,7 +45,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -54,7 +56,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.043em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -64,7 +67,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.037em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -74,7 +78,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.033em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -84,7 +89,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -94,7 +100,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -104,7 +111,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 0.82
+        "lineHeight": 0.82,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -114,7 +122,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -124,7 +133,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 0.65
+        "lineHeight": 0.65,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 48px"
@@ -134,7 +144,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "95px",
         "fontWeight": 400,
-        "lineHeight": 0.65
+        "lineHeight": 0.65,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 95px"
@@ -144,7 +155,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "128px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 128px"
@@ -154,7 +166,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "190px",
         "fontWeight": 400,
-        "lineHeight": 0.65
+        "lineHeight": 0.65,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 190px"
@@ -164,7 +177,8 @@
         "fontFamily": "GT Pressura",
         "fontSize": "245px",
         "fontWeight": 400,
-        "lineHeight": 0.65
+        "lineHeight": 0.65,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 245px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 2.AG reads as a clinical apothecary crossed with a modern science brand: near-white canvas, deep teal structural surfaces, and one vivid mint accent that activates CTAs and data highlights. Inter Tight is tightened for a pharmaceutical voice — slightly negative tracking on display sizes, generous tracking on small caps for ingredient lists and badges. Components lean into large pill radii (30–50px) for buttons and soft 12–20px corners on cards, signaling a brand that is precise about dosage but warm on the body. Dark teal sections (Rapid Relief Cream header, stat blocks) ground the page in clinical authority, while bright green punctuation provides energetic, almost pharmacy-shelf accent. Layout is split, generous, and product-forward: hero pairs a dark editorial half with a bright product half, sections alternate white and teal, and reviews/stats form dense but airy card grids.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.86 | 1px | `--text-caption` |
-| body | 16px | 1.5 | 0.08px | `--text-body` |
-| subheading | 20px | 1.4 | 0.4px | `--text-subheading` |
-| heading-sm | 30px | 1.3 | 0.6px | `--text-heading-sm` |
-| heading | 36px | 1.25 | 0.72px | `--text-heading` |
-| heading-lg | 45px | 1.21 | 0.9px | `--text-heading-lg` |
-| stat-numeral | 48px | 1.1 | -2px | `--text-stat-numeral` |
-| display | 62px | 1 | 1.24px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.86 | 1px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.08px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 0.4px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.3 | 0.6px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.25 | 0.72px | `--text-heading` |
+| heading-lg | — | — | 45px | 1.21 | 0.9px | `--text-heading-lg` |
+| stat-numeral | — | — | 48px | 1.1 | -2px | `--text-stat-numeral` |
+| display | — | — | 62px | 1 | 1.24px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

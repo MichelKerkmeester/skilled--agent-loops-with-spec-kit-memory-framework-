@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 WalletConnect Pay is an electric-blue crypto payments brand wrapped in a clean, light canvas: warm off-white surfaces, indigo-black typography, and oversized rounded cards that feel more like consumer fintech than infrastructure tooling. The signature move is a vivid cobalt hero panel (40px radius) sitting on a near-white page, anchoring a layout that alternates between full-bleed product photography and generous whitespace. Typography is set in KHTeka, a geometric humanist that carries a technical-but-friendly voice across weights 400-700, with deep navy #1b2045 replacing pure black for a slightly warmer read. Components are confidently minimal — pill-shaped buttons, ghost CTAs, hairline borders, and almost no shadow, letting the saturated blue do all the emotional work.
 
 ## Tokens — Colors
@@ -53,14 +55,14 @@ WalletConnect Pay is an electric-blue crypto payments brand wrapped in a clean, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.43 | — | `--text-caption` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 20px | 1.33 | — | `--text-heading-sm` |
-| heading | 24px | 1.2 | — | `--text-heading` |
-| heading-lg | 30px | 1.11 | — | `--text-heading-lg` |
-| display | 36px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.43 | — | `--text-caption` |
+| subheading | — | — | 18px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 30px | 1.11 | — | `--text-heading-lg` |
+| display | — | — | 36px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -39,7 +39,8 @@
         "fontFamily": "neue-haas-grotesk-display",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -49,7 +50,8 @@
         "fontFamily": "neue-haas-grotesk-display",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -59,7 +61,8 @@
         "fontFamily": "GrandSlang-Roman",
         "fontSize": "58px",
         "fontWeight": 100,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 58px"
@@ -69,7 +72,8 @@
         "fontFamily": "neue-haas-grotesk-display",
         "fontSize": "72px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"

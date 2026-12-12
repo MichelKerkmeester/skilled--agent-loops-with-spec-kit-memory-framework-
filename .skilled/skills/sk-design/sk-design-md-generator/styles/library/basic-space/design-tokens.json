@@ -49,7 +49,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -59,7 +60,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -69,7 +71,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -79,7 +82,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -89,7 +93,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -99,7 +104,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -109,7 +115,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -119,7 +126,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -129,7 +137,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -139,7 +148,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -149,7 +159,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -159,7 +170,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -169,7 +181,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "38px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -179,7 +192,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "39px",
         "fontWeight": 500,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 39px"
@@ -189,7 +203,8 @@
         "fontFamily": "FTBasicSpace",
         "fontSize": "40px",
         "fontWeight": 500,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 40px"

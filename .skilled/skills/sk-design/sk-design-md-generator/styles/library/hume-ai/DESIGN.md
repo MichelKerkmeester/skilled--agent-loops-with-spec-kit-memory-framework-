@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hume AI reads as a scientific pastel instrument panel: a near-white laboratory canvas where the only hard mark is a near-black #222222, and color enters as soft watercolor washes — rose, lavender, peach, mint, sky — that visualize data rather than decorate it. The headline typographic move is tight, low-contrast Fellix at 36–48px with negative tracking, set in a weight that whispers rather than shouts, framing emotional intelligence as measured restraint. Components are pill-shaped or softly rounded (8/12/16/24px radii), borders are invisible or hairline, shadows are absent — surfaces separate by hue and whitespace, not elevation. Monospace PP Fraktion Mono appears as the 'lab label' voice: uppercase column headers, tag chips, and data annotations carry a positive +0.025em tracking that contrasts the display sans's tight -0.025em. The overall rhythm is centered, generous, and editorial — sections breathe with 48–64px gaps, content never crowds, and the only saturated accent (#c094e4 violet) lives inside data bars and brand moments, never on chrome.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Hume AI reads as a scientific pastel instrument panel: a near-white laboratory c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.25px | `--text-caption` |
-| body | 16px | 1.5 | -0.4px | `--text-body` |
-| subheading | 18px | 1.43 | -0.45px | `--text-subheading` |
-| heading-sm | 20px | 1.33 | -0.5px | `--text-heading-sm` |
-| heading | 24px | 1.25 | -0.6px | `--text-heading` |
-| heading-lg | 30px | 1.2 | -0.75px | `--text-heading-lg` |
-| heading-xl | 36px | 1.11 | -0.9px | `--text-heading-xl` |
-| display | 48px | 1.11 | -1.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.25px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.4px | `--text-body` |
+| subheading | — | — | 18px | 1.43 | -0.45px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.33 | -0.5px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.25 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 30px | 1.2 | -0.75px | `--text-heading-lg` |
+| heading-xl | — | — | 36px | 1.11 | -0.9px | `--text-heading-xl` |
+| display | — | — | 48px | 1.11 | -1.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

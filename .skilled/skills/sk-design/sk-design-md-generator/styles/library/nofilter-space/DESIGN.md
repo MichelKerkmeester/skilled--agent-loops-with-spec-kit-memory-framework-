@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Nofilter.space is a brutalist editorial zine printed on white: a fashion-and-architecture publication that treats the page itself as a magazine spread. The entire interface is achromatic — white canvas, a single near-black (#333333) for text and hairlines, and pure black (#000000) for emphasis — so all visual energy flows into the photography and the typographic grid. Typography carries a single custom face (pragmatica, weight 400 only) in five measured sizes, producing a flat, unornamented voice that lets the runway imagery, text, and white space do the storytelling. Components are ruthlessly simple: thin black borders, zero radius, no shadows, no gradients, no accent color. The grid is the design.
 
 ## Tokens — Colors
@@ -25,13 +27,13 @@ Nofilter.space is a brutalist editorial zine printed on white: a fashion-and-arc
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 15 | — | `--text-caption` |
-| body | 15px | 22 | — | `--text-body` |
-| subheading | 24px | 28 | — | `--text-subheading` |
-| heading-sm | 30px | 34 | — | `--text-heading-sm` |
-| heading | 35px | 40 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 15 | — | `--text-caption` |
+| body | — | — | 15px | 22 | — | `--text-body` |
+| subheading | — | — | 24px | 28 | — | `--text-subheading` |
+| heading-sm | — | — | 30px | 34 | — | `--text-heading-sm` |
+| heading | — | — | 35px | 40 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

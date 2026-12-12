@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Raad Cycling operates as a monochrome editorial gallery where cycling apparel is presented as wearable sculpture. The entire visual system is built on the tension between pure black and pure white — no chromatic accent, no decorative gradient, no warm undertone. Typography carries all the personality: a single geometric sans-serif rendered at extreme scale for headlines (filling nearly the full viewport width) and shrunken to whisper-thin captions for product labels. Photography is treated as gallery art — full-bleed, tightly cropped, no rounded corners, no drop shadows, no decorative framing. The aesthetic borrows from high-fashion lookbooks and contemporary art catalogues, not from sports retail. Every surface is either ink or ivory. Every interaction is a hairline border, never a filled button. The result is a brand that feels curated, expensive, and silent — the product must do the talking.
 
 ## Tokens — Colors
@@ -42,13 +44,13 @@ Raad Cycling operates as a monochrome editorial gallery where cycling apparel is
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 1.2px | `--text-caption` |
-| body | 16px | 1.4 | 1.6px | `--text-body` |
-| subheading | 18px | 1.2 | 1.8px | `--text-subheading` |
-| heading | 50px | 1 | 5px | `--text-heading` |
-| display | 54px | 1 | 5.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 1.2px | `--text-caption` |
+| body | — | — | 16px | 1.4 | 1.6px | `--text-body` |
+| subheading | — | — | 18px | 1.2 | 1.8px | `--text-subheading` |
+| heading | — | — | 50px | 1 | 5px | `--text-heading` |
+| display | — | — | 54px | 1 | 5.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

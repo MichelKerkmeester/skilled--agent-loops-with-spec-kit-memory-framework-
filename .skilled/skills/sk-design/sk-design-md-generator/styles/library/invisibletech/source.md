@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Editorial sketchbook on graph paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/4f6c2899-286f-49f7-aa60-8a6f9dda315d.jpg)
 - **Style UUID:** `c6136c4a-9e89-4dc5-93d3-e1adf58dbc2f`
-- **Captured:** 2026-07-18T07:56:55.824Z
+- **Captured:** 2026-12-12T08:31:22.747Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `invisibletech-canonical.json`

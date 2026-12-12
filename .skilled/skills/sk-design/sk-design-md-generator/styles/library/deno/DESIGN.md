@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Deno's interface is a bright, editorial devtool surface — near-white canvas, dense information blocks, and a single electric mint accent that punctuates an otherwise monochrome layout. Typography is bold and utilitarian: Moranga at display sizes carries weight 700 with tight tracking, while Inter handles body and UI at comfortable sizes with slightly negative letter-spacing. Cards sit flat on the canvas with hairline borders and one soft shadow tier; the 6px radius is the geometric constant, with full-pill used sparingly for tags and install-pills. The install command is the brand's signature surface — a code bar wrapped in a conic mint gradient that makes the copy glow as if backlit.
 
 ## Tokens — Colors
@@ -70,16 +72,16 @@ Deno's interface is a bright, editorial devtool surface — near-white canvas, d
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.45 | — | `--text-subheading` |
-| heading-sm | 28px | 1.33 | — | `--text-heading-sm` |
-| heading | 36px | 1.25 | — | `--text-heading` |
-| heading-lg | 44px | 1.1 | -1.1px | `--text-heading-lg` |
-| display | 72px | 1 | -2.376px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.45 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.25 | — | `--text-heading` |
+| heading-lg | — | — | 44px | 1.1 | -1.1px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -2.376px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

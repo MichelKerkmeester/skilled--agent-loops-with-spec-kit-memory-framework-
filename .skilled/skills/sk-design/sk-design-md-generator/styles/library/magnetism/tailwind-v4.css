@@ -21,10 +21,13 @@
   --tracking-body-lg: 1.6px;
   --text-subheading: 20px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading: 24px;
   --leading-heading: 1.5;
+  --tracking-heading: 0px;
   --text-display: 140px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-16: 16px;

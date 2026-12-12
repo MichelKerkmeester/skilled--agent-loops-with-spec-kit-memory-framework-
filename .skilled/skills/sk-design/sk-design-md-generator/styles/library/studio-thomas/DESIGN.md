@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Studio Thomas operates as an editorial broadcast system: raw linen canvas, one alarm-bell orange, and overscale geometric type that fills the frame. The site reads less like a product and more like a magazine spread — a hamburger and a wordmark are the only chrome, everything else is hero-block, full-bleed photograph, or oversized typography at weight 300. Color appears in single, committed blocks rather than as scattered accents: a hero panel saturates the screen, a cream footer grounds it, and project showcases are wall-sized photography with white display text floating on top. The signature is restraint meets volume — the palette is three colors, but one of them is loud enough to own every screen it touches.
 
 ## Tokens — Colors
@@ -27,12 +29,12 @@ Studio Thomas operates as an editorial broadcast system: raw linen canvas, one a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.6 | — | `--text-body` |
-| subheading | 33px | 1.2 | -0.004px | `--text-subheading` |
-| heading | 40px | 1.13 | -0.004px | `--text-heading` |
-| display | 120px | 1 | -0.004px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.6 | — | `--text-body` |
+| subheading | — | — | 33px | 1.2 | -0.004px | `--text-subheading` |
+| heading | — | — | 40px | 1.13 | -0.004px | `--text-heading` |
+| display | — | — | 120px | 1 | -0.004px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

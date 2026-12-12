@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Synthesia's visual language is a bright, white-canvas SaaS surface saturated with a single vivid indigo-violet accent that acts as electric punctuation against a calm, near-gray neutral stack. Typography carries the brand more than color: a custom geometric sans (Basiersquare) set in tight, aggressively tracked display weights — 88px and 56px headlines run at -0.04 to -0.05em letter-spacing, compressing letterforms into dense, architectural wordmarks. Components are lightweight and honest: 12px-radius buttons, 16-24px-radius cards, hairline borders in #e6eaf4 paired with whisper-soft shadows at 8% opacity, and pill-shaped badges in pale tints. The product metaphor is a 'video studio dashboard behind a clean editor's wall' — mostly white, but with dark indigo panels (#0d0f2c) where the AI video preview lives, creating a stage-light contrast between the marketing surface and the product surface.
 
 ## Tokens — Colors
@@ -41,17 +43,17 @@ Synthesia's visual language is a bright, white-canvas SaaS surface saturated wit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | 0.48px | `--text-caption` |
-| body-sm | 14px | 1.57 | -0.028px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.064px | `--text-body` |
-| subheading-sm | 18px | 1.44 | -0.09px | `--text-subheading-sm` |
-| subheading | 20px | 1.4 | -0.16px | `--text-subheading` |
-| heading-sm | 28px | 1.21 | -0.28px | `--text-heading-sm` |
-| heading | 40px | 1.1 | -1.4px | `--text-heading` |
-| heading-lg | 56px | 1.04 | -2.24px | `--text-heading-lg` |
-| display | 88px | 1 | -4.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | 0.48px | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | -0.028px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.064px | `--text-body` |
+| subheading-sm | — | — | 18px | 1.44 | -0.09px | `--text-subheading-sm` |
+| subheading | — | — | 20px | 1.4 | -0.16px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.21 | -0.28px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.1 | -1.4px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.04 | -2.24px | `--text-heading-lg` |
+| display | — | — | 88px | 1 | -4.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Base reads as a wireframe atlas on white paper: hairline vertical bars form continents across the canvas, and one electric blue marks every point of action — the logo block, filled buttons, and map data points. Typography carries the visual weight: a massive geometric display face (Doto at 115px, -0.025em tracking) headlines, while a wide-tracked monospaced label font (0.073em) pins section categories in uppercase. Surfaces stay flat and nearly borderless; structure comes from generous whitespace, a 4px-based spacing grid, and the occasional 8px-radius card. The system is overwhelmingly monochrome; blue is rationed as sharp punctuation, never used as decoration.
 
 ## Tokens — Colors
@@ -58,16 +60,16 @@ Base reads as a wireframe atlas on white paper: hairline vertical bars form cont
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.43 | 0.876px | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.3 | -0.252px | `--text-body-lg` |
-| subheading | 32px | 1.3 | -0.32px | `--text-subheading` |
-| heading | 80px | 1 | -2.4px | `--text-heading` |
-| heading-lg | 110px | 0.7 | -5.5px | `--text-heading-lg` |
-| display | 115px | 0.7 | -2.875px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.43 | 0.876px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.3 | -0.252px | `--text-body-lg` |
+| subheading | — | — | 32px | 1.3 | -0.32px | `--text-subheading` |
+| heading | — | — | 80px | 1 | -2.4px | `--text-heading` |
+| heading-lg | — | — | 110px | 0.7 | -5.5px | `--text-heading-lg` |
+| display | — | — | 115px | 0.7 | -2.875px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

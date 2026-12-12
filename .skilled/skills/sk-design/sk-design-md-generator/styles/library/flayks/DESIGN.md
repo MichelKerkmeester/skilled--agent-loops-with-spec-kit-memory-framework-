@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Flayks is a maximalist editorial portfolio that treats every screen like a printed broadsheet: a deep forest-green canvas, oversized compressed display type that intentionally overflows the viewport, and a single warm peach tone as the dominant text and border color. The system pairs two custom typefaces — Mango Grotesque for monumental condensed headlines and Nohemi for the tiny UI chrome — creating an extreme scale contrast that defines the visual rhythm. Accents appear sparingly: coral-orange for emphasis type, lavender-violet for section labels and selected states. Surfaces are flat with a single deep shadow drop pattern on cards; 3D illustration tiles float above the canvas, slightly rotated, giving the page a tactile collage quality rather than a flat app feel.
 
 ## Tokens — Colors
@@ -53,15 +55,15 @@ Flayks is a maximalist editorial portfolio that treats every screen like a print
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | — | `--text-caption` |
-| body | 18px | 1.2 | 1.8px | `--text-body` |
-| subheading | 32px | 1 | 0.48px | `--text-subheading` |
-| heading-sm | 48px | 0.85 | 0.96px | `--text-heading-sm` |
-| heading | 88px | 0.85 | 1.76px | `--text-heading` |
-| heading-lg | 144px | 0.8 | 2.88px | `--text-heading-lg` |
-| display | 256px | 0.8 | 5.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 18px | 1.2 | 1.8px | `--text-body` |
+| subheading | — | — | 32px | 1 | 0.48px | `--text-subheading` |
+| heading-sm | — | — | 48px | 0.85 | 0.96px | `--text-heading-sm` |
+| heading | — | — | 88px | 0.85 | 1.76px | `--text-heading` |
+| heading-lg | — | — | 144px | 0.8 | 2.88px | `--text-heading-lg` |
+| display | — | — | 256px | 0.8 | 5.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -274,6 +276,7 @@ Full-bleed editorial composition with no max-width container — every section r
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.2;
   --tracking-body: 1.8px;
@@ -376,6 +379,7 @@ Full-bleed editorial composition with no max-width container — every section r
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.2;
   --tracking-body: 1.8px;

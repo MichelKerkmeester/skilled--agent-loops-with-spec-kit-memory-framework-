@@ -74,7 +74,8 @@
         "fontFamily": "Figtree",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -84,7 +85,8 @@
         "fontFamily": "Figtree",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -94,7 +96,8 @@
         "fontFamily": "Figtree",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -104,7 +107,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -114,7 +118,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -124,7 +129,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -134,7 +140,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -144,7 +151,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.37
+        "lineHeight": 1.37,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -154,7 +162,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.37
+        "lineHeight": 1.37,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -164,7 +173,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.37
+        "lineHeight": 1.37,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -174,7 +184,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -184,7 +195,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -194,7 +206,8 @@
         "fontFamily": "Figtree",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -204,7 +217,8 @@
         "fontFamily": "Figtree",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.7
+        "lineHeight": 1.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -214,7 +228,8 @@
         "fontFamily": "Figtree",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -224,7 +239,8 @@
         "fontFamily": "Figtree",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -234,7 +250,8 @@
         "fontFamily": "Figtree",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.52
+        "lineHeight": 1.52,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 21px"
@@ -244,7 +261,8 @@
         "fontFamily": "Figtree",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 21px"
@@ -254,7 +272,8 @@
         "fontFamily": "Figtree",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 21px"
@@ -264,7 +283,8 @@
         "fontFamily": "Figtree",
         "fontSize": "35px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 35px"
@@ -274,7 +294,8 @@
         "fontFamily": "Figtree",
         "fontSize": "45px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 45px"
@@ -284,7 +305,8 @@
         "fontFamily": "Figtree",
         "fontSize": "45px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 45px"
@@ -294,7 +316,8 @@
         "fontFamily": "Figtree",
         "fontSize": "58px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 58px"

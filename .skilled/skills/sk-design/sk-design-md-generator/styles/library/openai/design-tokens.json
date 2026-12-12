@@ -49,7 +49,8 @@
         "fontFamily": "OpenAI Sans",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.51
+        "lineHeight": 1.51,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -59,7 +60,8 @@
         "fontFamily": "OpenAI Sans",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -69,7 +71,8 @@
         "fontFamily": "OpenAI Sans",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -79,7 +82,8 @@
         "fontFamily": "OpenAI Sans",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -89,7 +93,8 @@
         "fontFamily": "OpenAI Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -99,7 +104,8 @@
         "fontFamily": "OpenAI Sans",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.65
+        "lineHeight": 1.65,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -109,7 +115,8 @@
         "fontFamily": "OpenAI Sans",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.32
+        "lineHeight": 1.32,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -119,7 +126,8 @@
         "fontFamily": "OpenAI Sans",
         "fontSize": "22px",
         "fontWeight": 500,
-        "lineHeight": 1.26
+        "lineHeight": 1.26,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -129,7 +137,8 @@
         "fontFamily": "OpenAI Sans",
         "fontSize": "28px",
         "fontWeight": 600,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0.011em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -139,7 +148,8 @@
         "fontFamily": "OpenAI Sans",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"

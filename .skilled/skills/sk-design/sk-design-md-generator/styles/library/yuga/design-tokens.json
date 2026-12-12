@@ -34,7 +34,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "14px",
         "fontWeight": 200,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -44,7 +45,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -54,7 +56,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "16px",
         "fontWeight": 800,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -64,7 +67,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -74,7 +78,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 0.83
+        "lineHeight": 0.83,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -84,7 +89,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 0.78
+        "lineHeight": 0.78,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -94,7 +100,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -104,7 +111,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -114,7 +122,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "52px",
         "fontWeight": 800,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 52px"
@@ -124,7 +133,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "102px",
         "fontWeight": 800,
-        "lineHeight": 0.82
+        "lineHeight": 0.82,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 102px"
@@ -134,7 +144,8 @@
         "fontFamily": "AK Monument Grotesk",
         "fontSize": "160px",
         "fontWeight": 800,
-        "lineHeight": 0.82
+        "lineHeight": 0.82,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 160px"

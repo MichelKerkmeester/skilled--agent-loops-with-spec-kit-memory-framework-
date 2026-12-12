@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Genie uses an airy, daylight-studio language: a pale sky-blue canvas (#ebf5ff) hosts an almost-monochrome interface where near-black buttons provide the only dense visual weight. Display type runs enormous — up to 148px in Aeonik — with a fixed weight 500 that feels engraved rather than shouted, and tracking pulled tight (-0.02em) so headlines read as confident typography, not decorative type. Rounded shapes dominate: 32px cards, 9999px pills, and soft pastel washes (lavender, mint, peach, sky) become the only places color appears beyond a single vivid blue accent and the dark charcoal CTA fill. Whimsical 3D-rendered illustrations — clouds, crayons, smiling objects, floating envelopes — float in the whitespace and carry the brand's personality; the UI itself stays disciplined, almost architectural in its restraint.
 
 ## Tokens — Colors
@@ -50,18 +52,18 @@ Genie uses an airy, daylight-studio language: a pale sky-blue canvas (#ebf5ff) h
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | -0.1px | `--text-caption` |
-| body-sm | 14px | 1.14 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.35 | — | `--text-body` |
-| body-lg | 18px | 1.33 | -0.18px | `--text-body-lg` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.17 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.25 | -0.64px | `--text-heading` |
-| heading-lg | 48px | 1.17 | -0.96px | `--text-heading-lg` |
-| display | 72px | 1.11 | -1.44px | `--text-display` |
-| hero | 148px | 1.05 | -2.96px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | -0.1px | `--text-caption` |
+| body-sm | — | — | 14px | 1.14 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.35 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.33 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.17 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.17 | -0.96px | `--text-heading-lg` |
+| display | — | — | 72px | 1.11 | -1.44px | `--text-display` |
+| hero | — | — | 148px | 1.05 | -2.96px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -287,6 +289,7 @@ Animation is expressive but not aggressive. Marquee scrolls run continuously for
   --tracking-body-sm: -0.14px;
   --text-body: 16px;
   --leading-body: 1.35;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.33;
   --tracking-body-lg: -0.18px;
@@ -401,6 +404,7 @@ Animation is expressive but not aggressive. Marquee scrolls run continuously for
   --tracking-body-sm: -0.14px;
   --text-body: 16px;
   --leading-body: 1.35;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.33;
   --tracking-body-lg: -0.18px;

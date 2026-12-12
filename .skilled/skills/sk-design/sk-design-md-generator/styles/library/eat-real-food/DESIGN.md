@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Eat Real Food reads as a government health brief printed on aged parchment: warm cream canvas, near-black ink, and one alarm-red used only when the data needs to stop you in your tracks. The visual system is nearly monochromatic by design — color is treated as editorial punctuation, not decoration. Display type is enormous and tight (170px headlines at 0.84 line-height), making every hero statement feel like a front-page declaration. Components are rounded, pill-shaped, and float on flat surfaces with the faintest layered shadows. The aesthetic borrows from broadsheet newspaper design and government reports: confident, restrained, and data-driven.
 
 ## Tokens — Colors
@@ -54,16 +56,16 @@ Eat Real Food reads as a government health brief printed on aged parchment: warm
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.72px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.4 | -0.48px | `--text-body` |
-| body-lg | 21px | 1.2 | -0.42px | `--text-body-lg` |
-| subheading | 33px | 1.04 | -0.66px | `--text-subheading` |
-| heading | 48px | 0.96 | — | `--text-heading` |
-| heading-lg | 96px | 0.96 | — | `--text-heading-lg` |
-| display | 170px | 0.84 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.72px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | -0.48px | `--text-body` |
+| body-lg | — | — | 21px | 1.2 | -0.42px | `--text-body-lg` |
+| subheading | — | — | 33px | 1.04 | -0.66px | `--text-subheading` |
+| heading | — | — | 48px | 0.96 | 0px | `--text-heading` |
+| heading-lg | — | — | 96px | 0.96 | 0px | `--text-heading-lg` |
+| display | — | — | 170px | 0.84 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -292,10 +294,13 @@ The headline weight is deliberately extreme: 170px at 0.84 line-height. This is 
   --tracking-subheading: -0.66px;
   --text-heading: 48px;
   --leading-heading: 0.96;
+  --tracking-heading: 0px;
   --text-heading-lg: 96px;
   --leading-heading-lg: 0.96;
+  --tracking-heading-lg: 0px;
   --text-display: 170px;
   --leading-display: 0.84;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -397,10 +402,13 @@ The headline weight is deliberately extreme: 170px at 0.84 line-height. This is 
   --tracking-subheading: -0.66px;
   --text-heading: 48px;
   --leading-heading: 0.96;
+  --tracking-heading: 0px;
   --text-heading-lg: 96px;
   --leading-heading-lg: 0.96;
+  --tracking-heading-lg: 0px;
   --text-display: 170px;
   --leading-display: 0.84;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

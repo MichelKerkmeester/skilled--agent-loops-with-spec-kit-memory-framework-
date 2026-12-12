@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Resend lives in a near-total darkness — pure black canvas, hairline graphite borders, and white-on-black typography that feels like reading text printed on matte glass. The hero is anti-decorative: a single large serif headline at 96px Domaine next to a 3D black cube, with no gradient wash and no marketing illustration. The brand mark is a tight violet (#9281f7) that appears in email-address strings, status icons, and code samples — never on buttons. A monospaced font (Commit Mono) carries the developer identity through every code block, badge, and inline label, making the page read like a terminal wrapped in a luxury interface. Components are sharp-cornered or gently rounded (6px / 16px), low-elevation, and rely on 1px borders rather than shadows to separate layers. Motion is restrained but expressive: fade-and-slide hero text, subtle WebGL rotation on the hero cube, and short 150ms ease-out transitions on hover.
 
 ## Tokens — Colors
@@ -77,16 +79,16 @@ Resend lives in a near-total darkness — pure black canvas, hairline graphite b
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1 | — | `--text-subheading` |
-| heading-sm | 24px | 1.5 | — | `--text-heading-sm` |
-| heading | 56px | 1.2 | -2.8px | `--text-heading` |
-| heading-lg | 77px | 1 | -0.77px | `--text-heading-lg` |
-| display | 96px | 1 | -0.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.5 | 0px | `--text-heading-sm` |
+| heading | — | — | 56px | 1.2 | -2.8px | `--text-heading` |
+| heading-lg | — | — | 77px | 1 | -0.77px | `--text-heading-lg` |
+| display | — | — | 96px | 1 | -0.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -313,14 +315,19 @@ Quick Color Reference:
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 56px;
   --leading-heading: 1.2;
   --tracking-heading: -2.8px;
@@ -422,14 +429,19 @@ Quick Color Reference:
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 56px;
   --leading-heading: 1.2;
   --tracking-heading: -2.8px;

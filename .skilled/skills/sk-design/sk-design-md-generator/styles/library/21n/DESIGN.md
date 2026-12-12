@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Memotron is a whisper-quiet, light-mode knowledge workspace built on a near-monochrome neutral stack — pure white canvas, cool off-white surfaces, and a single hairline border gray carry the entire visual system. The only filled button variant is charcoal-dark, which makes the single primary action feel weighty and deliberate against an otherwise weightless interface. Two accent hues (vivid green and vivid blue) appear only as functional punctuation — icons, link states, decorative strokes — never as backgrounds or large fills. Typography is humanist (Sen) with a dramatic scale jump to 56px display, giving headlines atlas-scale presence. The system is flat and border-driven: 12.5px surfaces and #e5e7eb hairlines create structure, with zero shadows or gradients.
 
 ## Tokens — Colors
@@ -31,16 +33,16 @@ Memotron is a whisper-quiet, light-mode knowledge workspace built on a near-mono
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 20 | — | `--text-caption` |
-| body-sm | 15px | 23 | — | `--text-body-sm` |
-| body-lg | 17px | 26 | — | `--text-body-lg` |
-| subheading | 19px | 33 | — | `--text-subheading` |
-| heading-sm | 22px | 33 | — | `--text-heading-sm` |
-| heading | 36px | 54 | — | `--text-heading` |
-| heading-lg | 44px | 55 | — | `--text-heading-lg` |
-| display | 56px | 60 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 20 | — | `--text-caption` |
+| body-sm | — | — | 15px | 23 | — | `--text-body-sm` |
+| body-lg | — | — | 17px | 26 | — | `--text-body-lg` |
+| subheading | — | — | 19px | 33 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 33 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 54 | — | `--text-heading` |
+| heading-lg | — | — | 44px | 55 | — | `--text-heading-lg` |
+| display | — | — | 56px | 60 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

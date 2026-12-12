@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Liesingers is a gallery-wrapped-in-a-browser: a near-monochromatic editorial portfolio where a warm vermillion red is the only chromatic interruption in an otherwise graphite-and-bone-white composition. The system behaves like a printed monograph — Garamond sets the voice for headlines and body copy, while Helvetica with tabular figures handles the metadata column at the foot of the page. The grid is unapologetically wide and columnar, sections stack as full-bleed bands separated by hairline rules, and the navigation lives at the bottom rather than the top. Components are flat, borderless in the traditional sense, and rely on line weight and whitespace for structure rather than fill, shadow, or color blocks. The wireframe illustration in vermillion is the only piece of ornament — everything else earns its place as structure or text.
 
 ## Tokens — Colors
@@ -43,12 +45,12 @@ Liesingers is a gallery-wrapped-in-a-browser: a near-monochromatic editorial por
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body | 25px | 1.22 | 0.4px | `--text-body` |
-| subheading | 29px | 1 | 0.46px | `--text-subheading` |
-| heading | 36px | 0.86 | 0.58px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | — | `--text-caption` |
+| body | — | — | 25px | 1.22 | 0.4px | `--text-body` |
+| subheading | — | — | 29px | 1 | 0.46px | `--text-subheading` |
+| heading | — | — | 36px | 0.86 | 0.58px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

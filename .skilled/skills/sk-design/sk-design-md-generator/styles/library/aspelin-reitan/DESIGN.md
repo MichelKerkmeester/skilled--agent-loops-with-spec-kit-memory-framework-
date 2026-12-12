@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aspelin Reitan treats the website as a curated architectural gallery: warm cream canvases, full-bleed dark photography as section anchors, and a single custom sans-serif that stays small and editorial. The interface is deliberately quiet — no filled CTAs, no bright accent colors, no shadow stacks — letting the buildings and interiors carry the brand voice. Warmth is structural, not decorative: cream parchment for surfaces, deep walnut for dark sections, amber for the few interactive moments. Every UI element is a hairline outline or a small caption; the photograph does the heavy lifting.
 
 ## Tokens — Colors
@@ -28,14 +30,14 @@ Aspelin Reitan treats the website as a curated architectural gallery: warm cream
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.4 | — | `--text-caption` |
-| body | 18px | 1.25 | — | `--text-body` |
-| subheading | 20px | 1.22 | — | `--text-subheading` |
-| heading-sm | 24px | 1.2 | — | `--text-heading-sm` |
-| heading | 28px | 1.17 | — | `--text-heading` |
-| display | 40px | 1.17 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.4 | — | `--text-caption` |
+| body | — | — | 18px | 1.25 | — | `--text-body` |
+| subheading | — | — | 20px | 1.22 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1.17 | — | `--text-heading` |
+| display | — | — | 40px | 1.17 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

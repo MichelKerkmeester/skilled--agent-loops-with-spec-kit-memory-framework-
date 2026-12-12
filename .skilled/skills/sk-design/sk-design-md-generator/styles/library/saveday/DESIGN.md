@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SaveDay reads as a sun-bleached editorial spread with a butter-yellow highlighter dragged across it: a near-monochrome paper-white canvas, oversized uppercase display type in Phudu, and one saturated #fbda5f yellow that paints full-width section bands and pill accents. The system is unapologetically poster-like — headlines fill the viewport at 112px, letter-spacing pulls tight to -0.04em, and text alignment is almost always centered, producing a print-poster cadence rather than a dashboard cadence. Information is delivered in horizontal color bands (light gray, yellow, black) that act as section dividers and surface treatments in one move, with no shadows mediating depth. Components are confidently chunky: 24px card radii, 160px pill radii on CTAs and tags, hairline-thick black borders, and flat fills — the geometry does the work that gradients and shadows usually do.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ SaveDay reads as a sun-bleached editorial spread with a butter-yellow highlighte
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.5 | -0.288px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.36px | `--text-body-lg` |
-| subheading | 20px | 1.3 | -0.48px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.96px | `--text-heading-sm` |
-| heading | 32px | 1 | -0.64px | `--text-heading` |
-| heading-lg | 56px | 0.9 | -1.12px | `--text-heading-lg` |
-| display | 64px | 0.9 | -1.92px | `--text-display` |
-| display-xl | 112px | 0.9 | -4.48px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.5 | -0.288px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.36px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.3 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 32px | 1 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 56px | 0.9 | -1.12px | `--text-heading-lg` |
+| display | — | — | 64px | 0.9 | -1.92px | `--text-display` |
+| display-xl | — | — | 112px | 0.9 | -4.48px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

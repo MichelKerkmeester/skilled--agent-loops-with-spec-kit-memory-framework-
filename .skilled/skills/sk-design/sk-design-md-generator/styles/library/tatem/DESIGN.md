@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tatem operates in a hushed, dark twilight palette where nearly the entire interface is rendered in neutral grays and near-black surfaces, creating a calm, focused environment for an email client. The hero breaks the monochrome with a single soft blue-gray gradient that fades to black, framing a large left-aligned headline and a gently rotated app preview. Typography is exclusively Inter at weight 400, relying on size and letter-spacing to establish hierarchy rather than weight contrast. Components stay flat and minimal: ghost buttons with thin borders, 6px-radius cards, keyboard shortcut chips, and inbox rows that use spacing and subtle gray separators rather than borders or shadows. The visual signature is restraint — one warm sunburst icon is the only chromatic punctuation, and the rest of the system communicates through negative space, neutral gradients, and whisper-quiet text colors.
 
 ## Tokens — Colors
@@ -30,12 +32,12 @@ Tatem operates in a hushed, dark twilight palette where nearly the entire interf
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | -0.09px | `--text-caption` |
-| body | 16px | 1.5 | -0.11px | `--text-body` |
-| subheading | 20px | 1.5 | -0.14px | `--text-subheading` |
-| display | 40px | 1.2 | -0.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | -0.09px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.11px | `--text-body` |
+| subheading | — | — | 20px | 1.5 | -0.14px | `--text-subheading` |
+| display | — | — | 40px | 1.2 | -0.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

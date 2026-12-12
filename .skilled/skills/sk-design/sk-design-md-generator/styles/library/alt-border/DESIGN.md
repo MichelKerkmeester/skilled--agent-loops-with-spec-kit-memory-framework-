@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Alt–Border is an editorial gallery built on a strict monochrome foundation: pure white canvas, near-black ink, hairline gray rules, and image as the sole carrier of color. Typography carries the entire personality — a massive condensed display face at ~105px with line-height locked near 0.85 lets headlines sprawl edge-to-edge like a magazine cover, while a lighter humanist sans handles body and labels. The layout reads as a print spread translated to the web: a minimal top bar, a hero that is just type, thin rules that separate sections, and 3-column image grids with almost no gap. There is no decoration, no shadow, no rounded corner language, no button styling — every interface decision is editorial restraint. The site treats itself as a publication, not a product.
 
 ## Tokens — Colors
@@ -42,12 +44,12 @@ Alt–Border is an editorial gallery built on a strict monochrome foundation: pu
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1 | -0.38px | `--text-caption` |
-| body | 21px | 1 | -0.57px | `--text-body` |
-| subheading | 34px | 1 | -0.92px | `--text-subheading` |
-| heading | 105px | 0.85 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1 | -0.38px | `--text-caption` |
+| body | — | — | 21px | 1 | -0.57px | `--text-body` |
+| subheading | — | — | 34px | 1 | -0.92px | `--text-subheading` |
+| heading | — | — | 105px | 0.85 | 0px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -225,6 +227,7 @@ Example Component Prompts:
   --tracking-subheading: -0.92px;
   --text-heading: 105px;
   --leading-heading: 0.85;
+  --tracking-heading: 0px;
 
   /* Typography — Weights */
   --font-weight-extralight: 200;
@@ -286,6 +289,7 @@ Example Component Prompts:
   --tracking-subheading: -0.92px;
   --text-heading: 105px;
   --leading-heading: 0.85;
+  --tracking-heading: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

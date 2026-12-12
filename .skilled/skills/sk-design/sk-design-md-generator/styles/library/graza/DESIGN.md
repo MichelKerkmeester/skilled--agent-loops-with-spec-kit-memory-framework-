@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Graza channels a sun-drenched Mediterranean deli counter — warm cream surfaces, an olive-dark ink that reads like aged wood, and occasional bursts of acid-green that feel like produce under fluorescent market lights. Typography carries a confident editorial weight: a typewriter serif does the conversational work while a condensed Garamond swoops in for oversized display moments. Color behaves like a produce aisle — the canvas is always warm and neutral, and the vivid greens appear as full-bleed section bands or small functional punctuation, never as chrome on chrome. Components stay spare and hand-set: pill buttons, hairline borders, gentle 20px image radii, and almost no shadow. The rhythm alternates between photographic full-bleed hero plates, text-only editorial spreads on solid color fields, and split text+image compositions. Nothing is grid-locked; whitespace and asymmetry do the work.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ Graza channels a sun-drenched Mediterranean deli counter — warm cream surfaces
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.25 | — | `--text-body-lg` |
-| subheading | 20px | 1.2 | — | `--text-subheading` |
-| heading-sm | 46px | 1 | -0.97px | `--text-heading-sm` |
-| heading | 72px | 0.9 | -2.16px | `--text-heading` |
-| heading-lg | 102px | 0.9 | -3.06px | `--text-heading-lg` |
-| display | 120px | 0.9 | -3.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.25 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.2 | 0px | `--text-subheading` |
+| heading-sm | — | — | 46px | 1 | -0.97px | `--text-heading-sm` |
+| heading | — | — | 72px | 0.9 | -2.16px | `--text-heading` |
+| heading-lg | — | — | 102px | 0.9 | -3.06px | `--text-heading-lg` |
+| display | — | — | 120px | 0.9 | -3.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -259,12 +261,16 @@ The system is a two-serif dialogue: GT Alpina Typewriter (slightly irregular, hu
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.25;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading-sm: 46px;
   --leading-heading-sm: 1;
   --tracking-heading-sm: -0.97px;
@@ -348,12 +354,16 @@ The system is a two-serif dialogue: GT Alpina Typewriter (slightly irregular, hu
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.25;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading-sm: 46px;
   --leading-heading-sm: 1;
   --tracking-heading-sm: -0.97px;

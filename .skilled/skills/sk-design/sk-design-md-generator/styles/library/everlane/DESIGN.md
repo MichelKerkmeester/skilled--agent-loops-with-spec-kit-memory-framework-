@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Everlane operates as a minimalist editorial fashion catalogue: near-total achromatic palette, one soft sage accent reserved for promotional urgency, and Maison Neue set almost entirely in uppercase with wide tracking. Photography carries nearly all visual weight — full-bleed editorial shots and tightly cropped product images sit on white canvases with zero decoration, zero shadows, and zero chrome. Type is the only ornament: tracked uppercase headings float over imagery, body copy stays minimal and quiet. Components are stripped to their essentials — thin text links, sharp-edged product tiles, no buttons, no cards, no panels. The result reads less like a storefront and more like a printed lookbook translated to screen.
 
 ## Tokens — Colors
@@ -60,12 +62,12 @@ Everlane operates as a minimalist editorial fashion catalogue: near-total achrom
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.4px | `--text-caption` |
-| heading | 20px | 1.25 | 0.8px | `--text-heading` |
-| heading-lg | 24px | 1.2 | 1.2px | `--text-heading-lg` |
-| display | 32px | 1.2 | 1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.4px | `--text-caption` |
+| heading | — | — | 20px | 1.25 | 0.8px | `--text-heading` |
+| heading-lg | — | — | 24px | 1.2 | 1.2px | `--text-heading-lg` |
+| display | — | — | 32px | 1.2 | 1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

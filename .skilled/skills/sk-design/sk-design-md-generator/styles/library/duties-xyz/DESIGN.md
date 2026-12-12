@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Duties.xyz operates as a monochrome editorial broadsheet for an Oslo design studio and venture partner. A warm cream canvas (#f1f0ee) carries massive condensed display type — AS Therma Bold Condensed at 96-180px with negative tracking — that dominates the viewport like protest typography shouting \"BRANDS AND WEBSITES FOR BRAVE COMPANIES\". The palette is deliberately limited to pure black, warm off-white, and a single dark charcoal; there is no accent color, no decoration, no color punctuation of any kind. All interface rhythm comes from typographic scale, generous breathing room, and tight 8px-radius cards holding large project photography in full-bleed grids. The micro-typography uses a custom monospace (PP Neue Montreal Mono) with stylistic sets enabled (ss04, ss07, ss08, dlig, case, zero) for labels, metadata, and nav — a technical editorial voice paired with the screaming display type. The result is confident, restrained, brutally simple, and unmistakably a design studio's portfolio.
 
 ## Tokens — Colors
@@ -50,14 +52,14 @@ Duties.xyz operates as a monochrome editorial broadsheet for an Oslo design stud
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.15 | — | `--text-body-sm` |
-| body | 18px | 1.2 | — | `--text-body` |
-| display | 96px | 0.8 | -6.43px | `--text-display` |
-| display-lg | 128px | 0.8 | -8.58px | `--text-display-lg` |
-| display-xl | 180px | 0.8 | -10.8px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.15 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.2 | — | `--text-body` |
+| display | — | — | 96px | 0.8 | -6.43px | `--text-display` |
+| display-lg | — | — | 128px | 0.8 | -8.58px | `--text-display-lg` |
+| display-xl | — | — | 180px | 0.8 | -10.8px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

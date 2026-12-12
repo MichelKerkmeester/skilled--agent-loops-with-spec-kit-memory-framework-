@@ -3,7 +3,7 @@
   "uuid": "e5f5f8cf-e68d-4ed1-bbf5-6b67569af648",
   "name": "Your workplace has the answer. Just ask Dala for it.",
   "northStar": "constellation floating on black velvet",
-  "capturedAt": "2026-07-18T07:11:02.352Z",
+  "capturedAt": "2026-12-12T07:51:19.622Z",
   "meta": {
     "url": "https://dala.craftedbygc.com",
     "siteName": "Your workplace has the answer. Just ask Dala for it.",
@@ -260,7 +260,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$2a"
+        "content": "$30"
       }
     ],
     "elevationPhilosophy": "Dala uses no shadows or elevation. All hierarchy is achieved through scale, color contrast, and whitespace on a flat black canvas. The absence of cards-with-shadows is deliberate — the void is the design, and any shadow would break the floating-in-space quality of the typography and particle constellation."
@@ -1151,5 +1151,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/92d5991f-c189-4760-a24d-5266931e59f1.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/f61d97ce-ac56-401b-b13e-f717b3e0a005.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/e5f5f8cf-e68d-4ed1-bbf5-6b67569af648#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Your workplace has the answer. Just ask Dala for it. design system\",\"item\":\"https://styles.refero.design/style/e5f5f8cf-e68d-4ed1-bbf5-6b67569af648\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/e5f5f8cf-e68d-4ed1-bbf5-6b67569af648#style-reference\",\"name\":\"Your workplace has the answer. Just ask Dala for it. design system reference\",\"headline\":\"Your workplace has the answer. design system | Refero Styles\",\"description\":\"Explore Your workplace has the answer. Just ask Dala for it.'s dark AI design system: Void #000000, Bone White #ffffff colors, PPNeueMontreal typography,...\",\"url\":\"https://styles.refero.design/style/e5f5f8cf-e68d-4ed1-bbf5-6b67569af648\",\"mainEntityOfPage\":\"https://styles.refero.design/style/e5f5f8cf-e68d-4ed1-bbf5-6b67569af648\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Your workplace has the answer. Just ask Dala for it.\",\"url\":\"https://dala.craftedbygc.com\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/e5f5f8cf-e68d-4ed1-bbf5-6b67569af648#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/f61d97ce-ac56-401b-b13e-f717b3e0a005.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/f61d97ce-ac56-401b-b13e-f717b3e0a005.jpg\",\"caption\":\"Screenshot of Your workplace has the answer. Just ask Dala for it.\"},\"image\":\"https://images.refero.design/styles/refero.design/image/f61d97ce-ac56-401b-b13e-f717b3e0a005.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Your workplace has the answer. Just ask Dala for it. design system\",\"Your workplace has the answer. Just ask Dala for it. website design\",\"Your workplace has the answer. Just ask Dala for it. colors\",\"Your workplace has the answer. Just ask Dala for it. typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"AI design system\",\"Void\",\"Bone White\",\"Ash Gray\",\"Silver Mist\",\"PPNeueMontreal\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Your workplace has the answer. Just ask Dala for it. design system\"},{\"@type\":\"Thing\",\"name\":\"Your workplace has the answer. Just ask Dala for it. website design\"},{\"@type\":\"Thing\",\"name\":\"Your workplace has the answer. Just ask Dala for it. colors\"},{\"@type\":\"Thing\",\"name\":\"Your workplace has the answer. Just ask Dala for it. typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"AI design system\"}],\"datePublished\":\"2026-04-30T02:33:57.026Z\",\"dateModified\":\"2026-04-30T02:33:57.026Z\"}]}"
+  "agentPromptGuide": null
 }

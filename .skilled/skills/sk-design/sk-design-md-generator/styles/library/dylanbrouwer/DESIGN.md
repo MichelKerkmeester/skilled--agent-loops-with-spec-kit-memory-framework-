@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A designer's portfolio that treats the page as a typographic monument: a dark hero of massive condensed display letters fading from black into light, dropping into clean monochrome content sections where every secondary element — nav, tags, labels — is stripped to its barest form. The single chromatic note is a vivid ember orange that appears as small functional punctuation: status dots, accent fills, alive signals. Typography carries the entire system: a heavy grotesque (Die Grotesk B) for body and mid-scale headings, a monospaced voice (IBM Plex Mono) for technical metadata and nav, and a super-condensed variable display face (ABC Gravity Variable) for monument-scale statements that fill the viewport. Spacing is tight and grid-ruthless, borders are hairline, corners are mostly sharp with pill rounding reserved for interactive elements, and motion is expressive with custom cubic-bezier easings that make elements feel weighted and intentional rather than bouncy.
 
 ## Tokens — Colors
@@ -49,18 +51,18 @@ A designer's portfolio that treats the page as a typographic monument: a dark he
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 1.3 | -0.01px | `--text-micro` |
-| caption | 14px | 1 | -0.01px | `--text-caption` |
-| body-sm | 17px | 1.3 | -0.01px | `--text-body-sm` |
-| body | 21px | 1.1 | -0.02px | `--text-body` |
-| subheading | 23px | 1 | -0.005px | `--text-subheading` |
-| heading-sm | 36px | 1 | -0.03px | `--text-heading-sm` |
-| heading | 60px | 1 | -0.03px | `--text-heading` |
-| heading-lg | 96px | 0.74 | -0.01px | `--text-heading-lg` |
-| heading-xl | 274px | 0.74 | -0.02px | `--text-heading-xl` |
-| display | 288px | 0.74 | -0.01px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 1.3 | -0.01px | `--text-micro` |
+| caption | — | — | 14px | 1 | -0.01px | `--text-caption` |
+| body-sm | — | — | 17px | 1.3 | -0.01px | `--text-body-sm` |
+| body | — | — | 21px | 1.1 | -0.02px | `--text-body` |
+| subheading | — | — | 23px | 1 | -0.005px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1 | -0.03px | `--text-heading-sm` |
+| heading | — | — | 60px | 1 | -0.03px | `--text-heading` |
+| heading-lg | — | — | 96px | 0.74 | -0.01px | `--text-heading-lg` |
+| heading-xl | — | — | 274px | 0.74 | -0.02px | `--text-heading-xl` |
+| display | — | — | 288px | 0.74 | -0.01px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

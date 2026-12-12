@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Exo Ape operates as a digital studio site that reads like a printed architecture monograph: one massive custom neo-grotesque (Lausanne) sets a near-monastic tone while full-bleed editorial photography does the heavy atmospheric work. The palette is almost entirely warm neutrals — a deep ink-black, warm canvas beige, and two sand-toned border colors that replace the usual cool-gray UI chrome. Headlines are not styled; they are BUILT at 144–250px with negative tracking tight enough to make the letterforms collide, while body copy drops to 14–16px in the same family at loose, breathable line-heights (1.88–2.64). There is no shadow, no gradient, no accent color, and no filled button — interactions are thin warm-beige outlined links that feel like captions, not calls to action. The whole system whispers prestige through scale, whitespace, and warmth rather than shouting it through saturation or contrast.
 
 ## Tokens — Colors
@@ -43,13 +45,13 @@ Exo Ape operates as a digital studio site that reads like a printed architecture
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 1.88 | 0.098px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.096px | `--text-body` |
-| subheading | 24px | 1.33 | -0.84px | `--text-subheading` |
-| heading-lg | 144px | 0.76 | -5.04px | `--text-heading-lg` |
-| display | 250px | 0.76 | -11.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 1.88 | 0.098px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.096px | `--text-body` |
+| subheading | — | — | 24px | 1.33 | -0.84px | `--text-subheading` |
+| heading-lg | — | — | 144px | 0.76 | -5.04px | `--text-heading-lg` |
+| display | — | — | 250px | 0.76 | -11.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

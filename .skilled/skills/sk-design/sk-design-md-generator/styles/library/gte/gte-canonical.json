@@ -3,7 +3,7 @@
   "uuid": "5d273906-0110-48cf-99cd-63a72eb9c586",
   "name": "GTE",
   "northStar": "Trading terminal behind gallery lighting",
-  "capturedAt": "2026-07-18T08:09:04.479Z",
+  "capturedAt": "2026-12-12T08:42:07.378Z",
   "meta": {
     "url": "https://www.gte.xyz",
     "siteName": "GTE",
@@ -318,7 +318,7 @@
         "letterSpacing": "-0.04, -0.02"
       }
     ],
-    "description": "$19",
+    "description": "$1e",
     "customSections": [
       {
         "title": "Agent Prompt Guide",
@@ -1670,5 +1670,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/107e6520-ad27-4de1-bcc6-19fae0bb5f51.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/097f878f-ec16-4597-9bf3-418210c47bab.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/5d273906-0110-48cf-99cd-63a72eb9c586#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"GTE design system\",\"item\":\"https://styles.refero.design/style/5d273906-0110-48cf-99cd-63a72eb9c586\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/5d273906-0110-48cf-99cd-63a72eb9c586#style-reference\",\"name\":\"GTE design system reference\",\"headline\":\"GTE design system | Refero Styles\",\"description\":\"Explore GTE's mixed Crypto design system: Ember Orange #ff7817, Vellum #ffffff colors, sans-serif, Ogg Text Light typography, and DESIGN.md for AI agents.\",\"url\":\"https://styles.refero.design/style/5d273906-0110-48cf-99cd-63a72eb9c586\",\"mainEntityOfPage\":\"https://styles.refero.design/style/5d273906-0110-48cf-99cd-63a72eb9c586\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"GTE\",\"url\":\"https://www.gte.xyz\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/5d273906-0110-48cf-99cd-63a72eb9c586#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/097f878f-ec16-4597-9bf3-418210c47bab.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/097f878f-ec16-4597-9bf3-418210c47bab.jpg\",\"caption\":\"Screenshot of GTE\"},\"image\":\"https://images.refero.design/styles/refero.design/image/097f878f-ec16-4597-9bf3-418210c47bab.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"GTE design system\",\"GTE website design\",\"GTE colors\",\"GTE typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Crypto design system\",\"Ember Orange\",\"Vellum\",\"Obsidian\",\"Onyx\",\"sans-serif\",\"Ogg Text Light\",\"Inter\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"GTE design system\"},{\"@type\":\"Thing\",\"name\":\"GTE website design\"},{\"@type\":\"Thing\",\"name\":\"GTE colors\"},{\"@type\":\"Thing\",\"name\":\"GTE typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Crypto design system\"}],\"datePublished\":\"2026-04-30T00:23:48.067Z\",\"dateModified\":\"2026-04-30T00:23:48.067Z\"}]}19:T432,GTE operates on a high-contrast split-personality canvas: a near-black hero stage gives way to a stark white content body, with a single vivid orange accent acting as the connective tissue between the two. Typography carries the brand identity more than color does — a thin, high-contrast serif (Ogg Text Light) handles every headline while a humanist sans (Inter) and a custom geometric monospace (PP Supply Mono) handle UI and data, creating a editorial-meets-terminal feel. Surfaces are flat and unshadowed; depth is achieved through tonal layering (white → soft gray → near-black) and generous border-radius on cards (12–24px) rather than drop shadows. The orange is deployed sparingly and surgically: CTA fills, small tag pills, and accent strokes — never as a wash or gradient. Density leans compact (10px gaps, 16px card padding) with breathing room reserved for section transitions (40px+). The visual rhythm is: dark dramatic hero → clean white feature grid → dark CTA band — a structure that reads as confident, editorial, and trading-desk serious."
+  "agentPromptGuide": null
 }

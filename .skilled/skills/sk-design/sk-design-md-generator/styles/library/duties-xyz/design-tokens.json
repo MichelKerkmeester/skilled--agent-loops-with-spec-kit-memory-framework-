@@ -54,7 +54,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -64,7 +65,8 @@
         "fontFamily": "PP Neue Montreal Mono Medium",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -74,7 +76,8 @@
         "fontFamily": "PP Neue Montreal Mono Medium",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -84,7 +87,8 @@
         "fontFamily": "PP Neue Montreal SemiBold",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -94,7 +98,8 @@
         "fontFamily": "AS Therma Bold Condensed",
         "fontSize": "96px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 96px"
@@ -104,7 +109,8 @@
         "fontFamily": "AS Therma Bold Condensed",
         "fontSize": "128px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 128px"
@@ -114,7 +120,8 @@
         "fontFamily": "AS Therma Bold Condensed",
         "fontSize": "180px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.067em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 180px"

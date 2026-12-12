@@ -39,7 +39,8 @@
         "fontFamily": "archivo_blackregular",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -49,7 +50,8 @@
         "fontFamily": "archivo_blackregular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -59,7 +61,8 @@
         "fontFamily": "archivo_blackregular",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -69,7 +72,8 @@
         "fontFamily": "archivo_blackregular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -79,7 +83,8 @@
         "fontFamily": "archivo_blackregular",
         "fontSize": "32px",
         "fontWeight": 100,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -89,7 +94,8 @@
         "fontFamily": "archivo_blackregular",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -99,7 +105,8 @@
         "fontFamily": "archivo_blackregular",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -109,7 +116,8 @@
         "fontFamily": "archivo_blackregular",
         "fontSize": "108px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.093em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 108px"
@@ -119,7 +127,8 @@
         "fontFamily": "archivo_blackregular",
         "fontSize": "108px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0.023em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 108px"
@@ -129,7 +138,8 @@
         "fontFamily": "archivo_blackregular",
         "fontSize": "252px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 252px"

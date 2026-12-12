@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 MasterClass reads as a darkened gallery wall — a near-black canvas where editorial type and portrait photography do the heavy lifting. The visual hierarchy is built on extreme contrast: a hot magenta primary action (#e32652) and warm gold accents (#eed37f) punctuate an otherwise monochrome stage, creating the feeling of spotlights on a black-box stage. Typography is the system's true voice — ultra-condensed display faces at 64–80px with sub-unity line-heights deliver cinematic headline presence, while Sohne at restrained sizes keeps the interface calm and editorial. Surfaces stay nearly invisible: cards sit on a slightly elevated dark plate with thin hairline borders rather than shadows, letting portrait imagery own the page. The overall register is premium, quiet, and theatrical — content first, chrome last.
 
 ## Tokens — Colors
@@ -50,16 +52,16 @@ MasterClass reads as a darkened gallery wall — a near-black canvas where edito
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.012px | `--text-caption` |
-| body-sm | 14px | 1.45 | 0.01px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.01px | `--text-body` |
-| subheading | 20px | 1.33 | 0.02px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | 0.023px | `--text-heading-sm` |
-| heading | 32px | 1.25 | 0.027px | `--text-heading` |
-| heading-lg | 48px | 1.1 | 0.039px | `--text-heading-lg` |
-| display | 80px | 0.85 | -0.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.012px | `--text-caption` |
+| body-sm | — | — | 14px | 1.45 | 0.01px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.01px | `--text-body` |
+| subheading | — | — | 20px | 1.33 | 0.02px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | 0.023px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | 0.027px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | 0.039px | `--text-heading-lg` |
+| display | — | — | 80px | 0.85 | -0.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

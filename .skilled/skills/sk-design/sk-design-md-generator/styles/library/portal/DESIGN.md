@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Portal is a dark-mode gaming/AI brand system built around a single vivid violet accent that reads as a dimensional energy source cutting through obsidian surfaces. The visual logic is theatrical: nearly-black canvas (#000000), near-black surface layers (#0f0f13, #1d1d1d), hairline charcoal borders (#292929), and one vivid lavender (#b296f8) that appears as a portal-glow on icons, strokes, button fills, and shadow tints. Typography is heavily weighted (Suisse Intl 900) for display headlines — the voice is monumental, not quiet — paired with compact body text in the 400/500 range. Components share a single 10px radius and gain dimensionality from violet-tinted shadows (rgba(178,150,248,0.20) 0px 25px 50px -12px) rather than neutral elevation, making even flat cards feel like they emit light. Badge variants encode status through saturated border + desaturated fill pairs (green, blue, violet, pink), giving multi-category taxonomy without diluting the brand violet.
 
 ## Tokens — Colors
@@ -40,15 +42,15 @@ Portal is a dark-mode gaming/AI brand system built around a single vivid violet 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.2px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.05px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.05px | `--text-body` |
-| subheading | 18px | 1.56 | 0.05px | `--text-subheading` |
-| heading-sm | 36px | 1.11 | -0.025px | `--text-heading-sm` |
-| heading | 48px | 1.11 | -0.025px | `--text-heading` |
-| display | 72px | 1 | -0.025px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.05px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.05px | `--text-body` |
+| subheading | — | — | 18px | 1.56 | 0.05px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.11 | -0.025px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.11 | -0.025px | `--text-heading` |
+| display | — | — | 72px | 1 | -0.025px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

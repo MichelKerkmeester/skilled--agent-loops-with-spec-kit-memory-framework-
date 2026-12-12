@@ -5,6 +5,8 @@ The system breathes through color contrast, not elevation: yellow on yellow sepa
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Yellowbird is a high-volume, two-color world: a single vivid yellow floods every section while black does all the structural and typographic work. The page reads like a hand-drawn condiment billboard — flat surfaces, thick hairline borders instead of shadows, generous breathing room, and a custom chunky display face that turns the wordmark into the hero. There is no gradient depth, no glassmorphism, no card-on-card layering; spatial separation comes from color swaps (yellow band → cream card → black button) and generous padding. Interactive elements stay minimal and confident: most surfaces are borderless on the yellow canvas, product cards use a 30px radius and a solid black stroke, and the one true CTA is a heavy black pill-shaped button with white text. The blue (#007aff) appears only as a ghost-button border for secondary actions, making it feel borrowed rather than owned.
 
 ## Tokens — Colors
@@ -45,15 +47,15 @@ Yellowbird is a high-volume, two-color world: a single vivid yellow floods every
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | -0.56px | `--text-caption` |
-| body-sm | 16px | 1.3 | -0.18px | `--text-body-sm` |
-| body | 18px | 1.3 | -0.18px | `--text-body` |
-| subheading | 27px | 1.2 | -0.57px | `--text-subheading` |
-| heading | 41px | 1.1 | -0.45px | `--text-heading` |
-| heading-lg | 61px | 0.9 | -0.67px | `--text-heading-lg` |
-| display | 91px | 1.05 | -2.55px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | -0.56px | `--text-caption` |
+| body-sm | — | — | 16px | 1.3 | -0.18px | `--text-body-sm` |
+| body | — | — | 18px | 1.3 | -0.18px | `--text-body` |
+| subheading | — | — | 27px | 1.2 | -0.57px | `--text-subheading` |
+| heading | — | — | 41px | 1.1 | -0.45px | `--text-heading` |
+| heading-lg | — | — | 61px | 0.9 | -0.67px | `--text-heading-lg` |
+| display | — | — | 91px | 1.05 | -2.55px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

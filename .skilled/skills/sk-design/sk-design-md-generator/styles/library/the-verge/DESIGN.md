@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The Verge reads as a late-night newsroom: a near-black canvas where type carries the weight and teal appears only as functional punctuation. The Signal Mint accent (#3cffd0) marks everything that is alive — section labels, author bylines, active states, the subscribe button — while the rest of the page stays achromatic. Display headlines run at Manuka weight 900, 60–107px, creating editorial impact at near-zero line-height, then article bodies switch to Fk Roman Standard serif to separate reading mode from chrome. The vertical 'Verge' wordmark pinned to the left margin is the page's most distinctive structural element — a constant typographic frame, not a logo. Violet (#5200ff) and red-orange (#ff3d00) appear only as section-card fills (Most Popular, Podcasts), giving the monochrome feed two moments of color without breaking the dark mood.
 
 ## Tokens — Colors
@@ -66,16 +68,16 @@ The Verge reads as a late-night newsroom: a near-black canvas where type carries
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | 1.1px | `--text-caption` |
-| body | 16px | 1.5 | 0.3px | `--text-body` |
-| subheading | 18px | 1.3 | 0.36px | `--text-subheading` |
-| heading-sm | 20px | 1.3 | 0.4px | `--text-heading-sm` |
-| heading | 24px | 1.2 | 0.48px | `--text-heading` |
-| heading-lg | 34px | 1.1 | 0.68px | `--text-heading-lg` |
-| display | 60px | 0.8 | 0.6px | `--text-display` |
-| display-xl | 107px | 0.8 | 1.07px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | 1.1px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.3px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | 0.36px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.3 | 0.4px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | 0.48px | `--text-heading` |
+| heading-lg | — | — | 34px | 1.1 | 0.68px | `--text-heading-lg` |
+| display | — | — | 60px | 0.8 | 0.6px | `--text-display` |
+| display-xl | — | — | 107px | 0.8 | 1.07px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

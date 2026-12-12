@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Yllw is an editorial workspace brand: a single variable font pressed into monumental display sizes, a near-grayscale palette anchored by one warm putty neutral, and borders drawn with 1px inset strokes instead of shadows. The page reads like a Swiss-Bauhaus print artifact dropped onto a web canvas — oversized uppercase headlines (often 90–216px) with line-heights pulled tight to 0.88, a dominant putty-stone hue (#cac7b4) that functions simultaneously as canvas, button, and border, and a single signal-yellow announcement bar that acts as the only chromatic punctuation. Components are deliberately raw: 2px corners, hairline rules, no decorative gradients, no elevation depth — every surface is defined by adjacency, not by shadow. New screens should feel like pages from the same printed monograph, not like a product UI.
 
 ## Tokens — Colors
@@ -29,18 +31,18 @@ Yllw is an editorial workspace brand: a single variable font pressed into monume
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.28 | -0.08px | `--text-caption` |
-| body | 16px | 1.5 | -0.08px | `--text-body` |
-| subheading | 18px | 1.28 | — | `--text-subheading` |
-| heading-sm | 20px | 1.24 | — | `--text-heading-sm` |
-| heading | 26px | 1.18 | -0.156px | `--text-heading` |
-| heading-xl | 44px | 1 | — | `--text-heading-xl` |
-| display-sm | 64px | 0.96 | -0.64px | `--text-display-sm` |
-| display | 97px | 0.9 | -1.455px | `--text-display` |
-| display-lg | 166px | 0.88 | -3.32px | `--text-display-lg` |
-| display-xl | 216px | 0.88 | -5.4px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.28 | -0.08px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.08px | `--text-body` |
+| subheading | — | — | 18px | 1.28 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.24 | — | `--text-heading-sm` |
+| heading | — | — | 26px | 1.18 | -0.156px | `--text-heading` |
+| heading-xl | — | — | 44px | 1 | — | `--text-heading-xl` |
+| display-sm | — | — | 64px | 0.96 | -0.64px | `--text-display-sm` |
+| display | — | — | 97px | 0.9 | -1.455px | `--text-display` |
+| display-lg | — | — | 166px | 0.88 | -3.32px | `--text-display-lg` |
+| display-xl | — | — | 216px | 0.88 | -5.4px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SayBriefly speaks the visual language of a creative studio's moodboard: warm cream paper, a single deep forest green that does the heavy lifting for text and primary actions, and a vivid school-bus yellow that acts as both highlight marker and playful punctuation. Type is deliberately split-personality — Bricolage Grotesque at extrabold for display headlines with positive tracking that gives the words a sticker-book chunkiness, paired with Inter's clean humanist sans for everything functional. The overall feel is approachable, hand-made, and slightly rebellious: rounded 6px corners everywhere, minimal shadows, scattered pastel accent cards that feel like sticky notes rather than UI cards. Color is rationed — green for structure, yellow for emphasis, and tiny washes of teal/pink/orange as decorative one-offs.
 
 ## Tokens — Colors
@@ -45,18 +47,18 @@ SayBriefly speaks the visual language of a creative studio's moodboard: warm cre
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 11px | 1.3 | — | `--text-micro` |
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.5 | — | `--text-body` |
-| body-lg | 20px | 1.38 | — | `--text-body-lg` |
-| subheading | 28px | 1.25 | — | `--text-subheading` |
-| heading-sm | 40px | 1.1 | — | `--text-heading-sm` |
-| heading | 55px | 1 | 2.2px | `--text-heading` |
-| heading-lg | 66px | 1 | 3.3px | `--text-heading-lg` |
-| display | 90px | 1 | 4.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 11px | 1.3 | — | `--text-micro` |
+| caption | — | — | 14px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 20px | 1.38 | — | `--text-body-lg` |
+| subheading | — | — | 28px | 1.25 | — | `--text-subheading` |
+| heading-sm | — | — | 40px | 1.1 | — | `--text-heading-sm` |
+| heading | — | — | 55px | 1 | 2.2px | `--text-heading` |
+| heading-lg | — | — | 66px | 1 | 3.3px | `--text-heading-lg` |
+| display | — | — | 90px | 1 | 4.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

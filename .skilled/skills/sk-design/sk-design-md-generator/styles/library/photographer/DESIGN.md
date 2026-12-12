@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Julia is a visual-first photography portfolio: a white canvas hosting a loose masonry of large editorial frames, interrupted by a massive black wordmark that functions as both identity and graphic device. The interface is deliberately skeletal — no menus, no cards, no buttons — letting high-saturation editorial photography carry the color while the chrome stays black-on-white. Every photographic tile is wrapped in a thin chromatic hairline border drawn from the image's own dominant hue, turning the grid itself into a color study. Type does one thing and does it loudly: an ultra-bold, tightly-tracked wordmark anchors the page and proves the design system is confident enough to let white space do the rest.
 
 ## Tokens — Colors
@@ -31,12 +33,12 @@ Julia is a visual-first photography portfolio: a white canvas hosting a loose ma
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| nav | 10px | 1 | -0.2px | `--text-nav` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 18px | 1.5 | -0.36px | `--text-body` |
-| display | 320px | 0.85 | -6.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| nav | — | — | 10px | 1 | -0.2px | `--text-nav` |
+| body-sm | — | — | 14px | 1.4 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.36px | `--text-body` |
+| display | — | — | 320px | 0.85 | -6.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

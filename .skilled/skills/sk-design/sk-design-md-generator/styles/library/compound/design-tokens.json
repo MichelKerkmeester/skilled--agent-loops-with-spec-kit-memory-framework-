@@ -64,7 +64,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -74,7 +75,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -84,7 +86,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -94,7 +97,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -104,7 +108,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -114,7 +119,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -124,7 +130,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -134,7 +141,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -144,7 +152,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -154,7 +163,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -164,7 +174,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -174,7 +185,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "58px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 58px"
@@ -184,7 +196,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 60px"
@@ -194,7 +207,8 @@
         "fontFamily": "Monument Grotesk",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 72px"

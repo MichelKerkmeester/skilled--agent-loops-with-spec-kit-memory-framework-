@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Adnaut operates in a nocturnal command-deck language: near-black canvas, confident yellow punctuation, and ultra-light display type that floats above a landscape of rounded, glassy cards and isometric 3D vignettes. Color is rationed — almost the entire surface is achromatic or a single carbonized dark, with #ffe900 as a reactive highlighter that draws the eye to nav, CTAs, and accent cards; #00ff1a flashes in once or twice per screen for editorial emphasis. The system feels weightless despite the dark base: cards are tall and lightly bordered, headlines whisper at weight 100-300, and components lean on radius rather than shadow to separate layers. Every interface element should feel like a control surface in a control room — restrained, precise, and lit from within by a single warm-yellow lamp.
 
 ## Tokens — Colors
@@ -45,15 +47,15 @@ Adnaut operates in a nocturnal command-deck language: near-black canvas, confide
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.1 | — | `--text-heading-sm` |
-| heading | 32px | 1.1 | — | `--text-heading` |
-| heading-lg | 56px | 1 | — | `--text-heading-lg` |
-| display | 64px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| subheading | — | — | 20px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.1 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 56px | 1 | — | `--text-heading-lg` |
+| display | — | — | 64px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

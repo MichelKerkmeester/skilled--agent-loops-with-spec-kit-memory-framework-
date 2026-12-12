@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Caserne operates as a gallery-grade portfolio: a near-pure black canvas where oversized editorial photography does the heavy lifting, and the interface itself retreats into hairline borders and whisper-thin type. The visual language is gallery-grade restraint — true black dominates, type sits at 13–14px in custom ABC Oracle, and the only motion is the page scroll revealing monolithic project images. Every UI element earns its place: there is no navigation chrome, no button fills, no decorative gradient — just text, image, and a 1px line. The « » guillemets prefixing project labels are a French-Canadian editorial signature, hinting at the studio's Montreal roots and anchoring the brand in a curatorial, almost typographic sensibility.
 
 ## Tokens — Colors
@@ -28,9 +30,9 @@ Caserne operates as a gallery-grade portfolio: a near-pure black canvas where ov
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.29 | — | `--text-caption` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.29 | 0px | `--text-caption` |
 
 ## Tokens — Spacing & Shapes
 
@@ -184,6 +186,7 @@ Caserne explicitly avoids all shadow-based elevation. The system operates on a f
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.29;
+  --tracking-caption: 0px;
 
   /* Typography — Weights */
   --font-weight-thin: 100;
@@ -233,6 +236,7 @@ Caserne explicitly avoids all shadow-based elevation. The system operates on a f
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.29;
+  --tracking-caption: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

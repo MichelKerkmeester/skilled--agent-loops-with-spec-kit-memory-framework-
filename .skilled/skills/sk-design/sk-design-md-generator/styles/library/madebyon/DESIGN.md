@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Madebyon operates as a dark-canvas digital studio identity: near-black void backgrounds (#000000) push every element forward, with a warm off-white (#faf9f4) doing the heavy typographic lifting. A single electric chartreuse accent (#dcff4f) — the only chromatic color in the system — is rationed to a single filled CTA, giving it a searchlight quality against the dark. The type system uses one custom geometric sans (Favorit) across two voices: a wide-spaced extended cut at 40-56px for editorial-style headlines, and a regular cut at 11-24px for everything else. Layouts are generous and section-driven, with each section separated by substantial vertical air (64-96px) and contained within a centered max-width grid. Components are flat or barely elevated — borders do the structural work, shadows are absent. The overall rhythm is gallery-like: whitespace, tight type, and one green spark.
 
 ## Tokens — Colors
@@ -36,13 +38,13 @@ Madebyon operates as a dark-canvas digital studio identity: near-black void back
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 24px | 1.35 | — | `--text-subheading` |
-| heading | 40px | 1.2 | -0.8px | `--text-heading` |
-| display | 56px | 1.2 | -1.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 24px | 1.35 | 0px | `--text-subheading` |
+| heading | — | — | 40px | 1.2 | -0.8px | `--text-heading` |
+| display | — | — | 56px | 1.2 | -1.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -228,10 +230,13 @@ Example Component Prompts:
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.35;
+  --tracking-subheading: 0px;
   --text-heading: 40px;
   --leading-heading: 1.2;
   --tracking-heading: -0.8px;
@@ -301,10 +306,13 @@ Example Component Prompts:
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.35;
+  --tracking-subheading: 0px;
   --text-heading: 40px;
   --leading-heading: 1.2;
   --tracking-heading: -0.8px;

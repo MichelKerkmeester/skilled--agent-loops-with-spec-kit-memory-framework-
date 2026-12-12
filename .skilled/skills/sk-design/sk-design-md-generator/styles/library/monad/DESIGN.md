@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Monad renders its entire interface on a warm parchment canvas (#f6f3f1) that immediately separates it from the typical pure-white SaaS template. Headlines carry editorial weight in Untitled Serif at weight 400 — never bold — while every body, nav, and UI string runs in ABC Diatype Mono, giving the site the texture of a technical manual typeset for a literary magazine. A single vivid Lake Blue (#2b59d1) is the only chromatic accent for primary actions; everything else lives in a warm grayscale, so a periwinkle card surface (#cfdaf5) and soft pastel gradient washes (coral, sky, mint, gold) read as deliberate punctuation rather than noise. Components lean on hairline borders and 100px pill containers rather than shadows, and the rhythm stays calm and spacious with 40px card padding and generous vertical breathing room between sections.
 
 ## Tokens — Colors
@@ -50,18 +52,18 @@ Monad renders its entire interface on a warm parchment canvas (#f6f3f1) that imm
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.4px | `--text-caption` |
-| body-sm | 14px | 1.35 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.35 | -0.4px | `--text-body` |
-| label | 18px | 1.2 | -0.4px | `--text-label` |
-| body-lg | 20px | 1.35 | -0.4px | `--text-body-lg` |
-| subheading | 24px | 1.2 | -0.48px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -0.64px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -0.8px | `--text-heading` |
-| heading-lg | 48px | 1.2 | -0.96px | `--text-heading-lg` |
-| display | 80px | 1.2 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.4px | `--text-caption` |
+| body-sm | — | — | 14px | 1.35 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.35 | -0.4px | `--text-body` |
+| label | — | — | 18px | 1.2 | -0.4px | `--text-label` |
+| body-lg | — | — | 20px | 1.35 | -0.4px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -0.64px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -0.96px | `--text-heading-lg` |
+| display | — | — | 80px | 1.2 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

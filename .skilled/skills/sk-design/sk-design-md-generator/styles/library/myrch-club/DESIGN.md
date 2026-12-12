@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Myrch Club operates as a typographic archive: a near-monochrome gallery where serif body type, narrow sans labels, and a single defiant red script wordmark define the entire visual identity. The interface is deliberately white-spaced and editorial — product photography sits in soft gray cards (#f9f9f9) on a pure white canvas, separated by hairline borders rather than heavy elevation. The red appears only in the oversized cursive logo bleeding through the header, functioning as a watermark of intent rather than a functional UI color. Everything else — navigation chips, filter tags, captions — is rendered in near-black (#111111) with thin borders, creating a catalog-of-objects feeling closer to a museum index than an e-commerce grid.
 
 ## Tokens — Colors
@@ -37,12 +39,12 @@ Myrch Club operates as a typographic archive: a near-monochrome gallery where se
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body | 16px | 1.2 | — | `--text-body` |
-| subheading | 20px | 1.33 | — | `--text-subheading` |
-| heading | 42px | 1.24 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | — | `--text-caption` |
+| body | — | — | 16px | 1.2 | — | `--text-body` |
+| subheading | — | — | 20px | 1.33 | — | `--text-subheading` |
+| heading | — | — | 42px | 1.24 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

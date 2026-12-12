@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 WRITER operates as an editorial AI atelier: a near-white canvas where confident display headlines in Poppins (64px, tight tracking) sit above pill-shaped controls with 60-82px radii, and a single vivid violet accent punctuates an otherwise monochrome system. The visual language alternates between bright editorial sections and near-black resource blocks, creating a magazine-meets-control-center rhythm where typography carries authority and color acts as functional punctuation. Custom serif CanelaDeck surfaces in body copy for an editorial undertone, while the geometric Poppins handles everything from eyebrow labels (0.14-0.30em tracking) to product UI. Components are lightweight and rounded: thin dividers, pill inputs, soft cards with 12px radii, and minimal elevation — the design trusts whitespace and type scale over chrome.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ WRITER operates as an editorial AI atelier: a near-white canvas where confident 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | 0.143px | `--text-caption` |
-| body-sm | 14px | 1.55 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 25px | 1.25 | -0.4px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -0.8px | `--text-heading` |
-| heading-lg | 44px | 1.15 | -0.88px | `--text-heading-lg` |
-| display | 64px | 1 | -1.98px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 0.143px | `--text-caption` |
+| body-sm | — | — | 14px | 1.55 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.25 | -0.4px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.15 | -0.88px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -1.98px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -269,8 +271,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.143px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.55;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.2px;
@@ -366,8 +370,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.143px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.55;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.2px;

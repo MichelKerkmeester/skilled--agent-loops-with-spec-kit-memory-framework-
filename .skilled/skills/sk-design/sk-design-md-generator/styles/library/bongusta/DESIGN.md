@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Bongusta operates as a quiet, editorial luxury system: warm white canvas, deep aubergine ink replacing pure black, and a single humanist sans-serif carrying all typography at compact sizes. The near-monochrome palette deliberately steps back so textile photography and interior still-lifes carry the visual weight — the UI is the gallery wall, never the artwork. Structure is built from warm linen hairlines rather than elevation, with pill-shaped actions carrying the only brand-tinted shadow in the entire system. The result reads like a curated museum catalog: dense with product, restrained in chrome, and confident enough to let the objects speak.
 
 ## Tokens — Colors
@@ -39,14 +41,14 @@ Bongusta operates as a quiet, editorial luxury system: warm white canvas, deep a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.3 | 0.08px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.1px | `--text-body-sm` |
-| body-lg | 16px | 1.5 | 0.11px | `--text-body-lg` |
-| subheading | 18px | 1.38 | 0.13px | `--text-subheading` |
-| heading-sm | 22px | 1.5 | 0.15px | `--text-heading-sm` |
-| heading | 28px | 1.5 | 0.2px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.3 | 0.08px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.1px | `--text-body-sm` |
+| body-lg | — | — | 16px | 1.5 | 0.11px | `--text-body-lg` |
+| subheading | — | — | 18px | 1.38 | 0.13px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.5 | 0.15px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.5 | 0.2px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

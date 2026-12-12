@@ -3,7 +3,7 @@
   "uuid": "76c761d8-4af1-4ed5-ba93-eeb60f7006b5",
   "name": "Alpine Hearing Protection",
   "northStar": "Sunlit Scandinavian editorial. A cinnamon-ink wordmark on warm cream paper, with one red exclamation — the rest is photography and generous whitespace.",
-  "capturedAt": "2026-07-18T08:44:48.391Z",
+  "capturedAt": "2026-12-12T09:13:11.577Z",
   "meta": {
     "url": "https://www.alpinehearingprotection.com",
     "siteName": "Alpine Hearing Protection",
@@ -300,7 +300,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$29"
+        "content": "$2c"
       }
     ],
     "elevationPhilosophy": "The system deliberately avoids shadows and rounded corners. Elevation is communicated through warm cream background shifts (#ffffff → #f8f0ec → #f3e7e2) and thin Cocoa Ink borders, not through drop shadows. This keeps the visual language flat, editorial, and print-like — closer to a magazine layout than a Material Design interface. The 2.23px radius across all surfaces is near-sharp, reinforcing the catalogue aesthetic."
@@ -2045,5 +2045,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/d7e2fdc5-830c-4c8d-8c3a-b5610c0690b7.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/119ae995-b01c-40c2-85ec-af3f6f60113a.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/76c761d8-4af1-4ed5-ba93-eeb60f7006b5#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Alpine Hearing Protection design system\",\"item\":\"https://styles.refero.design/style/76c761d8-4af1-4ed5-ba93-eeb60f7006b5\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/76c761d8-4af1-4ed5-ba93-eeb60f7006b5#style-reference\",\"name\":\"Alpine Hearing Protection design system reference\",\"headline\":\"Alpine Hearing Protection design system | Refero Styles\",\"description\":\"Explore Alpine Hearing Protection's light E-commerce design system: Cocoa Ink #200e0e, Signal Red #ed212d colors, Antarctica, GTStandard-M typography, and...\",\"url\":\"https://styles.refero.design/style/76c761d8-4af1-4ed5-ba93-eeb60f7006b5\",\"mainEntityOfPage\":\"https://styles.refero.design/style/76c761d8-4af1-4ed5-ba93-eeb60f7006b5\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Alpine Hearing Protection\",\"url\":\"https://www.alpinehearingprotection.com\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/76c761d8-4af1-4ed5-ba93-eeb60f7006b5#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/119ae995-b01c-40c2-85ec-af3f6f60113a.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/119ae995-b01c-40c2-85ec-af3f6f60113a.jpg\",\"caption\":\"Screenshot of Alpine Hearing Protection\"},\"image\":\"https://images.refero.design/styles/refero.design/image/119ae995-b01c-40c2-85ec-af3f6f60113a.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Alpine Hearing Protection design system\",\"Alpine Hearing Protection website design\",\"Alpine Hearing Protection colors\",\"Alpine Hearing Protection typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"E-commerce design system\",\"Cocoa Ink\",\"Signal Red\",\"Canvas White\",\"Blush Cream\",\"Antarctica\",\"GTStandard-M\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Alpine Hearing Protection design system\"},{\"@type\":\"Thing\",\"name\":\"Alpine Hearing Protection website design\"},{\"@type\":\"Thing\",\"name\":\"Alpine Hearing Protection colors\"},{\"@type\":\"Thing\",\"name\":\"Alpine Hearing Protection typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"E-commerce design system\"}],\"datePublished\":\"2026-05-10T22:34:45.428Z\",\"dateModified\":\"2026-05-10T22:34:45.428Z\"}]}"
+  "agentPromptGuide": null
 }

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Goodnotes runs on a white canvas with near-zero visual noise: almost no shadow, no gradient, and a deliberately spare chromatic palette. The one saturated color — a cyan/aqua (#57d2ee) — appears exclusively on the primary CTA button, making action feel switched-on against an otherwise monochrome field. Typography is done entirely in Roobert, a custom rounded geometric sans, with pronounced negative tracking at display sizes (−0.05em) that pulls large headlines tight. Product UI screenshots carry the visual weight; the surrounding page chrome stays flat, text-forward, and densely typeset at small sizes. Borders rather than shadows define surfaces, and the single 10px radius applies universally to buttons, cards, and UI chrome.
 
 ## Tokens — Colors
@@ -46,16 +48,16 @@ Goodnotes runs on a white canvas with near-zero visual noise: almost no shadow, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.6 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 18px | 1.38 | — | `--text-subheading` |
-| heading-sm | 22px | 1.25 | -0.35px | `--text-heading-sm` |
-| heading | 24px | 1.2 | -0.48px | `--text-heading` |
-| heading-lg | 40px | 1.11 | -1.68px | `--text-heading-lg` |
-| display | 48px | 1 | -2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.6 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.38 | 0px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.25 | -0.35px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.11 | -1.68px | `--text-heading-lg` |
+| display | — | — | 48px | 1 | -2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -251,12 +253,16 @@ Max-width 1200px centered on a white canvas. The hero is a centered-headline lay
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.6;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.38;
+  --tracking-subheading: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.35px;
@@ -345,12 +351,16 @@ Max-width 1200px centered on a white canvas. The hero is a centered-headline lay
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.6;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.38;
+  --tracking-subheading: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.35px;

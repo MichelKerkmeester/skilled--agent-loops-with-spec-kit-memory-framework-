@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Magnetism operates as a luxury editorial canvas where the wordmark itself is the architecture. The site is almost entirely achromatic — one warm off-white surface, one near-black ink, a single mid-gray for secondary text — with all chromatic content arriving through full-bleed campaign photography. The signature is an enormous weight-300 wordmark stretched edge-to-edge at the top of every page, paired with a bullet-separated navigation that floats in extremely wide tracking. The mood is gallery-quiet: tiny tracked-out labels, hairline rules, subtle circular field-line graphics, and a repeating 'M' watermark on the left margin. Nothing competes with the photographs. The interface is a frame, not a surface.
 
 ## Tokens — Colors
@@ -37,13 +39,13 @@ Magnetism operates as a luxury editorial canvas where the wordmark itself is the
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 14px | 1.5 | 1.4px | `--text-body` |
-| body-lg | 16px | 1.5 | 1.6px | `--text-body-lg` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading | 24px | 1.5 | — | `--text-heading` |
-| display | 140px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 14px | 1.5 | 1.4px | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | 1.6px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.5 | 0px | `--text-subheading` |
+| heading | — | — | 24px | 1.5 | 0px | `--text-heading` |
+| display | — | — | 140px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -228,10 +230,13 @@ This system is 99% achromatic by design. The page is a frame; the photography is
   --tracking-body-lg: 1.6px;
   --text-subheading: 20px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading: 24px;
   --leading-heading: 1.5;
+  --tracking-heading: 0px;
   --text-display: 140px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;
@@ -290,10 +295,13 @@ This system is 99% achromatic by design. The page is a frame; the photography is
   --tracking-body-lg: 1.6px;
   --text-subheading: 20px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading: 24px;
   --leading-heading: 1.5;
+  --tracking-heading: 0px;
   --text-display: 140px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-16: 16px;

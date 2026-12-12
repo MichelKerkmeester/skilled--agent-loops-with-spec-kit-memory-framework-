@@ -89,7 +89,8 @@
         "fontFamily": "pplxSansMono",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -99,7 +100,8 @@
         "fontFamily": "PPLX Mono",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -109,7 +111,8 @@
         "fontFamily": "pplxSans",
         "fontSize": "11px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 11px"
@@ -119,7 +122,8 @@
         "fontFamily": "pplxSans",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -129,7 +133,8 @@
         "fontFamily": "pplxSansMono",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -139,7 +144,8 @@
         "fontFamily": "pplxSans",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -149,7 +155,8 @@
         "fontFamily": "PPLX Mono Beta v0 VF",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -159,7 +166,8 @@
         "fontFamily": "pplxSansMono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -169,7 +177,8 @@
         "fontFamily": "pplxSansMono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -179,7 +188,8 @@
         "fontFamily": "pplxSansMono",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -189,7 +199,8 @@
         "fontFamily": "pplxSans",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -199,7 +210,8 @@
         "fontFamily": "pplxSans",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -209,7 +221,8 @@
         "fontFamily": "pplxSans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.028em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -219,7 +232,8 @@
         "fontFamily": "pplxSerif",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -229,7 +243,8 @@
         "fontFamily": "pplxSans",
         "fontSize": "32px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -239,7 +254,8 @@
         "fontFamily": "pplxSans",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -249,7 +265,8 @@
         "fontFamily": "PPLX Serif Beta v0 VF",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -259,7 +276,8 @@
         "fontFamily": "pplxSerif",
         "fontSize": "72px",
         "fontWeight": 300,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"
@@ -269,7 +287,8 @@
         "fontFamily": "pplxSerif",
         "fontSize": "96px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 96px"
@@ -279,7 +298,8 @@
         "fontFamily": "pplxSans",
         "fontSize": "96px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 96px"

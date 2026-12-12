@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Prismic uses an editorial developer-tool language: white paper canvas interrupted by a charcoal workshop section, accented by vivid violet, sky blue, and mint green that read as creative-tools energy rather than enterprise software. Pastel-tinted cards (lavender, sky, peach, mint) carry testimonials and feature highlights like a designer's mood board, each card defined by a thin chromatic border rather than a filled background. Headlines whisper at 56px with tight -0.025em tracking for a confident editorial cadence, while the 500-weight body copy stays at 16-18px for calm readability. Buttons are weighted — solid graphite for primary action, ghost outlines in violet or blue for secondary — and isometric 3D illustrations of devices, sliders, and building blocks frame content as if a workshop were unfolding on the page.
 
 ## Tokens — Colors
@@ -61,15 +63,15 @@ Prismic uses an editorial developer-tool language: white paper canvas interrupte
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.56 | — | `--text-body` |
-| subheading | 22px | 1.38 | -0.55px | `--text-subheading` |
-| heading-sm | 28px | 1.33 | -0.7px | `--text-heading-sm` |
-| heading | 40px | 1.14 | -1px | `--text-heading` |
-| display | 56px | 1.1 | -1.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 1.56 | 0px | `--text-body` |
+| subheading | — | — | 22px | 1.38 | -0.55px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.33 | -0.7px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.14 | -1px | `--text-heading` |
+| display | — | — | 56px | 1.1 | -1.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -296,10 +298,13 @@ The -0.025em letter-spacing on every Prismic Headings size is a signature choice
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.56;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.38;
   --tracking-subheading: -0.55px;
@@ -397,10 +402,13 @@ The -0.025em letter-spacing on every Prismic Headings size is a signature choice
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.56;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.38;
   --tracking-subheading: -0.55px;

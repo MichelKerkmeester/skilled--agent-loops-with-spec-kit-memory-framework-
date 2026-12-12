@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A24 operates as a cinematic editorial system: pure monochrome pages where typography does all the emotional work. The design alternates full-bleed black and white bands, using a custom humanist sans-serif (NB International) at extreme sizes — up to 74px display — to let film titles and headlines become visual artifacts rather than mere labels. Every UI element is stripped to its barest form: hairline borders, zero radius, zero shadow, zero chromatic accent. The site's restraint IS the brand; it borrows the visual grammar of a film opening title sequence — high contrast, generous negative space, and confidence through absence rather than addition.
 
 ## Tokens — Colors
@@ -37,13 +39,13 @@ A24 operates as a cinematic editorial system: pure monochrome pages where typogr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.14px | `--text-caption` |
-| body | 15px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.33 | -0.09px | `--text-subheading` |
-| heading-sm | 21px | 1.3 | -0.18px | `--text-heading-sm` |
-| display | 74px | 0.92 | -2.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.14px | `--text-caption` |
+| body | — | — | 15px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.33 | -0.09px | `--text-subheading` |
+| heading-sm | — | — | 21px | 1.3 | -0.18px | `--text-heading-sm` |
+| display | — | — | 74px | 0.92 | -2.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -234,6 +236,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.14px;
   --text-body: 15px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.09px;
@@ -305,6 +308,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.14px;
   --text-body: 15px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.09px;

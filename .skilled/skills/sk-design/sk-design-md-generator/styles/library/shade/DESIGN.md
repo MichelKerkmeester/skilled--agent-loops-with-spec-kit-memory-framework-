@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Shade operates in a near-monochrome design language: white canvas, soft warm-charcoal text, and one restrained violet accent that appears almost exclusively as hairline borders and a single logo gradient. The interface feels editorial and unhurried — Inter Display at compressed negative tracking gives headlines a sculpted, magazine-cover quality rather than the typical SaaS breathing-room look. Buttons are pill-shaped with hard, solid-color offset shadows (no blur, no diffusion) that read as paper cutouts rather than Material elevations. Color is used as rare punctuation: the violet never fills large surfaces, it traces edges and marks selected states, letting the photographic content do the emotional work.
 
 ## Tokens — Colors
@@ -53,16 +55,16 @@ Shade operates in a near-monochrome design language: white canvas, soft warm-cha
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.29 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.24px | `--text-heading-sm` |
-| heading | 32px | 1.22 | -0.96px | `--text-heading` |
-| heading-lg | 48px | 1.15 | -1.44px | `--text-heading-lg` |
-| display | 72px | 1.1 | -2.16px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.29 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.22 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.15 | -1.44px | `--text-heading-lg` |
+| display | — | — | 72px | 1.1 | -2.16px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 AREA 17 operates as a monochrome editorial canvas with typographic confidence as its primary visual language. The system is deliberately austere: near-black text on pure white, hairline borders, flat surfaces, and almost no color — just one electric yellow that appears as a single bright accent against the grayscale field. Headlines do the heavy lifting through scale and tight tracking, using Suisse Intl at display sizes to create an editorial, almost magazine-like voice. Layout breathes with generous whitespace punctuated by full-bleed cinematic content blocks that break the typographic grid. The aesthetic reads as a design agency's own portfolio: restrained, opinionated, and confident enough to leave most of the page empty.
 
 ## Tokens — Colors
@@ -45,13 +47,13 @@ AREA 17 operates as a monochrome editorial canvas with typographic confidence as
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.5 | 0.06px | `--text-caption` |
-| subheading | 20px | 1.4 | -0.28px | `--text-subheading` |
-| heading-sm | 32px | 1.15 | -0.42px | `--text-heading-sm` |
-| heading | 42px | 1.15 | -0.59px | `--text-heading` |
-| display | 55px | 1.1 | -0.82px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.5 | 0.06px | `--text-caption` |
+| subheading | — | — | 20px | 1.4 | -0.28px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.15 | -0.42px | `--text-heading-sm` |
+| heading | — | — | 42px | 1.15 | -0.59px | `--text-heading` |
+| display | — | — | 55px | 1.1 | -0.82px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

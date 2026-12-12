@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ACCOMPANY runs on a monochrome editorial system: pure black on bone white, with no shadows, no gradients, no accent color. A custom light serif (Items-Light) carries the entire brand voice at 80px display scale with aggressive 0.90 line-height, while a medium grotesque (SyndicatGroteskMedium) handles everything from 44px subheads down to 16px body copy. Hierarchy is built entirely through type size, weight contrast (light serif vs medium grotesque), and whitespace — the system behaves like a museum monograph or fashion broadside, assuming the work itself provides the color. Components are architectural skeletons: hairline rules, uppercase micro-labels, generous gutters, and flat image frames. Color enters only through photography.
 
 ## Tokens — Colors
@@ -47,13 +49,13 @@ ACCOMPANY runs on a monochrome editorial system: pure black on bone white, with 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | — | `--text-caption` |
-| body-sm | 16px | 1 | -0.48px | `--text-body-sm` |
-| subheading | 18px | 1.2 | -0.54px | `--text-subheading` |
-| heading | 44px | 1.1 | -1.32px | `--text-heading` |
-| display | 80px | 0.9 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1 | -0.48px | `--text-body-sm` |
+| subheading | — | — | 18px | 1.2 | -0.54px | `--text-subheading` |
+| heading | — | — | 44px | 1.1 | -1.32px | `--text-heading` |
+| display | — | — | 80px | 0.9 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -224,6 +226,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1;
   --tracking-body-sm: -0.48px;
@@ -282,6 +285,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1;
   --tracking-body-sm: -0.48px;

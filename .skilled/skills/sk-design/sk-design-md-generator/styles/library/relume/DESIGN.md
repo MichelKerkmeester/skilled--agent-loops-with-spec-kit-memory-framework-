@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Relume is a light-mode, warm-neutral AI design tool that pairs a cream canvas with confident oversized type and a single electric violet as its only chromatic accent. The visual language is built on a custom grotesque ('Relative') that runs from a 224px hero down to 12px captions without ever leaving the family, giving the site one continuous typographic voice. A signature three-stop orange-to-red-to-violet gradient punctuates the page — applied to text on the word 'faster' and as a hairline border on the primary prompt input — making the otherwise restrained palette feel switched on. Cards float on white against the warm canvas with soft shadows and 16px radii, while the primary CTA button is a solid violet (#6248ff) that doesn't fight for attention but always wins it.
 
 ## Tokens — Colors
@@ -43,18 +45,18 @@ Relume is a light-mode, warm-neutral AI design tool that pairs a cream canvas wi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.4 | — | `--text-heading-sm` |
-| heading | 32px | 1.4 | -0.02px | `--text-heading` |
-| heading-lg | 48px | 1.2 | -0.02px | `--text-heading-lg` |
-| display | 56px | 1.2 | -0.03px | `--text-display` |
-| display-xl | 96px | 1.1 | -0.02px | `--text-display-xl` |
-| display-hero | 224px | 1 | -0.03px | `--text-display-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.4 | -0.02px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -0.02px | `--text-heading-lg` |
+| display | — | — | 56px | 1.2 | -0.03px | `--text-display` |
+| display-xl | — | — | 96px | 1.1 | -0.02px | `--text-display-xl` |
+| display-hero | — | — | 224px | 1 | -0.03px | `--text-display-hero` |
 
 ## Tokens — Spacing & Shapes
 

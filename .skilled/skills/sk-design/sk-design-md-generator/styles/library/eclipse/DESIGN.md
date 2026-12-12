@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Eclipse runs a monochromatic canvas with a single neon-green pulse — the visual grammar is closer to a 90s anime cel than a blockchain dashboard. Headlines use GT Alpina Condensed at hairline weights (100–200), the thinnest possible serif line that still reads as letterforms, paired with Barlow Condensed for compact UI chrome. The single chromatic token (#a1fea0) behaves like a highlighter drawn over an ink-on-paper sketch: borders, button fills, cloud illustrations, and glow halos all share that one vivid green against pure black and white. Surfaces are flat — no shadows, no gradients, no elevation tricks. Buttons are fat pills (25px radius), labels are tracked-out typewriter caps, and illustration carries the atmosphere while the type does the structural work.
 
 ## Tokens — Colors
@@ -47,17 +49,17 @@ Eclipse runs a monochromatic canvas with a single neon-green pulse — the visua
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.2px | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| body | 16px | 1.6 | 0.2px | `--text-body` |
-| body-lg | 18px | 1.56 | 0.2px | `--text-body-lg` |
-| subheading | 32px | 1.2 | — | `--text-subheading` |
-| heading-sm | 48px | 1 | -0.03px | `--text-heading-sm` |
-| heading | 80px | 0.9 | -0.04px | `--text-heading` |
-| heading-lg | 120px | 0.83 | -0.06px | `--text-heading-lg` |
-| display | 182px | 0.8 | -0.06px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | 0.2px | `--text-body` |
+| body-lg | — | — | 18px | 1.56 | 0.2px | `--text-body-lg` |
+| subheading | — | — | 32px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 48px | 1 | -0.03px | `--text-heading-sm` |
+| heading | — | — | 80px | 0.9 | -0.04px | `--text-heading` |
+| heading-lg | — | — | 120px | 0.83 | -0.06px | `--text-heading-lg` |
+| display | — | — | 182px | 0.8 | -0.06px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

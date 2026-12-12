@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Gigantic operates on a punk-rock confectionery visual language: an oversized headline voice shouting over warm cream paper, a single screaming orange-red accent, and packaging-forward product photography that treats each bar like a streetwear drop. The dominant near-black is the brand's primary action and text color — buttons are not colorful, they are assertive and monochromatic, with the orange-red reserved for product flavor coding, the footer wash, and the brand mark. Typography carries the energy: Neue Haas Grotesk Display set at near-display sizes, tracked wide and set heavy, so the type itself becomes the graphic. Whitespace is generous, the canvas is always warm (#f0ede7) rather than clinical white, and components stay flat — no shadows, no gradients, no glassmorphism — just bold ink on cream paper with a single loud accent.
 
 ## Tokens — Colors
@@ -41,14 +43,14 @@ Gigantic operates on a punk-rock confectionery visual language: an oversized hea
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.19px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.35px | `--text-body-sm` |
-| body | 16px | 1.8 | 0.45px | `--text-body` |
-| subheading | 18px | 1.44 | 0.56px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | 0.86px | `--text-heading-sm` |
-| heading-lg | 32px | 1.2 | 1.6px | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.19px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.8 | 0.45px | `--text-body` |
+| subheading | — | — | 18px | 1.44 | 0.56px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | 0.86px | `--text-heading-sm` |
+| heading-lg | — | — | 32px | 1.2 | 1.6px | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 

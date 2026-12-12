@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cursor uses a warm parchment editorial language: cream canvas, ink-black text, and a single ember-orange accent that activates links and emphasis rather than filling buttons. Headlines whisper at weight 400 in CursorGothic with progressively tighter tracking as size grows — authority comes from restraint and letter-tightening, never from bold weight. Surfaces stay flat and paper-like with hairline borders and soft warm-gray shadows; corners stay sharp at 4px throughout. EB Garamond appears selectively for editorial subheadings and prose, and berkeleyMono handles code, labels, and metadata, giving the system a typographic personality that feels closer to a literary journal than a SaaS dashboard.
 
 ## Tokens — Colors
@@ -74,14 +76,14 @@ Cursor uses a warm parchment editorial language: cream canvas, ink-black text, a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 12px | 1.63 | — | `--text-eyebrow` |
-| body-sm | 14px | 1.5 | 0.14px | `--text-body-sm` |
-| heading-sm | 22px | 1.3 | -0.11px | `--text-heading-sm` |
-| heading | 26px | 1.25 | -0.312px | `--text-heading` |
-| heading-lg | 36px | 1.2 | -0.72px | `--text-heading-lg` |
-| display | 72px | 1.1 | -2.16px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 12px | 1.63 | — | `--text-eyebrow` |
+| body-sm | — | — | 14px | 1.5 | 0.14px | `--text-body-sm` |
+| heading-sm | — | — | 22px | 1.3 | -0.11px | `--text-heading-sm` |
+| heading | — | — | 26px | 1.25 | -0.312px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.2 | -0.72px | `--text-heading-lg` |
+| display | — | — | 72px | 1.1 | -2.16px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

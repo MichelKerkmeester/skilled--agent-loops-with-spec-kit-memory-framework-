@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Altason is a portfolio-as-canvas: a pure black-on-white editorial grid where massive, medium-weight Grotesk wordmarks are the hero and the work itself is the product. The system is 0% chromatic — every visual moment is built from ink, paper, and the negative space between them. Components are borderless except for hairline 1px black lines that quietly subdivide the page; there are no shadows, no gradients, no rounded corners, no accent hues. Type does all the work, and it speaks loudly by being huge and only weight 500 — the restraint of a medium weight at 288px is the signature move. Density is generous and architectural: sections breathe with 112–288px vertical padding, content sits in a three-column grid, and every surface is a flat plane with no elevation hierarchy. An AI agent should think of this as designing a printed magazine spread, not a SaaS dashboard.
 
 ## Tokens — Colors
@@ -36,15 +38,15 @@ Altason is a portfolio-as-canvas: a pure black-on-white editorial grid where mas
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.2 | — | `--text-caption` |
-| body | 18px | 1.3 | — | `--text-body` |
-| subheading | 36px | 0.9 | — | `--text-subheading` |
-| heading-sm | 48px | 0.8 | — | `--text-heading-sm` |
-| heading | 106px | 0.8 | — | `--text-heading` |
-| heading-lg | 230px | 0.77 | — | `--text-heading-lg` |
-| display | 288px | 0.77 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 18px | 1.3 | 0px | `--text-body` |
+| subheading | — | — | 36px | 0.9 | 0px | `--text-subheading` |
+| heading-sm | — | — | 48px | 0.8 | 0px | `--text-heading-sm` |
+| heading | — | — | 106px | 0.8 | 0px | `--text-heading` |
+| heading-lg | — | — | 230px | 0.77 | 0px | `--text-heading-lg` |
+| display | — | — | 288px | 0.77 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -222,18 +224,25 @@ Borders are the primary structural device. Every image gets a 1px #000000 frame.
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.3;
+  --tracking-body: 0px;
   --text-subheading: 36px;
   --leading-subheading: 0.9;
+  --tracking-subheading: 0px;
   --text-heading-sm: 48px;
   --leading-heading-sm: 0.8;
+  --tracking-heading-sm: 0px;
   --text-heading: 106px;
   --leading-heading: 0.8;
+  --tracking-heading: 0px;
   --text-heading-lg: 230px;
   --leading-heading-lg: 0.77;
+  --tracking-heading-lg: 0px;
   --text-display: 288px;
   --leading-display: 0.77;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -284,18 +293,25 @@ Borders are the primary structural device. Every image gets a 1px #000000 frame.
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.3;
+  --tracking-body: 0px;
   --text-subheading: 36px;
   --leading-subheading: 0.9;
+  --tracking-subheading: 0px;
   --text-heading-sm: 48px;
   --leading-heading-sm: 0.8;
+  --tracking-heading-sm: 0px;
   --text-heading: 106px;
   --leading-heading: 0.8;
+  --tracking-heading: 0px;
   --text-heading-lg: 230px;
   --leading-heading-lg: 0.77;
+  --tracking-heading-lg: 0px;
   --text-display: 288px;
   --leading-display: 0.77;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

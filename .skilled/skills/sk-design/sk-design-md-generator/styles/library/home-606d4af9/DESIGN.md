@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fluidtouch operates as a digital observatory: near-black canvas (#121318) hosts monumental white type and a constellation of pale dots connected by hairline vectors, with a single hot pink (#ed1672) acting as the only chromatic signal in an otherwise monochrome universe. Display voice is Poppins 700 at scale that borders on poster-sized (110px hero), while Muli 300 whispers at body sizes — the contrast between geometric-bold and humanist-soft is the system's emotional center. Surfaces are flat and borderless; depth comes from slightly lighter panels (#191c26) and hairline #212529 rules, never from shadows. Components are generously padded and pill-shaped (100px radius), floating in generous negative space that makes every interactive element feel deliberate rather than dense.
 
 ## Tokens — Colors
@@ -34,13 +36,13 @@ Fluidtouch operates as a digital observatory: near-black canvas (#121318) hosts 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | — | `--text-caption` |
-| body-sm | 16px | 1.25 | — | `--text-body-sm` |
-| subheading | 18px | 1 | — | `--text-subheading` |
-| body | 22px | 1.5 | — | `--text-body` |
-| display | 110px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.25 | — | `--text-body-sm` |
+| subheading | — | — | 18px | 1 | — | `--text-subheading` |
+| body | — | — | 22px | 1.5 | — | `--text-body` |
+| display | — | — | 110px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

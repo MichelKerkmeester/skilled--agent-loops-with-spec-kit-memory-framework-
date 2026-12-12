@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Moffitt.Moffitt. operates as a curated gallery on bone-white linen: every screen begins on a pure white canvas, then disappears into full-bleed photography and monoline serif type. The palette is deliberately chromatic-free — black, white, and three grays carry all interface weight, while color lives exclusively inside editorial artwork (the red gown, the cyan poster). Components are minimal to the point of invisibility: pill-shaped controls, hairline borders, no shadows, no gradients, no decoration. Typography is the brand — a whisper-weight display serif sets tone at headlines, a neo-grotesque sans does utility work. The effect reads as a printed annual report or museum wall text: confident, restrained, and confident in letting imagery do the heavy lifting.
 
 ## Tokens — Colors
@@ -35,13 +37,13 @@ Moffitt.Moffitt. operates as a curated gallery on bone-white linen: every screen
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | — | `--text-caption` |
-| body | 16px | 1.25 | — | `--text-body` |
-| subheading | 22px | 1.2 | — | `--text-subheading` |
-| heading-sm | 24px | 1.17 | — | `--text-heading-sm` |
-| heading | 40px | 1.13 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | — | `--text-caption` |
+| body | — | — | 16px | 1.25 | — | `--text-body` |
+| subheading | — | — | 22px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.17 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1.13 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

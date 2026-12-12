@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Oevra speaks in a single quiet voice: sage green on white, whispered through enormous light-weight headlines. The chromatic palette is ruthlessly restrained — one muted olive (#778643) does all the talking across text, borders, and the occasional button, while every surface stays a white canvas washed with a soft sage radial gradient. Typography is the show: Suisse Int'l at 300-weight blows up to 90px display sizes that read like a meditation, paired with a 14–15px body in Space Grotesk. Components feel like artifacts in a greenhouse — rounded 15px corners, hairline 1px borders, no shadows, no fills, no decoration. The result is less an interface and more a slow walk through a plant nursery at dawn.
 
 ## Tokens — Colors
@@ -71,13 +73,13 @@ Oevra speaks in a single quiet voice: sage green on white, whispered through eno
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 15px | 1.3 | — | `--text-body` |
-| subheading | 34px | 1.1 | — | `--text-subheading` |
-| heading-sm | 45px | 1.1 | — | `--text-heading-sm` |
-| heading | 75px | 1 | — | `--text-heading` |
-| display | 90px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 15px | 1.3 | — | `--text-body` |
+| subheading | — | — | 34px | 1.1 | — | `--text-subheading` |
+| heading-sm | — | — | 45px | 1.1 | — | `--text-heading-sm` |
+| heading | — | — | 75px | 1 | — | `--text-heading` |
+| display | — | — | 90px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

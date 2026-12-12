@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ciridae operates in a void: #0b0b0b canvas, ghost-outlined pill controls, and typography locked in uppercase Pragmatica Cond at weight 400 — no bold, no mixed case, no decoration. The only chromatic note is #cc6437, a warm ember rust used as hairline strokes and small accent punctuation, never as a fill. Cards float on #272a2a with 10px radius and zero shadow; the system refuses elevation, defining surfaces through tonal contrast and 1px hairline borders. Photography arrives heavily blurred and atmospheric — liquid marble, smoke, fire — set behind type at full-bleed scale, so the visuals feel ambient rather than illustrative.
 
 ## Tokens — Colors
@@ -47,13 +49,13 @@ Ciridae operates in a void: #0b0b0b canvas, ghost-outlined pill controls, and ty
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.1 | -0.22px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.28px | `--text-body-sm` |
-| heading-sm | 20px | 1 | -0.4px | `--text-heading-sm` |
-| heading | 24px | 1.2 | -0.48px | `--text-heading` |
-| heading-lg | 32px | 1.05 | -0.64px | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.1 | -0.22px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.28px | `--text-body-sm` |
+| heading-sm | — | — | 20px | 1 | -0.4px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.05 | -0.64px | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 

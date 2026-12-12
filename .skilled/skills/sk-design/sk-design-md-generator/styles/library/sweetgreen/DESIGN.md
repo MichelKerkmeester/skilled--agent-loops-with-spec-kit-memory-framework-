@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sweetgreen's design system is a warm, farm-stand-meets-modern-typography aesthetic: a cream canvas (#f4f3e7) rooted in natural materials, with deep forest green as the structural anchor and electric lime (#e6ff55) as a singular, high-energy action color. Photography carries the brand — saturated, overhead food shots on warm tile, ceramic, and concrete surfaces are treated as heroes, never as decoration. Typography does the heavy lifting on chrome: a custom geometric sans (SweetSans) renders oversized category labels and hero headlines at extreme weights (400 at 70–80px, with 0.85 line-height that lets letters nearly touch), while a secondary ultra-light display face (Grenette at 200) creates contrast through restraint. Components are deliberately spare — pill-shaped buttons, ghost text links with arrows, badge-free product cards — letting the food and the headline typography own every screen.
 
 ## Tokens — Colors
@@ -54,18 +56,18 @@ Sweetgreen's design system is a warm, farm-stand-meets-modern-typography aesthet
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 0.2px | `--text-caption` |
-| body-sm | 14px | 1.29 | 0.24px | `--text-body-sm` |
-| body | 16px | 1.25 | 0.27px | `--text-body` |
-| body-lg | 18px | 1.33 | 0.54px | `--text-body-lg` |
-| subheading | 20px | 1.2 | 0.6px | `--text-subheading` |
-| heading-sm | 24px | 1.21 | 1.2px | `--text-heading-sm` |
-| heading | 40px | 0.85 | — | `--text-heading` |
-| heading-lg | 48px | 1 | -2.26px | `--text-heading-lg` |
-| display | 70px | 0.85 | — | `--text-display` |
-| display-lg | 80px | 1 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.29 | 0.24px | `--text-body-sm` |
+| body | — | — | 16px | 1.25 | 0.27px | `--text-body` |
+| body-lg | — | — | 18px | 1.33 | 0.54px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.2 | 0.6px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.21 | 1.2px | `--text-heading-sm` |
+| heading | — | — | 40px | 0.85 | 0px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | -2.26px | `--text-heading-lg` |
+| display | — | — | 70px | 0.85 | 0px | `--text-display` |
+| display-lg | — | — | 80px | 1 | 0px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -284,13 +286,16 @@ Full-bleed hero photography with bottom-left text overlay panel on the landing p
   --tracking-heading-sm: 1.2px;
   --text-heading: 40px;
   --leading-heading: 0.85;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1;
   --tracking-heading-lg: -2.26px;
   --text-display: 70px;
   --leading-display: 0.85;
+  --tracking-display: 0px;
   --text-display-lg: 80px;
   --leading-display-lg: 1;
+  --tracking-display-lg: 0px;
 
   /* Typography — Weights */
   --font-weight-extralight: 200;
@@ -384,13 +389,16 @@ Full-bleed hero photography with bottom-left text overlay panel on the landing p
   --tracking-heading-sm: 1.2px;
   --text-heading: 40px;
   --leading-heading: 0.85;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1;
   --tracking-heading-lg: -2.26px;
   --text-display: 70px;
   --leading-display: 0.85;
+  --tracking-display: 0px;
   --text-display-lg: 80px;
   --leading-display-lg: 1;
+  --tracking-display-lg: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

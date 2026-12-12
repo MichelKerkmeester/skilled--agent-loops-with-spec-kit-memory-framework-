@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 DICE runs on a strictly monochromatic, high-contrast visual system that reads like a concert poster forced into an app store. Pure black and white carry the entire interface; color exists only inside the artwork of event posters and one neon-green confirmation screen. A custom condensed display face (Foggy) shouts at 100px+ in the hero, while Favorit handles every UI surface with a slightly loosened 0.06em tracking that makes even body copy feel editorial. Buttons are 40px-radius pills, images sit in soft 8px-rounded frames, and sections alternate between white canvas and full-bleed black bands to create a zine-like rhythm. The overall attitude is punk, confident, and typographically loud — restraint everywhere except the headlines.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@ DICE runs on a strictly monochromatic, high-contrast visual system that reads li
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.21 | 0.72px | `--text-caption` |
-| body-sm | 14px | 1.33 | 0.84px | `--text-body-sm` |
-| body | 16px | 1.4 | 0.96px | `--text-body` |
-| subheading | 18px | 1.4 | 1.08px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | 1.44px | `--text-heading-sm` |
-| heading | 28px | 1.22 | 1.68px | `--text-heading` |
-| display | 106px | 0.83 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.21 | 0.72px | `--text-caption` |
+| body-sm | — | — | 14px | 1.33 | 0.84px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | 0.96px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | 1.08px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | 1.44px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.22 | 1.68px | `--text-heading` |
+| display | — | — | 106px | 0.83 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -269,6 +271,7 @@ The system runs on two custom faces with overlapping stylistic sets (ss02, ss03,
   --tracking-heading: 1.68px;
   --text-display: 106px;
   --leading-display: 0.83;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-w350: 350;
@@ -357,6 +360,7 @@ The system runs on two custom faces with overlapping stylistic sets (ss02, ss03,
   --tracking-heading: 1.68px;
   --text-display: 106px;
   --leading-display: 0.83;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

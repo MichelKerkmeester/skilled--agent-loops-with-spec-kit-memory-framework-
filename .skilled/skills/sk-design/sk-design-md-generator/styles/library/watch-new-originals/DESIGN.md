@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Disney+ operates as a dark theatrical canvas: a near-black void ( #040714) where movie and series artwork is the protagonist, and UI chrome recedes into the periphery. The interface relies on extreme contrast (white #fafafa on near-black) and a single chromatic accent — electric cyan (#33ddff) — that functions as the only reason to look away from the content. Typography is a single custom sans-serif (Inspire) at modest sizes, with positive letter-spacing (0.025em) that gives even short labels a measured, premium cadence. The system is content-first: cards are poster-aspect tiles, sections are horizontal scroll rails, and the only elevated color decisions (cyan CTA fills, teal link text) exist to drive conversion, never decoration.
 
 ## Tokens — Colors
@@ -35,15 +37,15 @@ Disney+ operates as a dark theatrical canvas: a near-black void ( #040714) where
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.38 | 0.3px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.35px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.4px | `--text-body` |
-| subheading | 18px | 1.4 | 0.45px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | 0.5px | `--text-heading-sm` |
-| heading | 28px | 1.2 | 0.7px | `--text-heading` |
-| heading-lg | 40px | 1.2 | 1px | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.38 | 0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.4px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | 0.45px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | 0.5px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.2 | 0.7px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | 1px | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 

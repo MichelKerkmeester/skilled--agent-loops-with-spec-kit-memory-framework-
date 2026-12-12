@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Nile operates in the visual language of an infrastructure command center: a near-black canvas (#0e0e0e) with elevated surface cards (#1c1c1c) and a trio of pastel feature blocks — cyan #6fe2ff, amber #ffba6a, and lavender #d8d3ff — that function as colored tiles floating in deep space. Typography is geometric and precise: Aeonik at weights 400/500/600/700, with display sizes stretching to 96px on tight negative tracking, giving headlines an architectural, engineered feel. A signature sunset gradient (amber → lavender → cyan) threads through the hero wordmark and likely other moments, providing the only moment of continuous color flow. Components stay flat and quiet — hairline borders (#2f3336) over heavy elevation, pill buttons (9999px), rounded 16-20px cards, and no decorative shadows. The overall atmosphere is restrained infrastructure: developer-facing, confident through restraint rather than spectacle, with chromatic accents used sparingly as functional category tags rather than decoration.
 
 ## Tokens — Colors
@@ -54,18 +56,18 @@ Nile operates in the visual language of an infrastructure command center: a near
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.01px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.01px | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.56 | — | `--text-subheading` |
-| heading-sm | 20px | 1.25 | — | `--text-heading-sm` |
-| heading-lg | 32px | 1.2 | -0.01px | `--text-heading-lg` |
-| heading-xl | 40px | 1.18 | -0.4px | `--text-heading-xl` |
-| heading-2xl | 48px | 1.1 | -0.48px | `--text-heading-2xl` |
-| display | 64px | 1.08 | -0.64px | `--text-display` |
-| display-lg | 96px | 1 | -0.96px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.01px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.01px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.56 | 0px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.25 | 0px | `--text-heading-sm` |
+| heading-lg | — | — | 32px | 1.2 | -0.01px | `--text-heading-lg` |
+| heading-xl | — | — | 40px | 1.18 | -0.4px | `--text-heading-xl` |
+| heading-2xl | — | — | 48px | 1.1 | -0.48px | `--text-heading-2xl` |
+| display | — | — | 64px | 1.08 | -0.64px | `--text-display` |
+| display-lg | — | — | 96px | 1 | -0.96px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -288,10 +290,13 @@ Max-width ~1200px centered content with full-bleed dark canvas. The hero is a le
   --tracking-body-sm: 0.01px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.56;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.25;
+  --tracking-heading-sm: 0px;
   --text-heading-lg: 32px;
   --leading-heading-lg: 1.2;
   --tracking-heading-lg: -0.01px;
@@ -396,10 +401,13 @@ Max-width ~1200px centered content with full-bleed dark canvas. The hero is a le
   --tracking-body-sm: 0.01px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.56;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.25;
+  --tracking-heading-sm: 0px;
   --text-heading-lg: 32px;
   --leading-heading-lg: 1.2;
   --tracking-heading-lg: -0.01px;

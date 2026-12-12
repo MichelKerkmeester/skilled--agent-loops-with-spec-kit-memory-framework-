@@ -49,7 +49,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -59,7 +60,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "14px",
         "fontWeight": 450,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -69,7 +71,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -79,7 +82,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -89,7 +93,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "14px",
         "fontWeight": 450,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -99,7 +104,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -109,7 +115,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.49
+        "lineHeight": 1.49,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -119,7 +126,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -129,7 +137,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -139,7 +148,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -149,7 +159,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "16px",
         "fontWeight": 450,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -159,7 +170,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -169,7 +181,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 0.56
+        "lineHeight": 0.56,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -179,7 +192,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -189,7 +203,8 @@
         "fontFamily": "Sana Sans",
         "fontSize": "83px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 83px"

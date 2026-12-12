@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ThoughtLab operates as a black-cathedral design language: pure black canvas, one red pulse, and typography so large it functions as architecture. The system is almost entirely achromatic — #cccccc carries the body, #ffffff carries the display — with #fc1c46 appearing only on the single primary action as a controlled voltage spike against the void. Hierarchy is built through extreme scale jumps (198px → 14px), not through color, shadows, or fills. Components are weightless: transparent cards, pill buttons, hairline inputs, no elevation stack — the page breathes through negative space and tightly-tracked uppercase display type rather than through containers.
 
 ## Tokens — Colors
@@ -27,15 +29,15 @@ ThoughtLab operates as a black-cathedral design language: pure black canvas, one
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.25 | — | `--text-caption` |
-| body-sm | 14px | 1.15 | — | `--text-body-sm` |
-| subheading | 18px | 1.1 | — | `--text-subheading` |
-| heading-sm | 27px | 1.2 | — | `--text-heading-sm` |
-| heading | 72px | 1.1 | — | `--text-heading` |
-| heading-lg | 91px | 0.92 | -1.82px | `--text-heading-lg` |
-| display | 198px | 0.96 | -1.78px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.25 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.15 | — | `--text-body-sm` |
+| subheading | — | — | 18px | 1.1 | — | `--text-subheading` |
+| heading-sm | — | — | 27px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 72px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 91px | 0.92 | -1.82px | `--text-heading-lg` |
+| display | — | — | 198px | 0.96 | -1.78px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"newspaper column on frosted glass"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/d39ac8c6-7e40-4b34-8fa6-20dba892528e.jpg)
 - **Style UUID:** `3b46c64e-b733-4d70-8cd0-531ca1f92937`
-- **Captured:** 2026-07-18T07:47:38.889Z
+- **Captured:** 2026-12-12T08:23:23.843Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `threads-canonical.json`

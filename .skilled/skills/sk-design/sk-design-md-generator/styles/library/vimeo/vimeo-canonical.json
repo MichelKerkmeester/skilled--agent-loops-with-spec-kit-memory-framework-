@@ -3,7 +3,7 @@
   "uuid": "be6c7488-9cea-43db-bb28-2606f53ade14",
   "name": "Vimeo",
   "northStar": "Spotlight on matte white",
-  "capturedAt": "2026-07-18T09:05:59.487Z",
+  "capturedAt": "2026-12-12T11:25:37.067Z",
   "meta": {
     "url": "https://vimeo.com",
     "siteName": "Vimeo",
@@ -315,7 +315,7 @@
         "fontFeatureSettings": "\\\"lnum\\\""
       }
     ],
-    "description": "$19",
+    "description": "$1e",
     "customSections": [
       {
         "title": "Agent Prompt Guide",
@@ -5787,5 +5787,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/cba924a9-9096-4ace-af0f-5099355e952a.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/bc7458ae-5e90-4e00-9d15-a6e8ddf32ac3.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/be6c7488-9cea-43db-bb28-2606f53ade14#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Vimeo design system\",\"item\":\"https://styles.refero.design/style/be6c7488-9cea-43db-bb28-2606f53ade14\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/be6c7488-9cea-43db-bb28-2606f53ade14#style-reference\",\"name\":\"Vimeo design system reference\",\"headline\":\"Vimeo design system | Refero Styles\",\"description\":\"Explore Vimeo's mixed Media design system: Cyan Signal #17d5ff, Cyan Depth #13b1d4 colors, ABCRepro, ABCReproMono typography, and DESIGN.md for AI agents.\",\"url\":\"https://styles.refero.design/style/be6c7488-9cea-43db-bb28-2606f53ade14\",\"mainEntityOfPage\":\"https://styles.refero.design/style/be6c7488-9cea-43db-bb28-2606f53ade14\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Vimeo\",\"url\":\"https://vimeo.com\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/be6c7488-9cea-43db-bb28-2606f53ade14#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/bc7458ae-5e90-4e00-9d15-a6e8ddf32ac3.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/bc7458ae-5e90-4e00-9d15-a6e8ddf32ac3.jpg\",\"caption\":\"Screenshot of Vimeo\"},\"image\":\"https://images.refero.design/styles/refero.design/image/bc7458ae-5e90-4e00-9d15-a6e8ddf32ac3.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Vimeo design system\",\"Vimeo website design\",\"Vimeo colors\",\"Vimeo typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Media design system\",\"Cyan Signal\",\"Cyan Depth\",\"Ink Black\",\"Carbon\",\"ABCRepro\",\"ABCReproMono\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Vimeo design system\"},{\"@type\":\"Thing\",\"name\":\"Vimeo website design\"},{\"@type\":\"Thing\",\"name\":\"Vimeo colors\"},{\"@type\":\"Thing\",\"name\":\"Vimeo typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Media design system\"}],\"datePublished\":\"2026-04-30T00:55:18.914Z\",\"dateModified\":\"2026-04-30T00:55:18.914Z\"}]}19:T432,Vimeo's visual language treats the page as a matte white gallery wall where one electric cyan accent acts as the only spotlight. The dominant canvas is near-white (#fafcfd) with a deep ink (#141a20) used sparingly for cinematic dark bands, and a single vivid #17d5ff cyan that appears exclusively on action elements — never on decoration, illustration, or background fills. Typography carries the brand's editorial weight: a custom neo-grotesque (ABCRepro) at 400/500/700 with aggressive negative tracking at display sizes (-0.05em at 72px), tight 1.20 leading on body, and 1.00 leading on oversized headlines that makes them feel architectural. The layout alternates between breathing light sections and dense dark platforms, creating a vertical rhythm that mirrors the site's own product (lightness for browsing, darkness for viewing). Components are flat, low-elevation, and slightly rounded — 8px on buttons and inputs, 16px on cards, 9999px on tags. Density is compact: 8px and 16px do the heavy lifting, with 24px marking section breaks rather than breathing room."
+  "agentPromptGuide": null
 }

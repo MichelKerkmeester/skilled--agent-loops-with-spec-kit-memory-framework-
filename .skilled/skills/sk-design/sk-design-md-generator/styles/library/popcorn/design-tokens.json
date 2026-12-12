@@ -54,7 +54,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "11px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -64,7 +65,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -74,7 +76,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -84,7 +87,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -94,7 +98,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -104,7 +109,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -114,7 +120,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -124,7 +131,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -134,7 +142,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -144,7 +153,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -154,7 +164,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -164,7 +175,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -174,7 +186,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 19px"
@@ -184,7 +197,8 @@
         "fontFamily": "Untitled Serif",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -194,7 +208,8 @@
         "fontFamily": "Untitled Serif",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -204,7 +219,8 @@
         "fontFamily": "Untitled Serif",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -214,7 +230,8 @@
         "fontFamily": "Untitled Serif",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -224,7 +241,8 @@
         "fontFamily": "Untitled Serif",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -234,7 +252,8 @@
         "fontFamily": "Untitled Serif",
         "fontSize": "58px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 58px"
@@ -244,7 +263,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -254,7 +274,8 @@
         "fontFamily": "Untitled Serif",
         "fontSize": "84px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 84px"
@@ -264,7 +285,8 @@
         "fontFamily": "Messina Sans",
         "fontSize": "88px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 88px"

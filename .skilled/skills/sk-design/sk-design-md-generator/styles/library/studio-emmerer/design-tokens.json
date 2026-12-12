@@ -29,7 +29,8 @@
         "fontFamily": "NHaasGrotesk",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -39,7 +40,8 @@
         "fontFamily": "NHaasGrotesk",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -49,7 +51,8 @@
         "fontFamily": "NHaasGrotesk",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -59,7 +62,8 @@
         "fontFamily": "NHaasGrotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -69,7 +73,8 @@
         "fontFamily": "NHaasGrotesk",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.008em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -79,7 +84,8 @@
         "fontFamily": "NHaasGrotesk",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -89,7 +95,8 @@
         "fontFamily": "NHaasGrotesk",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 30px"

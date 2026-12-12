@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Brainfish operates as a minimalist editorial broadsheet: a near-monochrome canvas of paper white and deep ink, interrupted by a single highlighter-lime accent that makes every CTA feel like a mark on a page rather than a button on a screen. The type system pairs Geist's geometric clarity with Fraunces italic for one or two emphasis words inside a headline, creating a signature rhythm where a serif "actually" or "every" sits inside a sans-serif sentence. Components are printed rather than projected — 4px button corners, 2px hard offset shadows, 1px ink borders, and cream card surfaces that read as paper rather than glass. A topographic illustration runs beneath the entire page as a quiet watermark. Color is rationed: lime appears only where action is requested or where a section needs punctuation.
 
 ## Tokens — Colors
@@ -48,16 +50,16 @@ Brainfish operates as a minimalist editorial broadsheet: a near-monochrome canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.14 | — | `--text-caption` |
-| body-sm | 16px | 1.25 | — | `--text-body-sm` |
-| body | 18px | 1.55 | — | `--text-body` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading-sm | 28px | 1.14 | -0.56px | `--text-heading-sm` |
-| heading | 36px | 1.14 | -0.18px | `--text-heading` |
-| heading-lg | 48px | 1.08 | -0.96px | `--text-heading-lg` |
-| display | 56px | 1.16 | -0.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.14 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.25 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.55 | — | `--text-body` |
+| subheading | — | — | 20px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.14 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.14 | -0.18px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.08 | -0.96px | `--text-heading-lg` |
+| display | — | — | 56px | 1.16 | -0.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

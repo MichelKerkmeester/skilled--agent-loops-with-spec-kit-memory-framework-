@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Agronomy Workshop reads as a print-meets-product catalog: a warm, slightly yellowed white canvas, oversized editorial photography, and copy typeset in a quirky serif that feels stamped rather than set. The layout is asymmetric and dense — product metadata (name, price, description, color swatches) is crammed into a narrow column beside full-bleed lookbook imagery, more like flipping through a zine than browsing a store. A single saturated blue and a mustard-yellow promotional wash are the only chromatic notes; everything else is black, white, and warm gray, which makes the color swatches and blue 'Shop' buttons feel switched on. The compressed display headings, typewriter serif body, and tracked uppercase mono labels give the system a deliberate analog/maker voice — utilitarian, unfussy, slightly rough around the edges.
 
 ## Tokens — Colors
@@ -63,12 +65,12 @@ Agronomy Workshop reads as a print-meets-product catalog: a warm, slightly yello
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 1px | `--text-caption` |
-| body | 14px | 1.14 | -0.28px | `--text-body` |
-| heading-sm | 32px | 0.81 | -0.64px | `--text-heading-sm` |
-| display | 54px | 1 | -1.08px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 1px | `--text-caption` |
+| body | — | — | 14px | 1.14 | -0.28px | `--text-body` |
+| heading-sm | — | — | 32px | 0.81 | -0.64px | `--text-heading-sm` |
+| display | — | — | 54px | 1 | -1.08px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

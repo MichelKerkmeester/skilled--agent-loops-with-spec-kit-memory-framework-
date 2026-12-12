@@ -3,7 +3,7 @@
   "uuid": "37e20981-1f35-4314-87c1-fdb61ab2f0c0",
   "name": "Modern companies are built on Capital",
   "northStar": "midnight editorial gallery with ember accent. Pure black rooms the size of gallery walls, enormous weight-300 serif-like sans type floating in negative space, a single warm red button glowing like a small fire against the matte black.",
-  "capturedAt": "2026-07-18T09:40:26.153Z",
+  "capturedAt": "2026-12-12T12:06:26.771Z",
   "meta": {
     "url": "https://capital.xyz",
     "siteName": "Modern companies are built on Capital",
@@ -318,7 +318,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$28"
+        "content": "$2d"
       },
       {
         "title": "Elevation Philosophy",
@@ -1502,5 +1502,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/90b5be16-2bc6-4761-8d96-281bec595343.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/08f8a7e5-6663-46e4-bc4b-b17ea2416491.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/37e20981-1f35-4314-87c1-fdb61ab2f0c0#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Modern companies are built on Capital design system\",\"item\":\"https://styles.refero.design/style/37e20981-1f35-4314-87c1-fdb61ab2f0c0\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/37e20981-1f35-4314-87c1-fdb61ab2f0c0#style-reference\",\"name\":\"Modern companies are built on Capital design system reference\",\"headline\":\"Modern companies are built on design system | Refero Styles\",\"description\":\"Explore Modern companies are built on Capital's mixed Fintech design system: Obsidian #000000, Bone #efece6 colors, Muoto, GT America Mono typography, and...\",\"url\":\"https://styles.refero.design/style/37e20981-1f35-4314-87c1-fdb61ab2f0c0\",\"mainEntityOfPage\":\"https://styles.refero.design/style/37e20981-1f35-4314-87c1-fdb61ab2f0c0\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Modern companies are built on Capital\",\"url\":\"https://capital.xyz\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/37e20981-1f35-4314-87c1-fdb61ab2f0c0#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/08f8a7e5-6663-46e4-bc4b-b17ea2416491.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/08f8a7e5-6663-46e4-bc4b-b17ea2416491.jpg\",\"caption\":\"Screenshot of Modern companies are built on Capital\"},\"image\":\"https://images.refero.design/styles/refero.design/image/08f8a7e5-6663-46e4-bc4b-b17ea2416491.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Modern companies are built on Capital design system\",\"Modern companies are built on Capital website design\",\"Modern companies are built on Capital colors\",\"Modern companies are built on Capital typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Fintech design system\",\"Obsidian\",\"Bone\",\"Charcoal\",\"Carbon\",\"Muoto\",\"GT America Mono\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Modern companies are built on Capital design system\"},{\"@type\":\"Thing\",\"name\":\"Modern companies are built on Capital website design\"},{\"@type\":\"Thing\",\"name\":\"Modern companies are built on Capital colors\"},{\"@type\":\"Thing\",\"name\":\"Modern companies are built on Capital typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Fintech design system\"}],\"datePublished\":\"2026-05-07T17:39:44.478Z\",\"dateModified\":\"2026-05-07T17:39:44.478Z\"}]}"
+  "agentPromptGuide": null
 }

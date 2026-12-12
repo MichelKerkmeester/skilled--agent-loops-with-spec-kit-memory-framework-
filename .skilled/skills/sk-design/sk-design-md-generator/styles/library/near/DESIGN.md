@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 NEAR operates as a void-and-signal system: an obsidian canvas scattered with glowing emerald star-cross particles, interrupted by flat mint-green full-bleed bands and a repeating "AI" text-tile that functions as a signature wallpaper. Typography is geometric and confident — FKGrotesk at 80px for display headlines holds weight 500, bold through scale not heft, and tight tracking keeps blocks dense. Color discipline is total: pure black, pure white, and one vivid neon green (#00ec97) carry every functional role, with a softer sage (#c7f5d8) reserved exclusively for full-bleed light sections. Components are sharp and flat — 4px radii dominate, borders are 1px hairlines, shadows are absent, and elevation comes from color contrast and section rhythm rather than depth. The page alternates dark and light bands deliberately, making each section transition a moment of contrast rather than a fade.
 
 ## Tokens — Colors
@@ -37,15 +39,15 @@ NEAR operates as a void-and-signal system: an obsidian canvas scattered with glo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.17 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | — | `--text-heading-sm` |
-| heading | 44px | 1.09 | — | `--text-heading` |
-| heading-lg | 64px | 1.09 | — | `--text-heading-lg` |
-| display | 80px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.17 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 44px | 1.09 | — | `--text-heading` |
+| heading-lg | — | — | 64px | 1.09 | — | `--text-heading-lg` |
+| display | — | — | 80px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -239,6 +241,7 @@ Full-bleed alternating bands, no container constraint on outer sections. The pag
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.17;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --text-subheading: 20px;
@@ -321,6 +324,7 @@ Full-bleed alternating bands, no container constraint on outer sections. The pag
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.17;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --text-subheading: 20px;

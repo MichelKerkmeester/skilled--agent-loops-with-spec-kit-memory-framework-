@@ -74,7 +74,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "8px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 8px"
@@ -84,7 +85,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -94,7 +96,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 11px"
@@ -104,7 +107,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -114,7 +118,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.013em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -124,7 +129,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -134,7 +140,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -144,7 +151,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -154,7 +162,8 @@
         "fontFamily": "Arial",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.39
+        "lineHeight": 1.39,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -164,7 +173,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -174,7 +184,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -184,7 +195,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -194,7 +206,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.009em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -204,7 +217,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.009em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -214,7 +228,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "27px",
         "fontWeight": 400,
-        "lineHeight": 0.63
+        "lineHeight": 0.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 27px"
@@ -224,7 +239,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "43px",
         "fontWeight": 500,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 43px"
@@ -234,7 +250,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "53px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 53px"
@@ -244,7 +261,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "73px",
         "fontWeight": 400,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 73px"
@@ -254,7 +272,8 @@
         "fontFamily": "Sf Pro Display",
         "fontSize": "100px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 100px"

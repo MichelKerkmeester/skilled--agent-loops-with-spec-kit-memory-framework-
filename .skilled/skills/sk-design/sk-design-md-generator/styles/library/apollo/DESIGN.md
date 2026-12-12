@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apollo's visual language is a sun-baked editorial workspace: warm limestone canvas, cream card surfaces, and a single electric yellow-green that functions like a highlighter on paper. The design is deliberately flat — no shadows, no gradients, just clean borders and generous whitespace. Typography does the heavy lifting: a confident medium-weight display serif (Season Mix at 550) commands headlines while a workhorse neo-grotesque (Soehne) handles everything else. Color is rationed aggressively: pages read almost monochrome with the vivid chartreuse appearing only on primary actions and the Apollo star logo, making those moments feel switched on. The overall impression is a premium B2B tool that doesn't try to look like a B2B tool — closer to a design magazine layout than a SaaS dashboard.
 
 ## Tokens — Colors
@@ -58,16 +60,16 @@ Apollo's visual language is a sun-baked editorial workspace: warm limestone canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading-sm | 24px | 1.3 | — | `--text-heading-sm` |
-| heading | 48px | 1.1 | -0.48px | `--text-heading` |
-| heading-lg | 56px | 1.05 | -0.56px | `--text-heading-lg` |
-| display | 88px | 1 | -0.88px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.05 | -0.56px | `--text-heading-lg` |
+| display | — | — | 88px | 1 | -0.88px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

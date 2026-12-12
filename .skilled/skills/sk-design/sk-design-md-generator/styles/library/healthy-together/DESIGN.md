@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Healthy Together operates as a dark-anchored government-tech platform: deep midnight-navy canvases host oversized confident headlines, broken by vivid electric-violet accent sections and pale lavender breathing room. A signature pink-to-violet ribbon sweeps through the hero like a brushstroke, giving the otherwise austere dark UI a single moment of organic energy. Cards are generously rounded (42px), buttons are fully pill-shaped, and Inter's tight tracking at massive sizes (64–92px) gives headlines a compressed, architectural weight. The visual rhythm alternates dark → vivid → soft, never plain white-on-white — every surface is a deliberate temperature.
 
 ## Tokens — Colors
@@ -31,15 +33,15 @@ Healthy Together operates as a dark-anchored government-tech platform: deep midn
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.4 | -0.7px | `--text-caption` |
-| body | 16px | 1.4 | -0.8px | `--text-body` |
-| subheading | 24px | 1.3 | -1.2px | `--text-subheading` |
-| heading-sm | 36px | 1.15 | -1.8px | `--text-heading-sm` |
-| heading | 64px | 1.1 | -3.2px | `--text-heading` |
-| heading-lg | 72px | 1 | -3.6px | `--text-heading-lg` |
-| display | 92px | 0.88 | -4.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.4 | -0.7px | `--text-caption` |
+| body | — | — | 16px | 1.4 | -0.8px | `--text-body` |
+| subheading | — | — | 24px | 1.3 | -1.2px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.15 | -1.8px | `--text-heading-sm` |
+| heading | — | — | 64px | 1.1 | -3.2px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | -3.6px | `--text-heading-lg` |
+| display | — | — | 92px | 0.88 | -4.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

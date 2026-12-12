@@ -49,7 +49,8 @@
         "fontFamily": "HelveticaMd",
         "fontSize": "7px",
         "fontWeight": 600,
-        "lineHeight": 1.39
+        "lineHeight": 1.39,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 7px"
@@ -59,7 +60,8 @@
         "fontFamily": "HelveticaMd",
         "fontSize": "7px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.028em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 7px"
@@ -69,7 +71,8 @@
         "fontFamily": "Times",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -79,7 +82,8 @@
         "fontFamily": "HelveticaRg",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 0.83
+        "lineHeight": 0.83,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -89,7 +93,8 @@
         "fontFamily": "HelveticaMd",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.83
+        "lineHeight": 1.83,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -99,7 +104,8 @@
         "fontFamily": "HelveticaRg",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -109,7 +115,8 @@
         "fontFamily": "HelveticaRg",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -119,7 +126,8 @@
         "fontFamily": "HelveticaMd",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1.92
+        "lineHeight": 1.92,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -129,7 +137,8 @@
         "fontFamily": "HelveticaMd",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -139,7 +148,8 @@
         "fontFamily": "GaramondRg",
         "fontSize": "25px",
         "fontWeight": 400,
-        "lineHeight": 1.28
+        "lineHeight": 1.28,
+        "letterSpacing": "0.016em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 25px"
@@ -149,7 +159,8 @@
         "fontFamily": "GaramondRg",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 0.86
+        "lineHeight": 0.86,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 29px"
@@ -159,7 +170,8 @@
         "fontFamily": "GaramondRg",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -169,7 +181,8 @@
         "fontFamily": "GaramondRg",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 36px"

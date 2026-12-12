@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Midnight typeset manuscript"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/4072fb34-9bf7-452c-bafd-b987afcdbec9.jpg)
 - **Style UUID:** `2b939c70-c08e-4bb6-8fac-ade99b0d1cf0`
-- **Captured:** 2026-07-18T08:08:24.491Z
+- **Captured:** 2026-12-12T08:41:33.060Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `lazy-canonical.json`

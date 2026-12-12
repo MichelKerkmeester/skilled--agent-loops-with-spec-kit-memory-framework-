@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sleeve's site reads like a macOS product page composed in a gallery: an infinite white canvas, a single hero product shot floating with app-icon satellites orbiting it, and typography that does all the work. The palette is nearly monochrome — black, white, and a hairline gray border are the only structural colors — while the only chromatic energy comes from the app's own blue gradient and a small set of colorful system icons used as decorative punctuation. Headlines are massive and tight-tracked (96px display at -0.025em letter-spacing, 48px section headings), body text is system-sans at 15-18px, and micro-labels like 'THEMING' and 'FEATURE LIST' use 0.05em tracking to whisper rather than shout. Components are soft and chunky: 24px card radii, 9999px pill buttons, inset 1px borders at 0.05 opacity instead of heavy shadows. The design language is confidence through restraint — no gradients on UI, no color on buttons, just typographic weight and generous breathing room carrying every screen.
 
 ## Tokens — Colors
@@ -33,16 +35,16 @@ Sleeve's site reads like a macOS product page composed in a gallery: an infinite
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 16 | 0.6px | `--text-caption` |
-| body-sm | 14px | 22 | — | `--text-body-sm` |
-| body | 16px | 24 | — | `--text-body` |
-| subheading | 18px | 26 | — | `--text-subheading` |
-| heading-sm | 20px | 28 | — | `--text-heading-sm` |
-| heading | 24px | 32 | — | `--text-heading` |
-| heading-lg | 48px | 52 | -1.2px | `--text-heading-lg` |
-| display | 96px | 96 | -2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 16 | 0.6px | `--text-caption` |
+| body-sm | — | — | 14px | 22 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 24 | 0px | `--text-body` |
+| subheading | — | — | 18px | 26 | 0px | `--text-subheading` |
+| heading-sm | — | — | 20px | 28 | 0px | `--text-heading-sm` |
+| heading | — | — | 24px | 32 | 0px | `--text-heading` |
+| heading-lg | — | — | 48px | 52 | -1.2px | `--text-heading-lg` |
+| display | — | — | 96px | 96 | -2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -284,14 +286,19 @@ Icons are colorful, gradient-filled, and rendered as 3D-style rounded squares (1
   --tracking-caption: 0.6px;
   --text-body-sm: 14px;
   --leading-body-sm: 22;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 24;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 26;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 28;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 32;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 52;
   --tracking-heading-lg: -1.2px;
@@ -391,14 +398,19 @@ Icons are colorful, gradient-filled, and rendered as 3D-style rounded squares (1
   --tracking-caption: 0.6px;
   --text-body-sm: 14px;
   --leading-body-sm: 22;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 24;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 26;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 28;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 32;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 52;
   --tracking-heading-lg: -1.2px;

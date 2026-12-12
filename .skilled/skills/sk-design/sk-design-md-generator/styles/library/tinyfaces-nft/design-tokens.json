@@ -69,7 +69,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -79,7 +80,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.079em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -89,7 +91,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -99,7 +102,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -109,7 +113,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 2.25
+        "lineHeight": 2.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -119,7 +124,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 2.88
+        "lineHeight": 2.88,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -129,7 +135,8 @@
         "fontFamily": "Inter",
         "fontSize": "20px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -139,7 +146,8 @@
         "fontFamily": "Inter",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -149,7 +157,8 @@
         "fontFamily": "Inter",
         "fontSize": "24px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -159,7 +168,8 @@
         "fontFamily": "Inter",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -169,7 +179,8 @@
         "fontFamily": "Migra",
         "fontSize": "50px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 50px"
@@ -179,7 +190,8 @@
         "fontFamily": "Migra",
         "fontSize": "50px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 50px"
@@ -189,7 +201,8 @@
         "fontFamily": "Migra",
         "fontSize": "64px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 64px"
@@ -199,7 +212,8 @@
         "fontFamily": "Migra",
         "fontSize": "64px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 64px"
@@ -209,7 +223,8 @@
         "fontFamily": "Migra",
         "fontSize": "187px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 187px"

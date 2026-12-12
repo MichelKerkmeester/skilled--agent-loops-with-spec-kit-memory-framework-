@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Raus is an editorial cabin-booking platform rendered as a warm, hand-printed travel journal: cream paper backgrounds, generous generous breathing room, and photography that sits beside text rather than beneath it. The brand uses a deep forest green as a calm, non-shouting identity color — present in the wordmark and key links but never screaming — while a bright marigold yellow search bar acts as the single visual exclamation point on each page, anchoring the booking flow. Typography does the heavy lifting: a single neo-grotesque face set at weight 300 with tight negative tracking creates an airy, almost whispered voice that contrasts with the confident, rounded geometry of the components. Surfaces are warm and matte, corners are generously rounded (20px is the default, 40px for hero cards), and shadows are absent — depth comes from layering cream on cream, not elevation.
 
 ## Tokens — Colors
@@ -37,16 +39,16 @@ Raus is an editorial cabin-booking platform rendered as a warm, hand-printed tra
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.18 | -0.06px | `--text-caption` |
-| body-sm | 14px | 1.33 | -0.07px | `--text-body-sm` |
-| body | 16px | 1.29 | -0.08px | `--text-body` |
-| subheading | 18px | 1.22 | -0.18px | `--text-subheading` |
-| heading-sm | 22px | 1.15 | -0.33px | `--text-heading-sm` |
-| heading | 28px | 1.07 | -0.42px | `--text-heading` |
-| heading-lg | 36px | 1 | -0.72px | `--text-heading-lg` |
-| display | 40px | 0.95 | -0.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.18 | -0.06px | `--text-caption` |
+| body-sm | — | — | 14px | 1.33 | -0.07px | `--text-body-sm` |
+| body | — | — | 16px | 1.29 | -0.08px | `--text-body` |
+| subheading | — | — | 18px | 1.22 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.15 | -0.33px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.07 | -0.42px | `--text-heading` |
+| heading-lg | — | — | 36px | 1 | -0.72px | `--text-heading-lg` |
+| display | — | — | 40px | 0.95 | -0.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

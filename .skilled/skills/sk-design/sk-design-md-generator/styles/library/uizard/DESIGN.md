@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Uizard operates as a midnight creative studio: near-black canvases absorb attention while a single violet glow (#a881fe) acts as the room's neon sign, drawing the eye to generation moments. The interface stays overwhelmingly achromatic — white type, graphite borders, ink-black surfaces — so that the purple accent reads as functional electricity, not decoration. Typography is confident and modern: Satoshi Variable carries the product voice at comfortable weights, while Clash Grotesk breaks through at display scale for hero headlines with tight tracking. Components feel contained and architectural — cards with hairline graphite borders, pills and inputs softened to 8-12px radii, and a signature purple outer-glow shadow on the primary action that makes it appear to emit light rather than sit on a surface.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ Uizard operates as a midnight creative studio: near-black canvases absorb attent
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.38 | -0.3px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.154px | `--text-body-sm` |
-| body | 16px | 1.4 | -0.128px | `--text-body` |
-| subheading | 18px | 1.33 | -0.126px | `--text-subheading` |
-| heading-sm | 20px | 1.29 | -0.12px | `--text-heading-sm` |
-| heading | 24px | 1.25 | -0.12px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -1px | `--text-heading-lg` |
-| display | 72px | 1 | -0.576px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.38 | -0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.154px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | -0.128px | `--text-body` |
+| subheading | — | — | 18px | 1.33 | -0.126px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.29 | -0.12px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.25 | -0.12px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -1px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -0.576px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Simone Sniekers is a photography portfolio stripped to its essence: the photograph is the interface. The site uses a single full-bleed editorial image as the entire canvas, with a barely-there UI layer of three text elements — a progress counter bottom-left, a name credit bottom-center, and an 'Info' trigger bottom-right. Typography is unified to one size and one weight across every UI element, treating all chrome as equal-weight caption text. The color palette is almost entirely photographic: warm amber, vermillion, and ochre washes bleed from the imagery itself, while the UI overlay sticks to black on whatever the photo presents. No cards, no borders, no shadows, no gradients in the traditional sense — the image provides all visual richness.
 
 ## Tokens — Colors
@@ -35,9 +37,9 @@ Simone Sniekers is a photography portfolio stripped to its essence: the photogra
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1 | — | `--text-caption` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1 | 0px | `--text-caption` |
 
 ## Tokens — Spacing & Shapes
 
@@ -171,6 +173,7 @@ Example Component Prompts:
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -217,6 +220,7 @@ Example Component Prompts:
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
 
   /* Spacing */
   --spacing-12: 12px;

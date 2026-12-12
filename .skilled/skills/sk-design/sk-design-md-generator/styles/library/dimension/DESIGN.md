@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dimension operates as a dusk-lit AI workspace: deep matte-black canvases (#0a0a0a) carry frosted-glass panels, pill-shaped controls, and whisper-weight headlines that lean on medium weights (500) rather than bold statements. The system is almost entirely achromatic — white and warm grays do all the talking — punctuated by a signature gradient hero that transitions from warm amber through to cobalt blue, evoking a sunset bleeding into a product UI. Components are lightweight and round: 9999px pill buttons, 10px UI radii, 24px card radii, with hairline 1px borders rather than heavy shadows. The visual rhythm is quiet, controlled, and editorial — every element feels placed rather than dropped, with generous breathing room and a single violet glow (#6b62f2 at 0.565 alpha) as the only chromatic accent, used sparingly in linear gradient washes.
 
 ## Tokens — Colors
@@ -46,15 +48,15 @@ Dimension operates as a dusk-lit AI workspace: deep matte-black canvases (#0a0a0
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | 0.33px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 36px | 1.11 | — | `--text-heading` |
-| heading-lg | 48px | 1 | — | `--text-heading-lg` |
-| display | 72px | 1 | -2.52px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0.33px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | 0px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.11 | 0px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | 0px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -2.52px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -279,14 +281,19 @@ Rules: Gradients appear only on hero sections, accent strips, and spotlights. Ne
   --tracking-caption: 0.33px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1.11;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1;
+  --tracking-heading-lg: 0px;
   --text-display: 72px;
   --leading-display: 1;
   --tracking-display: -2.52px;
@@ -377,14 +384,19 @@ Rules: Gradients appear only on hero sections, accent strips, and spotlights. Ne
   --tracking-caption: 0.33px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1.11;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1;
+  --tracking-heading-lg: 0px;
   --text-display: 72px;
   --leading-display: 1;
   --tracking-display: -2.52px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Flatfile presents a quiet, editorial design system on warm parchment — the entire canvas carries a faint cream-green wash rather than stark white, making data tooling feel like reading a printed report. The primary chromatic is a near-black midnight violet (#090b2b) that carries all headings, brand marks, and emphasis, while interactions are anchored by a single near-black pill button (#151515) and a single warm sage secondary button (#e5ebd3). Structure is built almost entirely from hairline #e5e7eb rules — there is barely a shadow in the system, and depth is achieved through surface shifts between #f8f8f8 card layers and the #e5ebd3 hero wash rather than elevation. Typography leans editorial: a geometric humanist sans (Flatfile Diatype) does all UI work, while Source Serif 4 enters exclusively for customer quotes, giving testimonials a printed-publication feel that contrasts with the data-product UI.
 
 ## Tokens — Colors
@@ -71,15 +73,15 @@ Flatfile presents a quiet, editorial design system on warm parchment — the ent
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.42 | -0.144px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.224px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.08px | `--text-body` |
-| subheading | 22px | 1.42 | -0.352px | `--text-subheading` |
-| heading-sm | 26px | 1.42 | -0.26px | `--text-heading-sm` |
-| heading | 38px | 1.18 | -1.14px | `--text-heading` |
-| display | 60px | 1 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.42 | -0.144px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.224px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.08px | `--text-body` |
+| subheading | — | — | 22px | 1.42 | -0.352px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.42 | -0.26px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.18 | -1.14px | `--text-heading` |
+| display | — | — | 60px | 1 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -49,7 +49,8 @@
         "fontFamily": "ITCFranklinGothicStdBook",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -59,7 +60,8 @@
         "fontFamily": "ITCFranklinGothicStdBook",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -69,7 +71,8 @@
         "fontFamily": "ITCFranklinGothicStdBook",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -79,7 +82,8 @@
         "fontFamily": "ITCFranklinGothicStdBook",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -89,7 +93,8 @@
         "fontFamily": "Garamond",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -99,7 +104,8 @@
         "fontFamily": "Garamond",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -109,7 +115,8 @@
         "fontFamily": "Garamond",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 17px"
@@ -119,7 +126,8 @@
         "fontFamily": "Garamond",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 17px"
@@ -129,7 +137,8 @@
         "fontFamily": "PerpetuaTitlingMT",
         "fontSize": "25px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 25px"
@@ -139,7 +148,8 @@
         "fontFamily": "Garamond",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -149,7 +159,8 @@
         "fontFamily": "PerpetuaTitlingMT",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -159,7 +170,8 @@
         "fontFamily": "PerpetuaTitlingMT",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -169,7 +181,8 @@
         "fontFamily": "PerpetuaTitlingMT",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -179,7 +192,8 @@
         "fontFamily": "DisplaceKC",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"

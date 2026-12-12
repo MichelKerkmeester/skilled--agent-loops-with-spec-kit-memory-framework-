@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Koox is a brutalist cold-press lab where white subway tile meets product photography and shouty stencil typography. The brand trades in confident all-caps headlines tracked wide across the page, orange grout-line borders that frame every surface like a tiled wall, and a dark-green apothecary palette anchored by a single hard-offset burgundy shadow that makes every button feel like a screen-printed sticker. Pages stay clinical and bright — white canvas, near-black text, thin hairlines — with color reserved for functional punctuation: the orange frame, the dark-green CTA, the burgundy shadow. The result is loud but disciplined, like a juice bar designed by a printmaker.
 
 ## Tokens — Colors
@@ -33,16 +35,16 @@ Koox is a brutalist cold-press lab where white subway tile meets product photogr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.38 | 0.7px | `--text-caption` |
-| body-sm | 16px | 1.5 | 0.26px | `--text-body-sm` |
-| body | 18px | 1.57 | 0.29px | `--text-body` |
-| subheading | 24px | 1.44 | 0.48px | `--text-subheading` |
-| heading-sm | 30px | 1.3 | 0.6px | `--text-heading-sm` |
-| heading | 32px | 1.2 | 0.64px | `--text-heading` |
-| heading-lg | 40px | 1.1 | 0.8px | `--text-heading-lg` |
-| display | 48px | 1 | 0.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.38 | 0.7px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0.26px | `--text-body-sm` |
+| body | — | — | 18px | 1.57 | 0.29px | `--text-body` |
+| subheading | — | — | 24px | 1.44 | 0.48px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.3 | 0.6px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | 0.64px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | 0.8px | `--text-heading-lg` |
+| display | — | — | 48px | 1 | 0.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Resident operates as a quiet editorial gallery for design objects: white paper canvas, near-zero chrome, and large-format photography doing all the visual work. The interface is almost entirely monochrome — black ink on white paper with hairline rules and small ghost text — letting the rooms, furniture, and light fixtures themselves provide every chromatic decision. Typography is a single custom sans-serif (MessinaSans) at moderate weights with tightened tracking, giving headlines a precise, catalogue-like authority without ever feeling loud. Components are reduced to their skeletons: a tiny underlined nav, border-only buttons, a section heading that scales to the edge of the column. No shadows, no gradients, no surface elevation — depth comes only from the photographs and generous vertical breathing room between editorial spreads.
 
 ## Tokens — Colors
@@ -33,13 +35,13 @@ Resident operates as a quiet editorial gallery for design objects: white paper c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.3 | -0.42px | `--text-body-sm` |
-| body-lg | 19px | 1.4 | -0.57px | `--text-body-lg` |
-| heading-sm | 23px | 1.2 | -0.69px | `--text-heading-sm` |
-| display | 27px | 1 | -1px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | -0.42px | `--text-body-sm` |
+| body-lg | — | — | 19px | 1.4 | -0.57px | `--text-body-lg` |
+| heading-sm | — | — | 23px | 1.2 | -0.69px | `--text-heading-sm` |
+| display | — | — | 27px | 1 | -1px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -231,6 +233,7 @@ There is no card padding because there are no card containers — content flows 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.3;
   --tracking-body-sm: -0.42px;
@@ -300,6 +303,7 @@ There is no card padding because there are no card containers — content flows 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.3;
   --tracking-body-sm: -0.42px;

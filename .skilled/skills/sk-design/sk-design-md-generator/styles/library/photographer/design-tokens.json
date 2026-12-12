@@ -59,7 +59,8 @@
         "fontFamily": "Helvetica",
         "fontSize": "10px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -69,7 +70,8 @@
         "fontFamily": "Helvetica",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"

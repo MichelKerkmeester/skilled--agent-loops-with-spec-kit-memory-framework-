@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 IFTTT reads as a dark editorial canvas punctuated by full-bleed brand-colored service tiles — the architecture is almost monochrome (#222222 canvas, white text, hairline borders) and then service tiles detonate in their native brand colors (Spotify green, YouTube red, Google blue). The visual system trusts geometric Avenir Next at confident sizes: 68px italic display heads with positive tracking, mid-weight body, and one-weight family across the whole stack. Primary action language is the pill: 100px radius, white fill, black text — repeated in inverse for the nav. Cards are flat, borderless, and color-as-surface rather than colored borders. The hero is a single dark band with centered display text and a solitary pill — no decoration, no gradient, no illustration.
 
 ## Tokens — Colors
@@ -40,15 +42,15 @@ IFTTT reads as a dark editorial canvas punctuated by full-bleed brand-colored se
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | 0.28px | `--text-caption` |
-| body | 16px | 1.5 | 0.32px | `--text-body` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 32px | 1.32 | — | `--text-heading` |
-| heading-lg | 48px | 1.19 | 0.96px | `--text-heading-lg` |
-| display | 68px | 1.11 | 1.36px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0.28px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.32 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.19 | 0.96px | `--text-heading-lg` |
+| display | — | — | 68px | 1.11 | 1.36px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

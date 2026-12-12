@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 FeedHive uses an airy productivity-workspace language: a near-white lavender canvas (#f3f5ff), crisp white cards floating on top, and a single confident blue-violet accent (#4457ff) that makes actions feel switched on without ever dominating. Typography relies entirely on one custom geometric sans (Thicccboi) at generous sizes — 60px displays, 16px body — giving every screen a calm, modern cadence. Surfaces are flat and mostly shadowless; the one signature blue-tinted glow is reserved for the product mockup hero, never for ordinary cards. The system treats color as punctuation: pages stay 95% achromatic, and the brand violet appears only on filled CTAs, the gradient text accent, floating social-media decorations, and the AI chat orb.
 
 ## Tokens — Colors
@@ -31,17 +33,17 @@ FeedHive uses an airy productivity-workspace language: a near-white lavender can
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.57 | — | `--text-body-sm` |
-| body | 16px | 1.56 | — | `--text-body` |
-| body-lg | 18px | 1.56 | — | `--text-body-lg` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 36px | 1.25 | — | `--text-heading` |
-| heading-lg | 44px | 1.11 | — | `--text-heading-lg` |
-| display | 60px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.56 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.56 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.25 | — | `--text-heading` |
+| heading-lg | — | — | 44px | 1.11 | — | `--text-heading-lg` |
+| display | — | — | 60px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

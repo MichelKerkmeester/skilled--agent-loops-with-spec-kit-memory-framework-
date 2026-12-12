@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Readymag is a designer's editorial playground: a white-canvas product shell wrapped around an unmistakably bold, magazine-grade visual identity. The interface stays restrained — pure white background, near-black text, hairline borders — so the real work happens in feature blocks painted in saturated solid panels (electric violet, cobalt blue, ember orange, pure black, signal yellow). Typography carries enormous personality: a custom geometric display face at 30–80px with aggressively tight negative tracking does the heavy lifting for headlines, while a quieter workhorse sans handles body and UI. Components feel hand-set rather than templated — pill-shaped CTAs, thick section margins, and card surfaces that confidently fill their panels with color instead of nudging content forward with elevation. The result reads less like SaaS and more like a creative agency's homepage.
 
 ## Tokens — Colors
@@ -78,16 +80,16 @@ Readymag is a designer's editorial playground: a white-canvas product shell wrap
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1 | -0.168px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.35px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.048px | `--text-body` |
-| subheading | 18px | 2.67 | -0.486px | `--text-subheading` |
-| heading-sm | 30px | 2.7 | -1.32px | `--text-heading-sm` |
-| heading | 32px | 1.83 | -1.6px | `--text-heading` |
-| heading-lg | 40px | 1.43 | -2.12px | `--text-heading-lg` |
-| display | 80px | 0.88 | -5.36px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1 | -0.168px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.048px | `--text-body` |
+| subheading | — | — | 18px | 2.67 | -0.486px | `--text-subheading` |
+| heading-sm | — | — | 30px | 2.7 | -1.32px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.83 | -1.6px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.43 | -2.12px | `--text-heading-lg` |
+| display | — | — | 80px | 0.88 | -5.36px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

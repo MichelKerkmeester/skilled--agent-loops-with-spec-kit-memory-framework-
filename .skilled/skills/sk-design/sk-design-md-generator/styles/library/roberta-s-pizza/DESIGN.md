@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Roberta's runs on a near-monochromatic system anchored by white canvas and charcoal type, with vivid red deployed as a single loud punctuation color for primary actions, social-proof walls, and signature brand moments. The type system pairs a quirky tracked-out sans (Offset TM) for body, UI labels, and most controls with a condensed display face (Borensa) that takes over at 80–120px for headlines that shout from full-bleed sections. Layouts are unapologetically full-bleed: a video hero, a red 'Get Social' wall, a centered text-and-CTA stack — with content rhythm set by generous vertical breathing room and a decorative vocabulary of checkered borders, star bands, polaroid frames, and hand-drawn skull and pizza-slice iconography borrowed from Italian-American diner signage and zine culture. Buttons sit flat without elevation on the filled state; the only shadow in the system is a hard, 4px-offset drop on secondary links, deliberately retro rather than soft-modern.
 
 ## Tokens — Colors
@@ -35,16 +37,16 @@ Roberta's runs on a near-monochromatic system anchored by white canvas and charc
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | 0.56px | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 20px | 1.5 | 0.8px | `--text-body` |
-| subheading | 24px | 1.3 | 0.96px | `--text-subheading` |
-| heading-sm | 34px | 1.25 | 1.36px | `--text-heading-sm` |
-| heading | 54px | 1.25 | 2.16px | `--text-heading` |
-| heading-lg | 80px | 1.1 | 3.2px | `--text-heading-lg` |
-| display | 120px | 0.88 | -2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 0.56px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 20px | 1.5 | 0.8px | `--text-body` |
+| subheading | — | — | 24px | 1.3 | 0.96px | `--text-subheading` |
+| heading-sm | — | — | 34px | 1.25 | 1.36px | `--text-heading-sm` |
+| heading | — | — | 54px | 1.25 | 2.16px | `--text-heading` |
+| heading-lg | — | — | 80px | 1.1 | 3.2px | `--text-heading-lg` |
+| display | — | — | 120px | 0.88 | -2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

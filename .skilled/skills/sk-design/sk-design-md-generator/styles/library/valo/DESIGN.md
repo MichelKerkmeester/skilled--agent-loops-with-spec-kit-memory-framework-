@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Valo runs on a noir observatory aesthetic: deep-black canvas, a single custom serif-less voice at whisper weight (300), and one luminous blue-teal-violet gradient used as deliberate punctuation rather than decoration. Typography does the heavy lifting — 100px display headlines with tight negative tracking feel like illuminated ink on obsidian, while the rest of the interface stays nearly invisible. The gradient appears in exactly three roles: a single accent word inside a headline, a thin floating ring/torus visual, and a wash at the page foot — never as a button fill or panel background. Components are flat, hairline-bordered, and borderless where possible; interaction is signaled by circular arrow buttons and numbered sequencing, not by color or shadow. Every screen should feel like a page torn from a dark scientific monograph: quiet, confident, with one moment of light.
 
 ## Tokens — Colors
@@ -30,15 +32,15 @@ Valo runs on a noir observatory aesthetic: deep-black canvas, a single custom se
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 1px | `--text-caption` |
-| body | 15px | 1.63 | — | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.31px | `--text-heading-sm` |
-| heading | 38px | 1.2 | -0.49px | `--text-heading` |
-| heading-lg | 60px | 1.2 | -0.78px | `--text-heading-lg` |
-| display | 100px | 1 | -2.7px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 1px | `--text-caption` |
+| body | — | — | 15px | 1.63 | — | `--text-body` |
+| subheading | — | — | 18px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.31px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.2 | -0.49px | `--text-heading` |
+| heading-lg | — | — | 60px | 1.2 | -0.78px | `--text-heading-lg` |
+| display | — | — | 100px | 1 | -2.7px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Art+Commerce is a quiet editorial gallery on bone paper: a near-monochrome canvas where large-format commissioned photography and magazine covers become the entire visual system. The type pairing is the signature — Adobe Garamond in weight 400 whispers editorial luxury while Akzidenz Grotesk in small, widely-tracked uppercase provides mechanical, gallery-label clarity. There is no brand color, no gradient, no shadow, no radius; hierarchy is built from a single black ink, generous white space, and a disciplined 56px display line. Density is sparse and the page breathes like an art book spread — images sit full-bleed, metadata hovers in tiny tracked caps at the edges, and every UI element defers to the artwork.
 
 ## Tokens — Colors
@@ -33,12 +35,12 @@ Art+Commerce is a quiet editorial gallery on bone paper: a near-monochrome canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1 | 0.33px | `--text-micro` |
-| body | 16px | 1.3 | -0.29px | `--text-body` |
-| subheading | 20px | 1.3 | -0.36px | `--text-subheading` |
-| display | 56px | 1.1 | -1px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1 | 0.33px | `--text-micro` |
+| body | — | — | 16px | 1.3 | -0.29px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.36px | `--text-subheading` |
+| display | — | — | 56px | 1.1 | -1px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

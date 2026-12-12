@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Gamma uses a gallery-frame design language: the interface is nearly invisible (near-black text on white with cool gray hairlines) so the digital artworks become the only source of color. The custom Gamma Sans Display is a neo-grotesque with weights at 300/400/600 that whisper rather than shout, and the 999px pill radius on interactive elements contrasts deliberately with the sharp 4px corners on artwork thumbnails. Cards are flat with no elevation or shadow — everything sits on one plane, like prints hung flush against a museum wall. The grid is a 2-column row of oversized featured drops, then a compact numbered list for the rest, letting the hierarchy be carried entirely by image size rather than color or depth.
 
 ## Tokens — Colors
@@ -29,18 +31,18 @@ Gamma uses a gallery-frame design language: the interface is nearly invisible (n
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 1.43 | 0.02px | `--text-micro` |
-| caption | 14px | 1.43 | 0.01px | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.33 | — | `--text-body` |
-| subheading | 20px | 1.33 | -0.005px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.01px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.01px | `--text-heading` |
-| heading-lg | 40px | 1.17 | -0.02px | `--text-heading-lg` |
-| display | 48px | 1.15 | -0.02px | `--text-display` |
-| hero | 72px | 1.15 | -0.05px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 1.43 | 0.02px | `--text-micro` |
+| caption | — | — | 14px | 1.43 | 0.01px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 1.33 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.33 | -0.005px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.01px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.01px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.17 | -0.02px | `--text-heading-lg` |
+| display | — | — | 48px | 1.15 | -0.02px | `--text-display` |
+| hero | — | — | 72px | 1.15 | -0.05px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -248,8 +250,10 @@ One gradient only: the Blush-to-Violet wash (168.57deg, #ffffff → #fbf0ed → 
   --tracking-caption: 0.01px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.33;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.005px;
@@ -343,8 +347,10 @@ One gradient only: the Blush-to-Violet wash (168.57deg, #ffffff → #fbf0ed → 
   --tracking-caption: 0.01px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.33;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.005px;

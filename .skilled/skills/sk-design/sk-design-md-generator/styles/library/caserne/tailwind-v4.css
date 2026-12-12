@@ -12,6 +12,7 @@
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.29;
+  --tracking-caption: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

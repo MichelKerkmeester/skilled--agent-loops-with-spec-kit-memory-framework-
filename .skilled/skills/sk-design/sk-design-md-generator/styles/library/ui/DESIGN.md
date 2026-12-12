@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 shadcn/ui is a monochromatic design-system workshop: pure white canvas, soft warm-gray surfaces, and large-radius cards floating on hairline borders. The interface is almost entirely achromatic — black text, white surfaces, gray secondary tones — with a single destructive red reserved for error states and nothing else. Typography leans on Geist's geometric neutrality with tight letter-spacing on display sizes, creating a quiet, code-adjacent feel that reads as developer infrastructure rather than consumer product.
 
 ## Tokens — Colors
@@ -31,16 +33,16 @@ shadcn/ui is a monochromatic design-system workshop: pure white canvas, soft war
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 0.6px | `--text-caption` |
-| body | 14px | 1.43 | — | `--text-body` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| subheading | 18px | 1.56 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.6px | `--text-heading-sm` |
-| heading | 30px | 1.2 | -0.75px | `--text-heading` |
-| heading-lg | 36px | 1.11 | -0.9px | `--text-heading-lg` |
-| display | 48px | 1.1 | -2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0.6px | `--text-caption` |
+| body | — | — | 14px | 1.43 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 18px | 1.56 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | -0.75px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.11 | -0.9px | `--text-heading-lg` |
+| display | — | — | 48px | 1.1 | -2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

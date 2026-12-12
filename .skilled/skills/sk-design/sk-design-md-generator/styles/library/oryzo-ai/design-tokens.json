@@ -54,7 +54,8 @@
         "fontFamily": "Arial",
         "fontSize": "8px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 8px"
@@ -64,7 +65,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -74,7 +76,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -84,7 +87,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -94,7 +98,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -104,7 +109,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -114,7 +120,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -124,7 +131,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 4
+        "lineHeight": 4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -134,7 +142,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -144,7 +153,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -154,7 +164,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -164,7 +175,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -174,7 +186,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -184,7 +197,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1.26
+        "lineHeight": 1.26,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 29px"
@@ -194,7 +208,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "41px",
         "fontWeight": 500,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 41px"
@@ -204,7 +219,8 @@
         "fontFamily": "halyard-display-variable",
         "fontSize": "51px",
         "fontWeight": 500,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 51px"

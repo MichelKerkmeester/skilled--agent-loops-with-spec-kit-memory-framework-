@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Decide AI operates as a midnight intelligence command center — a near-black canvas (Deep Obsidian) where massive display type dominates and a single mint-green accent (#73ffb9) punctuates the silence. The system speaks in two voices: whisper-quiet product cards on a dark surface, and oversized editorial headlines at 110–220px that fill the viewport like a magazine spread. Typography is the entire personality: PP Neue Montreal at display weights with aggressive negative tracking collapses the visual gap between letters, creating geometric solidity at extreme sizes. Components are minimal — pill-radius buttons, thin hairline borders in #e5e7eb, and almost no decoration. Color is rationed: a 2% colorfulness budget means the green accent appears as bars, icons, and rare punctuation rather than full surfaces. Density is comfortable and spacious, with generous vertical gaps and content centered in wide container widths.
 
 ## Tokens — Colors
@@ -28,16 +30,16 @@ Decide AI operates as a midnight intelligence command center — a near-black ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | — | `--text-caption` |
-| body-lg | 17px | 1.62 | — | `--text-body-lg` |
-| subheading | 22px | 1.38 | — | `--text-subheading` |
-| heading-sm | 30px | 1.27 | -0.96px | `--text-heading-sm` |
-| heading | 46px | 1.27 | -1.47px | `--text-heading` |
-| heading-lg | 54px | 1 | -1.73px | `--text-heading-lg` |
-| display | 110px | 1 | -3.96px | `--text-display` |
-| display-xl | 220px | 1 | -7.92px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | — | `--text-caption` |
+| body-lg | — | — | 17px | 1.62 | — | `--text-body-lg` |
+| subheading | — | — | 22px | 1.38 | — | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.27 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 46px | 1.27 | -1.47px | `--text-heading` |
+| heading-lg | — | — | 54px | 1 | -1.73px | `--text-heading-lg` |
+| display | — | — | 110px | 1 | -3.96px | `--text-display` |
+| display-xl | — | — | 220px | 1 | -7.92px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

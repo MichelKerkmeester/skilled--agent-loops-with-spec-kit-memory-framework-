@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A portfolio language built on typographic monumentality: massive Neue Montreal headlines that occupy the full width of the viewport, set against a binary canvas that flips between pure white and pure black across scrolling sections. The system is entirely achromatic — no brand color, no accent, no gradient — and lets scale, weight, and light/dark inversion do all the expressive work. Project imagery overlaps the type rather than sitting beside it, breaking the grid and making the text itself a compositional surface. Everything else is quiet: a two-letter monogram, a single nav word, a hairline scroll cue.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ A portfolio language built on typographic monumentality: massive Neue Montreal h
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.3 | 0.55px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.7px | `--text-body-sm` |
-| body | 18px | 1.4 | 0.9px | `--text-body` |
-| subheading | 27px | 1.3 | 1.35px | `--text-subheading` |
-| heading-sm | 32px | 1.1 | 1.6px | `--text-heading-sm` |
-| heading | 38px | 1.1 | 1.9px | `--text-heading` |
-| heading-lg | 40px | 1.1 | 2px | `--text-heading-lg` |
-| display | 178px | 1 | 8.9px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.3 | 0.55px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.7px | `--text-body-sm` |
+| body | — | — | 18px | 1.4 | 0.9px | `--text-body` |
+| subheading | — | — | 27px | 1.3 | 1.35px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.1 | 1.6px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.1 | 1.9px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | 2px | `--text-heading-lg` |
+| display | — | — | 178px | 1 | 8.9px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

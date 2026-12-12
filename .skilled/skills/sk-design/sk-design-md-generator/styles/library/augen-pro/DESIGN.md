@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Augen Pro operates in a clinical-white void anchored by deep charcoal typography and one precise electric blue. The entire system reads as a high-end consumer tech brand: sparse, weight-350 type, pill-shaped interface elements floating in near-infinite negative space, and zero decorative chrome. Color is rationed — blue appears only as functional borders on links and tags, never as fills, giving the interface a cool, instrument-panel quality. The layout breathes vertically with 90+px section gaps and max-width centering, creating an editorial rhythm that treats every section like a spread.
 
 ## Tokens — Colors
@@ -30,12 +32,12 @@ Augen Pro operates in a clinical-white void anchored by deep charcoal typography
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 12 | -0.2px | `--text-caption` |
-| body | 16px | 19.2 | -0.32px | `--text-body` |
-| subheading | 18px | 21.6 | -0.36px | `--text-subheading` |
-| heading | 27px | 32.4 | -0.54px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 12 | -0.2px | `--text-caption` |
+| body | — | — | 16px | 19.2 | -0.32px | `--text-body` |
+| subheading | — | — | 18px | 21.6 | -0.36px | `--text-subheading` |
+| heading | — | — | 27px | 32.4 | -0.54px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

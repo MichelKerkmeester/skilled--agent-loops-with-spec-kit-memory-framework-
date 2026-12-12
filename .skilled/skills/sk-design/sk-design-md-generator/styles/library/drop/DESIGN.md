@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Drop operates as an editorial-tech hybrid: crisp sans-serif body type (ABC Normal) meets a confident slab-serif display (Ivar Display) that dominates the page at near-poster scale, anchoring an otherwise restrained palette of black, white, and a soft lavender (#b8afda) that recurs as the chromatic signature. The page alternates between near-white surfaces and a black editorial band, with vivid orange and electric yellow reserved as hard punctuation for revenue figures, data callouts, and the new-world narrative. Components lean pill-shaped (1440px radius is ubiquitous for buttons, tags, and nav), card radii cluster between 16-24px, and the system avoids shadows almost entirely — contrast comes from hard color blocks, not elevation. The overall attitude is that of a confident magazine spread that also happens to be a product page.
 
 ## Tokens — Colors
@@ -39,17 +41,17 @@ Drop operates as an editorial-tech hybrid: crisp sans-serif body type (ABC Norma
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.35 | — | `--text-caption` |
-| body-sm | 14px | 1.35 | — | `--text-body-sm` |
-| body | 16px | 1.3 | -0.08px | `--text-body` |
-| subheading | 18px | 1.2 | -0.36px | `--text-subheading` |
-| heading-sm | 22px | 1.15 | -0.66px | `--text-heading-sm` |
-| heading | 30px | 1.1 | -0.87px | `--text-heading` |
-| heading-lg | 48px | 1 | -1.44px | `--text-heading-lg` |
-| display | 75px | 0.9 | -2.48px | `--text-display` |
-| display-xl | 177px | 0.8 | -7.26px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.35 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.35 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.3 | -0.08px | `--text-body` |
+| subheading | — | — | 18px | 1.2 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.15 | -0.66px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.1 | -0.87px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | -1.44px | `--text-heading-lg` |
+| display | — | — | 75px | 0.9 | -2.48px | `--text-display` |
+| display-xl | — | — | 177px | 0.8 | -7.26px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

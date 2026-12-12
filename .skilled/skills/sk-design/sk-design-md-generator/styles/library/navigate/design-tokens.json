@@ -74,7 +74,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "11px",
         "fontWeight": 700,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0.015em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -84,7 +85,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "11px",
         "fontWeight": 700,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 11px"
@@ -94,7 +96,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 11px"
@@ -104,7 +107,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.012em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 11px"
@@ -114,7 +118,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.012em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 11px"
@@ -124,7 +129,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -134,7 +140,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -144,7 +151,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.013em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -154,7 +162,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -164,7 +173,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 0.86
+        "lineHeight": 0.86,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -174,7 +184,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -184,7 +195,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -194,7 +206,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -204,7 +217,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -214,7 +228,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -224,7 +239,8 @@
         "fontFamily": "OldschoolGrotesk",
         "fontSize": "22px",
         "fontWeight": 900,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -234,7 +250,8 @@
         "fontFamily": "OldschoolGrotesk",
         "fontSize": "32px",
         "fontWeight": 800,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -244,7 +261,8 @@
         "fontFamily": "OldschoolGrotesk",
         "fontSize": "36px",
         "fontWeight": 800,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -254,7 +272,8 @@
         "fontFamily": "OldschoolGrotesk",
         "fontSize": "54px",
         "fontWeight": 900,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 54px"
@@ -264,7 +283,8 @@
         "fontFamily": "OldschoolGrotesk",
         "fontSize": "83px",
         "fontWeight": 900,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 83px"
@@ -274,7 +294,8 @@
         "fontFamily": "OldschoolGrotesk",
         "fontSize": "108px",
         "fontWeight": 900,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 108px"
@@ -284,7 +305,8 @@
         "fontFamily": "OldschoolGrotesk",
         "fontSize": "117px",
         "fontWeight": 900,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 117px"
@@ -294,7 +316,8 @@
         "fontFamily": "OldschoolGrotesk",
         "fontSize": "135px",
         "fontWeight": 900,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 135px"
@@ -304,7 +327,8 @@
         "fontFamily": "OldschoolGrotesk",
         "fontSize": "165px",
         "fontWeight": 900,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 165px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Flying Papers operates like a Saturday-morning cartoon printed on thick riso cardstock: a flat muted-violet stage, a small cast of saturated confetti colors, and type so oversized it eats the viewport. The brand voice is loud, cheeky, and unrepentant — it doesn't ask for attention, it takes it. Every screen should feel like a single bold poster: one dominant display headline, one supporting character illustration, one inline action, and generous breathing room. Borders do the heavy lifting instead of shadows; color is used as paint, not data. Surfaces stay flat, edges stay sharp at 6px, and the only soft thing in the system is the 100px pill on the gate button.
 
 ## Tokens — Colors
@@ -59,16 +61,16 @@ Flying Papers operates like a Saturday-morning cartoon printed on thick riso car
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | — | `--text-caption` |
-| body | 16px | 1 | 0.8px | `--text-body` |
-| body-lg | 18px | 0.9 | 0.36px | `--text-body-lg` |
-| subheading | 30px | 0.9 | 0.6px | `--text-subheading` |
-| heading-sm | 100px | 0.9 | 2px | `--text-heading-sm` |
-| heading | 149px | 0.85 | 2.98px | `--text-heading` |
-| heading-lg | 184px | 0.85 | 3.68px | `--text-heading-lg` |
-| display | 341px | 0.8 | 6.82px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | 0px | `--text-caption` |
+| body | — | — | 16px | 1 | 0.8px | `--text-body` |
+| body-lg | — | — | 18px | 0.9 | 0.36px | `--text-body-lg` |
+| subheading | — | — | 30px | 0.9 | 0.6px | `--text-subheading` |
+| heading-sm | — | — | 100px | 0.9 | 2px | `--text-heading-sm` |
+| heading | — | — | 149px | 0.85 | 2.98px | `--text-heading` |
+| heading-lg | — | — | 184px | 0.85 | 3.68px | `--text-heading-lg` |
+| display | — | — | 341px | 0.8 | 6.82px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -260,6 +262,7 @@ Full-bleed poster layouts with no max-width constraint. Each screen is a single 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1;
   --tracking-body: 0.8px;
@@ -347,6 +350,7 @@ Full-bleed poster layouts with no max-width constraint. Each screen is a single 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1;
   --tracking-body: 0.8px;

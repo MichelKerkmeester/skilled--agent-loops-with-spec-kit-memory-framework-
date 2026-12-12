@@ -18,8 +18,10 @@
   /* Typography — Scale */
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.2px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Flim's design language is a creative-tool's analog workspace: a vast light-gray canvas etched with a subtle grid, scattered with rounded polaroid-like image cards, and anchored by a single oversized custom wordmark. The system is 99% monochrome — near-black ink on warm light gray paper — with tiny, deliberate splashes of signal green, ember orange, and highlight yellow used as functional punctuation rather than decoration. Typography splits into three voices: a heavy custom display face (Swizzy) for the hero wordmark, a mono micro-typeface (PP Neue Montreal Mono) for navigation, labels, and search placeholders, and system Arial for body. Components feel loose and handmade rather than gridded: pill-shaped search bars, image thumbnails with a 16px radius floating asymmetrically, ghost navigation, and a single hard-edged black button. The grid pattern and scattered image layout evoke a corkboard or lightbox — the visual metaphor of a creative agency's working surface.
 
 ## Tokens — Colors
@@ -46,15 +48,15 @@ Flim's design language is a creative-tool's analog workspace: a vast light-gray 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 12 | 0.72px | `--text-caption` |
-| body-sm | 15px | 15 | 0.9px | `--text-body-sm` |
-| subheading | 21px | 21 | — | `--text-subheading` |
-| heading-sm | 27px | 27 | — | `--text-heading-sm` |
-| heading | 32px | 36 | — | `--text-heading` |
-| heading-lg | 47px | 47 | — | `--text-heading-lg` |
-| display | 125px | 108 | -2.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 12 | 0.72px | `--text-caption` |
+| body-sm | — | — | 15px | 15 | 0.9px | `--text-body-sm` |
+| subheading | — | — | 21px | 21 | — | `--text-subheading` |
+| heading-sm | — | — | 27px | 27 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 36 | — | `--text-heading` |
+| heading-lg | — | — | 47px | 47 | — | `--text-heading-lg` |
+| display | — | — | 125px | 108 | -2.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

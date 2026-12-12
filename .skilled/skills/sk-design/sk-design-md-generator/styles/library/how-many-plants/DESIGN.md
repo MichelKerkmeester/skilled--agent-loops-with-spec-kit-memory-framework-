@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 How Many Plants is a warm botanical editorial — a cream-paper broadside where a single golden-olive hue carries every illustration, banner, and accent. The hero is built from horizontal illustrated shelves in mustard that interlock with oversized display type, turning the page title into a shelf of plant pots, books, and vases. Surfaces are flat and paper-like; shadows are hard 6px offsets in the mustard itself, not soft drops, giving every decorated element the look of a cut-and-paste collage. The palette is ruthlessly small — cream canvas, black ink, one saturated gold, one dusty lavender, one dark teal — and that constraint IS the identity. Typography mixes a chunky geometric display face with a typewriter secondary, so headings feel poster-like while body copy stays intimate and typewritten.
 
 ## Tokens — Colors
@@ -33,14 +35,14 @@ How Many Plants is a warm botanical editorial — a cream-paper broadside where 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.6 | — | `--text-caption` |
-| body | 16px | 1.6 | — | `--text-body` |
-| subheading | 20px | 1.43 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 28px | 1.25 | — | `--text-heading` |
-| heading-lg | 36px | 1.14 | — | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.6 | — | `--text-caption` |
+| body | — | — | 16px | 1.6 | — | `--text-body` |
+| subheading | — | — | 20px | 1.43 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1.25 | — | `--text-heading` |
+| heading-lg | — | — | 36px | 1.14 | — | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 

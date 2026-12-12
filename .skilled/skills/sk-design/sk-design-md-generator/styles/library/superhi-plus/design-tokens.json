@@ -34,7 +34,8 @@
         "fontFamily": "Haas Grot Disp Web",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -44,7 +45,8 @@
         "fontFamily": "Haas Grot Disp Web",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 3.75
+        "lineHeight": 3.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -54,7 +56,8 @@
         "fontFamily": "Haas Grot Disp Web",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -64,7 +67,8 @@
         "fontFamily": "Haas Grot Disp Web",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -74,7 +78,8 @@
         "fontFamily": "Haas Grot Disp Web",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -84,7 +89,8 @@
         "fontFamily": "Haas Grot Disp Web",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -94,7 +100,8 @@
         "fontFamily": "Haas Grot Disp Web",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -104,7 +111,8 @@
         "fontFamily": "Haas Grot Disp Web",
         "fontSize": "42px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 42px"
@@ -114,7 +122,8 @@
         "fontFamily": "Haas Grot Disp Web",
         "fontSize": "56px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"
@@ -124,7 +133,8 @@
         "fontFamily": "Haas Grot Disp Web",
         "fontSize": "85px",
         "fontWeight": 400,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 85px"

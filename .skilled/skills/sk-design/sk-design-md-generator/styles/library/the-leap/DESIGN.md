@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The Leap uses a warm-creator economy visual language: near-white canvas, espresso-brown text instead of black, a single acid lime-yellow CTA that pops against muted surfaces, and serif display headlines paired with a contemporary neo-grotesque body. Decorative pastels (lavender, mint, sky blue, lemon) appear inside product mockups and section washes rather than chrome. Cards are generously rounded (30px), buttons are fully pill-shaped (100px), and the whole system reads approachable and editorial — the opposite of corporate SaaS. The brown-on-cream + lime accent palette signals a brand built for individual creators, not enterprise buyers.
 
 ## Tokens — Colors
@@ -61,15 +63,15 @@ The Leap uses a warm-creator economy visual language: near-white canvas, espress
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | 0.13px | `--text-caption` |
-| body | 16px | 1.5 | 0.13px | `--text-body` |
-| subheading | 20px | 1.2 | 0.16px | `--text-subheading` |
-| heading-sm | 27px | 1.07 | -0.54px | `--text-heading-sm` |
-| heading | 30px | 1.2 | -0.6px | `--text-heading` |
-| heading-lg | 54px | 1.03 | -1.08px | `--text-heading-lg` |
-| display | 70px | 1.03 | -1.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0.13px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.13px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | 0.16px | `--text-subheading` |
+| heading-sm | — | — | 27px | 1.07 | -0.54px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 54px | 1.03 | -1.08px | `--text-heading-lg` |
+| display | — | — | 70px | 1.03 | -1.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

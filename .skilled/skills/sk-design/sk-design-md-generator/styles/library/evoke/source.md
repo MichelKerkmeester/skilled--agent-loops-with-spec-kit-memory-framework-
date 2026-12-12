@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Saturated flat tiles swallowed by a massive black wordmark"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/3c738566-1226-490f-be6f-dc1e9bbe072e.jpg)
 - **Style UUID:** `a69de146-6ff1-4ea8-b4a4-9d182ca2de31`
-- **Captured:** 2026-07-18T08:22:54.350Z
+- **Captured:** 2026-12-12T08:54:05.759Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `evoke-canonical.json`

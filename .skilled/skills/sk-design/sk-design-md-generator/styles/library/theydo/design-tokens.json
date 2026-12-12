@@ -89,7 +89,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -99,7 +100,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -109,7 +111,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -119,7 +122,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -129,7 +133,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -139,7 +144,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "15px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -149,7 +155,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "15px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -159,7 +166,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "15px",
         "fontWeight": 600,
-        "lineHeight": 1.47
+        "lineHeight": 1.47,
+        "letterSpacing": "-0.013em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -169,7 +177,8 @@
         "fontFamily": "Times",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 15px"
@@ -179,7 +188,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 15px"
@@ -189,7 +199,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 15px"
@@ -199,7 +210,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 15px"
@@ -209,7 +221,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -219,7 +232,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -229,7 +243,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step base-10 at 16px"
@@ -239,7 +254,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-11 at 16px"
@@ -249,7 +265,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-12 at 16px"
@@ -259,7 +276,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-13 at 16px"
@@ -269,7 +287,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-14 at 16px"
@@ -279,7 +298,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-15 at 16px"
@@ -289,7 +309,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step base-16 at 16px"
@@ -299,7 +320,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step base-17 at 16px"
@@ -309,7 +331,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-18 at 16px"
@@ -319,7 +342,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.53
+        "lineHeight": 1.53,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -329,7 +353,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 2.12
+        "lineHeight": 2.12,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -339,7 +364,8 @@
         "fontFamily": "DM Sans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -349,7 +375,8 @@
         "fontFamily": "wulkan",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.024em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 19px"
@@ -359,7 +386,8 @@
         "fontFamily": "wulkan",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.029em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -369,7 +397,8 @@
         "fontFamily": "wulkan",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -379,7 +408,8 @@
         "fontFamily": "wulkan",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.19
+        "lineHeight": 1.19,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -389,7 +419,8 @@
         "fontFamily": "wulkan",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.19
+        "lineHeight": 1.19,
+        "letterSpacing": "-0.019em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -399,7 +430,8 @@
         "fontFamily": "wulkan",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "-0.019em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -409,7 +441,8 @@
         "fontFamily": "wulkan",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -419,7 +452,8 @@
         "fontFamily": "wulkan",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 40px"
@@ -429,7 +463,8 @@
         "fontFamily": "wulkan",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.035em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 40px"
@@ -439,7 +474,8 @@
         "fontFamily": "wulkan",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -449,7 +485,8 @@
         "fontFamily": "wulkan",
         "fontSize": "60px",
         "fontWeight": 500,
-        "lineHeight": 0.67
+        "lineHeight": 0.67,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 60px"
@@ -459,7 +496,8 @@
         "fontFamily": "wulkan",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 72px"

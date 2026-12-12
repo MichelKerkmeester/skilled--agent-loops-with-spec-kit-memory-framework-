@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Default operates in a dark control-room language: near-black canvas, hairline borders, and pill-shaped controls that feel calm rather than loud. Typography stays light — weight 400 at 52–64px — so headlines whisper against the matte background instead of shouting. Color is rationed: blue is the only true brand accent (links, active states, highlights, rings), green/red are reserved for success/destructive signals, and neutral fills (off-white #f2f2f2) do the work of primary CTAs. Surfaces stack in subtle elevation jumps (canvas → card → elevated panel) achieved mostly through 0.5px hairlines and inset 1px white-alpha highlights rather than drop shadows. Components are tight, compact, and information-dense — this is infrastructure software, not marketing spectacle.
 
 ## Tokens — Colors
@@ -42,15 +44,15 @@ Default operates in a dark control-room language: near-black canvas, hairline bo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-lg | 14px | 1.43 | -0.32px | `--text-body-lg` |
-| body-xl | 16px | 1.5 | — | `--text-body-xl` |
-| subheading | 18px | 1 | -0.61px | `--text-subheading` |
-| heading | 32px | 1.25 | -0.64px | `--text-heading` |
-| heading-lg | 42px | 1.2 | -0.88px | `--text-heading-lg` |
-| display | 52px | 1 | -1.3px | `--text-display` |
-| display-lg | 64px | 0.94 | -1.28px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-lg | — | — | 14px | 1.43 | -0.32px | `--text-body-lg` |
+| body-xl | — | — | 16px | 1.5 | 0px | `--text-body-xl` |
+| subheading | — | — | 18px | 1 | -0.61px | `--text-subheading` |
+| heading | — | — | 32px | 1.25 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 42px | 1.2 | -0.88px | `--text-heading-lg` |
+| display | — | — | 52px | 1 | -1.3px | `--text-display` |
+| display-lg | — | — | 64px | 0.94 | -1.28px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -293,6 +295,7 @@ Max-width 1080px (67.5rem) centered, with sections that feel full-bleed but cont
   --tracking-body-lg: -0.32px;
   --text-body-xl: 16px;
   --leading-body-xl: 1.5;
+  --tracking-body-xl: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1;
   --tracking-subheading: -0.61px;
@@ -419,6 +422,7 @@ Max-width 1080px (67.5rem) centered, with sections that feel full-bleed but cont
   --tracking-body-lg: -0.32px;
   --text-body-xl: 16px;
   --leading-body-xl: 1.5;
+  --tracking-body-xl: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1;
   --tracking-subheading: -0.61px;

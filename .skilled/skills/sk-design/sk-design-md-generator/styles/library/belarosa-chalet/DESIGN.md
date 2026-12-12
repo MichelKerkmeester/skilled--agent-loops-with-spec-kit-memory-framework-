@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The BelArosa Chalet system channels alpine luxury through a restrained two-color palette: deep mountain teal (#193741) dominates as the signature surface and structural border color, while warm honey gold (#eac486) appears only in the monogram and decorative accents, never as a functional fill. Typography pairs a humanist sans (Avenir) for all UI, navigation, and body text with a transitional serif (ITC Giovanni) exclusively for editorial headlines — this duality is the site's defining signature, creating an editorial-luxury identity where serif moments feel like pull quotes in a travel magazine. Layout alternates between full-bleed dark teal hero sections and warm parchment content bands, using 80px pill-radius outlined buttons and generous 64–80px section gaps to create a slow, breathing rhythm. The design is flat and architectural: no drop shadows, depth communicated entirely through color contrast and hairline borders. The colorfulness of just 5% is intentional — restraint is the luxury signal.
 
 ## Tokens — Colors
@@ -37,17 +39,17 @@ The BelArosa Chalet system channels alpine luxury through a restrained two-color
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 1.5px | `--text-caption` |
-| body-sm | 14px | 1.43 | 2.34px | `--text-body-sm` |
-| body | 16px | 1.4 | 2px | `--text-body` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| heading-sm | 24px | 1.2 | — | `--text-heading-sm` |
-| heading | 28px | 1.2 | — | `--text-heading` |
-| heading-lg | 40px | 1.25 | — | `--text-heading-lg` |
-| display | 48px | 1.2 | — | `--text-display` |
-| display-lg | 64px | 1.1 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 1.5px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 2.34px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | 2px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.25 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.2 | — | `--text-display` |
+| display-lg | — | — | 64px | 1.1 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

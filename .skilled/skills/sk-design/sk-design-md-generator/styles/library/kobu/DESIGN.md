@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Kobu operates as an editorial travel portfolio: a warm cream canvas, almost zero chromatic noise, and photography as the only color. The massive display wordmark KOBU stretches nearly edge-to-edge — the brand name itself is the visual statement, not a logo mark. Everything else recedes: a humanist Gill Sans sets a literary, guidebook tone while Fira Mono handles small uppercase labels that read as printed museum tags. Cards live on the page edge with hairline borders, no shadows, no fills, and 5px-rounded badges floating in the top-left corner of each photograph. The system is deliberately austere — no CTAs, no accent colors, no gradients — so that the architecture and landscapes in the photography become the only expressive element on screen.
 
 ## Tokens — Colors
@@ -43,15 +45,15 @@ Kobu operates as an editorial travel portfolio: a warm cream canvas, almost zero
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| label | 10px | 1.5 | 0.183px | `--text-label` |
-| caption | 12px | 1.43 | 0.167px | `--text-caption` |
-| body-sm | 15px | 1.43 | — | `--text-body-sm` |
-| subheading | 21px | 1.25 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | — | `--text-heading-sm` |
-| heading-lg | 33px | 1.2 | — | `--text-heading-lg` |
-| display | 64px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| label | — | — | 10px | 1.5 | 0.183px | `--text-label` |
+| caption | — | — | 12px | 1.43 | 0.167px | `--text-caption` |
+| body-sm | — | — | 15px | 1.43 | 0px | `--text-body-sm` |
+| subheading | — | — | 21px | 1.25 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | 0px | `--text-heading-sm` |
+| heading-lg | — | — | 33px | 1.2 | 0px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -261,14 +263,19 @@ The surface system is binary: Parchment (#f9f5f2) for the page canvas, Gallery W
   --tracking-caption: 0.167px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.25;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.25;
+  --tracking-heading-sm: 0px;
   --text-heading-lg: 33px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 64px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -340,14 +347,19 @@ The surface system is binary: Parchment (#f9f5f2) for the page canvas, Gallery W
   --tracking-caption: 0.167px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.25;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.25;
+  --tracking-heading-sm: 0px;
   --text-heading-lg: 33px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 64px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

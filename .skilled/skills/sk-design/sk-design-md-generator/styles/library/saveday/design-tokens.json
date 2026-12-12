@@ -69,7 +69,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -79,7 +80,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -89,7 +91,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -99,7 +102,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -109,7 +113,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -119,7 +124,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -129,7 +135,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -139,7 +146,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -149,7 +157,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.018em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -159,7 +168,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -169,7 +179,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -179,7 +190,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.024em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -189,7 +201,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -199,7 +212,8 @@
         "fontFamily": "Phudu",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -209,7 +223,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -219,7 +234,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -229,7 +245,8 @@
         "fontFamily": "Interdisplay",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 24px"
@@ -239,7 +256,8 @@
         "fontFamily": "Phudu",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -249,7 +267,8 @@
         "fontFamily": "Phudu",
         "fontSize": "56px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"
@@ -259,7 +278,8 @@
         "fontFamily": "Phudu",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -269,7 +289,8 @@
         "fontFamily": "Phudu",
         "fontSize": "112px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 112px"

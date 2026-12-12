@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Slash operates in a midnight gallery mode: an almost-black canvas, white type, and a single warm copper accent that functions as editorial punctuation. Display headings are set in Ivy Presto, a high-contrast didone serif used at extreme sizes (up to 88px) — this serif-versus-sans collision is the system's signature, lending financial seriousness without the stockbroker gravitas of traditional banking. The rest of the UI is deliberately quiet: thin borders, pill-shaped controls, compact 16px body text, and barely-there elevation that lets the serif breathe. A single golden gradient (chart line, micro-accents) injects warmth into an otherwise monochrome system, evoking the warm glow of a Bloomberg terminal rendered for a design audience.
 
 ## Tokens — Colors
@@ -45,17 +47,17 @@ Slash operates in a midnight gallery mode: an almost-black canvas, white type, a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 13px | 1 | -0.26px | `--text-eyebrow` |
-| body-xs | 16px | 1.5 | — | `--text-body-xs` |
-| body-sm | 18px | 1.38 | -0.36px | `--text-body-sm` |
-| body | 20px | 1.38 | -0.8px | `--text-body` |
-| subheading | 24px | 1 | -0.31px | `--text-subheading` |
-| heading-sm | 44px | 1.38 | 0.44px | `--text-heading-sm` |
-| heading | 52px | 1.13 | 0.52px | `--text-heading` |
-| heading-lg | 64px | 1.13 | 0.64px | `--text-heading-lg` |
-| display | 88px | 1 | 0.88px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 13px | 1 | -0.26px | `--text-eyebrow` |
+| body-xs | — | — | 16px | 1.5 | 0px | `--text-body-xs` |
+| body-sm | — | — | 18px | 1.38 | -0.36px | `--text-body-sm` |
+| body | — | — | 20px | 1.38 | -0.8px | `--text-body` |
+| subheading | — | — | 24px | 1 | -0.31px | `--text-subheading` |
+| heading-sm | — | — | 44px | 1.38 | 0.44px | `--text-heading-sm` |
+| heading | — | — | 52px | 1.13 | 0.52px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.13 | 0.64px | `--text-heading-lg` |
+| display | — | — | 88px | 1 | 0.88px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -282,6 +284,7 @@ The defining structural choice is the pairing of Ivy Presto (a high-contrast did
   --tracking-eyebrow: -0.26px;
   --text-body-xs: 16px;
   --leading-body-xs: 1.5;
+  --tracking-body-xs: 0px;
   --text-body-sm: 18px;
   --leading-body-sm: 1.38;
   --tracking-body-sm: -0.36px;
@@ -390,6 +393,7 @@ The defining structural choice is the pairing of Ivy Presto (a high-contrast did
   --tracking-eyebrow: -0.26px;
   --text-body-xs: 16px;
   --leading-body-xs: 1.5;
+  --tracking-body-xs: 0px;
   --text-body-sm: 18px;
   --leading-body-sm: 1.38;
   --tracking-body-sm: -0.36px;

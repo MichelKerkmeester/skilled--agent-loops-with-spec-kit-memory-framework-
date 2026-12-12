@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A studio interface that disappears into its own canvas — a vast field of curated 3D objects, printed artifacts, and cultural ephemera floats on a flat gray plate, with the UI reduced to a single pill-shaped nav bar pinned at the visual center. Color is rationed to one vivid lime accent that acts as a highlighter against a near-total monochrome system; every other surface stays quiet so the objects can speak. Typography is locked to a single custom geometric grotesque at medium weight with aggressive negative tracking, giving even short labels a compressed, poster-like authority. Components are minimal by design — pills, circles, and hairline rules — letting the curated imagery carry the page.
 
 ## Tokens — Colors
@@ -29,14 +31,14 @@ A studio interface that disappears into its own canvas — a vast field of curat
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 0.9 | -0.48px | `--text-caption` |
-| body-sm | 14px | 1 | -0.476px | `--text-body-sm` |
-| body | 16px | 1.05 | -0.48px | `--text-body` |
-| subheading | 18px | 1.33 | -0.486px | `--text-subheading` |
-| heading-sm | 20px | 1.33 | -0.48px | `--text-heading-sm` |
-| heading | 22px | 1.43 | -0.528px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 0.9 | -0.48px | `--text-caption` |
+| body-sm | — | — | 14px | 1 | -0.476px | `--text-body-sm` |
+| body | — | — | 16px | 1.05 | -0.48px | `--text-body` |
+| subheading | — | — | 18px | 1.33 | -0.486px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.33 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 22px | 1.43 | -0.528px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

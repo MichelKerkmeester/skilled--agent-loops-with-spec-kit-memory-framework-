@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fiverr operates as a marketplace stage where bright white product surfaces meet dark theatrical backdrops, bound by one vivid signature green that signals trust and transaction. The custom Macan typeface carries an unusually wide weight range — from ultra-light 280 display headlines to bold 700 callouts — with aggressive negative tracking at large sizes pulling the type tight against itself. Pill-shaped controls, 16px-radius cards, and a single soft shadow create a tactile marketplace UI that feels approachable rather than corporate. The dark green (#003912) service category cards function as a secondary brand surface — categories literally sit on green-tinted stages, reinforcing identity through repetition.
 
 ## Tokens — Colors
@@ -31,14 +33,14 @@ Fiverr operates as a marketplace stage where bright white product surfaces meet 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.56 | — | `--text-caption` |
-| body-sm | 14px | 1.57 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.2 | — | `--text-subheading` |
-| heading-lg | 48px | 1.05 | -1.44px | `--text-heading-lg` |
-| display | 72px | 1 | -4.32px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | 400 | 10px | 1.56 | — | `--text-caption` |
+| body-sm | — | 400 | 14px | 1.57 | — | `--text-body-sm` |
+| body | — | 400 | 16px | 1.5 | — | `--text-body` |
+| subheading | — | 600 | 18px | 1.2 | — | `--text-subheading` |
+| heading-lg | — | 400 | 48px | 1.05 | -1.44px | `--text-heading-lg` |
+| display | — | 280 | 72px | 1 | -4.32px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

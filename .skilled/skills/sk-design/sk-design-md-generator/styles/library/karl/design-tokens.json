@@ -44,7 +44,8 @@
         "fontFamily": "Changa One",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -54,7 +55,8 @@
         "fontFamily": "Arial",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -64,7 +66,8 @@
         "fontFamily": "Changa One",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -74,7 +77,8 @@
         "fontFamily": "Changa One",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -84,7 +88,8 @@
         "fontFamily": "Changa One",
         "fontSize": "50px",
         "fontWeight": 400,
-        "lineHeight": 0.72
+        "lineHeight": 0.72,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 50px"
@@ -94,7 +99,8 @@
         "fontFamily": "Changa One",
         "fontSize": "75px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 75px"

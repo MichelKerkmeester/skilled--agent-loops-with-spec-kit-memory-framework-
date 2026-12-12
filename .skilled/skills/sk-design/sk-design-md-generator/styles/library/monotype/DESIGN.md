@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Monotype's design is an editorial type museum on white: the type is the artifact, the chrome recedes. The interface is overwhelmingly monochrome — near-black ink (#1e242c) on paper-white, with hairline gray dividers and a single saturated blue reserved exclusively for conversion. Components are low-elevation and flat: thin 1px borders instead of shadows, modest 8px radii on controls, generous 16-24px internal padding. Typography is the hero: a custom HelveticaNow family handles body, nav, and display, with a -0.02em tracking on bold labels that signals the brand's typographic pedigree. Layout breathes — comfortable 8px base grid, 16px element gaps, wide section spacing — letting featured type specimens and photography carry visual weight without competition from the UI.
 
 ## Tokens — Colors
@@ -64,13 +66,13 @@ Monotype's design is an editorial type museum on white: the type is the artifact
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 11px | 1.45 | — | `--text-micro` |
-| caption | 13px | 1.2 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 26px | 1.2 | — | `--text-subheading` |
-| display | 57px | 1.12 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 11px | 1.45 | 0px | `--text-micro` |
+| caption | — | — | 13px | 1.2 | — | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 26px | 1.2 | — | `--text-subheading` |
+| display | — | — | 57px | 1.12 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -261,6 +263,7 @@ Max-width contained at ~1280px, centered. Top: full-width dark announcement bar,
   /* Typography — Scale */
   --text-micro: 11px;
   --leading-micro: 1.45;
+  --tracking-micro: 0px;
   --text-caption: 13px;
   --leading-caption: 1.2;
   --text-body: 16px;
@@ -336,6 +339,7 @@ Max-width contained at ~1280px, centered. Top: full-width dark announcement bar,
   /* Typography — Scale */
   --text-micro: 11px;
   --leading-micro: 1.45;
+  --tracking-micro: 0px;
   --text-caption: 13px;
   --leading-caption: 1.2;
   --text-body: 16px;

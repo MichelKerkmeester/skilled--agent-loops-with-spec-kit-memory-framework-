@@ -49,7 +49,8 @@
         "fontFamily": "-apple-system",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -59,7 +60,8 @@
         "fontFamily": "monospace",
         "fontSize": "12px",
         "fontWeight": 800,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -69,7 +71,8 @@
         "fontFamily": "-apple-system",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -79,7 +82,8 @@
         "fontFamily": "-apple-system",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -89,7 +93,8 @@
         "fontFamily": "-apple-system",
         "fontSize": "28px",
         "fontWeight": 800,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"

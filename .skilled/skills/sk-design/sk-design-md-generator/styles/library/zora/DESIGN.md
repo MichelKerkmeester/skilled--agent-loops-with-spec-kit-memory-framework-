@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Zora operates as a stark digital gallery: a near-monochrome canvas where only neon-grade color earns screen space. The interface is ruthlessly compact — 11–17px type, 4–8px gaps, pill-shaped controls — letting the artwork carry visual weight while the chrome recedes. MonumentGrotesk's geometric neutrality, set tight at -0.015em, reads more like UI labels than prose, reinforcing a tool-like, transactional posture. Color appears as deliberate shock: one radioactive green for purchase actions, one hot pink for secondary emphasis, and otherwise pure grayscale. Elevation is suppressed; cards sit flat with hairline edges rather than shadow stacks.
 
 ## Tokens — Colors
@@ -32,13 +34,13 @@ Zora operates as a stark digital gallery: a near-monochrome canvas where only ne
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.25 | — | `--text-caption` |
-| body-sm | 13px | 1.25 | — | `--text-body-sm` |
-| body | 15px | 1.25 | — | `--text-body` |
-| body-lg | 16px | 1.25 | — | `--text-body-lg` |
-| heading-sm | 17px | 1.25 | — | `--text-heading-sm` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.25 | — | `--text-caption` |
+| body-sm | — | — | 13px | 1.25 | — | `--text-body-sm` |
+| body | — | — | 15px | 1.25 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.25 | — | `--text-body-lg` |
+| heading-sm | — | — | 17px | 1.25 | — | `--text-heading-sm` |
 
 ## Tokens — Spacing & Shapes
 

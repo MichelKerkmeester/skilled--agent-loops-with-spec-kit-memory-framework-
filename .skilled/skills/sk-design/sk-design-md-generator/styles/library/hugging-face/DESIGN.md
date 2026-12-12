@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hugging Face operates as a friendly, utilitarian machine-learning workshop: nearly all-white canvas, hairline gray dividers, and compact, data-dense rows that feel like reading a spreadsheet. The brand voice arrives through a single warm yellow emoji logo (🤗) and one dark navy panel per page that acts as a stage for that mascot — everything else stays in grayscale so the yellow never has to compete. Typography is one workhorse humanist sans (Source Sans Pro) carrying the full hierarchy from 10px metadata to 96px display, with IBM Plex Mono punching in only for model names and technical labels. Components are flat, low-elevation, and rounded at a tight 8px — the interface reads more like a research tool than a marketing site, letting the 2M+ models and datasets be the visual content.
 
 ## Tokens — Colors
@@ -40,18 +42,18 @@ Hugging Face operates as a friendly, utilitarian machine-learning workshop: near
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| body-md | 16px | 1.5 | — | `--text-body-md` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 20px | 1.37 | — | `--text-heading-sm` |
-| heading | 24px | 1.33 | — | `--text-heading` |
-| heading-lg | 30px | 1.25 | — | `--text-heading-lg` |
-| display | 48px | 1.2 | — | `--text-display` |
-| display-lg | 60px | 1 | — | `--text-display-lg` |
-| hero | 96px | 1 | — | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | — | `--text-caption` |
+| body | — | — | 14px | 1.5 | — | `--text-body` |
+| body-md | — | — | 16px | 1.5 | — | `--text-body-md` |
+| subheading | — | — | 18px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.37 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.33 | — | `--text-heading` |
+| heading-lg | — | — | 30px | 1.25 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.2 | — | `--text-display` |
+| display-lg | — | — | 60px | 1 | — | `--text-display-lg` |
+| hero | — | — | 96px | 1 | — | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

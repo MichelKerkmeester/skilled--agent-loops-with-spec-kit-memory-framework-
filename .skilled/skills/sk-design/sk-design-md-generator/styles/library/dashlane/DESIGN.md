@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dashlane is a dark, warm-toned security interface — a near-black cocoa canvas (#200f0a) with subtle plum depth, where mint (#a2f6f5) pierces the surface like a keyhole glow and violet (#858df9) plays the second voice. The system is built on one custom sans (Saans) that uses weight 300 for headlines and 500 for UI — a deliberate two-weight conversation that lets massive statistics whisper rather than shout. Surfaces sit on a warm scale from cocoa to deep aubergine, separated by hairline borders in muted beige (#e3ccc0) rather than cold grays. Components are pill-shaped for actions and 8px-rounded for cards; buttons feel like physical keys (9999px), never rectangles. The overall mood is 'midnight vault with a single lit doorway' — confident, restrained, with color appearing as small functional punctuation against an otherwise matte dark workspace.
 
 ## Tokens — Colors
@@ -42,17 +44,17 @@ Dashlane is a dark, warm-toned security interface — a near-black cocoa canvas 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.24px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.16px | `--text-body` |
-| subheading | 18px | 1.5 | 0.18px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | 0.28px | `--text-heading-sm` |
-| heading | 36px | 1.17 | 0.36px | `--text-heading` |
-| heading-lg | 48px | 1.17 | 0.48px | `--text-heading-lg` |
-| display | 72px | 1.1 | 0.72px | `--text-display` |
-| display-xl | 100px | 1.1 | 1px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 0.18px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | 0.28px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.17 | 0.36px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.17 | 0.48px | `--text-heading-lg` |
+| display | — | — | 72px | 1.1 | 0.72px | `--text-display` |
+| display-xl | — | — | 100px | 1.1 | 1px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

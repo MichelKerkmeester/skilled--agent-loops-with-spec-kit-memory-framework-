@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Clyde treats product protection as luxury editorial: a near-black canvas dominates every section, warm cream (#f6f6f4) carries all text and hairline borders, and a single yellow-to-orange-to-purple gradient appears only inside 3D abstract shapes and product accents. Display headlines at 80–125px in Recoleta serif create magazine-cover scale, while Oldschool Grotesk at 300/400 handles all UI and body copy at a measured, compact rhythm. The palette is 99% achromatic — buttons are dark fills or cream-outlined pills, never chromatic, and surfaces separate through tonal contrast and hairline borders rather than shadows.
 
 ## Tokens — Colors
@@ -46,15 +48,15 @@ Clyde treats product protection as luxury editorial: a near-black canvas dominat
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 15px | 1.6 | 0.15px | `--text-body-sm` |
-| body-lg | 21px | 1.3 | -0.42px | `--text-body-lg` |
-| subheading | 36px | 1.1 | -0.36px | `--text-subheading` |
-| heading-sm | 47px | 1.1 | -0.94px | `--text-heading-sm` |
-| heading | 61px | 1.1 | -1.22px | `--text-heading` |
-| heading-lg | 80px | 1 | -2.4px | `--text-heading-lg` |
-| display | 125px | 1 | -3.75px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 15px | 1.6 | 0.15px | `--text-body-sm` |
+| body-lg | — | — | 21px | 1.3 | -0.42px | `--text-body-lg` |
+| subheading | — | — | 36px | 1.1 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 47px | 1.1 | -0.94px | `--text-heading-sm` |
+| heading | — | — | 61px | 1.1 | -1.22px | `--text-heading` |
+| heading-lg | — | — | 80px | 1 | -2.4px | `--text-heading-lg` |
+| display | — | — | 125px | 1 | -3.75px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

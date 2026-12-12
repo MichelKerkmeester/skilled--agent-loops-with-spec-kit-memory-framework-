@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Attio uses an editorial SaaS language: near-white canvas, near-black type, and one vivid cobalt accent (#266df0) that does the talking while everything else stays quiet. The type stack is a deliberate three-voice system — Inter for UI, InterDisplay for marketing headlines at weight 600 with tight tracking, and TiemposText (serif) for testimonial/pull-quote moments that need warmth and human weight. Components feel light and precise: 7px and 12px radii, hairline borders, blue-tinted shadows at very low opacity, and ghost/outline buttons that defer to the primary filled dark action. Layout breathes — generous vertical rhythm with a 1440px max-width — but density is compact within cards and lists. The signature move is restraint: the same monochrome restraint you'd see in a financial publication, punctuated by exactly one chromatic moment per screen.
 
 ## Tokens — Colors
@@ -62,15 +64,15 @@ Attio uses an editorial SaaS language: near-white canvas, near-black type, and o
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.42 | -0.22px | `--text-caption` |
-| body-lg | 16px | 1.38 | -0.16px | `--text-body-lg` |
-| subheading | 20px | 1.3 | -0.2px | `--text-subheading` |
-| heading-sm | 32px | 1.19 | -0.32px | `--text-heading-sm` |
-| heading | 40px | 1.1 | -0.4px | `--text-heading` |
-| heading-lg | 56px | 1.07 | -0.84px | `--text-heading-lg` |
-| display | 64px | 1 | -1.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.42 | -0.22px | `--text-caption` |
+| body-lg | — | — | 16px | 1.38 | -0.16px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.3 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.19 | -0.32px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.1 | -0.4px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.07 | -0.84px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -1.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

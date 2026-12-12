@@ -3,7 +3,7 @@
   "uuid": "297f65f7-0fbd-4521-ab91-a5f6e17175d9",
   "name": "Electronic Materials Office®",
   "northStar": "Incandescent ember in a charcoal gallery",
-  "capturedAt": "2026-07-18T07:30:01.916Z",
+  "capturedAt": "2026-12-12T08:08:00.829Z",
   "meta": {
     "url": "https://electronicmaterialsoffice.com",
     "siteName": "Electronic Materials Office®",
@@ -295,7 +295,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$2b"
+        "content": "$2e"
       }
     ],
     "elevationPhilosophy": "Shadow is reserved for two moments only: the orange CTA and its white ghost sibling. Every other surface sits flat against the charcoal canvas, defined by 1px #9d9d9d or #ffffff borders rather than depth. The halo shadows on the buttons aren't really 'elevation' — they're lighting, treating each button like a small lamp placed in the gallery."
@@ -1081,5 +1081,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/f76b49b5-559e-45d0-897b-7122d8b439de.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/959c68f5-9618-4d51-94b9-6182c40d6474.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/297f65f7-0fbd-4521-ab91-a5f6e17175d9#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Electronic Materials Office® design system\",\"item\":\"https://styles.refero.design/style/297f65f7-0fbd-4521-ab91-a5f6e17175d9\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/297f65f7-0fbd-4521-ab91-a5f6e17175d9#style-reference\",\"name\":\"Electronic Materials Office® design system reference\",\"headline\":\"Electronic Materials Office® design system | Refero Styles\",\"description\":\"Explore Electronic Materials Office®'s dark E-commerce design system: Studio Charcoal #202020, Bone White #ffffff colors, GT-Flexa, Tobias-light typography,...\",\"url\":\"https://styles.refero.design/style/297f65f7-0fbd-4521-ab91-a5f6e17175d9\",\"mainEntityOfPage\":\"https://styles.refero.design/style/297f65f7-0fbd-4521-ab91-a5f6e17175d9\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Electronic Materials Office®\",\"url\":\"https://electronicmaterialsoffice.com\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/297f65f7-0fbd-4521-ab91-a5f6e17175d9#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/959c68f5-9618-4d51-94b9-6182c40d6474.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/959c68f5-9618-4d51-94b9-6182c40d6474.jpg\",\"caption\":\"Screenshot of Electronic Materials Office®\"},\"image\":\"https://images.refero.design/styles/refero.design/image/959c68f5-9618-4d51-94b9-6182c40d6474.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Electronic Materials Office® design system\",\"Electronic Materials Office® website design\",\"Electronic Materials Office® colors\",\"Electronic Materials Office® typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"E-commerce design system\",\"Studio Charcoal\",\"Bone White\",\"Ash Gray\",\"Mid Felt\",\"GT-Flexa\",\"Tobias-light\",\"Times\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Electronic Materials Office® design system\"},{\"@type\":\"Thing\",\"name\":\"Electronic Materials Office® website design\"},{\"@type\":\"Thing\",\"name\":\"Electronic Materials Office® colors\"},{\"@type\":\"Thing\",\"name\":\"Electronic Materials Office® typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"E-commerce design system\"}],\"datePublished\":\"2026-04-30T01:28:50.412Z\",\"dateModified\":\"2026-04-30T01:28:50.412Z\"}]}"
+  "agentPromptGuide": null
 }

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Amie feels like a well-lit productivity workspace — bright white surfaces, almost clinical in their restraint, punctuated by a single electric sky-blue (#11a8ff) that fires only when action is required. The page is overwhelmingly neutral — 98% achromatic — making every chromatic moment (the amber highlight on 'without a bot', the green calendar icon, the violet tag) feel intentional rather than decorative. Inter at tight negative letter-spacing (-0.025em at display sizes) condenses headlines into confident blocks without weight extremes — weight 700 at 56px reads assertive but not aggressive. Cards use hairline 1px borders via layered near-invisible shadows rather than visible strokes, giving product UI previews the appearance of floating slightly off the page. The ghost 'Request a demo' button beside the filled CTA creates a paired choice architecture that recurs throughout the page.
 
 ## Tokens — Colors
@@ -43,13 +45,13 @@ Amie feels like a well-lit productivity workspace — bright white surfaces, alm
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body | 14px | 1.75 | — | `--text-body` |
-| heading-sm | 20px | 1.4 | — | `--text-heading-sm` |
-| heading | 40px | 1.14 | -0.48px | `--text-heading` |
-| display | 56px | 1 | -1.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body | — | — | 14px | 1.75 | — | `--text-body` |
+| heading-sm | — | — | 20px | 1.4 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1.14 | -0.48px | `--text-heading` |
+| display | — | — | 56px | 1 | -1.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Grammarly's design system reads like a considered editorial workspace: a near-white canvas, confident dark typography, and a single deep teal that signals action. The custom display face 'matter' (weight 670) carries a compressed, geometric authority at large sizes, while 'Glyph' handles body copy with a quieter, humanist warmth. Components are restrained — 8px corners, hairline borders, ghost controls, minimal elevation — letting the teal CTA and the occasional dark enterprise band do the emotional work. Surfaces are flat and paper-like; shadows are nearly absent. The palette is 90%+ achromatic, with teal appearing as functional punctuation for buttons, links, active states, and full-bleed brand sections.
 
 ## Tokens — Colors
@@ -61,16 +63,16 @@ Grammarly's design system reads like a considered editorial workspace: a near-wh
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.45 | — | `--text-caption` |
-| body-sm | 14px | 1.45 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| heading-sm | 22px | 1.2 | — | `--text-heading-sm` |
-| heading | 36px | 1.12 | -0.36px | `--text-heading` |
-| heading-lg | 46px | 1.11 | -0.46px | `--text-heading-lg` |
-| display | 52px | 1.09 | -0.52px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.45 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.45 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.25 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.12 | -0.36px | `--text-heading` |
+| heading-lg | — | — | 46px | 1.11 | -0.46px | `--text-heading-lg` |
+| display | — | — | 52px | 1.09 | -0.52px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

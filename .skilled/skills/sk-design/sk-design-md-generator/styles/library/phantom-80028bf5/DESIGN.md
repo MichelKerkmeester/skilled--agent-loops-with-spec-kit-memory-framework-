@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Phantom uses a whisper-thin custom typeface (Phantom, weight 350/400) and a dual-violet color world to make a crypto wallet feel like a friendly product, not a trading terminal. The page alternates between pale lavender surfaces and deep midnight-violet sections, with the brand ghost mascot acting as the only character in the system. Every interactive element is aggressively rounded — pills at 100px, large buttons at 32px, hero panels at 24px — giving the entire interface a soft, inflated quality. The signature shadow is not gray but brand-tinted violet (#e2dffe at 0px 0px 4px), making even small elevations feel on-brand. Type is set tight (-0.025em) and large, with display lines at 80–96px that read as quiet rather than loud because of the low weight.
 
 ## Tokens — Colors
@@ -34,15 +36,15 @@ Phantom uses a whisper-thin custom typeface (Phantom, weight 350/400) and a dual
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.35 | -0.325px | `--text-caption` |
-| body-sm | 15px | 1.4 | -0.375px | `--text-body-sm` |
-| subheading | 20px | 1.25 | -0.5px | `--text-subheading` |
-| heading-sm | 24px | 1.21 | -0.6px | `--text-heading-sm` |
-| heading | 30px | 1.25 | -0.75px | `--text-heading` |
-| heading-lg | 64px | 1.1 | -1.6px | `--text-heading-lg` |
-| display | 80px | 1 | -2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.35 | -0.325px | `--text-caption` |
+| body-sm | — | — | 15px | 1.4 | -0.375px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.25 | -0.5px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.21 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.25 | -0.75px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.1 | -1.6px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hims App operates as a calm, monochrome wellness interface where one violet accent does all the emotional work against an otherwise achromatic canvas. The system is built for breath: oversized type in a custom geometric sans (sofia), generously rounded surfaces (30–52px radii), and long-spread soft shadows that make cards appear to float rather than sit. The hero is photographic and intimate — a hand holding a phone, product color bleeding into real skin — but the surrounding UI stays austere: white canvas, black type, hairline borders. Violet #5d48db is reserved almost exclusively for headlines and occasional borders, never for filled buttons. Components feel like printed editorial spreads: large negative space, no decorative gradients in chrome, and a single type family carrying every weight of meaning.
 
 ## Tokens — Colors
@@ -31,16 +33,16 @@ Hims App operates as a calm, monochrome wellness interface where one violet acce
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.67 | -0.012px | `--text-caption` |
-| body-sm | 16px | 1.43 | -0.012px | `--text-body-sm` |
-| body | 18px | 1.33 | -0.012px | `--text-body` |
-| subheading | 20px | 1.25 | -0.012px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -0.017px | `--text-heading-sm` |
-| heading | 44px | 1.15 | -0.017px | `--text-heading` |
-| heading-lg | 84px | 1.1 | -0.017px | `--text-heading-lg` |
-| display | 141px | 1.04 | -0.047px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.67 | -0.012px | `--text-caption` |
+| body-sm | — | — | 16px | 1.43 | -0.012px | `--text-body-sm` |
+| body | — | — | 18px | 1.33 | -0.012px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | -0.012px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -0.017px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.15 | -0.017px | `--text-heading` |
+| heading-lg | — | — | 84px | 1.1 | -0.017px | `--text-heading-lg` |
+| display | — | — | 141px | 1.04 | -0.047px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Patch uses a loud, electric-blue blueprint aesthetic: a vivid indigo canvas (#1f00ff) alternates with stark white cards, and every interface element either lives inside a crisp hairline border or against the full-bleed blue. Typography is aggressive and condensed — PP Right at weight 800 with sub-1.0 line heights makes headlines feel architectural rather than friendly, while Archivo keeps body text quiet and functional. A single warm orange (#ff622b) punctures the blue/white duopoly as the only fill color used for primary actions. Hand-drawn line illustrations (sketchy people, objects) sit centered inside white cards, reinforcing a 'marketing blueprint' mood. The overall feel is a confident, slightly retro-tech agency identity — medical marketing pitched as engineering, not healthcare.
 
 ## Tokens — Colors
@@ -38,16 +40,16 @@ Patch uses a loud, electric-blue blueprint aesthetic: a vivid indigo canvas (#1f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 17px | 1.4 | — | `--text-body` |
-| subheading | 24px | 1.2 | — | `--text-subheading` |
-| heading-sm | 38px | 0.94 | — | `--text-heading-sm` |
-| heading | 62px | 0.9 | — | `--text-heading` |
-| heading-lg | 90px | 0.86 | — | `--text-heading-lg` |
-| display | 133px | 0.85 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 17px | 1.4 | — | `--text-body` |
+| subheading | — | — | 24px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 38px | 0.94 | — | `--text-heading-sm` |
+| heading | — | — | 62px | 0.9 | — | `--text-heading` |
+| heading-lg | — | — | 90px | 0.86 | — | `--text-heading-lg` |
+| display | — | — | 133px | 0.85 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

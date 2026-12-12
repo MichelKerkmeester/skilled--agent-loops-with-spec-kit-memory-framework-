@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Infringe operates as a brutalist editorial zine: pure white canvas interrupted by solid black and highlighter-yellow bands, with a single typeface (Archivo Black) that fills entire viewports at 252px or shrinks to 12px captions — nothing in between. The system commits to extremes rather than modulation: every surface is either #ffffff, #000000, or #ffff01, every corner is square, every shadow is absent, every gradient is forbidden. Layouts read as full-bleed magazine spreads — split-screen photography meets type-as-image, with a persistent rotated vertical sidebar anchoring the left edge like a photocopied zine masthead. Color does no decorative work; yellow is a highlighter pen dragged across the page to call out names and sections, never an aesthetic wash.
 
 ## Tokens — Colors
@@ -27,14 +29,14 @@ Infringe operates as a brutalist editorial zine: pure white canvas interrupted b
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.28px | `--text-caption` |
-| body-sm | 16px | 1.2 | 0.37px | `--text-body-sm` |
-| heading-sm | 32px | 1 | -0.99px | `--text-heading-sm` |
-| heading | 48px | 1 | -1.49px | `--text-heading` |
-| heading-lg | 108px | 0.8 | -4.32px | `--text-heading-lg` |
-| display | 252px | 0.8 | -23.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.28px | `--text-caption` |
+| body-sm | — | — | 16px | 1.2 | 0.37px | `--text-body-sm` |
+| heading-sm | — | — | 32px | 1 | -0.99px | `--text-heading-sm` |
+| heading | — | — | 48px | 1 | -1.49px | `--text-heading` |
+| heading-lg | — | — | 108px | 0.8 | -4.32px | `--text-heading-lg` |
+| display | — | — | 252px | 0.8 | -23.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

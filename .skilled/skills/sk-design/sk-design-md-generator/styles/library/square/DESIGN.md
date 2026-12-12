@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Square's design system is a confident, white-canvas fintech language that lets one vivid blue do all the talking. The interface stays nearly monochrome: white surfaces, a soft gray page background, near-black text, and a single Signal Blue (#006aff) that punctuates CTAs, links, and the subscription form. Headlines lean on a geometric custom display face at near-display sizes (50–86px) with tight line-heights and negative tracking, creating a weight-of-restraint authority rather than shouting. Components are flat and minimal — a 4px-cornered filled button, a ghost variant, light-blue tinted feature cards with 24px image radii, and a single hard-edged dark footer band that flips the palette to black with white type and the same blue for the send button. Elevation is essentially absent: a 1px 16% black shadow on buttons is the only depth the system allows.
 
 ## Tokens — Colors
@@ -46,16 +48,16 @@ Square's design system is a confident, white-canvas fintech language that lets o
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.29px | `--text-heading-sm` |
-| heading | 32px | 1.19 | -0.38px | `--text-heading` |
-| heading-lg | 50px | 1.1 | -0.6px | `--text-heading-lg` |
-| display | 62px | 1 | -0.74px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.29px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.19 | -0.38px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.1 | -0.6px | `--text-heading-lg` |
+| display | — | — | 62px | 1 | -0.74px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

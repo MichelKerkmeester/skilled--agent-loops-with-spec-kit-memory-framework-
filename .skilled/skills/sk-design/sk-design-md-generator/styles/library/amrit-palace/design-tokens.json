@@ -59,7 +59,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -69,7 +70,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -79,7 +81,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -89,7 +92,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -99,7 +103,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -109,7 +114,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -119,7 +125,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -129,7 +136,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -139,7 +147,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -149,7 +158,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 13px"
@@ -159,7 +169,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 13px"
@@ -169,7 +180,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -179,7 +191,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -189,7 +202,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -199,7 +213,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-10 at 14px"
@@ -209,7 +224,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -219,7 +235,8 @@
         "fontFamily": "TT Ramillas Variable",
         "fontSize": "22px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.035em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -229,7 +246,8 @@
         "fontFamily": "TT Ramillas Variable",
         "fontSize": "26px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -239,7 +257,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "42px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 42px"
@@ -249,7 +268,8 @@
         "fontFamily": "TT Ramillas Variable",
         "fontSize": "50px",
         "fontWeight": 300,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 50px"
@@ -259,7 +279,8 @@
         "fontFamily": "TT Ramillas Variable",
         "fontSize": "65px",
         "fontWeight": 300,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 65px"
@@ -269,7 +290,8 @@
         "fontFamily": "TT Ramillas Variable",
         "fontSize": "69px",
         "fontWeight": 300,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 69px"
@@ -279,7 +301,8 @@
         "fontFamily": "TT Ramillas Variable",
         "fontSize": "69px",
         "fontWeight": 300,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 69px"
@@ -289,7 +312,8 @@
         "fontFamily": "TT Ramillas Variable",
         "fontSize": "115px",
         "fontWeight": 300,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 115px"
@@ -299,7 +323,8 @@
         "fontFamily": "Satoshi",
         "fontSize": "199px",
         "fontWeight": 500,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 199px"

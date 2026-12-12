@@ -59,7 +59,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -69,7 +70,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "10px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -79,7 +81,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "10px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -89,7 +92,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "10px",
         "fontWeight": 600,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 10px"
@@ -99,7 +103,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "11px",
         "fontWeight": 600,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 11px"
@@ -109,7 +114,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -119,7 +125,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -129,7 +136,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -139,7 +147,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -149,7 +158,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 13px"
@@ -159,7 +169,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 13px"
@@ -169,7 +180,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.08em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -179,7 +191,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "15px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -189,7 +202,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -199,7 +213,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 15px"
@@ -209,7 +224,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 15px"
@@ -219,7 +235,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -229,7 +246,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -239,7 +257,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 29px"
@@ -249,7 +268,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "29px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 29px"
@@ -259,7 +279,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -269,7 +290,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "54px",
         "fontWeight": 500,
-        "lineHeight": 0.93
+        "lineHeight": 0.93,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 54px"
@@ -279,7 +301,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "89px",
         "fontWeight": 500,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 89px"
@@ -289,7 +312,8 @@
         "fontFamily": "VSCO Gothic",
         "fontSize": "98px",
         "fontWeight": 500,
-        "lineHeight": 0.88
+        "lineHeight": 0.88,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 98px"

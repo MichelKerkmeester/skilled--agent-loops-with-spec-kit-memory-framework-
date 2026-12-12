@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Lusion treats its website as a digital sculpture gallery rather than a typical agency portfolio. The entire chrome sits on a cold lavender-tinted off-white (#f0f1fa) that makes pure black Aeonik text feel etched into the canvas, while the 3D renders — vivid electric indigo crosses, polished metal, glass cylinders — supply every drop of chromatic energy. Pill-shaped components at 87–100px radius make the UI feel like physical objects placed on a gallery floor, never card stacks. Shadows are reduced to a 4% whisper; depth and drama come from the 3D content itself, not from UI elevation. Whitespace is generous, navigation is reduced to bare essentials, and the few text links are pure black with the same tight -0.02em tracking as body copy.
 
 ## Tokens — Colors
@@ -30,16 +32,16 @@ Lusion treats its website as a digital sculpture gallery rather than a typical a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.4 | -0.32px | `--text-body` |
-| subheading | 20px | 1.2 | -0.4px | `--text-subheading` |
-| heading-sm | 26px | 1.2 | -0.52px | `--text-heading-sm` |
-| heading | 38px | 1.15 | -0.76px | `--text-heading` |
-| heading-lg | 50px | 1.1 | -1px | `--text-heading-lg` |
-| display | 144px | 0.9 | -2.88px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | -0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.2 | -0.52px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.15 | -0.76px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.1 | -1px | `--text-heading-lg` |
+| display | — | — | 144px | 0.9 | -2.88px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

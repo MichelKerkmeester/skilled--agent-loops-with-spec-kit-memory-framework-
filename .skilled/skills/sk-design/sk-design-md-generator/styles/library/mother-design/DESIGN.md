@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mother Design treats the browser as an editorial broadsheet: near-total monochrome, type doing all the expressive work, structure drawn in 1px ink rules rather than shadows or panels. The single chromatic note — a deep forest green at #306f09 — is so restrained it almost disappears, surfacing only as a near-invisible code-level accent. Display sizes push to 226px, making typography the hero of every screen; supporting text is set in a tight, slightly negative-tracked grotesque that reads as confident, not loud. Components are raw: bordered tabs, unframed thumbnails, vertical hairlines dividing the grid. The Times serif appears as a quiet editorial counterpoint, never as decoration. The result feels like a printed manifesto given a fixed URL — grids of ink on warm gray paper, where restraint IS the visual identity.
 
 ## Tokens — Colors
@@ -43,15 +45,15 @@ Mother Design treats the browser as an editorial broadsheet: near-total monochro
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| heading-sm | 48px | 1.1 | -0.96px | `--text-heading-sm` |
-| heading | 60px | 1 | -1.2px | `--text-heading` |
-| heading-lg | 110px | 1 | -4.4px | `--text-heading-lg` |
-| display | 226px | 1 | -9.04px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| heading-sm | — | — | 48px | 1.1 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 60px | 1 | -1.2px | `--text-heading` |
+| heading-lg | — | — | 110px | 1 | -4.4px | `--text-heading-lg` |
+| display | — | — | 226px | 1 | -9.04px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -239,8 +241,10 @@ Mother Design's UI borrows its logic from print — specifically from broadsheet
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.2;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;
@@ -309,8 +313,10 @@ Mother Design's UI borrows its logic from print — specifically from broadsheet
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.2;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hardworkclub operates as a black-box performance space: the page is a single dark room where cinematic footage plays full-bleed and the only interruptions are a luminous cobalt menu dot and a thin Maligna serif wordmark. The system is aggressively monochrome — pure black canvas, bone-white type, and one electric blue accent that exists solely on the circular nav control. Layout is left-aligned and editorial rather than centered and corporate; cards breathe inside 48px padding with no shadows and almost no visible borders, letting photography carry the visual weight. Typography splits cleanly between a grotesque workhorse (Founders Grotesk) for body and UI labels and a humanist serif (Maligna) that signals craft, warmth, and 'we are not a template' on the hero, logo, and work-card overlays.
 
 ## Tokens — Colors
@@ -34,13 +36,13 @@ Hardworkclub operates as a black-box performance space: the page is a single dar
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.5 | -0.48px | `--text-caption` |
-| body | 18px | 1.5 | -0.54px | `--text-body` |
-| subheading | 22px | 1.2 | -0.66px | `--text-subheading` |
-| heading-sm | 31px | 1.2 | -0.93px | `--text-heading-sm` |
-| display | 61px | 1.1 | -1.83px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.5 | -0.48px | `--text-caption` |
+| body | — | — | 18px | 1.5 | -0.54px | `--text-body` |
+| subheading | — | — | 22px | 1.2 | -0.66px | `--text-subheading` |
+| heading-sm | — | — | 31px | 1.2 | -0.93px | `--text-heading-sm` |
+| display | — | — | 61px | 1.1 | -1.83px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

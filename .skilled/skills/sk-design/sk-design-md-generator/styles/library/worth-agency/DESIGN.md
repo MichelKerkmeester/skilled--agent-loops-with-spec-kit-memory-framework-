@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Worth Agency uses an editorial-gallery language: a single warm blush field introduces the brand, then the page surrenders to white space and type. The only chromatic accent is a vivid vermilion (#eb4726) — it marks the colossal custom wordmark, every link underline, and every arrow, making the entire site feel like one typographic gesture. Components are minimal and pill-shaped; a floating top-center tag is the entire navigation system, and there are no buttons anywhere — only underlined text. The aesthetic is confident restraint at exhibition scale: 400px display next to 16px body, flat color blocking instead of shadows, blush and white alternating like gallery walls.
 
 ## Tokens — Colors
@@ -47,14 +49,14 @@ Worth Agency uses an editorial-gallery language: a single warm blush field intro
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 24 | -0.096px | `--text-body` |
-| subheading | 22px | 32 | -0.132px | `--text-subheading` |
-| heading-sm | 28px | 37 | -0.168px | `--text-heading-sm` |
-| heading | 42px | 54 | -0.252px | `--text-heading` |
-| heading-lg | 52px | 66 | -0.312px | `--text-heading-lg` |
-| display | 400px | 300 | -4.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 24 | -0.096px | `--text-body` |
+| subheading | — | — | 22px | 32 | -0.132px | `--text-subheading` |
+| heading-sm | — | — | 28px | 37 | -0.168px | `--text-heading-sm` |
+| heading | — | — | 42px | 54 | -0.252px | `--text-heading` |
+| heading-lg | — | — | 52px | 66 | -0.312px | `--text-heading-lg` |
+| display | — | — | 400px | 300 | -4.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Made With Gsap is a high-contrast editorial showcase built on a near-monochrome canvas: warm light-gray surfaces against ink-black type at near-architectural scale. A single vivid lime accent (#c9fe6e) acts as the only chromatic note, used sparingly for CTA fills, active borders, and hover states. The visual system is typographically driven — display headlines reach 100-250px with aggressively tight tracking and line-heights under 0.90, letting the words themselves become composition. Cards, dividers, and frames keep radii at 2-12px (nearly sharp), and the page alternates between the light canvas and full-bleed dark demo cards that invert the palette. Everything else is restraint: thin borders, compact spacing, no shadows, no gradients, and one custom geometric grotesk doing all the work.
 
 ## Tokens — Colors
@@ -30,16 +32,16 @@ Made With Gsap is a high-contrast editorial showcase built on a near-monochrome 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | — | `--text-caption` |
-| body-sm | 18px | 1.2 | — | `--text-body-sm` |
-| body | 22px | 1.2 | — | `--text-body` |
-| subheading | 40px | 1.08 | -0.4px | `--text-subheading` |
-| heading-sm | 44px | 1.08 | -0.44px | `--text-heading-sm` |
-| heading | 65px | 1 | -1.3px | `--text-heading` |
-| heading-lg | 100px | 0.9 | -3px | `--text-heading-lg` |
-| display | 250px | 0.8 | -10px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | 0px | `--text-caption` |
+| body-sm | — | — | 18px | 1.2 | 0px | `--text-body-sm` |
+| body | — | — | 22px | 1.2 | 0px | `--text-body` |
+| subheading | — | — | 40px | 1.08 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 44px | 1.08 | -0.44px | `--text-heading-sm` |
+| heading | — | — | 65px | 1 | -1.3px | `--text-heading` |
+| heading-lg | — | — | 100px | 0.9 | -3px | `--text-heading-lg` |
+| display | — | — | 250px | 0.8 | -10px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -235,10 +237,13 @@ The single-font, dual-weight system (LayGrotesk 500 + 700) is deliberately const
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.3;
+  --tracking-caption: 0px;
   --text-body-sm: 18px;
   --leading-body-sm: 1.2;
+  --tracking-body-sm: 0px;
   --text-body: 22px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-subheading: 40px;
   --leading-subheading: 1.08;
   --tracking-subheading: -0.4px;
@@ -316,10 +321,13 @@ The single-font, dual-weight system (LayGrotesk 500 + 700) is deliberately const
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.3;
+  --tracking-caption: 0px;
   --text-body-sm: 18px;
   --leading-body-sm: 1.2;
+  --tracking-body-sm: 0px;
   --text-body: 22px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-subheading: 40px;
   --leading-subheading: 1.08;
   --tracking-subheading: -0.4px;

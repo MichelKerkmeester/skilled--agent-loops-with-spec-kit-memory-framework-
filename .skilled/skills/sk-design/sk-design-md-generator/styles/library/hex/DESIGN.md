@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hex treats its marketing site like a research notebook: a warm cream canvas, a near-black violet ink, and a hand-drawn editorial headline floating above crisp sans-serif body copy. The hero pairs PP Editorial New italic at weight 200 with PP Formula's compressed 800-weight — a tension between literary softness and engineered density that recurs throughout. CTAs are intentionally quiet: thin dark outlines and dark text on white, no filled buttons, no drop-shadows that would shout over the product. Violet-tinted borders and shadows (rgba(71,57,130,0.1)) are the only chromatic warmth on the surface, while product screenshots and data visualizations carry the real color — viridis-style purples, teals, greens, and yellows blooming inside the notebook panels. The site reads as compact, technical, and confident: dense info blocks, 3px micro-radii on controls, and generous breathing room only between sections.
 
 ## Tokens — Colors
@@ -80,16 +82,16 @@ Hex treats its marketing site like a research notebook: a warm cream canvas, a n
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | -0.14px | `--text-caption` |
-| body | 16px | 1.6 | — | `--text-body` |
-| subheading | 20px | 1.3 | -0.7px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | — | `--text-heading-sm` |
-| heading | 26px | 1.2 | -0.65px | `--text-heading` |
-| heading-md | 28px | 1.3 | -0.7px | `--text-heading-md` |
-| heading-lg | 60px | 1.3 | -1.86px | `--text-heading-lg` |
-| display | 78px | 1.3 | -1.87px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | -0.14px | `--text-caption` |
+| body | — | — | 16px | 1.6 | — | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.7px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 26px | 1.2 | -0.65px | `--text-heading` |
+| heading-md | — | — | 28px | 1.3 | -0.7px | `--text-heading-md` |
+| heading-lg | — | — | 60px | 1.3 | -1.86px | `--text-heading-lg` |
+| display | — | — | 78px | 1.3 | -1.87px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

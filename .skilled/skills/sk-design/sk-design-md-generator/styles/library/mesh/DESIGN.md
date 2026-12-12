@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mesh presents a nocturnal editorial workspace: near-black canvas, warm amber glow bleeding up from the lower viewport, and crisp white type that reads like a magazine spread rather than a SaaS dashboard. The voice is confident but quiet — compact, information-dense, with text doing the heavy lifting and color reserved as semantic punctuation. Warm copper (#f2b98b) is the only chromatic accent, and it arrives as outlines and rules rather than fills, so actions feel invited rather than pushed. The interface borrows from print typography: wide-tracked uppercase labels (0.1–0.17em), condensed display faces for hero headlines, and generous line-height on body copy. Surfaces are flat, borders are hairline, and the lone shadow is subtle — depth comes from layering and glow, not drop shadows.
 
 ## Tokens — Colors
@@ -59,16 +61,16 @@ Mesh presents a nocturnal editorial workspace: near-black canvas, warm amber glo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 10px | 1.1 | 1.67px | `--text-eyebrow` |
-| body | 14px | 1.4 | — | `--text-body` |
-| body-lg | 16px | 1.38 | — | `--text-body-lg` |
-| subheading | 18px | 1.35 | — | `--text-subheading` |
-| heading-sm | 20px | 1.33 | — | `--text-heading-sm` |
-| editorial | 22px | 1.55 | — | `--text-editorial` |
-| display | 48px | 1 | — | `--text-display` |
-| display-lg | 64px | 1 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 10px | 1.1 | 1.67px | `--text-eyebrow` |
+| body | — | — | 14px | 1.4 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.38 | — | `--text-body-lg` |
+| subheading | — | — | 18px | 1.35 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.33 | — | `--text-heading-sm` |
+| editorial | — | — | 22px | 1.55 | — | `--text-editorial` |
+| display | — | — | 48px | 1 | — | `--text-display` |
+| display-lg | — | — | 64px | 1 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sonos operates in a deliberate visual void — pure achromatic black, white, and gray with zero chromatic accent. The interface is a frame for photography rather than a canvas of color; lifestyle imagery of people in warm-lit spaces does every emotional job that a brand color would normally carry. Typography is the only voice: aktiv-grotesk at dramatic scale, with display sizes reaching 96px and tight 1.0 line-height creating poster-like headlines that float over full-bleed photography. Components are reduced to their silhouettes — pill-shaped buttons (80px radius), minimal navigation, generous breathing room — letting product photography and large type carry the entire identity. The result is a luxury-electronics aesthetic where restraint signals premium, not austerity.
 
 ## Tokens — Colors
@@ -30,17 +32,17 @@ Sonos operates in a deliberate visual void — pure achromatic black, white, and
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.3 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.5 | — | `--text-body-lg` |
-| subheading | 21px | 1.3 | — | `--text-subheading` |
-| heading-sm | 32px | 1.2 | — | `--text-heading-sm` |
-| heading | 40px | 1.2 | — | `--text-heading` |
-| heading-lg | 48px | 1.2 | — | `--text-heading-lg` |
-| display | 64px | 1 | — | `--text-display` |
-| display-lg | 96px | 1 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.3 | — | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 21px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 64px | 1 | — | `--text-display` |
+| display-lg | — | — | 96px | 1 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

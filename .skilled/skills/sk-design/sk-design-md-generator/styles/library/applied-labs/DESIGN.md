@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Applied Labs reads like a warm, sunlit editorial spread: cream paper backgrounds, near-black ink type, and a single vivid cobalt blue used as quiet punctuation rather than a shout. The visual signature is the contrast between photographic warmth (real people in real light, not illustrations or 3D renders) and restrained, typographically-driven UI chrome. Conversation fragments — translucent chat bubbles, message exchanges, agent replies — float as a design motif across hero and feature sections, making the product's nature legible without explaining it. Dark filled buttons (espresso-black) are the only hard shapes against the otherwise soft, hairline-divided surface stack; the entire system feels like reading a thoughtful magazine rather than scrolling a product page.
 
 ## Tokens — Colors
@@ -40,13 +42,13 @@ Applied Labs reads like a warm, sunlit editorial spread: cream paper backgrounds
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.45 | 0.11px | `--text-caption` |
-| body-lg | 15px | 1.5 | 0.15px | `--text-body-lg` |
-| subheading | 24px | 1.35 | -0.29px | `--text-subheading` |
-| heading | 36px | 1.17 | -0.72px | `--text-heading` |
-| display | 48px | 1.08 | -0.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.45 | 0.11px | `--text-caption` |
+| body-lg | — | — | 15px | 1.5 | 0.15px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.35 | -0.29px | `--text-subheading` |
+| heading | — | — | 36px | 1.17 | -0.72px | `--text-heading` |
+| display | — | — | 48px | 1.08 | -0.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

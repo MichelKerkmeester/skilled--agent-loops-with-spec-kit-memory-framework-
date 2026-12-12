@@ -84,7 +84,8 @@
         "fontFamily": "Inter",
         "fontSize": "9px",
         "fontWeight": 600,
-        "lineHeight": 1.78
+        "lineHeight": 1.78,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 9px"
@@ -94,7 +95,8 @@
         "fontFamily": "Inter",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 2.4
+        "lineHeight": 2.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -104,7 +106,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 2.4
+        "lineHeight": 2.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -114,7 +117,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 11px"
@@ -124,7 +128,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -134,7 +139,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -144,7 +150,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -154,7 +161,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -164,7 +172,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -174,7 +183,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 2.67
+        "lineHeight": 2.67,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 12px"
@@ -184,7 +194,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-11 at 12px"
@@ -194,7 +205,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-12 at 12px"
@@ -204,7 +216,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.83
+        "lineHeight": 1.83,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-13 at 12px"
@@ -214,7 +227,8 @@
         "fontFamily": "Inter",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.54
+        "lineHeight": 1.54,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -224,7 +238,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -234,7 +249,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -244,7 +260,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -254,7 +271,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -264,7 +282,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -274,7 +293,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -284,7 +304,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -294,7 +315,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -304,7 +326,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-10 at 14px"
@@ -314,7 +337,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-11 at 14px"
@@ -324,7 +348,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -334,7 +359,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -344,7 +370,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -354,7 +381,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -364,7 +392,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -374,7 +403,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -384,7 +414,8 @@
         "fontFamily": "Aeonik Pro",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.78
+        "lineHeight": 1.78,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -394,7 +425,8 @@
         "fontFamily": "Aeonik Pro",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -404,7 +436,8 @@
         "fontFamily": "Aeonik Pro",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -414,7 +447,8 @@
         "fontFamily": "Aeonik Pro",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -424,7 +458,8 @@
         "fontFamily": "Aeonik Pro",
         "fontSize": "64px",
         "fontWeight": 500,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -434,7 +469,8 @@
         "fontFamily": "Aeonik Pro",
         "fontSize": "74px",
         "fontWeight": 500,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 74px"

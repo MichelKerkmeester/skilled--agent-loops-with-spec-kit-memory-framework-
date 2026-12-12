@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 mishmash® operates as a paper goods gallery: the chrome (type, borders, buttons, cards) is almost entirely achromatic, letting the saturated product photography carry every color moment. The layout is a compact, image-led grid where large editorial photos do the heavy lifting and UI elements stay quiet, small, and confident. Only two chromatic tokens exist in the interface — a soft butter yellow and a warmer amber — and both appear as small floating punctuation (sale badges, the persistent discount chip) rather than as filled buttons or backgrounds. Type is the only place warmth enters the system: Circular at modest sizes with comfortable line-height, set tight to the grid. The result feels like a curated stationery boutique — restrained shell, vivid contents.
 
 ## Tokens — Colors
@@ -31,16 +33,16 @@ mishmash® operates as a paper goods gallery: the chrome (type, borders, buttons
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| body | 16px | 1.2 | — | `--text-body` |
-| subheading | 18px | 1.2 | — | `--text-subheading` |
-| heading-sm | 20px | 1.2 | — | `--text-heading-sm` |
-| heading | 30px | 1.12 | — | `--text-heading` |
-| heading-lg | 38px | 1.12 | — | `--text-heading-lg` |
-| display | 46px | 1.04 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.2 | — | `--text-body` |
+| subheading | — | — | 18px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.12 | — | `--text-heading` |
+| heading-lg | — | — | 38px | 1.12 | — | `--text-heading-lg` |
+| display | — | — | 46px | 1.04 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

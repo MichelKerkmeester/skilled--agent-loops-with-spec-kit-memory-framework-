@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Symbol Audio is a dark forest-green gallery for handcrafted audio furniture — a velvet wall behind museum-label typography. The entire site is anchored in a single deep evergreen (#1c3c27) that functions simultaneously as canvas, brand, and action border, with cream-bone cards floating on it like exhibition placards. Two custom serifs (Chalet-LondonSixty, Chalet-NewYorkSixty) carry every word of product copy, nav, and body, paired with a sharp geometric sans (SupremeLL-Bold) that exclusively handles display moments and headings — the contrast between rounded serif warmth and cold geometric boldness IS the voice. A single bottom marquee runs continuously, and the hero commits to a display headline so massive it bleeds off both edges of the viewport.
 
 ## Tokens — Colors
@@ -54,14 +56,14 @@ Symbol Audio is a dark forest-green gallery for handcrafted audio furniture — 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.33 | — | `--text-caption` |
-| body | 15px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.33 | — | `--text-subheading` |
-| heading-sm | 34px | 1.25 | -0.68px | `--text-heading-sm` |
-| heading | 52px | 1.13 | -1.04px | `--text-heading` |
-| display | 80px | 1 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.33 | 0px | `--text-caption` |
+| body | — | — | 15px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.33 | — | `--text-subheading` |
+| heading-sm | — | — | 34px | 1.25 | -0.68px | `--text-heading-sm` |
+| heading | — | — | 52px | 1.13 | -1.04px | `--text-heading` |
+| display | — | — | 80px | 1 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -236,6 +238,7 @@ Full-bleed evergreen canvas with no page-max-width container — sections stack 
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.5;
   --text-subheading: 20px;
@@ -309,6 +312,7 @@ Full-bleed evergreen canvas with no page-max-width container — sections stack 
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.5;
   --text-subheading: 20px;

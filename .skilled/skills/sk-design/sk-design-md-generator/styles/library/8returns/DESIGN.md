@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 8returns uses a split-canvas design language: a near-black deep navy hero that opens into a bright, workspace-grade white interior. The visual identity hinges on contrast — a single electric lime (#cfff69) is the only chromatic accent allowed to glow against the dark hero, while the white product surfaces stay neutral, spacious, and almost clinical. Cards float on a cool steel-mist canvas (#eef0f2) with 16px corners, and the only decorative color inside the white sections is a cobalt iris (#6289ff) used sparingly for tags, icons, and highlight chips. Typography is a single geometric sans (roobert) running a tight, slightly positive-tracked scale from 11px captions to 64px displays, with no serif, no mono, no script — one voice across every surface.
 
 ## Tokens — Colors
@@ -31,16 +33,16 @@
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | 0.31px | `--text-caption` |
-| body | 16px | 1.56 | 0.58px | `--text-body` |
-| body-lg | 18px | 1.5 | 0.58px | `--text-body-lg` |
-| subheading | 20px | 1.45 | 0.1px | `--text-subheading` |
-| heading-sm | 26px | 1.27 | 0.1px | `--text-heading-sm` |
-| heading | 48px | 1.16 | 0.1px | `--text-heading` |
-| heading-lg | 56px | 1.12 | 0.1px | `--text-heading-lg` |
-| display | 64px | 1.07 | 0.1px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 0.31px | `--text-caption` |
+| body | — | — | 16px | 1.56 | 0.58px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | 0.58px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.45 | 0.1px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.27 | 0.1px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.16 | 0.1px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.12 | 0.1px | `--text-heading-lg` |
+| display | — | — | 64px | 1.07 | 0.1px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

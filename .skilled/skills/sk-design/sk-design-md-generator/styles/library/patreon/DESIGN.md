@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Patreon is an editorial-monochrome platform: a near-pure white canvas where the only color is photographic. The UI recedes so creator portraits can dominate. The custom 'Oracle' typeface is set in whisper-light weights (250–350) with aggressively tight negative tracking, producing a high-fashion magazine tone rather than a typical SaaS register. Buttons and inputs are pill-shaped (30–45px radii), borders are hairline #1a1a1a, and the single filled action is pure black — no chromatic brand color, no gradients, no decorative tint. The system is deliberately austere: the visual richness comes from real human photography, not from interface ornament.
 
 ## Tokens — Colors
@@ -31,15 +33,15 @@ Patreon is an editorial-monochrome platform: a near-pure white canvas where the 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| subheading | 22px | 1.2 | -0.44px | `--text-subheading` |
-| heading-sm | 26px | 1.1 | -0.6px | `--text-heading-sm` |
-| heading | 39px | 1 | -0.88px | `--text-heading` |
-| heading-lg | 54px | 0.98 | -2.16px | `--text-heading-lg` |
-| display | 128px | 0.87 | -7.04px | `--text-display` |
-| display-xl | 188px | 0.87 | -11.28px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| subheading | — | — | 22px | 1.2 | -0.44px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.1 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 39px | 1 | -0.88px | `--text-heading` |
+| heading-lg | — | — | 54px | 0.98 | -2.16px | `--text-heading-lg` |
+| display | — | — | 128px | 0.87 | -7.04px | `--text-display` |
+| display-xl | — | — | 188px | 0.87 | -11.28px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

@@ -54,7 +54,8 @@
         "fontFamily": "DM Mono",
         "fontSize": "11px",
         "fontWeight": 300,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.009em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -64,7 +65,8 @@
         "fontFamily": "Manrope",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -74,7 +76,8 @@
         "fontFamily": "Manrope",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -84,7 +87,8 @@
         "fontFamily": "Manrope",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -94,7 +98,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -104,7 +109,8 @@
         "fontFamily": "DM Mono",
         "fontSize": "14px",
         "fontWeight": 300,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -114,7 +120,8 @@
         "fontFamily": "DM Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -124,7 +131,8 @@
         "fontFamily": "DM Mono",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -134,7 +142,8 @@
         "fontFamily": "DM Mono",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -144,7 +153,8 @@
         "fontFamily": "DM Mono",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -154,7 +164,8 @@
         "fontFamily": "Manrope",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -164,7 +175,8 @@
         "fontFamily": "Manrope",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -174,7 +186,8 @@
         "fontFamily": "Instrument Serif",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -184,7 +197,8 @@
         "fontFamily": "DM Mono",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -194,7 +208,8 @@
         "fontFamily": "Instrument Serif",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -204,7 +219,8 @@
         "fontFamily": "Instrument Serif",
         "fontSize": "128px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 128px"

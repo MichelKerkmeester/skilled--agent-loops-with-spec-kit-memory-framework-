@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Karl's site is a motion-designer portfolio told entirely through hand-illustrated cartoon scenes — Dutch canal houses wrapping around a blue globe, white clouds drifting across a bright yellow sky, curved display text orbiting the composition. The chrome around the illustration is intentionally minimal: a single row of centered uppercase nav links in Arial, and one custom display face (Changa One) that carries every headline with stacked, almost overprinted weight. Surfaces are flat and saturated rather than shaded or elevated; the 1440px border-radius is used as a compositional device to carve circular/oval focal elements out of the yellow canvas, not as a card radius. The whole experience reads like a pop-up storybook spread — flat color, no shadows, no gradients, no UI density — where the illustration IS the interface and text is laid on top as playful signage.
 
 ## Tokens — Colors
@@ -35,14 +37,14 @@ Karl's site is a motion-designer portfolio told entirely through hand-illustrate
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 20 | — | `--text-caption` |
-| body | 14px | 20 | — | `--text-body` |
-| subheading | 20px | 25 | — | `--text-subheading` |
-| heading-sm | 32px | 32 | — | `--text-heading-sm` |
-| heading | 50px | 40 | — | `--text-heading` |
-| display | 75px | 54 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 20 | — | `--text-caption` |
+| body | — | — | 14px | 20 | — | `--text-body` |
+| subheading | — | — | 20px | 25 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 32 | — | `--text-heading-sm` |
+| heading | — | — | 50px | 40 | — | `--text-heading` |
+| display | — | — | 75px | 54 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

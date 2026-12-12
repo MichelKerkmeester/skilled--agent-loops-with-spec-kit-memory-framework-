@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Morphic operates as a dark cinema canvas for AI storytelling — pure black backgrounds swallow visual noise so generated imagery becomes the only source of color and light. The system is 99% achromatic: a tightly stepped neutral surface stack from #000000 through #212121 to #333333 carries the interface, while white text and gray subtext create hierarchy without competing with the artwork. A single vivid blue (#0075ff) is the only chromatic accent, reserved for primary actions, the 'New' badge, and the Share button — it functions as an electrical pulse against the matte dark, never decorative. Typography is Inter at all weights and sizes, with whisper-tight tracking on large display sizes and generous line-height on body copy. Components feel glassy and recessed: thin borders at near-invisible opacity, soft 10-16px radii, and almost no shadows. The density is compact (4px base, 8px gaps) and the layout is wide-bleed with horizontal-scrolling card rows, giving the site the rhythm of a streaming gallery rather than a traditional SaaS page.
 
 ## Tokens — Colors
@@ -36,14 +38,14 @@ Morphic operates as a dark cinema canvas for AI storytelling — pure black back
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | -0.1px | `--text-caption` |
-| body | 14px | 1.5 | -0.14px | `--text-body` |
-| body-lg | 18px | 1.4 | -0.4px | `--text-body-lg` |
-| heading-sm | 20px | 1.33 | -0.44px | `--text-heading-sm` |
-| heading | 40px | 1.15 | -1.9px | `--text-heading` |
-| display | 52px | 1.15 | -3.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | -0.1px | `--text-caption` |
+| body | — | — | 14px | 1.5 | -0.14px | `--text-body` |
+| body-lg | — | — | 18px | 1.4 | -0.4px | `--text-body-lg` |
+| heading-sm | — | — | 20px | 1.33 | -0.44px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.15 | -1.9px | `--text-heading` |
+| display | — | — | 52px | 1.15 | -3.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

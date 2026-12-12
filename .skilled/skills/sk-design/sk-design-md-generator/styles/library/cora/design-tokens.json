@@ -84,7 +84,8 @@
         "fontFamily": "switzer",
         "fontSize": "6px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 6px"
@@ -94,7 +95,8 @@
         "fontFamily": "switzer",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -104,7 +106,8 @@
         "fontFamily": "switzer",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -114,7 +117,8 @@
         "fontFamily": "switzer",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -124,7 +128,8 @@
         "fontFamily": "switzer",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -134,7 +139,8 @@
         "fontFamily": "switzer",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -144,7 +150,8 @@
         "fontFamily": "switzer",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -154,7 +161,8 @@
         "fontFamily": "switzer",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -164,7 +172,8 @@
         "fontFamily": "switzer",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -174,7 +183,8 @@
         "fontFamily": "switzer",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -184,7 +194,8 @@
         "fontFamily": "switzer",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -194,7 +205,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -204,7 +216,8 @@
         "fontFamily": "switzer",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -214,7 +227,8 @@
         "fontFamily": "switzer",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -224,7 +238,8 @@
         "fontFamily": "switzer",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -234,7 +249,8 @@
         "fontFamily": "switzer",
         "fontSize": "17px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -244,7 +260,8 @@
         "fontFamily": "switzer",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -254,7 +271,8 @@
         "fontFamily": "switzer",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -264,7 +282,8 @@
         "fontFamily": "switzer",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.02
+        "lineHeight": 1.02,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -274,7 +293,8 @@
         "fontFamily": "switzer",
         "fontSize": "22px",
         "fontWeight": 500,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 22px"
@@ -284,7 +304,8 @@
         "fontFamily": "switzer",
         "fontSize": "22px",
         "fontWeight": 600,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 22px"
@@ -294,7 +315,8 @@
         "fontFamily": "switzer",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 22px"
@@ -304,7 +326,8 @@
         "fontFamily": "signifier",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.02
+        "lineHeight": 1.02,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -314,7 +337,8 @@
         "fontFamily": "signifier",
         "fontSize": "34px",
         "fontWeight": 400,
-        "lineHeight": 1.02
+        "lineHeight": 1.02,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 34px"
@@ -324,7 +348,8 @@
         "fontFamily": "signifier",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -334,7 +359,8 @@
         "fontFamily": "signifier",
         "fontSize": "45px",
         "fontWeight": 400,
-        "lineHeight": 1.02
+        "lineHeight": 1.02,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 45px"
@@ -344,7 +370,8 @@
         "fontFamily": "signifier",
         "fontSize": "55px",
         "fontWeight": 300,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 55px"

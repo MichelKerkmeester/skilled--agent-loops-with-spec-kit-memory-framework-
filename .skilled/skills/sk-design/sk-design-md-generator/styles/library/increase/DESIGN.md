@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Increase projects the quiet authority of institutional banking through a disciplined navy-and-paper palette, with chartreuse and mint used as deliberate voltage — the only colors bright enough to stop the eye. Typography is structurally mathematical: a custom grotesque (Untitled Sans) pulled tight with negative tracking pairs with a monospaced companion (Input Mono) for code, creating a typographic handshake between API documentation and product surface. Cards float on a warm off-white canvas with subtle tinted shadows rather than hard borders, while a gradient hero grounds the page in cool-to-warm motion. Buttons are nearly black ink on paper — the action language is gravitas, not energy, leaving the accent colors free to signal features, status, and data flow.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Increase projects the quiet authority of institutional banking through a discipl
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.6 | -0.1px | `--text-micro` |
-| caption | 13px | 1.54 | -0.13px | `--text-caption` |
-| body | 16px | 1.43 | -0.16px | `--text-body` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.17 | -0.96px | `--text-heading-sm` |
-| heading | 32px | 1.13 | -1.28px | `--text-heading` |
-| heading-lg | 40px | 1.1 | -1.6px | `--text-heading-lg` |
-| display | 90px | 1 | -5.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.6 | -0.1px | `--text-micro` |
+| caption | — | — | 13px | 1.54 | -0.13px | `--text-caption` |
+| body | — | — | 16px | 1.43 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.17 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.13 | -1.28px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | -1.6px | `--text-heading-lg` |
+| display | — | — | 90px | 1 | -5.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Retro road-trip poster on warm paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/230c1343-985f-4312-bf43-518366608af9.jpg)
 - **Style UUID:** `241ebab6-1f3a-4637-8754-4f6b164ea090`
-- **Captured:** 2026-07-18T08:09:19.875Z
+- **Captured:** 2026-12-12T08:42:21.122Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `drive-capital-canonical.json`

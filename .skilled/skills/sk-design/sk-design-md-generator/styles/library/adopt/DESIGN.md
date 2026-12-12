@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Adopt reads as an editorial broadsheet rendered on warm paper: a single near-black ink against a soft cream canvas, with no gradients, no shadows, and no accent color to soften the starkness. The signature is a narrow Garamond serif at near-display sizes carrying every statement headline, paired with a compact grotesque for labels, body, and UI chrome — a two-voice system that splits content into 'editorial title' and 'production note' registers. Layout uses a rigid three-column grid for content blocks and dramatic left-aligned section numbers with hairline rules, letting generous vertical air (80–140px between sections) do the pacing. Components are deliberately invisible — no cards, no buttons with fills, no elevation — only type, rules, and whitespace organize the page.
 
 ## Tokens — Colors
@@ -34,12 +36,12 @@ Adopt reads as an editorial broadsheet rendered on warm paper: a single near-bla
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 1.4 | 0.01px | `--text-body-sm` |
-| heading-sm | 18px | 1.33 | 0.01px | `--text-heading-sm` |
-| display | 80px | 0.92 | -0.02px | `--text-display` |
-| display-lg | 130px | 0.9 | -0.02px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 1.4 | 0.01px | `--text-body-sm` |
+| heading-sm | — | — | 18px | 1.33 | 0.01px | `--text-heading-sm` |
+| display | — | — | 80px | 0.92 | -0.02px | `--text-display` |
+| display-lg | — | — | 130px | 0.9 | -0.02px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

@@ -39,7 +39,8 @@
         "fontFamily": "suisse",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -49,7 +50,8 @@
         "fontFamily": "suisse",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -59,7 +61,8 @@
         "fontFamily": "suisse",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 17px"
@@ -69,7 +72,8 @@
         "fontFamily": "suisse",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -79,7 +83,8 @@
         "fontFamily": "suisse",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 18px"
@@ -89,7 +94,8 @@
         "fontFamily": "suisse",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "-0.057em"
       },
       "$type": "typography",
       "$description": "Typography step lg-6 at 19px"
@@ -99,7 +105,8 @@
         "fontFamily": "suisse",
         "fontSize": "43px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 43px"
@@ -109,7 +116,8 @@
         "fontFamily": "suisse",
         "fontSize": "55px",
         "fontWeight": 400,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 55px"
@@ -119,7 +127,8 @@
         "fontFamily": "suisse",
         "fontSize": "120px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 120px"
@@ -129,7 +138,8 @@
         "fontFamily": "suisse",
         "fontSize": "211px",
         "fontWeight": 700,
-        "lineHeight": 0.7
+        "lineHeight": 0.7,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 211px"
@@ -139,7 +149,8 @@
         "fontFamily": "suisse",
         "fontSize": "211px",
         "fontWeight": 700,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 211px"

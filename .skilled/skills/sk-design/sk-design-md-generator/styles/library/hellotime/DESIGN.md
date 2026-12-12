@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hellotime is a near-monochrome productivity surface: white canvas, near-black type, and one electric blue accent that appears almost exclusively as a gradient highlight on hero headlines and key words. The visual system relies on typographic weight contrast rather than color variety — massive 700-weight headlines (64–80px) sit beside compact 400–500 body text, creating a clear hierarchy without decorative noise. Surfaces are flat with hairline borders (1px, #c8cad0) and 16px radii; elevation is avoided in favor of crisp edges and generous whitespace. The dark filled button (#25272d) is the only chromatic UI element besides the green logo mark and blue gradient accent, making every action feel deliberate rather than decorative.
 
 ## Tokens — Colors
@@ -39,17 +41,17 @@ Hellotime is a near-monochrome productivity surface: white canvas, near-black ty
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.6 | — | `--text-subheading` |
-| heading-sm | 20px | 1.33 | — | `--text-heading-sm` |
-| heading | 24px | 1.2 | — | `--text-heading` |
-| heading-lg | 40px | 1.14 | -0.4px | `--text-heading-lg` |
-| heading-xl | 48px | 1.14 | -0.8px | `--text-heading-xl` |
-| display | 64px | 1 | -1.2px | `--text-display` |
-| display-lg | 80px | 1 | -1.6px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.6 | 0px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.33 | 0px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | 0px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.14 | -0.4px | `--text-heading-lg` |
+| heading-xl | — | — | 48px | 1.14 | -0.8px | `--text-heading-xl` |
+| display | — | — | 64px | 1 | -1.2px | `--text-display` |
+| display-lg | — | — | 80px | 1 | -1.6px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -250,14 +252,19 @@ A single gradient exists in the system: the Electric Blue text highlight (linear
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.6;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.14;
   --tracking-heading-lg: -0.4px;
@@ -344,14 +351,19 @@ A single gradient exists in the system: the Electric Blue text highlight (linear
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.6;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.14;
   --tracking-heading-lg: -0.4px;

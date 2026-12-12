@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Osmo reads as a brutalist editorial platform for web craftspeople: a concrete-gray canvas stamped with oversized black display type, then punctuated by three surgical color punches — a radioactive lime for brand accents, a deep violet for featured cards, and a vermillion red for handwritten annotations. The system refuses the soft-SaaS default: corners split between surgical 2–5px precision and extreme 1600px pill rounding, creating visual tension between machine-precise content tiles and chunky lozenge controls. Typography does most of the talking through Haffer XH display cuts that can run to 150px with aggressive negative tracking, while a monospaced label font stamps technical metadata. Density is compact and content-led, with tilted product cards fanning out like a developer's portfolio pinned to a gallery wall.
 
 ## Tokens — Colors
@@ -63,18 +65,18 @@ Osmo reads as a brutalist editorial platform for web craftspeople: a concrete-gr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| mono-label | 11px | 1 | — | `--text-mono-label` |
-| caption | 13px | 1.54 | -0.09px | `--text-caption` |
-| body-sm | 16px | 1.3 | -0.16px | `--text-body-sm` |
-| body | 19px | 1.25 | -0.38px | `--text-body` |
-| annotation | 25px | 0.8 | — | `--text-annotation` |
-| subheading | 48px | 1.05 | -1.44px | `--text-subheading` |
-| heading-sm | 64px | 1 | -1.92px | `--text-heading-sm` |
-| heading | 80px | 0.95 | -4px | `--text-heading` |
-| heading-lg | 112px | 0.9 | -5.6px | `--text-heading-lg` |
-| display | 150px | 0.85 | -9px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| mono-label | — | — | 11px | 1 | — | `--text-mono-label` |
+| caption | — | — | 13px | 1.54 | -0.09px | `--text-caption` |
+| body-sm | — | — | 16px | 1.3 | -0.16px | `--text-body-sm` |
+| body | — | — | 19px | 1.25 | -0.38px | `--text-body` |
+| annotation | — | — | 25px | 0.8 | — | `--text-annotation` |
+| subheading | — | — | 48px | 1.05 | -1.44px | `--text-subheading` |
+| heading-sm | — | — | 64px | 1 | -1.92px | `--text-heading-sm` |
+| heading | — | — | 80px | 0.95 | -4px | `--text-heading` |
+| heading-lg | — | — | 112px | 0.9 | -5.6px | `--text-heading-lg` |
+| display | — | — | 150px | 0.85 | -9px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

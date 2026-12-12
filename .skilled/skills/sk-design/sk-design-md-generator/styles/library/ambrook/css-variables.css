@@ -27,8 +27,10 @@
   --tracking-eyebrow: 0.058px;
   --text-body: 15px;
   --leading-body: 1.71;
+  --tracking-body: 0px;
   --text-body-lg: 17px;
   --leading-body-lg: 1.6;
+  --tracking-body-lg: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.43;
   --tracking-subheading: -0.21px;

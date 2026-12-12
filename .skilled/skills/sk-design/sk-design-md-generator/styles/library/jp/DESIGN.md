@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Jp is a curated template gallery built on a near-monochrome canvas: a single white page, a single near-black accent, and pill-shaped geometry that reads like a museum wall of brand systems. Typography does the heavy lifting — PP Neue Montreal at restrained sizes and weights creates editorial calm, with the occasional 38px headline as the only moment of scale. Color is rationed: the UI itself stays grayscale, while small chromatic badges (violet, blue) act as category punctuation on the template thumbnails. The overall feel is a high-end stock-photo agency merged with a minimalist directory — every element earns its place through shape and whitespace, never decoration.
 
 ## Tokens — Colors
@@ -39,12 +41,12 @@ Jp is a curated template gallery built on a near-monochrome canvas: a single whi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body | 14px | 1.43 | — | `--text-body` |
-| heading-sm | 18px | 1.4 | — | `--text-heading-sm` |
-| display | 38px | 1.11 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | — | `--text-caption` |
+| body | — | — | 14px | 1.43 | — | `--text-body` |
+| heading-sm | — | — | 18px | 1.4 | — | `--text-heading-sm` |
+| display | — | — | 38px | 1.11 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

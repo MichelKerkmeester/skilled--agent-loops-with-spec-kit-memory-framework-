@@ -89,7 +89,8 @@
         "fontFamily": "Medium",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -99,7 +100,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -109,7 +111,8 @@
         "fontFamily": "Regular",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "-0.018em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -119,7 +122,8 @@
         "fontFamily": "Medium",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.018em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -129,7 +133,8 @@
         "fontFamily": "Body",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.018em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -139,7 +144,8 @@
         "fontFamily": "Body",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "-0.018em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -149,7 +155,8 @@
         "fontFamily": "Body",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "-0.018em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -159,7 +166,8 @@
         "fontFamily": "Body",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -169,7 +177,8 @@
         "fontFamily": "Body",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -179,7 +188,8 @@
         "fontFamily": "Sharpie",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -189,7 +199,8 @@
         "fontFamily": "Black",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -199,7 +210,8 @@
         "fontFamily": "Body",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -209,7 +221,8 @@
         "fontFamily": "Body",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -219,7 +232,8 @@
         "fontFamily": "Medium",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -229,7 +243,8 @@
         "fontFamily": "Regular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -239,7 +254,8 @@
         "fontFamily": "Regular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -249,7 +265,8 @@
         "fontFamily": "Body",
         "fontSize": "17px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -259,7 +276,8 @@
         "fontFamily": "Regular",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -269,7 +287,8 @@
         "fontFamily": "Body",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -279,7 +298,8 @@
         "fontFamily": "Epilogue",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -289,7 +309,8 @@
         "fontFamily": "Body",
         "fontSize": "19px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.013em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 19px"
@@ -299,7 +320,8 @@
         "fontFamily": "Regular",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -309,7 +331,8 @@
         "fontFamily": "Body",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -319,7 +342,8 @@
         "fontFamily": "Black",
         "fontSize": "50px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 50px"
@@ -329,7 +353,8 @@
         "fontFamily": "Black",
         "fontSize": "56px",
         "fontWeight": 700,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 56px"
@@ -339,7 +364,8 @@
         "fontFamily": "Black",
         "fontSize": "56px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 56px"
@@ -349,7 +375,8 @@
         "fontFamily": "Black",
         "fontSize": "62px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.032em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 62px"
@@ -359,7 +386,8 @@
         "fontFamily": "Black",
         "fontSize": "80px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 80px"
@@ -369,7 +397,8 @@
         "fontFamily": "Black",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 80px"
@@ -379,7 +408,8 @@
         "fontFamily": "Black",
         "fontSize": "110px",
         "fontWeight": 700,
-        "lineHeight": 0.87
+        "lineHeight": 0.87,
+        "letterSpacing": "-0.018em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 110px"
@@ -389,7 +419,8 @@
         "fontFamily": "Black",
         "fontSize": "220px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 220px"

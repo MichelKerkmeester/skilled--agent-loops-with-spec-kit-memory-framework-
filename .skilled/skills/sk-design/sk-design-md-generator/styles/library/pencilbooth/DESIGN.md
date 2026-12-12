@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 PencilBooth is a monochrome editorial broadsheet: pure white and soft gray surfaces carry the load, with a single deep navy accent reserved exclusively for the active/selected state. The visual system is dominated by typographic architecture — 96px display headlines at weight 700 act as section anchors, while body copy stays compact and dense in a two-column reading grid. The interface reads like a curated print manifesto, not a SaaS dashboard: components are flat, borders are hairlines, and chromatic color appears only as functional punctuation (a highlighted tab, a colored emoji-style icon avatar). Every surface decision prioritizes legibility and quiet hierarchy over visual flourish.
 
 ## Tokens — Colors
@@ -31,14 +33,14 @@ PencilBooth is a monochrome editorial broadsheet: pure white and soft gray surfa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.2 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.2 | 0.16px | `--text-body` |
-| subheading | 18px | 1.2 | 0.18px | `--text-subheading` |
-| heading-sm | 32px | 1 | 0.32px | `--text-heading-sm` |
-| display | 96px | 1 | 0.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.2 | 0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.2 | 0.18px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1 | 0.32px | `--text-heading-sm` |
+| display | — | — | 96px | 1 | 0.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

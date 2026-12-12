@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Reclaim reads as a productivity tool that wants to feel friendly, not corporate. The canvas is a very pale lavender (#ebefff) that softens what could otherwise be a stark productivity app, with product surfaces staying pure white for contrast. A single vivid violet (#5562eb) drives every interactive moment — links, primary CTAs, focus states — while a matching vivid green (#7ac17b) appears as functional punctuation on the calendar visualization itself, not on controls. Typography is exclusively Poppins, used at extreme scale: 90px hero headlines with weight 300/400 whisper against the page, and tiny 11-12px body text that never feels utilitarian. Buttons are pill-shaped (100px radius) with stark black or pure violet fills — no gradients on controls. The overall feeling is "calm scheduling app, not enterprise software."
 
 ## Tokens — Colors
@@ -47,17 +49,17 @@ Reclaim reads as a productivity tool that wants to feel friendly, not corporate.
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | -0.1px | `--text-caption` |
-| body | 14px | 1.6 | -0.14px | `--text-body` |
-| body-lg | 16px | 1.6 | -0.16px | `--text-body-lg` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.24px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -0.4px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -0.48px | `--text-heading-lg` |
-| display | 70px | 1.05 | -0.7px | `--text-display` |
-| display-xl | 90px | 1 | -0.9px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | -0.1px | `--text-caption` |
+| body | — | — | 14px | 1.6 | -0.14px | `--text-body` |
+| body-lg | — | — | 16px | 1.6 | -0.16px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -0.4px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -0.48px | `--text-heading-lg` |
+| display | — | — | 70px | 1.05 | -0.7px | `--text-display` |
+| display-xl | — | — | 90px | 1 | -0.9px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 BEHAVE candy speaks in a maximalist candy-aisle visual language: a single dominant cobalt blue carries every word, border, and icon, while electric chartreuse lime punctuates only the moments that need to act or shout. The canvas is pale lavender rather than white, which makes the cobalt feel like neon signage rather than corporate navy. Photography is editorial and full-bleed — close-cropped people mid-bite, rows of gummy bears — and text is almost entirely the brand blue, never black or gray. Components are soft-cornered but not pillowy: cards carry a 20px radius and thin cobalt outlines, buttons sit at a tighter 7px radius, and type runs tight (-0.05em at display sizes) to give the wide headlines a compressed, almost squished punch. The overall feeling is unapologetically loud, friendly, and slightly bratty — built for a single product category, not a platform.
 
 ## Tokens — Colors
@@ -30,17 +32,17 @@ BEHAVE candy speaks in a maximalist candy-aisle visual language: a single domina
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 2.5 | -0.18px | `--text-caption` |
-| body-sm | 14px | 2.14 | -0.21px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.24px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.29px | `--text-body-lg` |
-| subheading | 24px | 1.2 | -0.48px | `--text-subheading` |
-| heading-sm | 32px | 1.15 | -0.7px | `--text-heading-sm` |
-| heading | 56px | 1.1 | -2.8px | `--text-heading` |
-| heading-lg | 72px | 1 | -3.6px | `--text-heading-lg` |
-| display | 86px | 1 | -4.3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 2.5 | -0.18px | `--text-caption` |
+| body-sm | — | — | 14px | 2.14 | -0.21px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.24px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.29px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.15 | -0.7px | `--text-heading-sm` |
+| heading | — | — | 56px | 1.1 | -2.8px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | -3.6px | `--text-heading-lg` |
+| display | — | — | 86px | 1 | -4.3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

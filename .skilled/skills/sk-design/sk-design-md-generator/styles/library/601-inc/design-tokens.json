@@ -29,7 +29,8 @@
         "fontFamily": "diagramm",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.7
+        "lineHeight": 1.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -39,7 +40,8 @@
         "fontFamily": "diagramm",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.7
+        "lineHeight": 1.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -49,7 +51,8 @@
         "fontFamily": "diagramm",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -59,7 +62,8 @@
         "fontFamily": "diagramm",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -69,7 +73,8 @@
         "fontFamily": "changeling-neo",
         "fontSize": "42px",
         "fontWeight": 400,
-        "lineHeight": 0.49
+        "lineHeight": 0.49,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 42px"
@@ -79,7 +84,8 @@
         "fontFamily": "changeling-neo",
         "fontSize": "230px",
         "fontWeight": 400,
-        "lineHeight": 0.49
+        "lineHeight": 0.49,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 230px"
@@ -89,7 +95,8 @@
         "fontFamily": "changeling-neo",
         "fontSize": "230px",
         "fontWeight": 400,
-        "lineHeight": 0.49
+        "lineHeight": 0.49,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 230px"
@@ -99,7 +106,8 @@
         "fontFamily": "changeling-neo",
         "fontSize": "280px",
         "fontWeight": 400,
-        "lineHeight": 0.49
+        "lineHeight": 0.49,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 280px"

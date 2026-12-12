@@ -59,7 +59,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -69,7 +70,8 @@
         "fontFamily": "NeueHelvetica55Roman",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -79,7 +81,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -89,7 +92,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -99,7 +103,8 @@
         "fontFamily": "NeueHelvetica55Roman",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -109,7 +114,8 @@
         "fontFamily": "Roboto",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -119,7 +125,8 @@
         "fontFamily": "GTStandard-M",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -129,7 +136,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -139,7 +147,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -149,7 +158,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 2.5
+        "lineHeight": 2.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -159,7 +169,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 21px"
@@ -169,7 +180,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 2.79
+        "lineHeight": 2.79,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -179,7 +191,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -189,7 +202,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.047em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -199,7 +213,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "45px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 45px"
@@ -209,7 +224,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"
@@ -219,7 +235,8 @@
         "fontFamily": "Houseplant",
         "fontSize": "70px",
         "fontWeight": 400,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 70px"

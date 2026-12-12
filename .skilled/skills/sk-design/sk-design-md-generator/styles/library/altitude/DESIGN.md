@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Altitude operates in a midnight editorial register: near-black canvas, off-white serif headlines (Libre Baskerville), and razor-thin secondary type (Inter). The serif-on-dark pairing is the signature — most AI finance tools lean on geometric sans-serifs; Altitude borrows from financial print (WSJ, FT) to signal authority and discretion. Mountain ridge linework and painterly landscape photography replace the usual gradient meshes and 3D renders, grounding the AI product in a sense of summit and scale. Surfaces are stratified by barely-perceptible gray steps (#111 → #181 → #1f → #26 → #32), with hairline borders doing the structural work that shadows do elsewhere. Color is almost entirely absent from the interface — when it appears, it reads as functional punctuation rather than decoration. Components are tight, rectangular (4–8px radii), and content-forward.
 
 ## Tokens — Colors
@@ -51,14 +53,14 @@ Altitude operates in a midnight editorial register: near-black canvas, off-white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.5px | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| heading-sm | 18px | 1.43 | -0.45px | `--text-heading-sm` |
-| heading | 28px | 1.38 | -0.7px | `--text-heading` |
-| heading-lg | 36px | 1.15 | -0.9px | `--text-heading-lg` |
-| display | 72px | 1.1 | -1.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.5px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0px | `--text-body` |
+| heading-sm | — | — | 18px | 1.43 | -0.45px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.38 | -0.7px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.15 | -0.9px | `--text-heading-lg` |
+| display | — | — | 72px | 1.1 | -1.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -280,6 +282,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.5px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.43;
   --tracking-heading-sm: -0.45px;
@@ -381,6 +384,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.5px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.43;
   --tracking-heading-sm: -0.45px;

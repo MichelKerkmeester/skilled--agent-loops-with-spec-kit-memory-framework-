@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Channel Studio lives in a monochrome studio-darkroom: near-black canvas, flat surfaces, no shadows, no gradients, and a single warm coral red that fires like a signal flare against the grayscale. Typography carries the entire identity — one neo-grotesque sans-serif at one weight, tight negative tracking, and display sizes (45px, 75px) set at sub-1.0 line-heights so headlines stack like a concrete poem. Layout is full-bleed and editorial: alternating type-only black panels and oversized project photography that treats the viewport as a gallery wall. Components are stripped to bare text and raw images — no buttons in the traditional sense, just links with arrows, small uppercase labels, and a red accent reserved exclusively for project titles and signature borders.
 
 ## Tokens — Colors
@@ -26,13 +28,13 @@ Channel Studio lives in a monochrome studio-darkroom: near-black canvas, flat su
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | -0.26px | `--text-caption` |
-| body-sm | 15px | 1.2 | -0.3px | `--text-body-sm` |
-| subheading | 18px | 1.2 | -0.36px | `--text-subheading` |
-| heading | 45px | 1.19 | -1.35px | `--text-heading` |
-| display | 75px | 0.9 | -2.25px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | -0.26px | `--text-caption` |
+| body-sm | — | — | 15px | 1.2 | -0.3px | `--text-body-sm` |
+| subheading | — | — | 18px | 1.2 | -0.36px | `--text-subheading` |
+| heading | — | — | 45px | 1.19 | -1.35px | `--text-heading` |
+| display | — | — | 75px | 0.9 | -2.25px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

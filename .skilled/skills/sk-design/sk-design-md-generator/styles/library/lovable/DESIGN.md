@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Lovable wraps an AI builder tool in a warm parchment world where the only spectacle is a single gradient horizon in the hero — everywhere else, the interface retreats into cream surfaces, near-black text, and one custom variable-weight sans-serif. The palette is almost entirely achromatic: warm off-whites and charcoal, with color appearing only as the hero's ambient rainbow gradient and never in UI controls. Components are pill-shaped or softly rounded, borders are warm beige rather than cool gray, and shadows are barely-there inset strokes rather than drop shadows. The overall rhythm is compact vertically but generously padded horizontally, creating a feeling of quiet space inside small containers.
 
 ## Tokens — Colors
@@ -32,15 +34,15 @@ Lovable wraps an AI builder tool in a warm parchment world where the only specta
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | -0.35px | `--text-caption` |
-| body | 16px | 1.5 | -0.4px | `--text-body` |
-| subheading | 18px | 1.38 | -0.45px | `--text-subheading` |
-| heading-sm | 20px | 1.25 | -0.5px | `--text-heading-sm` |
-| heading | 36px | 1.1 | -0.9px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -1.2px | `--text-heading-lg` |
-| display | 60px | 1 | -1.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | -0.35px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.4px | `--text-body` |
+| subheading | — | — | 18px | 1.38 | -0.45px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.25 | -0.5px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.1 | -0.9px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -1.2px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -1.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

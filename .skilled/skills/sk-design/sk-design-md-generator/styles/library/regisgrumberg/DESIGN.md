@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A stark monochromatic portfolio built on a pure black void where typography is the only object. The signature is a circular orbital type composition — concentric rings of type rotating around a central 'ENTER' button — that treats the page as a kinetic poster rather than a website. Anton at extreme sizes (90–150px) does all the visual work; everything else is white-on-black sans-serif body text and hairline gray rules. There is no color, no imagery, no shadows, no gradients, no rounded corners of consequence (2px maximum). The aesthetic is closer to a Bauhaus broadside or a black-box art installation than a typical portfolio — every element earns its place through scale and silence.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ A stark monochromatic portfolio built on a pure black void where typography is t
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | — | `--text-caption` |
-| body-lg | 18px | 2.78 | — | `--text-body-lg` |
-| subheading | 24px | 1.2 | — | `--text-subheading` |
-| heading-sm | 30px | 1.2 | — | `--text-heading-sm` |
-| heading | 36px | 1.2 | — | `--text-heading` |
-| heading-lg | 48px | 1.2 | — | `--text-heading-lg` |
-| display | 90px | 1 | — | `--text-display` |
-| display-xl | 150px | 1 | — | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | 0px | `--text-caption` |
+| body-lg | — | — | 18px | 2.78 | 0px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | 0px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | 0px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | 0px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | 0px | `--text-heading-lg` |
+| display | — | — | 90px | 1 | 0px | `--text-display` |
+| display-xl | — | — | 150px | 1 | 0px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -232,20 +234,28 @@ No photography, no illustrations, no icons, no decorative graphics. The design i
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 2.78;
+  --tracking-body-lg: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading-sm: 30px;
   --leading-heading-sm: 1.2;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 90px;
   --leading-display: 1;
+  --tracking-display: 0px;
   --text-display-xl: 150px;
   --leading-display-xl: 1;
+  --tracking-display-xl: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -301,20 +311,28 @@ No photography, no illustrations, no icons, no decorative graphics. The design i
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 2.78;
+  --tracking-body-lg: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading-sm: 30px;
   --leading-heading-sm: 1.2;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 90px;
   --leading-display: 1;
+  --tracking-display: 0px;
   --text-display-xl: 150px;
   --leading-display-xl: 1;
+  --tracking-display-xl: 0px;
 
   /* Spacing */
   --spacing-12: 12px;

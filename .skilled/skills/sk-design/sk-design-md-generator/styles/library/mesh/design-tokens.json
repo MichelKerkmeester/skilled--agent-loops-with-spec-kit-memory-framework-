@@ -94,7 +94,8 @@
         "fontFamily": "Verlag",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 3
+        "lineHeight": 3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 9px"
@@ -104,7 +105,8 @@
         "fontFamily": "Verlag",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 2.7
+        "lineHeight": 2.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -114,7 +116,8 @@
         "fontFamily": "system-ui",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -124,7 +127,8 @@
         "fontFamily": "Verlag",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 2.25
+        "lineHeight": 2.25,
+        "letterSpacing": "0.167em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -134,7 +138,8 @@
         "fontFamily": "Verlag",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 2.25
+        "lineHeight": 2.25,
+        "letterSpacing": "0.083em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -144,7 +149,8 @@
         "fontFamily": "Verlag",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -154,7 +160,8 @@
         "fontFamily": "Verlag",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -164,7 +171,8 @@
         "fontFamily": "Verlag",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 2.25
+        "lineHeight": 2.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -174,7 +182,8 @@
         "fontFamily": "Verlag",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.083em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -184,7 +193,8 @@
         "fontFamily": "Verlag",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 12px"
@@ -194,7 +204,8 @@
         "fontFamily": "Verlag",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 3
+        "lineHeight": 3,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-11 at 12px"
@@ -204,7 +215,8 @@
         "fontFamily": "Verlag",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.083em"
       },
       "$type": "typography",
       "$description": "Typography step xs-12 at 12px"
@@ -214,7 +226,8 @@
         "fontFamily": "Verlag",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.071em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -224,7 +237,8 @@
         "fontFamily": "Verlag",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -234,7 +248,8 @@
         "fontFamily": "system-ui",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -244,7 +259,8 @@
         "fontFamily": "system-ui",
         "fontSize": "15px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -254,7 +270,8 @@
         "fontFamily": "Verlag",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.014em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -264,7 +281,8 @@
         "fontFamily": "Verlag",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.014em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -274,7 +292,8 @@
         "fontFamily": "Verlag",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.69
+        "lineHeight": 1.69,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -284,7 +303,8 @@
         "fontFamily": "Verlag",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -294,7 +314,8 @@
         "fontFamily": "Verlag",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -304,7 +325,8 @@
         "fontFamily": "Verlag",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.063em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -314,7 +336,8 @@
         "fontFamily": "Verlag",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -324,7 +347,8 @@
         "fontFamily": "Verlag",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.089em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -334,7 +358,8 @@
         "fontFamily": "Verlag",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.056em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -344,7 +369,8 @@
         "fontFamily": "Verlag",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -354,7 +380,8 @@
         "fontFamily": "Verlag",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -364,7 +391,8 @@
         "fontFamily": "Verlag",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -374,7 +402,8 @@
         "fontFamily": "Verlag",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.013em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -384,7 +413,8 @@
         "fontFamily": "Verlag",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0.013em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 20px"
@@ -394,7 +424,8 @@
         "fontFamily": "ChronicleTextG1Roman",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 22px"
@@ -404,7 +435,8 @@
         "fontFamily": "VerlagCondensed",
         "fontSize": "48px",
         "fontWeight": 900,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.014em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -414,7 +446,8 @@
         "fontFamily": "VerlagCondensed",
         "fontSize": "64px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.014em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"

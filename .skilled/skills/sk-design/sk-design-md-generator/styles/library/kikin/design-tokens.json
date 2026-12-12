@@ -89,7 +89,8 @@
         "fontFamily": "Graphik",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -99,7 +100,8 @@
         "fontFamily": "Arial",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -109,7 +111,8 @@
         "fontFamily": "Graphik",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0.018em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -119,7 +122,8 @@
         "fontFamily": "Graphik",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -129,7 +133,8 @@
         "fontFamily": "Graphik",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -139,7 +144,8 @@
         "fontFamily": "Arial",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 7.14
+        "lineHeight": 7.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -149,7 +155,8 @@
         "fontFamily": "Deacon",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -159,7 +166,8 @@
         "fontFamily": "Graphik",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -169,7 +177,8 @@
         "fontFamily": "Graphik",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -179,7 +188,8 @@
         "fontFamily": "Graphik",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -189,7 +199,8 @@
         "fontFamily": "Graphik",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -199,7 +210,8 @@
         "fontFamily": "Arial",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -209,7 +221,8 @@
         "fontFamily": "Graphik",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -219,7 +232,8 @@
         "fontFamily": "Graphik",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -229,7 +243,8 @@
         "fontFamily": "Graphik",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -239,7 +254,8 @@
         "fontFamily": "Deacon",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -249,7 +265,8 @@
         "fontFamily": "Deacon",
         "fontSize": "24px",
         "fontWeight": 900,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -259,7 +276,8 @@
         "fontFamily": "Deacon",
         "fontSize": "32px",
         "fontWeight": 900,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -269,7 +287,8 @@
         "fontFamily": "Deacon",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -279,7 +298,8 @@
         "fontFamily": "Graphik",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 0.63
+        "lineHeight": 0.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 32px"
@@ -289,7 +309,8 @@
         "fontFamily": "Arial",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 0.5
+        "lineHeight": 0.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -299,7 +320,8 @@
         "fontFamily": "Deacon",
         "fontSize": "58px",
         "fontWeight": 700,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.026em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 58px"
@@ -309,7 +331,8 @@
         "fontFamily": "Deacon",
         "fontSize": "72px",
         "fontWeight": 900,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"
@@ -319,7 +342,8 @@
         "fontFamily": "Deacon",
         "fontSize": "101px",
         "fontWeight": 900,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 101px"
@@ -329,7 +353,8 @@
         "fontFamily": "Deacon",
         "fontSize": "137px",
         "fontWeight": 900,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 137px"
@@ -339,7 +364,8 @@
         "fontFamily": "Deacon",
         "fontSize": "259px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 259px"

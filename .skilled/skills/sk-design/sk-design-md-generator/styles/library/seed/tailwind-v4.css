@@ -19,12 +19,16 @@
   /* Typography — Scale */
   --text-micro: 10px;
   --leading-micro: 1;
+  --tracking-micro: 0px;
   --text-label: 12px;
   --leading-label: 1.5;
+  --tracking-label: 0px;
   --text-caption: 14px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.3;
   --tracking-body: -0.18px;
@@ -33,8 +37,10 @@
   --tracking-subheading: -0.48px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.1;
   --tracking-heading-lg: -0.4px;

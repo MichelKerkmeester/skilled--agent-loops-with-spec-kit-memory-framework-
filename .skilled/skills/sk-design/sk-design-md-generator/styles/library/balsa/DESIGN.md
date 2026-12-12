@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Balsa's design language is an engineering notebook on white drafting paper: an almost exclusively achromatic canvas interrupted only by amber highlighter-pen annotations and one deep purple accent. The hero voice is Van Condensed Pro Bold set uppercase at extreme negative tracking (-0.047em at 48px) — industrial, compressed, shouting in a whisper. Inter handles every secondary voice at compact sizes (11–18px), with the entire interface reading as product-first: a large embedded product screenshot is the real hero, flanked by floating yellow callout cards that explain the screenshot like margin notes. Black filled buttons with 6px radius and 12px-radius flat white cards with hairline borders carry the entire component vocabulary. Shadows are barely there (0.5px black at 10% or a single 1px line at 5%), the palette does almost no decorative work, and the layout breathes with generous 60–80px section gaps so each annotation card and product crop can do its job.
 
 ## Tokens — Colors
@@ -91,14 +93,14 @@ Balsa's design language is an engineering notebook on white drafting paper: an a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | -0.01px | `--text-caption` |
-| body | 14px | 1.5 | -0.01px | `--text-body` |
-| subheading-lg | 18px | 1.73 | -0.01px | `--text-subheading-lg` |
-| heading-sm | 24px | 1.2 | -0.047px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.031px | `--text-heading` |
-| display | 48px | 1.2 | -0.047px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | -0.01px | `--text-caption` |
+| body | — | — | 14px | 1.5 | -0.01px | `--text-body` |
+| subheading-lg | — | — | 18px | 1.73 | -0.01px | `--text-subheading-lg` |
+| heading-sm | — | — | 24px | 1.2 | -0.047px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.031px | `--text-heading` |
+| display | — | — | 48px | 1.2 | -0.047px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

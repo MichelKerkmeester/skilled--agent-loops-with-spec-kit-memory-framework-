@@ -20,6 +20,7 @@
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;

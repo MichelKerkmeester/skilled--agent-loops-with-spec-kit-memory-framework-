@@ -3,7 +3,7 @@
   "uuid": "88b02f2c-d82e-495a-8fb6-e750a0fb1211",
   "name": "Secure and powerful crypto wallet | Ctrl Wallet",
   "northStar": "sticker-bombed white lab — confetti cards on surgical chrome",
-  "capturedAt": "2026-07-18T07:44:45.191Z",
+  "capturedAt": "2026-12-12T08:20:49.198Z",
   "meta": {
     "url": "https://ctrl.xyz",
     "siteName": "Secure and powerful crypto wallet | Ctrl Wallet",
@@ -295,7 +295,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$29"
+        "content": "$2f"
       }
     ],
     "elevationPhilosophy": "This system deliberately avoids box-shadows. Elevation is communicated through surface color shifts (canvas #f9faf9 → card #ffffff → bone #ecefec) and thin 1–2px borders in #0f0f0f or #5a585a. The flat, border-driven approach keeps the interface feeling graphic and print-like, like stickers laid on paper. Do not introduce drop shadows, glows, or blur effects — they would break the sticker/collage language."
@@ -1855,5 +1855,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/c573fef1-9fbb-4914-b941-9bd87af7ef4a.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/b7503820-3df9-4d44-bec7-249fa0df19f8.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/88b02f2c-d82e-495a-8fb6-e750a0fb1211#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Secure and powerful crypto wallet | Ctrl Wallet design system\",\"item\":\"https://styles.refero.design/style/88b02f2c-d82e-495a-8fb6-e750a0fb1211\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/88b02f2c-d82e-495a-8fb6-e750a0fb1211#style-reference\",\"name\":\"Secure and powerful crypto wallet | Ctrl Wallet design system reference\",\"headline\":\"Secure and powerful crypto wal design system | Refero Styles\",\"description\":\"Explore Secure and powerful crypto wallet | Ctrl Wallet's light Crypto design system: Acid Lime #05c92f, Sticker Yellow #fcea59 colors, Tomato Grotesk...\",\"url\":\"https://styles.refero.design/style/88b02f2c-d82e-495a-8fb6-e750a0fb1211\",\"mainEntityOfPage\":\"https://styles.refero.design/style/88b02f2c-d82e-495a-8fb6-e750a0fb1211\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Secure and powerful crypto wallet | Ctrl Wallet\",\"url\":\"https://ctrl.xyz\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/88b02f2c-d82e-495a-8fb6-e750a0fb1211#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/b7503820-3df9-4d44-bec7-249fa0df19f8.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/b7503820-3df9-4d44-bec7-249fa0df19f8.jpg\",\"caption\":\"Screenshot of Secure and powerful crypto wallet | Ctrl Wallet\"},\"image\":\"https://images.refero.design/styles/refero.design/image/b7503820-3df9-4d44-bec7-249fa0df19f8.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Secure and powerful crypto wallet | Ctrl Wallet design system\",\"Secure and powerful crypto wallet | Ctrl Wallet website design\",\"Secure and powerful crypto wallet | Ctrl Wallet colors\",\"Secure and powerful crypto wallet | Ctrl Wallet typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Crypto design system\",\"Acid Lime\",\"Sticker Yellow\",\"Cotton Pink\",\"Powder Blue\",\"Tomato Grotesk\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Secure and powerful crypto wallet | Ctrl Wallet design system\"},{\"@type\":\"Thing\",\"name\":\"Secure and powerful crypto wallet | Ctrl Wallet website design\"},{\"@type\":\"Thing\",\"name\":\"Secure and powerful crypto wallet | Ctrl Wallet colors\"},{\"@type\":\"Thing\",\"name\":\"Secure and powerful crypto wallet | Ctrl Wallet typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Crypto design system\"}],\"datePublished\":\"2026-04-30T00:38:23.469Z\",\"dateModified\":\"2026-04-30T00:38:23.469Z\"}]}"
+  "agentPromptGuide": null
 }

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 jun.works is a monochrome editorial manifest — pure black ink on white paper, no accent colors, no gradients, no imagery. The entire visual identity collapses into two ideas: a custom display sans (Standard) set at 45–54px with aggressive negative tracking, and a system serif (Times) for body at small size, creating a headline-vs-zine tension. Every interactive element is a fully rounded pill (129.6px radius) with a 1px black border, giving the page the feeling of a printed page covered in adhesive labels. The layout is left-anchored and two-columned, generous but dense, treating the portfolio as a typographic specimen rather than a product page.
 
 ## Tokens — Colors
@@ -32,10 +34,10 @@ jun.works is a monochrome editorial manifest — pure black ink on white paper, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| heading | 45px | 1.15 | -2.025px | `--text-heading` |
-| display | 54px | 1.12 | -2.916px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| heading | — | — | 45px | 1.15 | -2.025px | `--text-heading` |
+| display | — | — | 54px | 1.12 | -2.916px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

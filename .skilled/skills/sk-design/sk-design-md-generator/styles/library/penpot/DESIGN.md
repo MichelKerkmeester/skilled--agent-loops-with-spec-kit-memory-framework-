@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Penpot operates as a two-act visual system: a deep midnight-violet hero stage that commands attention, then a luminous off-white working area that lets product content breathe. The chromatic palette is intentionally austere — one deep violet, one vivid teal, and neutral grays — so the colorful design tool interface (the actual product) becomes the only place multicolor lives. Work Sans at large display sizes creates confident, slightly tightened headlines, while the same family at 14–16px keeps interface chrome readable and unpretentious. Components are flat and geometric: 8px radii on controls, 20px radii on cards, hairline borders, no decorative shadows. The single teal accent is rationed carefully — it activates CTAs, the emphasis word in headlines, and a few decorative strokes — making it feel like a switch flipped on rather than decoration.
 
 ## Tokens — Colors
@@ -35,16 +37,16 @@ Penpot operates as a two-act visual system: a deep midnight-violet hero stage th
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.336px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.392px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.448px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.504px | `--text-body-lg` |
-| subheading | 24px | 1.2 | -0.672px | `--text-subheading` |
-| heading | 48px | 1.2 | -1.344px | `--text-heading` |
-| heading-lg | 52px | 1.2 | -1.456px | `--text-heading-lg` |
-| display | 72px | 1.1 | -2.016px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.336px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.392px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.448px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.504px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | -0.672px | `--text-subheading` |
+| heading | — | — | 48px | 1.2 | -1.344px | `--text-heading` |
+| heading-lg | — | — | 52px | 1.2 | -1.456px | `--text-heading-lg` |
+| display | — | — | 72px | 1.1 | -2.016px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

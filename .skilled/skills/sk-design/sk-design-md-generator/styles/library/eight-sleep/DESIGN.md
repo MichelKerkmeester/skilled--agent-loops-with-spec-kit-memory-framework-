@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Eight Sleep communicates through nocturnal luxury: a stark dark hero stage gives way to warm off-white surfaces and one electric blue accent that functions like a pulse of light in a quiet room. Typography carries the entire brand voice — NeueMontreal at weight 300 at near-display sizes creates whispered authority, with letter-spacing tightening as scale grows. The palette is almost deliberately starved of color: pure black, warm cream (#f9f8f7) instead of clinical white, and a single vivid blue that earns attention by being absent everywhere else. Components are flat and architectural — pill buttons, 12px cards, hairline borders, and a single whisper-soft shadow. Visual rhythm alternates between full-bleed dark bands and light editorial sections, creating a sleep-cycle cadence across the page.
 
 ## Tokens — Colors
@@ -35,18 +37,18 @@ Eight Sleep communicates through nocturnal luxury: a stark dark hero stage gives
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| label | 10px | 12 | 1.25px | `--text-label` |
-| caption | 12px | 16 | 0.05px | `--text-caption` |
-| body-sm | 14px | 22 | — | `--text-body-sm` |
-| body | 16px | 24 | — | `--text-body` |
-| body-lg | 18px | 28 | — | `--text-body-lg` |
-| subheading | 28px | 36 | -0.28px | `--text-subheading` |
-| heading-sm | 44px | 48 | -0.66px | `--text-heading-sm` |
-| heading | 56px | 56 | -0.96px | `--text-heading` |
-| heading-lg | 64px | 64 | -1.28px | `--text-heading-lg` |
-| display | 115px | 108 | -2.3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| label | — | — | 10px | 12 | 1.25px | `--text-label` |
+| caption | — | — | 12px | 16 | 0.05px | `--text-caption` |
+| body-sm | — | — | 14px | 22 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 24 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 28 | 0px | `--text-body-lg` |
+| subheading | — | — | 28px | 36 | -0.28px | `--text-subheading` |
+| heading-sm | — | — | 44px | 48 | -0.66px | `--text-heading-sm` |
+| heading | — | — | 56px | 56 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 64px | 64 | -1.28px | `--text-heading-lg` |
+| display | — | — | 115px | 108 | -2.3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -271,10 +273,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.05px;
   --text-body-sm: 14px;
   --leading-body-sm: 22;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 24;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 28;
+  --tracking-body-lg: 0px;
   --text-subheading: 28px;
   --leading-subheading: 36;
   --tracking-subheading: -0.28px;
@@ -379,10 +384,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.05px;
   --text-body-sm: 14px;
   --leading-body-sm: 22;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 24;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 28;
+  --tracking-body-lg: 0px;
   --text-subheading: 28px;
   --leading-subheading: 36;
   --tracking-subheading: -0.28px;

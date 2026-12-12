@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SpaceX operates in cinematic darkness. The entire interface is a single voice — off-white technical typography on absolute black — with no decorative color to compete with the full-bleed photography of spacecraft and celestial bodies. D-DIN, a geometric industrial sans, gives every label the feel of an instrument panel readout; uppercase tracking at 0.09-0.10em turns navigation into mission-control abbreviations. The page surrenders its visual real estate to imagery: text floats over rockets and planets rather than sitting in contained cards. Buttons are hairline outlines, never filled. Color appears only as a function of light — the page has no accent, no warm, no soft.
 
 ## Tokens — Colors
@@ -35,12 +37,12 @@ SpaceX operates in cinematic darkness. The entire interface is a single voice �
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| body-sm | 12px | 1.5 | — | `--text-body-sm` |
-| body | 13px | 1.5 | — | `--text-body` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 12px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 13px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | — | `--text-body-lg` |
 
 ## Tokens — Spacing & Shapes
 

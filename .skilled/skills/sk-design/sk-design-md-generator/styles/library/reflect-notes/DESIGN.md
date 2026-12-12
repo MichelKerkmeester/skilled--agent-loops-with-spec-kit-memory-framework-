@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Reflect Notes is a starlit thinking environment: near-black canvas tinted with violet (#030014), illuminated text in a soft lavender-white, and a single vivid lavender accent (#9382ff) that functions as a point of focus against the dark. The interface stays monochromatic and quiet — surfaces are separated by inset rim-light glows rather than borders or elevation shadows, giving components the feel of dark glass panels catching ambient light. Display headlines use AeonikPro at weight 500 (deliberately medium, not bold), creating a calm editorial voice rather than marketing bombast. A pastel pink-to-violet-to-blue gradient is reserved exclusively for accent text and decorative strokes — never for large fills. Components are compact and tight: 5px button radii, 16px card radii, 4px base spacing. The whole system reads as a constellation map, not a dashboard.
 
 ## Tokens — Colors
@@ -44,17 +46,17 @@ Reflect Notes is a starlit thinking environment: near-black canvas tinted with v
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.56 | — | `--text-body-lg` |
-| subheading | 24px | 1.33 | — | `--text-subheading` |
-| heading-sm | 32px | 1.25 | -0.2px | `--text-heading-sm` |
-| heading | 48px | 1.17 | -0.3px | `--text-heading` |
-| heading-lg | 56px | 1.14 | -0.4px | `--text-heading-lg` |
-| display | 72px | 1.11 | -0.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.56 | — | `--text-body-lg` |
+| subheading | — | — | 24px | 1.33 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.25 | -0.2px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.17 | -0.3px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.14 | -0.4px | `--text-heading-lg` |
+| display | — | — | 72px | 1.11 | -0.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

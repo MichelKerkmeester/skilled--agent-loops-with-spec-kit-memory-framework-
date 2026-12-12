@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Beau operates as an editorial broadcast booth for client documents: a warm-paper canvas, confident near-black ink, and one theatrical orange-to-indigo gradient that acts as a spotlight. The system is aggressively monochromatic — color is rationed to the point of ceremony, reserved for product frames, feature pills, and one section-width wash. Typography does almost all the expressive work via tight Geist tracking and a narrow 400/500 weight axis, creating a hushed but authoritative voice. Surfaces are flat and matte with whisper-quiet 6px corners; the only soft shadow is a 2px atmospheric haze. Buttons are fully pill-shaped (200px radius), making even the smallest interaction feel like a broadcast button on a studio console.
 
 ## Tokens — Colors
@@ -30,15 +32,15 @@ Beau operates as an editorial broadcast booth for client documents: a warm-paper
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.4 | -0.14px | `--text-caption` |
-| body | 17px | 1.4 | -0.17px | `--text-body` |
-| subheading | 20px | 1.3 | -0.2px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | -0.56px | `--text-heading-sm` |
-| heading | 33px | 1.15 | -0.66px | `--text-heading` |
-| heading-lg | 40px | 1.15 | -0.8px | `--text-heading-lg` |
-| display | 56px | 1.1 | -1.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.4 | -0.14px | `--text-caption` |
+| body | — | — | 17px | 1.4 | -0.17px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 33px | 1.15 | -0.66px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.15 | -0.8px | `--text-heading-lg` |
+| display | — | — | 56px | 1.1 | -1.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

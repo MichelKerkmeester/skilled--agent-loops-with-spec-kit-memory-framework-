@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fidèle Editions operates as a risograph studio's web storefront: a warm cream paper canvas printed with one aggressive blue ink. The entire system is built on flatness — no shadows, no gradients, near-zero corner rounding, no decorative borders. Typography does the heavy lifting: a custom geometric sans (BaselGrotesk) at extreme size contrast, with display sizes crushed tight at 0.92 line-height and negative tracking, while small labels breathe with wide positive tracking. The vivid blue is used as a printing press uses ink — for type, nav, the announcement bar, and the massive asterisk logo — never as a subtle accent. Content lives in dense, editorial blocks: full-bleed imagery, tight product grids, photo strips. Every element feels stamped onto paper, not rendered on a screen.
 
 ## Tokens — Colors
@@ -56,16 +58,16 @@ Fidèle Editions operates as a risograph studio's web storefront: a warm cream p
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | 0.88px | `--text-caption` |
-| body-sm | 16px | 1.5 | 0.69px | `--text-body-sm` |
-| body | 20px | 1.3 | 0.5px | `--text-body` |
-| subheading | 22px | 1.3 | 0.55px | `--text-subheading` |
-| heading-sm | 26px | 1.2 | 0.65px | `--text-heading-sm` |
-| heading | 32px | 1 | -0.64px | `--text-heading` |
-| heading-lg | 37px | 0.96 | -0.74px | `--text-heading-lg` |
-| display | 62px | 0.92 | -3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 0.88px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0.69px | `--text-body-sm` |
+| body | — | — | 20px | 1.3 | 0.5px | `--text-body` |
+| subheading | — | — | 22px | 1.3 | 0.55px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.2 | 0.65px | `--text-heading-sm` |
+| heading | — | — | 32px | 1 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 37px | 0.96 | -0.74px | `--text-heading-lg` |
+| display | — | — | 62px | 0.92 | -3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

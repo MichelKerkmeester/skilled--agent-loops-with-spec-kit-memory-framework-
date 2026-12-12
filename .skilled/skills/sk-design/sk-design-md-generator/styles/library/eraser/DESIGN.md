@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Eraser is a technical-drawing canvas rendered as a neon blueprint on black velvet: near-black canvas (#181818), luminous pastel accents dropped onto individual headline words, and a hard 6px solid-offset shadow that gives every card a sticker-like physicality. The display face is a high-contrast condensed grotesque (National 2 Condensed at line-height 0.85) that lets 90px headlines feel architectural rather than decorative. Color is rationed — almost everything is bone-white on obsidian, with violet, sky, saffron, and rose appearing only as small functional punctuation on borders, heading words, and diagram containers. The signature interaction language treats UI surfaces like diagram nodes themselves: colored group containers, floating pill annotations, and a purple-bordered AI prompt panel that sits beside the canvas like a chat companion.
 
 ## Tokens — Colors
@@ -53,17 +55,17 @@ Eraser is a technical-drawing canvas rendered as a neon blueprint on black velve
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| tiny | 11px | 1.23 | -0.209px | `--text-tiny` |
-| caption | 14px | 1.5 | -0.266px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.304px | `--text-body-sm` |
-| body | 18px | 1.35 | -0.342px | `--text-body` |
-| heading-sm | 20px | 1.25 | -0.38px | `--text-heading-sm` |
-| subheading | 26px | 1.15 | -0.494px | `--text-subheading` |
-| heading | 48px | 0.85 | -0.336px | `--text-heading` |
-| heading-lg | 72px | 0.85 | -0.36px | `--text-heading-lg` |
-| display | 90px | 0.85 | -0.63px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| tiny | — | — | 11px | 1.23 | -0.209px | `--text-tiny` |
+| caption | — | — | 14px | 1.5 | -0.266px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.304px | `--text-body-sm` |
+| body | — | — | 18px | 1.35 | -0.342px | `--text-body` |
+| heading-sm | — | — | 20px | 1.25 | -0.38px | `--text-heading-sm` |
+| subheading | — | — | 26px | 1.15 | -0.494px | `--text-subheading` |
+| heading | — | — | 48px | 0.85 | -0.336px | `--text-heading` |
+| heading-lg | — | — | 72px | 0.85 | -0.36px | `--text-heading-lg` |
+| display | — | — | 90px | 0.85 | -0.63px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aaron Poe & Co operates as a curator's white room — a creative director's portfolio that strips interface to typography, whitespace, and a single accent. The canvas is pure white; the type stack pairs Geist (tightly tracked, negative letter-spacing) with system fonts for body copy; and a warm coral pink (#ea587d) surfaces only on heading text and hairline borders, never as a filled button. Components feel like gallery placards: a floating pill-shaped nav, centered bio blocks, and subtle 1px inset borders replacing the need for drop shadows. The rhythm is editorial — vast negative space punctuated by compressed, confident type and one whisper of color.
 
 ## Tokens — Colors
@@ -56,12 +58,12 @@ Aaron Poe & Co operates as a curator's white room — a creative director's port
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption-sm | 10px | 1.17 | -0.37px | `--text-caption-sm` |
-| body | 16px | 1.38 | -0.4px | `--text-body` |
-| subheading | 18px | 2.67 | -0.2px | `--text-subheading` |
-| heading | 30px | 1.07 | -0.99px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption-sm | — | — | 10px | 1.17 | -0.37px | `--text-caption-sm` |
+| body | — | — | 16px | 1.38 | -0.4px | `--text-body` |
+| subheading | — | — | 18px | 2.67 | -0.2px | `--text-subheading` |
+| heading | — | — | 30px | 1.07 | -0.99px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

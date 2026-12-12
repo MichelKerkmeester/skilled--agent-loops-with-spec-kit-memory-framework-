@@ -69,7 +69,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "8px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.125em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 8px"
@@ -79,7 +80,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "10px",
         "fontWeight": 375,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -89,7 +91,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "10px",
         "fontWeight": 700,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -99,7 +102,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 11px"
@@ -109,7 +113,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "11px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.091em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 11px"
@@ -119,7 +124,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -129,7 +135,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -139,7 +146,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -149,7 +157,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -159,7 +168,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.077em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -169,7 +179,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.077em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -179,7 +190,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -189,7 +201,8 @@
         "fontFamily": "Margiela Serif",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -199,7 +212,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "14px",
         "fontWeight": 475,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.007em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -209,7 +223,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.067em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -219,7 +234,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -229,7 +245,8 @@
         "fontFamily": "Margiela Sans",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -239,7 +256,8 @@
         "fontFamily": "Margiela Serif",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -249,7 +267,8 @@
         "fontFamily": "Margiela Serif",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"

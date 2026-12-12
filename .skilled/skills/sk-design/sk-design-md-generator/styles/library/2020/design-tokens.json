@@ -79,7 +79,8 @@
         "fontFamily": "Helvetica LT Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -89,7 +90,8 @@
         "fontFamily": "Helvetica LT Pro",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -99,7 +101,8 @@
         "fontFamily": "Helvetica LT Pro",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -109,7 +112,8 @@
         "fontFamily": "Helvetica",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 21px"
@@ -119,7 +123,8 @@
         "fontFamily": "Helvetica LT Pro",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 21px"
@@ -129,7 +134,8 @@
         "fontFamily": "Helvetica LT Pro",
         "fontSize": "75px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 75px"
@@ -139,7 +145,8 @@
         "fontFamily": "Helvetica LT Pro",
         "fontSize": "137px",
         "fontWeight": 400,
-        "lineHeight": 0.79
+        "lineHeight": 0.79,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 137px"

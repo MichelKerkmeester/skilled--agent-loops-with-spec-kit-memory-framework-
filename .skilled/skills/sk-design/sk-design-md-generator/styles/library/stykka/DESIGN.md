@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Stykka is a Scandinavian kitchen brand that treats the interface like a museum catalog: pure white canvas, black hairline borders, and full-bleed photography that carries every ounce of warmth, color, and craft. The UI is deliberately invisible — there is no accent color, no decoration, no shadow stack — so that the kitchens in the imagery feel like the only subject on screen. Typography does the talking: Inter at tight negative tracking on large display sizes, uppercase tracked labels for section openers, and a system fallback for the tiniest metadata. Spacing is compact and editorial, with 10px gaps between elements and generous white space at the section level. Everything from the nav to the feature grid to the outlined CTA assumes a black-and-white photograph will do the emotional heavy lifting — the system stays out of the way.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ Stykka is a Scandinavian kitchen brand that treats the interface like a museum c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | 0.23px | `--text-caption` |
-| body-sm | 14px | 1.25 | 0.29px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.37px | `--text-body` |
-| subheading | 22px | 1.2 | -0.79px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.89px | `--text-heading-sm` |
-| heading | 30px | 1.1 | -1.2px | `--text-heading` |
-| display | 46px | 1.05 | -1.93px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | 0.23px | `--text-caption` |
+| body-sm | — | — | 14px | 1.25 | 0.29px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.37px | `--text-body` |
+| subheading | — | — | 22px | 1.2 | -0.79px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.89px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.1 | -1.2px | `--text-heading` |
+| display | — | — | 46px | 1.05 | -1.93px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

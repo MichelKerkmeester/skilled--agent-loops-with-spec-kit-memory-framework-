@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ON.energy operates in a high-contrast industrial language: a single vivid yellow (#fff313) that functions as both full-bleed atmospheric section and functional accent against deep black surfaces, with no gradients or decorative effects in between. The type system uses Univers Next Pro at whisper-light weight 300 for all display and headline work — an anti-convention choice that creates authority through restraint rather than volume, paired with aggressively tight tracking (-0.04em at 36px+). Layout alternates between dramatic full-bleed color blocks (dark product photography, pure yellow statement sections, white content areas) rather than gentle cards-on-canvas, creating a rhythmic, almost industrial-signage quality. Radii stay small and utilitarian (6-9px), shadows are absent, and the component vocabulary is deliberately narrow: pill nav items, one yellow CTA, image cards, and a strong typographic hierarchy.
 
 ## Tokens — Colors
@@ -28,14 +30,14 @@ ON.energy operates in a high-contrast industrial language: a single vivid yellow
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.2 | — | `--text-micro` |
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| heading | 24px | 1.17 | -0.48px | `--text-heading` |
-| heading-lg | 36px | 1.13 | -1.44px | `--text-heading-lg` |
-| display | 64px | 1 | -2.56px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.2 | — | `--text-micro` |
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | — | `--text-body-sm` |
+| heading | — | — | 24px | 1.17 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.13 | -1.44px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -2.56px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

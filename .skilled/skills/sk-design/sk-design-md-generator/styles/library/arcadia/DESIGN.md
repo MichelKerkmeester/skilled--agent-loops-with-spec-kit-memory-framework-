@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Arcadia is a clean-energy observatory rendered in warm light: an off-white cream canvas with deep forest-green authority, one electric-mint accent that switches actions on like an LED, and violet used sparingly for decorative data-orb highlights. The system feels measured and considered — DM Sans at restrained weights, generous 24-40px breathing room, and a 16px radius that rounds corners enough to feel modern but not playful. Hero sections dissolve into ultra-soft sage-to-cream gradients, and product surfaces are flat white with thin sage borders rather than shadowed cards. Decorative moments — floating orb networks, isometric energy illustrations, bar charts — carry the visual interest, while the interface itself stays quiet, editorial, and high-trust.
 
 ## Tokens — Colors
@@ -42,14 +44,14 @@ Arcadia is a clean-energy observatory rendered in warm light: an off-white cream
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | 0.07px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.29 | — | `--text-subheading` |
-| heading-sm | 24px | 1.2 | 0.01px | `--text-heading-sm` |
-| heading | 36px | 1.15 | -0.02px | `--text-heading` |
-| display | 56px | 1.1 | -0.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0.07px | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.29 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | 0.01px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.15 | -0.02px | `--text-heading` |
+| display | — | — | 56px | 1.1 | -0.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

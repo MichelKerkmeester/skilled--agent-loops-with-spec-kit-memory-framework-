@@ -39,7 +39,8 @@
         "fontFamily": "circularXx",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -49,7 +50,8 @@
         "fontFamily": "circularXx",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -59,7 +61,8 @@
         "fontFamily": "circularXx",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -69,7 +72,8 @@
         "fontFamily": "circularXx",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -79,7 +83,8 @@
         "fontFamily": "circularXx",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 13px"
@@ -89,7 +94,8 @@
         "fontFamily": "circularXx",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -99,7 +105,8 @@
         "fontFamily": "circularXx",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -109,7 +116,8 @@
         "fontFamily": "circularXx",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -119,7 +127,8 @@
         "fontFamily": "circularXx",
         "fontSize": "19px",
         "fontWeight": 500,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 19px"
@@ -129,7 +138,8 @@
         "fontFamily": "circularXx",
         "fontSize": "19px",
         "fontWeight": 450,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -139,7 +149,8 @@
         "fontFamily": "circularXx",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 19px"
@@ -149,7 +160,8 @@
         "fontFamily": "circularXx",
         "fontSize": "19px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 19px"
@@ -159,7 +171,8 @@
         "fontFamily": "circularXx",
         "fontSize": "21px",
         "fontWeight": 500,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -169,7 +182,8 @@
         "fontFamily": "circularXx",
         "fontSize": "21px",
         "fontWeight": 450,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.029em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -179,7 +193,8 @@
         "fontFamily": "circularXx",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -189,7 +204,8 @@
         "fontFamily": "circularXx",
         "fontSize": "35px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.033em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 35px"
@@ -199,7 +215,8 @@
         "fontFamily": "circularXx",
         "fontSize": "47px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 47px"
@@ -209,7 +226,8 @@
         "fontFamily": "circularXx",
         "fontSize": "53px",
         "fontWeight": 500,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 53px"
@@ -219,7 +237,8 @@
         "fontFamily": "circularXx",
         "fontSize": "53px",
         "fontWeight": 500,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 53px"

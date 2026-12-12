@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A strict two-color monochrome system — pure ink black and bone white with zero chromatic accent. The signature is the monumental arch: tall vertical forms capped with full semicircular rounding that read as cathedral portals, mausoleum doorways, or architect's drafting silhouettes. Typography is a single custom display face (Rondelle) used at exactly one weight (400) and only two sizes, so hierarchy comes from scale and whitespace rather than weight, color, or decoration. Navigation is a whisper-thin hairline rule across the top with widely-spaced text links. The system is brutally restrained: no shadows, no gradients, no borders other than 1px hairlines, no color punctuation — the arch shape itself does all the emotional work.
 
 ## Tokens — Colors
@@ -24,10 +26,10 @@ A strict two-color monochrome system — pure ink black and bone white with zero
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 19.6 | — | `--text-body-sm` |
-| heading | 30px | 42 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 19.6 | 0px | `--text-body-sm` |
+| heading | — | — | 30px | 42 | 0px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -186,8 +188,10 @@ Full-bleed page with no max-width container — the arch shapes require unconstr
   /* Typography — Scale */
   --text-body-sm: 14px;
   --leading-body-sm: 19.6;
+  --tracking-body-sm: 0px;
   --text-heading: 30px;
   --leading-heading: 42;
+  --tracking-heading: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -231,8 +235,10 @@ Full-bleed page with no max-width container — the arch shapes require unconstr
   /* Typography — Scale */
   --text-body-sm: 14px;
   --leading-body-sm: 19.6;
+  --tracking-body-sm: 0px;
   --text-heading: 30px;
   --leading-heading: 42;
+  --tracking-heading: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

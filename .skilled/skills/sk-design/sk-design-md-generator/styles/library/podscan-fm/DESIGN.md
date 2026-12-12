@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Podscan.fm reads as a modern data-intelligence console on a crisp white canvas: monochrome foundation, one vivid emerald green as the single navigational north star, and a disciplined palette of categorical colors (violet, pink, blue, teal) used only to differentiate adjacent use-cases or pricing tiers. Typography is a system sans rendered tight — negative tracking at every size creates a compressed, data-display rhythm rather than editorial looseness. Components are flat, lightly bordered, rounded at 8–12px, and rely on hairline #e5e7eb dividers more than shadow for separation. Sentiment badges, colored icon disks, and tier-distinct CTA fills (black, green, violet) carry the color load, so a new page should feel mostly grayscale with green as the verb-action color and secondary hues appearing only as small functional punctuation.
 
 ## Tokens — Colors
@@ -63,16 +65,16 @@ Podscan.fm reads as a modern data-intelligence console on a crisp white canvas: 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.4px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.41px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.4px | `--text-body` |
-| subheading | 20px | 1.4 | -0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.48px | `--text-heading-sm` |
-| heading | 30px | 1.2 | -0.39px | `--text-heading` |
-| heading-lg | 36px | 1.11 | -0.47px | `--text-heading-lg` |
-| display | 60px | 1 | -0.66px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.4px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.41px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.4px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | -0.39px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.11 | -0.47px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -0.66px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

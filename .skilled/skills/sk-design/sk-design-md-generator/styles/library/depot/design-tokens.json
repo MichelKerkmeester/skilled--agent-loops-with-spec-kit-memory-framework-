@@ -134,7 +134,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -144,7 +145,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -154,7 +156,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -164,7 +167,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -174,7 +178,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -184,7 +189,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -194,7 +200,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -204,7 +211,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -214,7 +222,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -224,7 +233,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -234,7 +244,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -244,7 +255,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -254,7 +266,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -264,7 +277,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -274,7 +288,8 @@
         "fontFamily": "Red Hat Mono Variable",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -284,7 +299,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -294,7 +310,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-10 at 14px"
@@ -304,7 +321,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -314,7 +332,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -324,7 +343,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -334,7 +354,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -344,7 +365,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -354,7 +376,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -364,7 +387,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -374,7 +398,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -384,7 +409,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -394,7 +420,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -404,7 +431,8 @@
         "fontFamily": "Red Hat Mono Variable",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -414,7 +442,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -424,7 +453,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 18px"
@@ -434,7 +464,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -444,7 +475,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -454,7 +486,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -464,7 +497,8 @@
         "fontFamily": "Red Hat Text Variable",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 20px"
@@ -474,7 +508,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "36px",
         "fontWeight": 700,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -484,7 +519,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "36px",
         "fontWeight": 700,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 36px"
@@ -494,7 +530,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "48px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -504,7 +541,8 @@
         "fontFamily": "Red Hat Display Variable",
         "fontSize": "60px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 60px"

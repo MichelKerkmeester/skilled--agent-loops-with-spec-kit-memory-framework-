@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Public reads like a financial broadsheet rendered in UI: a near-monochrome canvas of cool grays and bone white, with one vivid violet used sparingly as a linking accent. The signature is Denton, a custom serif held at an almost whispered weight 300 for display headlines — a deliberate inversion of fintech convention that swaps the usual bold sans for something editorial and considered. Inter carries every functional surface, keeping the interface legible and quiet. Surfaces are flat and unembellished, depth is earned through the occasional 16px-radius card or a soft 10px shadow rather than gradients or heavy elevation. The only true color is #0027b3 violet, reserved for links and the rare inline accent tag; everything else is ink, paper, and shadow. Buttons are long pill shapes (100px radius) — the primary action is a matte black fill, secondaries are ghost outlines. Generous vertical breathing room between sections and a centered editorial layout reinforce the sense that this is a place for reading, not scanning.
 
 ## Tokens — Colors
@@ -46,15 +48,15 @@ Public reads like a financial broadsheet rendered in UI: a near-monochrome canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| body | 14px | 1.54 | — | `--text-body` |
-| heading-sm | 20px | 1.2 | — | `--text-heading-sm` |
-| heading | 24px | 1.2 | — | `--text-heading` |
-| heading-lg | 32px | 1.15 | — | `--text-heading-lg` |
-| display | 48px | 1.12 | — | `--text-display` |
-| display-lg | 80px | 1.05 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | — | `--text-caption` |
+| body | — | — | 14px | 1.54 | — | `--text-body` |
+| heading-sm | — | — | 20px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 32px | 1.15 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.12 | — | `--text-display` |
+| display-lg | — | — | 80px | 1.05 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apollo reads like a printed membership brochure for a curated physical workspace: warm cream canvas, hairline ash-gray rules, and a whisper-thin display serif that gives every page an editorial weight. A single terracotta accent is rationed across actions and one or two decorative headings, while deep espresso brown replaces black as the structural dark — the palette feels sunlit rather than backlit. The 3px corner radius rejects SaaS pill-button softness in favor of print-publication crispness, and uppercase labels with wide tracking read like section dividers in a magazine. Color rarely speaks, and when it does, it speaks in one confident orange.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@ Apollo reads like a printed membership brochure for a curated physical workspace
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.84 | 1.2px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.42px | `--text-body-sm` |
-| body | 18px | 1.55 | 0.54px | `--text-body` |
-| body-lg | 20px | 1.49 | 0.6px | `--text-body-lg` |
-| subheading | 32px | 1.27 | 2.24px | `--text-subheading` |
-| heading | 36px | 1.17 | 2.52px | `--text-heading` |
-| display | 47px | 0.95 | 3.76px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.84 | 1.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.42px | `--text-body-sm` |
+| body | — | — | 18px | 1.55 | 0.54px | `--text-body` |
+| body-lg | — | — | 20px | 1.49 | 0.6px | `--text-body-lg` |
+| subheading | — | — | 32px | 1.27 | 2.24px | `--text-subheading` |
+| heading | — | — | 36px | 1.17 | 2.52px | `--text-heading` |
+| display | — | — | 47px | 0.95 | 3.76px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

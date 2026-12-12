@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Doug Alves' portfolio treats every viewport like a gallery wall: one massive piece of typographic art dominates the dark hero, then the site steps down into compact, editorial information grids. The palette is ruthlessly achromatic — warm espresso black, bone white, and graphite — with no chromatic accent anywhere; all visual energy comes from type scale and contrast. Headlines run to 197px at weight 300 with aggressive negative tracking, while body copy stays at 16-18px, creating a 10:1 size ratio that makes the whole site feel like a single oversized poster surrounded by fine-print specifications. Layout is full-bleed with sections switching between warm-dark and white, and information always arranges into crisp multi-column grids separated by hairline graphite rules.
 
 ## Tokens — Colors
@@ -58,14 +60,14 @@ Doug Alves' portfolio treats every viewport like a gallery wall: one massive pie
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.04px | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.78 | — | `--text-body` |
-| subheading | 28px | 1.29 | -0.39px | `--text-subheading` |
-| heading | 72px | 1.04 | -1.51px | `--text-heading` |
-| display | 197px | 1 | -6.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.04px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.78 | — | `--text-body` |
+| subheading | — | — | 28px | 1.29 | -0.39px | `--text-subheading` |
+| heading | — | — | 72px | 1.04 | -1.51px | `--text-heading` |
+| display | — | — | 197px | 1 | -6.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -89,7 +89,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -99,7 +100,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.08em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -109,7 +111,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "10px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.308em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -119,7 +122,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -129,7 +133,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -139,7 +144,8 @@
         "fontFamily": "system-ui",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -149,7 +155,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -159,7 +166,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -169,7 +177,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -179,7 +188,8 @@
         "fontFamily": "Editorialnew",
         "fontSize": "14px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -189,7 +199,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.071em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -199,7 +210,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "14px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -209,7 +221,8 @@
         "fontFamily": "system-ui",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -219,7 +232,8 @@
         "fontFamily": "system-ui",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -229,7 +243,8 @@
         "fontFamily": "Editorialnew",
         "fontSize": "20px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -239,7 +254,8 @@
         "fontFamily": "Editorialnew",
         "fontSize": "20px",
         "fontWeight": 300,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -249,7 +265,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -259,7 +276,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.017em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -269,7 +287,8 @@
         "fontFamily": "Dirtyline 36 Daysoftype 2022",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.1em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -279,7 +298,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -289,7 +309,8 @@
         "fontFamily": "Editorialnew",
         "fontSize": "32px",
         "fontWeight": 300,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -299,7 +320,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "42px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.038em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 42px"
@@ -309,7 +331,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.075em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 64px"
@@ -319,7 +342,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.047em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -329,7 +353,8 @@
         "fontFamily": "Dirtyline 36 Daysoftype 2022",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.037em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 64px"
@@ -339,7 +364,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.047em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 64px"
@@ -349,7 +375,8 @@
         "fontFamily": "Dirtyline 36 Daysoftype 2022",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.037em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 64px"
@@ -359,7 +386,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.037em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 80px"
@@ -369,7 +397,8 @@
         "fontFamily": "Dirtyline 36 Daysoftype 2022",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 80px"
@@ -379,7 +408,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 80px"
@@ -389,7 +419,8 @@
         "fontFamily": "Dirtyline 36 Daysoftype 2022",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 80px"
@@ -399,7 +430,8 @@
         "fontFamily": "Kmr Waldenburg",
         "fontSize": "160px",
         "fontWeight": 700,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.08em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-10 at 160px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Privy operates as an editorial crypto-fintech system: a near-monochrome canvas interrupted by a single vivid violet announcement band and one heavy near-black button. Typography carries the brand more than color — a custom display face (ABC Favorit) sets headlines in weight 400 at remarkably tight tracking (-0.03em) and very tight line-heights (1.03–1.15), giving even the 56px+ words a compressed, journalistic presence rather than a tech-SaaS feel. Surfaces stay flat and high-contrast: white canvas, near-black ink (#010110) for body and primary actions, with dark mode introduced selectively as full-bleed bands rather than a themable surface. Components are minimal — pill buttons (100px radius), 8px-radius cards, 1px hairline borders — letting the custom serif and the violet accent do the heavy lifting.
 
 ## Tokens — Colors
@@ -51,16 +53,16 @@ Privy operates as an editorial crypto-fintech system: a near-monochrome canvas i
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 20px | 1.4 | -0.4px | `--text-subheading` |
-| heading-sm | 26px | 1.13 | -0.78px | `--text-heading-sm` |
-| heading | 38px | 1.15 | -1.14px | `--text-heading` |
-| heading-lg | 56px | 1.07 | -1.68px | `--text-heading-lg` |
-| display | 76px | 1.03 | -2.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.13 | -0.78px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.15 | -1.14px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.07 | -1.68px | `--text-heading-lg` |
+| display | — | — | 76px | 1.03 | -2.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

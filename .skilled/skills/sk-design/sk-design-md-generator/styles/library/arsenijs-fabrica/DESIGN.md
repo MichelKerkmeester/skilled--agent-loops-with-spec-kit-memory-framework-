@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Arsenijs Fabrica operates as an editorial beauty spread: expansive white surfaces, whisper-weight display type that floats across the canvas, and a single vivid orange that cuts through monochrome like a studio strobe. The brand voice in type is restrained and continental — weights 200-300 at hero scale, near-black text on pure white, generous breathing room between sections. Orange appears as functional punctuation: filled CTAs, modal backgrounds, card borders, and link accents — never as a wash or gradient field. Components feel fashion-magazine lightweight: hairline 1px borders, 10px card corners, 600px pill buttons, and a deliberate absence of shadows across the structural layer.
 
 ## Tokens — Colors
@@ -42,17 +44,17 @@ Arsenijs Fabrica operates as an editorial beauty spread: expansive white surface
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption-lg | 12px | 1.2 | — | `--text-caption-lg` |
-| body-sm | 14px | 1.4 | -0.27px | `--text-body-sm` |
-| body | 16px | 1.55 | -0.35px | `--text-body` |
-| subheading-sm | 20px | 1.21 | -0.62px | `--text-subheading-sm` |
-| subheading | 23px | 1.18 | -0.85px | `--text-subheading` |
-| heading-sm | 32px | 1.08 | -1.34px | `--text-heading-sm` |
-| heading | 48px | 1.04 | -2.5px | `--text-heading` |
-| heading-lg | 52px | 1 | -2.91px | `--text-heading-lg` |
-| display | 152px | 0.9 | -13.83px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption-lg | — | — | 12px | 1.2 | 0px | `--text-caption-lg` |
+| body-sm | — | — | 14px | 1.4 | -0.27px | `--text-body-sm` |
+| body | — | — | 16px | 1.55 | -0.35px | `--text-body` |
+| subheading-sm | — | — | 20px | 1.21 | -0.62px | `--text-subheading-sm` |
+| subheading | — | — | 23px | 1.18 | -0.85px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.08 | -1.34px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.04 | -2.5px | `--text-heading` |
+| heading-lg | — | — | 52px | 1 | -2.91px | `--text-heading-lg` |
+| display | — | — | 152px | 0.9 | -13.83px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -261,6 +263,7 @@ Three border weights and three border colors, no exceptions: 1.5px (product card
   /* Typography — Scale */
   --text-caption-lg: 12px;
   --leading-caption-lg: 1.2;
+  --tracking-caption-lg: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: -0.27px;
@@ -364,6 +367,7 @@ Three border weights and three border colors, no exceptions: 1.5px (product card
   /* Typography — Scale */
   --text-caption-lg: 12px;
   --leading-caption-lg: 1.2;
+  --tracking-caption-lg: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: -0.27px;

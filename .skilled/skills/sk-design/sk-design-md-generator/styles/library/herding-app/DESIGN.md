@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Herding operates as a dim, warm-toned control room: a near-black canvas of olive-charcoal surfaces, one tight utilitarian typeface at every size, and almost no chromatic noise. The interface stays monochrome and editorial — close-set type, generous gutters, soft 16px corners, and a persistent ink-into-paper inset shadow that makes cards feel pressed into the page rather than floating. The single color event is a saturated teal-to-lime gradient used sparingly as a feature banner or highlight wash; everywhere else, hierarchy comes from value contrast between warm grays and a slightly cream off-white. Components are flat, rounded, and weightless — buttons are thin-stroked outlines, tags sit as small monospaced chips, and the only 'accent' punctuation is the gradient itself.
 
 ## Tokens — Colors
@@ -33,13 +35,13 @@ Herding operates as a dim, warm-toned control room: a near-black canvas of olive
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | -0.55px | `--text-caption` |
-| body-sm | 14px | 1.56 | -0.7px | `--text-body-sm` |
-| subheading | 20px | 1.2 | -1px | `--text-subheading` |
-| heading | 27px | 1.2 | -1.35px | `--text-heading` |
-| display | 45px | 1.12 | -2.25px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | -0.55px | `--text-caption` |
+| body-sm | — | — | 14px | 1.56 | -0.7px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.2 | -1px | `--text-subheading` |
+| heading | — | — | 27px | 1.2 | -1.35px | `--text-heading` |
+| display | — | — | 45px | 1.12 | -2.25px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

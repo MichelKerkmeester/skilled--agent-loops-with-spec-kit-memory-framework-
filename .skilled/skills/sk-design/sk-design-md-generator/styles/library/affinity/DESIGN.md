@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Affinity inhabits a black-void gallery: a single near-black canvas with editorial-scale serif headlines floating over it, surrounded by scattered design work as if pinned to an invisible wall. The visual grammar pairs a massive custom serif (reaching 112px at near-unity line-height) with a neutral sans for everything utilitarian, creating tension between gallery gravitas and interface clarity. A single electric spring-green — #a7f175 — is the only chromatic signal, used sparingly for the one action that matters. Images carry soft, directional drop shadows that suggest stage lighting on a dark backdrop. Surfaces stay nearly indistinguishable from the canvas; the system communicates through type scale, whitespace, and that one green pulse rather than elevation or color-coded regions.
 
 ## Tokens — Colors
@@ -59,18 +61,18 @@ Affinity inhabits a black-void gallery: a single near-black canvas with editoria
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body-lg | 16px | 1.5 | 0.01px | `--text-body-lg` |
-| subheading | 19px | 1.4 | 0.01px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | 0.01px | `--text-heading-sm` |
-| heading | 32px | 1.25 | 0.01px | `--text-heading` |
-| heading-lg | 38px | 1.2 | 0.01px | `--text-heading-lg` |
-| display | 48px | 1.1 | — | `--text-display` |
-| display-lg | 56px | 0.98 | — | `--text-display-lg` |
-| display-xl | 80px | 0.96 | — | `--text-display-xl` |
-| display-2xl | 112px | 0.96 | — | `--text-display-2xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | — | `--text-caption` |
+| body-lg | — | — | 16px | 1.5 | 0.01px | `--text-body-lg` |
+| subheading | — | — | 19px | 1.4 | 0.01px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | 0.01px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | 0.01px | `--text-heading` |
+| heading-lg | — | — | 38px | 1.2 | 0.01px | `--text-heading-lg` |
+| display | — | — | 48px | 1.1 | — | `--text-display` |
+| display-lg | — | — | 56px | 0.98 | — | `--text-display-lg` |
+| display-xl | — | — | 80px | 0.96 | — | `--text-display-xl` |
+| display-2xl | — | — | 112px | 0.96 | — | `--text-display-2xl` |
 
 ## Tokens — Spacing & Shapes
 

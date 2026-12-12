@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 FlutterFlow's design system is a midnight workspace for app builders: near-black canvas (#060311) with deep violet energy radiating from gradient orbs and glowing CTAs. Urbanist, an understated geometric sans, carries the brand voice with generous letter-spacing that makes even 100px headlines feel architectural rather than shouty. The interface follows a clear three-tier surface stack — Obsidian canvas, Onyx cards, and Electric Violet accents — creating a developer-tool density that still feels premium and approachable. Every interactive element whispers confidence: pill-shaped buttons, 24px card radii, hairline violet borders, and minimal elevation replaced by subtle glows and gradient washes.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@ FlutterFlow's design system is a midnight workspace for app builders: near-black
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | 0.65px | `--text-caption` |
-| body | 16px | 1.6 | 0.72px | `--text-body` |
-| subheading | 18px | 1.6 | 0.68px | `--text-subheading` |
-| heading-sm | 20px | 1.5 | 0.76px | `--text-heading-sm` |
-| heading | 32px | 1.3 | 1.22px | `--text-heading` |
-| heading-lg | 72px | 1.2 | 3.24px | `--text-heading-lg` |
-| display | 100px | 1 | 4.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0.65px | `--text-caption` |
+| body | — | — | 16px | 1.6 | 0.72px | `--text-body` |
+| subheading | — | — | 18px | 1.6 | 0.68px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.5 | 0.76px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.3 | 1.22px | `--text-heading` |
+| heading-lg | — | — | 72px | 1.2 | 3.24px | `--text-heading-lg` |
+| display | — | — | 100px | 1 | 4.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Groq reads as a speed lab notebook — warm parchment surfaces, tight geometric sans-serif (Space Grotesk at whisper-weight 300), and a single searing orange accent that marks every action and highlight like a highlighter pen on graph paper. The layout alternates between bright cream and deep charcoal panels, creating a documentary rhythm of thesis (light) → proof (dark) → evidence (light) rather than a marketing funnel. Typography is small, confident, and slightly compressed; pill buttons and IBM Plex Mono eyebrows with wide tracking give the whole system a technical-spec feel. Components stay flat and minimal — no drop shadows, no gradients, no decorative chrome — so the orange is always the loudest thing on screen.
 
 ## Tokens — Colors
@@ -40,14 +42,14 @@ Groq reads as a speed lab notebook — warm parchment surfaces, tight geometric 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 1px | `--text-caption` |
-| body | 15px | 1.57 | -0.3px | `--text-body` |
-| heading-sm | 21px | 1.3 | -0.42px | `--text-heading-sm` |
-| heading | 28px | 1.3 | -0.56px | `--text-heading` |
-| heading-lg | 36px | 1 | -0.72px | `--text-heading-lg` |
-| display | 46px | 1 | -0.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 1px | `--text-caption` |
+| body | — | — | 15px | 1.57 | -0.3px | `--text-body` |
+| heading-sm | — | — | 21px | 1.3 | -0.42px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.3 | -0.56px | `--text-heading` |
+| heading-lg | — | — | 36px | 1 | -0.72px | `--text-heading-lg` |
+| display | — | — | 46px | 1 | -0.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

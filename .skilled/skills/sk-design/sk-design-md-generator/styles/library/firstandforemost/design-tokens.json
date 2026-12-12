@@ -39,7 +39,8 @@
         "fontFamily": "NeueMontreal",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -49,7 +50,8 @@
         "fontFamily": "NeueMontreal",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -59,7 +61,8 @@
         "fontFamily": "NeueMontreal",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -69,7 +72,8 @@
         "fontFamily": "NeueMontreal",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 22px"
@@ -79,7 +83,8 @@
         "fontFamily": "NeueMontreal",
         "fontSize": "26px",
         "fontWeight": 100,
-        "lineHeight": 3.08
+        "lineHeight": 3.08,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -89,7 +94,8 @@
         "fontFamily": "NeueMontreal",
         "fontSize": "36px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -99,7 +105,8 @@
         "fontFamily": "NeueMontreal",
         "fontSize": "58px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 58px"
@@ -109,7 +116,8 @@
         "fontFamily": "NeueMontreal",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 80px"
@@ -119,7 +127,8 @@
         "fontFamily": "NeueMontreal",
         "fontSize": "200px",
         "fontWeight": 700,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 200px"

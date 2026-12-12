@@ -59,7 +59,8 @@
         "fontFamily": "Dia",
         "fontSize": "12px",
         "fontWeight": 900,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -69,7 +70,8 @@
         "fontFamily": "Dia",
         "fontSize": "13px",
         "fontWeight": 900,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -79,7 +81,8 @@
         "fontFamily": "Dia",
         "fontSize": "13px",
         "fontWeight": 900,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -89,7 +92,8 @@
         "fontFamily": "Dia",
         "fontSize": "14px",
         "fontWeight": 900,
-        "lineHeight": 2.2
+        "lineHeight": 2.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -99,7 +103,8 @@
         "fontFamily": "DomaineText",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -109,7 +114,8 @@
         "fontFamily": "Dia",
         "fontSize": "14px",
         "fontWeight": 900,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -119,7 +125,8 @@
         "fontFamily": "Dia",
         "fontSize": "15px",
         "fontWeight": 900,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -129,7 +136,8 @@
         "fontFamily": "Dia",
         "fontSize": "15px",
         "fontWeight": 900,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -139,7 +147,8 @@
         "fontFamily": "DomaineText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -149,7 +158,8 @@
         "fontFamily": "DomaineText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -159,7 +169,8 @@
         "fontFamily": "DomaineText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -169,7 +180,8 @@
         "fontFamily": "DomaineText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -179,7 +191,8 @@
         "fontFamily": "DomaineText",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -189,7 +202,8 @@
         "fontFamily": "DomaineText",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -199,7 +213,8 @@
         "fontFamily": "DomaineDisplayNarrow",
         "fontSize": "26px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -209,7 +224,8 @@
         "fontFamily": "DomaineText",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 28px"
@@ -219,7 +235,8 @@
         "fontFamily": "DomaineDisplayNarrow",
         "fontSize": "42px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 42px"
@@ -229,7 +246,8 @@
         "fontFamily": "DomaineDisplayNarrow",
         "fontSize": "46px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 46px"

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 North Kingdom reads as a cinematic void: an almost-black canvas (#050311) swallowing everything except oversized white type and a single luminous accent. The wordmark is the hero — giant neo-grotesque letterforms spanning the full viewport, flanked by a 3D shield emblem with a circular play affordance. The entire palette is near-monochrome; there is no chromatic brand color, no gradients, no decorative warmth. Every component lives or dies by contrast: white type and hairlines on darkness, with a single muted gray (#9b9aa0) carrying all secondary information. Surfaces are flat — no shadows, no elevation tricks, no glass effects. Geometry is quiet and slightly sharp: 8px image/card radii, 4px button radii, with one outlier 26px pill input that signals interactivity. The effect is a digital agency portfolio treated like a film title card.
 
 ## Tokens — Colors
@@ -35,10 +37,10 @@ North Kingdom reads as a cinematic void: an almost-black canvas (#050311) swallo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | — | `--text-caption` |
-| heading | 24px | 1.15 | -0.24px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0px | `--text-caption` |
+| heading | — | — | 24px | 1.15 | -0.24px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -219,6 +221,7 @@ Full-bleed layout with no max-width container constraint — content stretches e
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-heading: 24px;
   --leading-heading: 1.15;
   --tracking-heading: -0.24px;
@@ -280,6 +283,7 @@ Full-bleed layout with no max-width container constraint — content stretches e
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-heading: 24px;
   --leading-heading: 1.15;
   --tracking-heading: -0.24px;

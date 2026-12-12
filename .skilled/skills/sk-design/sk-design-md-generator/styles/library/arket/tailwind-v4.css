@@ -18,16 +18,22 @@
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-md: 16px;
   --leading-body-md: 1.5;
+  --tracking-body-md: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.21;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 1.23;
+  --tracking-heading: 0px;
   --text-display: 28px;
   --leading-display: 1.21;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

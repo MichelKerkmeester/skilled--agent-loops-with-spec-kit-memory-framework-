@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Trunk is a near-monochrome command center for CI reliability: deep matte-black canvas, hairline dividers in cool gray, and a single, almost-restraint palette of black-to-white neutrals. The interface feels like an engineer's terminal that grew up into a product — flat, dense, confident, with type that whispers at display sizes (weight 300, tight tracking) and snaps to attention at body sizes. The lone chromatic accent is a single green signal that appears once in the hero illustration as a ball rolling through pipes; the rest of the system speaks in grayscale. Components sit on the canvas with minimal elevation — borders and contrast do the work, not shadows. The page alternates between a light illustrated hero and dark product sections, but the product surface is the source of truth: black ground, gray borders, white type, no decorative gradients, no noise.
 
 ## Tokens — Colors
@@ -32,16 +34,16 @@ Trunk is a near-monochrome command center for CI reliability: deep matte-black c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | — | `--text-caption` |
-| body | 15px | 1.5 | -0.009px | `--text-body` |
-| subheading | 18px | 1.4 | -0.009px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.313px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.648px | `--text-heading` |
-| heading-lg | 45px | 1.18 | -1.17px | `--text-heading-lg` |
-| display | 56px | 1 | -1.456px | `--text-display` |
-| display-lg | 60px | 0.94 | -1.68px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | — | `--text-caption` |
+| body | — | — | 15px | 1.5 | -0.009px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.009px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.313px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.648px | `--text-heading` |
+| heading-lg | — | — | 45px | 1.18 | -1.17px | `--text-heading-lg` |
+| display | — | — | 56px | 1 | -1.456px | `--text-display` |
+| display-lg | — | — | 60px | 0.94 | -1.68px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

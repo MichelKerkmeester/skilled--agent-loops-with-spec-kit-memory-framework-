@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Lamborghini's design language is automotive theater: a cinematic dark stage where Giallo yellow punctuates an otherwise black-and-white world. The interface alternates between full-bleed dark hero canvases (where video and product photography dominate) and quiet light-gray content surfaces (where editorial storytelling takes over). Typography is the loudest element — an industrial custom sans-serif (LamboType) spoken only in UPPERCASE, scaled aggressively to 80–120px for hero statements. Components are minimal and structural: no rounded cards, no soft shadows, no decorative gradients — just hard-edged surfaces, hairline rules, and one vivid yellow action button. The overall feeling is gallery-grade restraint interrupted by a single confident color hit, the way a matte black showroom is broken by one yellow car under a spotlight.
 
 ## Tokens — Colors
@@ -40,17 +42,17 @@ Lamborghini's design language is automotive theater: a cinematic dark stage wher
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.23px | `--text-caption` |
-| body | 16px | 1.5 | 0.37px | `--text-body` |
-| subheading | 18px | 1.5 | 0.41px | `--text-subheading` |
-| heading-sm | 27px | 1.37 | 0.62px | `--text-heading-sm` |
-| heading | 32px | 1.38 | 0.74px | `--text-heading` |
-| heading-lg | 40px | 1.19 | 0.92px | `--text-heading-lg` |
-| display | 54px | 1.13 | 1.24px | `--text-display` |
-| display-lg | 80px | 1 | 1.84px | `--text-display-lg` |
-| hero | 120px | 0.92 | 2.76px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.23px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.37px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 0.41px | `--text-subheading` |
+| heading-sm | — | — | 27px | 1.37 | 0.62px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.38 | 0.74px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.19 | 0.92px | `--text-heading-lg` |
+| display | — | — | 54px | 1.13 | 1.24px | `--text-display` |
+| display-lg | — | — | 80px | 1 | 1.84px | `--text-display-lg` |
+| hero | — | — | 120px | 0.92 | 2.76px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

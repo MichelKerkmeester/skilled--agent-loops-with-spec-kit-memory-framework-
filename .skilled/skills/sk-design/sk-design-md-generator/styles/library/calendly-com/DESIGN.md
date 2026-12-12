@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Calendly reads as a quiet, confident scheduling workspace: a near-white canvas with generous breathing room, crisp white product cards floating on cool stone-gray, and all typography rendered in deep navy ink rather than pure black. The defining move is the navy (#0b3558) used everywhere text appears — headings, buttons, icons, links — which softens the entire interface into something warmer and more editorial than a typical SaaS landing page. A single vivid blue (#006bff) carries every primary action, while decorative pink and cyan blobs bleed from behind product mockups to add warmth without clutter. Components stay restrained: thin 1px hairline borders, subtle blue-tinted shadows, generous 24px card radii, and 8px button corners that feel intentional rather than pill-soft.
 
 ## Tokens — Colors
@@ -58,18 +60,18 @@ Calendly reads as a quiet, confident scheduling workspace: a near-white canvas w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1 | — | `--text-body` |
-| button | 18px | 1.6 | — | `--text-button` |
-| body-lg | 20px | 1.4 | — | `--text-body-lg` |
-| subheading | 28px | 1.4 | — | `--text-subheading` |
-| heading-sm | 38px | 1.21 | — | `--text-heading-sm` |
-| heading | 50px | 1.2 | — | `--text-heading` |
-| heading-lg | 68px | 1.2 | — | `--text-heading-lg` |
-| display | 80px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1 | 0px | `--text-body` |
+| button | — | — | 18px | 1.6 | 0px | `--text-button` |
+| body-lg | — | — | 20px | 1.4 | 0px | `--text-body-lg` |
+| subheading | — | — | 28px | 1.4 | 0px | `--text-subheading` |
+| heading-sm | — | — | 38px | 1.21 | 0px | `--text-heading-sm` |
+| heading | — | — | 50px | 1.2 | 0px | `--text-heading` |
+| heading-lg | — | — | 68px | 1.2 | 0px | `--text-heading-lg` |
+| display | — | — | 80px | 1.2 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -281,24 +283,34 @@ Max-width 1200px centered, generous outer margins on desktop. Hero is a two-colu
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1;
+  --tracking-body: 0px;
   --text-button: 18px;
   --leading-button: 1.6;
+  --tracking-button: 0px;
   --text-body-lg: 20px;
   --leading-body-lg: 1.4;
+  --tracking-body-lg: 0px;
   --text-subheading: 28px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 38px;
   --leading-heading-sm: 1.21;
+  --tracking-heading-sm: 0px;
   --text-heading: 50px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 68px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 80px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -380,24 +392,34 @@ Max-width 1200px centered, generous outer margins on desktop. Hero is a two-colu
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1;
+  --tracking-body: 0px;
   --text-button: 18px;
   --leading-button: 1.6;
+  --tracking-button: 0px;
   --text-body-lg: 20px;
   --leading-body-lg: 1.4;
+  --tracking-body-lg: 0px;
   --text-subheading: 28px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 38px;
   --leading-heading-sm: 1.21;
+  --tracking-heading-sm: 0px;
   --text-heading: 50px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 68px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 80px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Allfeat is a dark-mode music infrastructure platform that uses a warm cream-on-charcoal palette as its resting state, then ignites the canvas with a teal radial wash for heroes and a coral-red gradient for emotional punctuation. The system is built on a single typeface (TASA Orbiter) in three restrained weights, with display sizes pulled tight via -0.02em tracking so headlines read as confident blocks rather than airy declarations. Geometry splits sharply: anything interactive is a full pill (900px), anything containing content is a 12px-radius card with an inset hairline border in #383835 — no floating shadows, no glass, no blur. Color is rationed: teal is the only fill that means 'do this', coral is the only color that means 'feel something', and every other surface stays in the warm-gray neutral family. The result feels like a concert venue's backstage monitor — dark, functional, with one stage light cutting through.
 
 ## Tokens — Colors
@@ -30,15 +32,15 @@ Allfeat is a dark-mode music infrastructure platform that uses a warm cream-on-c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.1 | 0.2px | `--text-caption` |
-| body | 16px | 1.2 | — | `--text-body` |
-| body-lg | 18px | 1.2 | — | `--text-body-lg` |
-| subheading | 20px | 1.2 | — | `--text-subheading` |
-| heading-sm | 24px | 1.1 | — | `--text-heading-sm` |
-| heading-lg | 40px | 1 | — | `--text-heading-lg` |
-| display | 56px | 0.95 | -1.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.1 | 0.2px | `--text-caption` |
+| body | — | — | 16px | 1.2 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.2 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.1 | — | `--text-heading-sm` |
+| heading-lg | — | — | 40px | 1 | — | `--text-heading-lg` |
+| display | — | — | 56px | 0.95 | -1.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

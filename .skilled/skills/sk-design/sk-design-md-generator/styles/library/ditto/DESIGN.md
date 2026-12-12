@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ditto speaks the visual language of a copy editor's desk: warm parchment-cream canvases, confident black sans-serif type at near-poster scale, and a full crayon box of highlighter colors applied as if someone grabbed a marker. Every color in the palette is a tool — green, yellow, orange, purple, blue, pink all function as markup ink over running text, never as decorative fills. Components are stubby and rounded into pills — buttons, tags, and nav items all collapse into the same soft capsule shape, keeping the surface quiet so the annotated text can shout. There are no shadows, no gradients, no glassmorphism — the entire identity is built from flat color, heavy type, and the metaphor of someone reviewing a manuscript with a set of Sharpies.
 
 ## Tokens — Colors
@@ -56,16 +58,16 @@ Ditto speaks the visual language of a copy editor's desk: warm parchment-cream c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.43 | 0.1px | `--text-caption` |
-| body-sm | 16px | 1.43 | -0.16px | `--text-body-sm` |
-| body | 18px | 1.43 | -0.22px | `--text-body` |
-| subheading | 26px | 1.2 | -0.52px | `--text-subheading` |
-| heading-sm | 35px | 1.2 | -0.35px | `--text-heading-sm` |
-| heading | 43px | 1.05 | -0.99px | `--text-heading` |
-| heading-lg | 72px | 1 | -2.88px | `--text-heading-lg` |
-| display | 108px | 0.95 | -4.32px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.43 | 0.1px | `--text-caption` |
+| body-sm | — | — | 16px | 1.43 | -0.16px | `--text-body-sm` |
+| body | — | — | 18px | 1.43 | -0.22px | `--text-body` |
+| subheading | — | — | 26px | 1.2 | -0.52px | `--text-subheading` |
+| heading-sm | — | — | 35px | 1.2 | -0.35px | `--text-heading-sm` |
+| heading | — | — | 43px | 1.05 | -0.99px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | -2.88px | `--text-heading-lg` |
+| display | — | — | 108px | 0.95 | -4.32px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mux is a sunlit engineering workshop rendered in warm olive paper: a light, spacious developer-tool surface where the canvas itself (#e2e4dd, a warm sage-gray) feels like a drafting table, and crisp white cards sit on top like printed spec sheets. The system is deliberately low-chroma — the background, borders, and text carry the visual weight, while two warm accents (vivid orange #ff6100 and vivid yellow #ffb200) arrive as small functional punctuation: filled CTAs, hairline section dividers, and tiny AI labels. Typography is dual: a geometric neo-grotesque (Aeonik) for nearly everything, and a chunky display face (Rotonto) reserved for the biggest hero headlines, giving each page a clear two-register rhythm. Components are rounded generously — 28px card radii, 112–9999px pill buttons — making the interface feel hand-built and approachable rather than enterprise-precise. Dark product surfaces (#242628) appear as inset panels (transcript viewers, video player chrome) so the rest of the page stays calm and warm.
 
 ## Tokens — Colors
@@ -52,16 +54,16 @@ Mux is a sunlit engineering workshop rendered in warm olive paper: a light, spac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.24px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.32px | `--text-body` |
-| subheading | 18px | 1.5 | 0.36px | `--text-subheading` |
-| heading-sm | 21px | 1.4 | 0.42px | `--text-heading-sm` |
-| heading | 24px | 1.2 | 0.48px | `--text-heading` |
-| heading-lg | 50px | 1.15 | 1px | `--text-heading-lg` |
-| display | 66px | 1.15 | 1.32px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.32px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 0.36px | `--text-subheading` |
+| heading-sm | — | — | 21px | 1.4 | 0.42px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | 0.48px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.15 | 1px | `--text-heading-lg` |
+| display | — | — | 66px | 1.15 | 1.32px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

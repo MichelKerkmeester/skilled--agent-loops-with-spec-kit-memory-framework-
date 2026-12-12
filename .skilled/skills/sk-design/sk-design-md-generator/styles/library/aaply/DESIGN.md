@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aaply reads as a digital sketchpad on a light gray canvas: everything is flat, everything is rounded, and electric yellow carries the energy while black anchors the structure. The headline itself behaves like a whiteboard — bold black type interrupted by colorful emoji and icon stickers, signaling that this is a tool for creative work. Surfaces float as soft white cards on a cool gray field with a faint dot-grid texture, never relying on shadows for depth. Brand color appears as generous fills (buttons, accent shapes, logo marks) rather than thin strokes or tinted backgrounds. The overall feeling is energetic but unpretentious — a working surface, not a gallery.
 
 ## Tokens — Colors
@@ -46,15 +48,15 @@ Aaply reads as a digital sketchpad on a light gray canvas: everything is flat, e
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.57 | — | `--text-caption` |
-| body | 16px | 1.53 | — | `--text-body` |
-| subheading | 18px | 1.4 | -0.5px | `--text-subheading` |
-| heading-sm | 27px | 1.33 | -0.49px | `--text-heading-sm` |
-| heading | 34px | 1.05 | -0.65px | `--text-heading` |
-| heading-lg | 52px | 1 | -3.85px | `--text-heading-lg` |
-| display | 57px | 1.05 | -4.22px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.57 | — | `--text-caption` |
+| body | — | — | 16px | 1.53 | — | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.5px | `--text-subheading` |
+| heading-sm | — | — | 27px | 1.33 | -0.49px | `--text-heading-sm` |
+| heading | — | — | 34px | 1.05 | -0.65px | `--text-heading` |
+| heading-lg | — | — | 52px | 1 | -3.85px | `--text-heading-lg` |
+| display | — | — | 57px | 1.05 | -4.22px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Agence K72 runs on radical binary minimalism: a near-black photographic void overlaid with white display type, and exactly one chartreuse spark used as precision mark — never decoration. The system is essentially a two-color engine (white-on-black, black-on-white) with #d3fd50 appearing only as stroke or ring, turning that single hue into a loaded gesture. Typography carries the entire identity: a single custom sans-serif stretched to 137px headlines with line-heights compressed to 0.70, making letterforms behave like architecture rather than reading material. Every interactive surface is a fully pill-shaped stadium form, and the French-first voice signals a confident creative agency that treats restraint as posture.
 
 ## Tokens — Colors
@@ -27,15 +29,15 @@ Agence K72 runs on radical binary minimalism: a near-black photographic void ove
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.3 | — | `--text-caption` |
-| body-sm | 14px | 1.3 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading | 35px | 1.2 | — | `--text-heading` |
-| heading-lg | 94px | 0.87 | — | `--text-heading-lg` |
-| display | 137px | 0.7 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.3 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.3 | — | `--text-subheading` |
+| heading | — | — | 35px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 94px | 0.87 | — | `--text-heading-lg` |
+| display | — | — | 137px | 0.7 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

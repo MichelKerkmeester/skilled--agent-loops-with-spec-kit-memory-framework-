@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Morflax reads as a monochrome showroom with a single blue beacon: a near-black navigation bar floats above a porcelain-white canvas that is briefly washed in soft lavender at the hero, then returns to a crisp neutral white for every content section. Color is rationed — vivid blue (#298ef5) earns its presence on exactly one filled action, while everything else (borders, body text, surfaces) is graded grays from #e5e7eb hairlines through #171718 ink. The typography pairs Inter's clinical neutrality at 400/500/600 with a wide-tracked display treatment (0.05em) reserved for the brand wordmark, and the hero exploits oversized type that bleeds off-canvas. Components are quiet and rounded: pill buttons, 16–24px card radii, soft 25px-blur shadows — the only visual noise comes from the 3D-rendered product cards, which carry the chromatic energy the interface refuses to.
 
 ## Tokens — Colors
@@ -41,16 +43,16 @@ Morflax reads as a monochrome showroom with a single blue beacon: a near-black n
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.6px | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.24px | `--text-heading-sm` |
-| heading | 36px | 1.11 | -0.36px | `--text-heading` |
-| heading-lg | 48px | 1.11 | -1.2px | `--text-heading-lg` |
-| display | 72px | 1 | -1.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.6px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.11 | -0.36px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.11 | -1.2px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -1.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -269,8 +271,10 @@ Three radius tiers, applied by component size, not by component type. Cards at 2
   --tracking-caption: 0.6px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.2px;
@@ -365,8 +369,10 @@ Three radius tiers, applied by component size, not by component type. Cards at 2
   --tracking-caption: 0.6px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.2px;

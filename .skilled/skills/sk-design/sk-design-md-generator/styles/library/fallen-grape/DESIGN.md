@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fallen Grape uses a sun-drenched, vineyard-at-golden-hour language: warm cream canvases, deep walnut typography, and peach-terracotta accents that feel pressed from ripe grapes rather than screen-painted. The interface stays nearly monochromatic in warm neutrals, letting product photography and a single sage-green accent carry visual variety. Hairline brown borders separate regions instead of shadows or elevation — surfaces are flat and paper-like, evoking a hand-pressed wine label. Typography is a deliberate two-voice system: a humanist serif (Romie) for brand and editorial moments, paired with a condensed utilitarian sans (Arial Narrow) for functional text, creating a tension between craft and clarity that defines the brand.
 
 ## Tokens — Colors
@@ -45,15 +47,15 @@ Fallen Grape uses a sun-drenched, vineyard-at-golden-hour language: warm cream c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | 0.36px | `--text-caption` |
-| body-sm | 14px | 1.7 | 0.42px | `--text-body-sm` |
-| body | 16px | 1.7 | 0.48px | `--text-body` |
-| subheading | 20px | 1.5 | 0.6px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | 0.72px | `--text-heading-sm` |
-| heading | 48px | 1.2 | 1.44px | `--text-heading` |
-| display | 64px | 1.2 | 1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | 0.36px | `--text-caption` |
+| body-sm | — | — | 14px | 1.7 | 0.42px | `--text-body-sm` |
+| body | — | — | 16px | 1.7 | 0.48px | `--text-body` |
+| subheading | — | — | 20px | 1.5 | 0.6px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | 0.72px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.2 | 1.44px | `--text-heading` |
+| display | — | — | 64px | 1.2 | 1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

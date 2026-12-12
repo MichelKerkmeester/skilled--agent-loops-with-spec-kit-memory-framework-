@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Zipline reads like a nature magazine cover reimagined for a drone-delivery startup: a warm cream canvas (#f7f4e8) replaces the usual stark SaaS white, and the entire visual rhythm is dictated by fkScreamer — a massive, ultra-heavy display face that stamps oversized editorial statements across the page. Photography is the primary medium, shot at ground level with motion blur so the landscape itself feels like it's moving; the UI is a secondary layer that only intrudes with thin black outlines, a single violet (#643aed) accent for cards, and restrained type. Components are generous (20px radii, 24px interior padding) but never decorative — the system prizes breathing room and confident restraint over dense information architecture.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ Zipline reads like a nature magazine cover reimagined for a drone-delivery start
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | -0.14px | `--text-caption` |
-| body | 16px | 1.4 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.4 | -0.18px | `--text-body-lg` |
-| subheading | 22px | 1 | -0.22px | `--text-subheading` |
-| heading-sm | 40px | 0.85 | — | `--text-heading-sm` |
-| heading | 90px | 0.85 | — | `--text-heading` |
-| heading-lg | 120px | 0.85 | — | `--text-heading-lg` |
-| display | 150px | 0.85 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | -0.14px | `--text-caption` |
+| body | — | — | 16px | 1.4 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.4 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 22px | 1 | -0.22px | `--text-subheading` |
+| heading-sm | — | — | 40px | 0.85 | 0px | `--text-heading-sm` |
+| heading | — | — | 90px | 0.85 | 0px | `--text-heading` |
+| heading-lg | — | — | 120px | 0.85 | 0px | `--text-heading-lg` |
+| display | — | — | 150px | 0.85 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -235,12 +237,16 @@ fkScreamer is a one-role font: display only, 40px+, weight 700, line-height 0.85
   --tracking-subheading: -0.22px;
   --text-heading-sm: 40px;
   --leading-heading-sm: 0.85;
+  --tracking-heading-sm: 0px;
   --text-heading: 90px;
   --leading-heading: 0.85;
+  --tracking-heading: 0px;
   --text-heading-lg: 120px;
   --leading-heading-lg: 0.85;
+  --tracking-heading-lg: 0px;
   --text-display: 150px;
   --leading-display: 0.85;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -312,12 +318,16 @@ fkScreamer is a one-role font: display only, 40px+, weight 700, line-height 0.85
   --tracking-subheading: -0.22px;
   --text-heading-sm: 40px;
   --leading-heading-sm: 0.85;
+  --tracking-heading-sm: 0px;
   --text-heading: 90px;
   --leading-heading: 0.85;
+  --tracking-heading: 0px;
   --text-heading-lg: 120px;
   --leading-heading-lg: 0.85;
+  --tracking-heading-lg: 0px;
   --text-display: 150px;
   --leading-display: 0.85;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

@@ -84,7 +84,8 @@
         "fontFamily": "ABC Favorit Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.15em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -94,7 +95,8 @@
         "fontFamily": "ABC Favorit Mono",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -104,7 +106,8 @@
         "fontFamily": "InterVariable",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.033em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -114,7 +117,8 @@
         "fontFamily": "ABC Favorit Mono",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.033em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -124,7 +128,8 @@
         "fontFamily": "Marlin Soft SQ",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -134,7 +139,8 @@
         "fontFamily": "-apple-system",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 2.07
+        "lineHeight": 2.07,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -144,7 +150,8 @@
         "fontFamily": "Marlin",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -154,7 +161,8 @@
         "fontFamily": "Marlin Soft SQ",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -164,7 +172,8 @@
         "fontFamily": "Marlin",
         "fontSize": "16px",
         "fontWeight": 800,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -174,7 +183,8 @@
         "fontFamily": "InterVariable",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -184,7 +194,8 @@
         "fontFamily": "InterVariable",
         "fontSize": "17px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -194,7 +205,8 @@
         "fontFamily": "ABC Oracle",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -204,7 +216,8 @@
         "fontFamily": "ABC Oracle",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -214,7 +227,8 @@
         "fontFamily": "Marlin Soft SQ",
         "fontSize": "28px",
         "fontWeight": 700,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -224,7 +238,8 @@
         "fontFamily": "Marlin Soft SQ",
         "fontSize": "28px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 28px"
@@ -234,7 +249,8 @@
         "fontFamily": "Exposure VAR",
         "fontSize": "36px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -244,7 +260,8 @@
         "fontFamily": "Marlin Soft SQ",
         "fontSize": "40px",
         "fontWeight": 700,
-        "lineHeight": 0.98
+        "lineHeight": 0.98,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -254,7 +271,8 @@
         "fontFamily": "Marlin Soft SQ",
         "fontSize": "46px",
         "fontWeight": 700,
-        "lineHeight": 0.93
+        "lineHeight": 0.93,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 46px"
@@ -264,7 +282,8 @@
         "fontFamily": "Marlin",
         "fontSize": "46px",
         "fontWeight": 700,
-        "lineHeight": 0.93
+        "lineHeight": 0.93,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 46px"

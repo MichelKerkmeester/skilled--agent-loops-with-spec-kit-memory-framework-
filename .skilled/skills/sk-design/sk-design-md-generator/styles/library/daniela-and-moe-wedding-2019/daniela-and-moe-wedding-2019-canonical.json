@@ -3,7 +3,7 @@
   "uuid": "0f1b3cd0-de5a-4418-8711-0e1afe04707c",
   "name": "Daniela and Moe Wedding 2019",
   "northStar": "Botanical wedding invitation on blush paper — editorial, hand-drawn, sun-warmed.",
-  "capturedAt": "2026-07-18T07:58:43.264Z",
+  "capturedAt": "2026-12-12T08:32:57.725Z",
   "meta": {
     "url": "https://danielaandmoe.com",
     "siteName": "Daniela and Moe Wedding 2019",
@@ -298,7 +298,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$29"
+        "content": "$2c"
       },
       {
         "title": "Illustration System",
@@ -1537,5 +1537,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/7607c547-1485-4d3a-b664-ce886b70e05b.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/d8b83280-8c5f-4b08-a6e9-1dfd904cf410.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/0f1b3cd0-de5a-4418-8711-0e1afe04707c#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Daniela and Moe Wedding 2019 design system\",\"item\":\"https://styles.refero.design/style/0f1b3cd0-de5a-4418-8711-0e1afe04707c\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/0f1b3cd0-de5a-4418-8711-0e1afe04707c#style-reference\",\"name\":\"Daniela and Moe Wedding 2019 design system reference\",\"headline\":\"Daniela and Moe Wedding 2019 design system | Refero Styles\",\"description\":\"Explore Daniela and Moe Wedding 2019's light Other design system: Blush Canvas #fef1ec, Ink Navy #11223f colors, Canela Web, Calibre typography, and...\",\"url\":\"https://styles.refero.design/style/0f1b3cd0-de5a-4418-8711-0e1afe04707c\",\"mainEntityOfPage\":\"https://styles.refero.design/style/0f1b3cd0-de5a-4418-8711-0e1afe04707c\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Daniela and Moe Wedding 2019\",\"url\":\"https://danielaandmoe.com\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/0f1b3cd0-de5a-4418-8711-0e1afe04707c#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/d8b83280-8c5f-4b08-a6e9-1dfd904cf410.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/d8b83280-8c5f-4b08-a6e9-1dfd904cf410.jpg\",\"caption\":\"Screenshot of Daniela and Moe Wedding 2019\"},\"image\":\"https://images.refero.design/styles/refero.design/image/d8b83280-8c5f-4b08-a6e9-1dfd904cf410.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Daniela and Moe Wedding 2019 design system\",\"Daniela and Moe Wedding 2019 website design\",\"Daniela and Moe Wedding 2019 colors\",\"Daniela and Moe Wedding 2019 typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Other design system\",\"Blush Canvas\",\"Ink Navy\",\"Coral Vermillion\",\"Dusty Peach\",\"Canela Web\",\"Calibre\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Daniela and Moe Wedding 2019 design system\"},{\"@type\":\"Thing\",\"name\":\"Daniela and Moe Wedding 2019 website design\"},{\"@type\":\"Thing\",\"name\":\"Daniela and Moe Wedding 2019 colors\"},{\"@type\":\"Thing\",\"name\":\"Daniela and Moe Wedding 2019 typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Other design system\"}],\"datePublished\":\"2026-04-30T03:05:43.510Z\",\"dateModified\":\"2026-04-30T03:05:43.510Z\"}]}"
+  "agentPromptGuide": null
 }

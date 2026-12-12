@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 dope.security is a midnight terminal aesthetic: near-black canvas, a single vivid violet signal flare, and typography that borrows from luxury travel editorial. The system pairs a geometric sans (Whyte Inktrap) with an italic display serif (GrandSlang) for hero drama and a monospaced inktrap with extreme tracking for the section labels that feel stamped from a boarding pass. Surfaces are flat and borderless; elevation comes from hairline strokes and translucent washes, never shadows. Color is rationed — the violet only appears as a glow, a fill on a single feature, and accent strokes — while the rest of the interface stays in a tight achromatic scale from #f7f9fa down to #090909. The result reads as confident, expensive, and slightly secretive, like a premium lounge at 2am with a single neon sign.
 
 ## Tokens — Colors
@@ -61,17 +63,17 @@ dope.security is a midnight terminal aesthetic: near-black canvas, a single vivi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | 1.8px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1 | -0.2px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -0.32px | `--text-heading-sm` |
-| heading | 48px | 1.2 | -0.48px | `--text-heading` |
-| heading-lg | 64px | 1.2 | -0.64px | `--text-heading-lg` |
-| section-stamp | 74px | 0.9 | 14.8px | `--text-section-stamp` |
-| display | 88px | 0.8 | -2.64px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | 1.8px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -0.32px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.2 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.2 | -0.64px | `--text-heading-lg` |
+| section-stamp | — | — | 74px | 0.9 | 14.8px | `--text-section-stamp` |
+| display | — | — | 88px | 0.8 | -2.64px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -285,8 +287,10 @@ Full-bleed sections with a 1200px content max-width centered inside. The hero is
   --tracking-caption: 1.8px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1;
   --tracking-subheading: -0.2px;
@@ -391,8 +395,10 @@ Full-bleed sections with a 1200px content max-width centered inside. The hero is
   --tracking-caption: 1.8px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1;
   --tracking-subheading: -0.2px;

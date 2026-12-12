@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Athletics operates as a gallery-grade creative studio: the entire experience sits on a dark canvas, letting enormous light-weight serif display type breathe against deep charcoal and pure black. The system is ruthlessly monochromatic — zero chromatic color across the interface, with warmth and saturation living exclusively inside editorial photography and the brand mark. Typography does the heavy lifting: a high-contrast pairing of a delicate serif display (Feature Deck at 300 weight, 72–116px) against a quiet grotesque (Söhne at 300/400 for everything functional). The layout is full-bleed, generous, and editorial — wide section gaps of 128–144px, asymmetric two-column blocks, and a vertical service index annotated with A/B/C/D letter labels that evoke a printed specimen sheet. Components are minimal: pill-shaped tags, hairline borders, no shadows, no gradients, no elevation. It reads as confident, restrained, and considered — the design equivalent of a well-typeset monograph.
 
 ## Tokens — Colors
@@ -33,13 +35,13 @@ Athletics operates as a gallery-grade creative studio: the entire experience sit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| subheading | 22px | 1.3 | — | `--text-subheading` |
-| heading | 72px | 1.1 | -0.65px | `--text-heading` |
-| heading-lg | 82px | 1.05 | -0.74px | `--text-heading-lg` |
-| display | 116px | 1.05 | -2.09px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| subheading | — | — | 22px | 1.3 | 0px | `--text-subheading` |
+| heading | — | — | 72px | 1.1 | -0.65px | `--text-heading` |
+| heading-lg | — | — | 82px | 1.05 | -0.74px | `--text-heading-lg` |
+| display | — | — | 116px | 1.05 | -2.09px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -204,8 +206,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading: 72px;
   --leading-heading: 1.1;
   --tracking-heading: -0.65px;
@@ -269,8 +273,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading: 72px;
   --leading-heading: 1.1;
   --tracking-heading: -0.65px;

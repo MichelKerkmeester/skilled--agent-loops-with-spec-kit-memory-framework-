@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 NaN runs its website like a working specimen sheet: the mint-green canvas is the page, and the page is the product. Massive custom display faces (200-336px) are the visual architecture; a monospaced sans (NaN Holo Mono) set in uppercase with 0.075em tracking is the chrome that holds everything together. The palette is ruthlessly tight — one pastel canvas, near-black text (#262626, never pure black), one bright lime accent (#00ff00) for raw typographic flourishes, and a single pink-purple-blue gradient for the lone chromatic CTA. Borders do the work that shadows usually do: 1-2px hairlines define cards, inputs, and the type tester frame with no elevation. The interaction model is a live font tester — sliders for size and leading, dropdowns for family and weight — letting visitors steer the display in real time, which makes the site function as both storefront and demo.
 
 ## Tokens — Colors
@@ -115,18 +117,18 @@ NaN runs its website like a working specimen sheet: the mint-green canvas is the
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.5 | 1.2px | `--text-body` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.2 | — | `--text-heading-sm` |
-| heading | 32px | 1.2 | — | `--text-heading` |
-| display-sm | 45px | 1.2 | 3.4px | `--text-display-sm` |
-| display | 86px | 1 | — | `--text-display` |
-| display-lg | 216px | 0.85 | — | `--text-display-lg` |
-| display-xl | 228px | 0.9 | — | `--text-display-xl` |
-| display-mega | 336px | 0.8 | — | `--text-display-mega` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body | — | — | 16px | 1.5 | 1.2px | `--text-body` |
+| subheading | — | — | 20px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | — | `--text-heading` |
+| display-sm | — | — | 45px | 1.2 | 3.4px | `--text-display-sm` |
+| display | — | — | 86px | 1 | — | `--text-display` |
+| display-lg | — | — | 216px | 0.85 | — | `--text-display-lg` |
+| display-xl | — | — | 228px | 0.9 | — | `--text-display-xl` |
+| display-mega | — | — | 336px | 0.8 | — | `--text-display-mega` |
 
 ## Tokens — Spacing & Shapes
 

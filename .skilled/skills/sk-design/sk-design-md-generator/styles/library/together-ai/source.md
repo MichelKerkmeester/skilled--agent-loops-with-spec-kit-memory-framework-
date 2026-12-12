@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Research console on glacier paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/ac2b3f99-9737-40c9-8c0a-f1fd1fc72aad.jpg)
 - **Style UUID:** `461da0f0-fde6-46bc-8137-7eca006260a8`
-- **Captured:** 2026-07-18T08:35:42.075Z
+- **Captured:** 2026-12-12T09:05:14.001Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `together-ai-canonical.json`

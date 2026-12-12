@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Evermade uses an editorial-meets-punk aesthetic: warm cream canvases (#fef0e6) serve as the quiet stage, while a single hot-pink accent (#ff0389) and a deep maroon dark mode (#2d070b) provide the dramatic punctuation. The type system pairs Instrument Serif's magazine-grade display voice with DM Mono's technical labels and Manrope's neutral body, creating a clear three-tier hierarchy where each tier has a distinct visual job. Everything is pill-shaped (9999px radius) — buttons, tags, link underlines — giving the interface a soft, rounded, almost sticker-like quality. Components are flat and border-driven rather than shadow-driven; depth comes from alternating cream and blush surfaces and the occasional maroon band, not from elevation.
 
 ## Tokens — Colors
@@ -45,15 +47,15 @@ Evermade uses an editorial-meets-punk aesthetic: warm cream canvases (#fef0e6) s
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.25 | 0.44px | `--text-caption` |
-| body | 14px | 1.4 | -0.14px | `--text-body` |
-| body-lg | 18px | 1.4 | -0.18px | `--text-body-lg` |
-| subheading | 22px | 1.2 | -0.22px | `--text-subheading` |
-| heading | 32px | 1.1 | -0.32px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -0.48px | `--text-heading-lg` |
-| display | 128px | 1.1 | -1.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.25 | 0.44px | `--text-caption` |
+| body | — | — | 14px | 1.4 | -0.14px | `--text-body` |
+| body-lg | — | — | 18px | 1.4 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.2 | -0.22px | `--text-subheading` |
+| heading | — | — | 32px | 1.1 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -0.48px | `--text-heading-lg` |
+| display | — | — | 128px | 1.1 | -1.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

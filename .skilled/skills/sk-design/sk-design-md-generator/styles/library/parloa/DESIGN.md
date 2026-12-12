@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Parloa uses a warm editorial language: cream paper backgrounds, deep ink-black typography, and a single vivid orange that punctuates like a highlighter. The pairing of a display serif (Exposure30) with a precise grotesque (Geist) gives every screen the cadence of a premium magazine spread rather than a typical SaaS dashboard. Dark navigation and announcement bars anchor the warm cream canvas, while white cards float on that canvas as if pinned to a designer's moodboard. The orange accent never fills buttons — it only outlines, links, and marks icons — keeping the surface warm but the actions grounded in dark fills. The overall feeling is editorial-confidence, not tech-dashboard.
 
 ## Tokens — Colors
@@ -40,15 +42,15 @@ Parloa uses a warm editorial language: cream paper backgrounds, deep ink-black t
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.2px | `--text-caption` |
-| body | 16px | 1.5 | 0.16px | `--text-body` |
-| subheading | 18px | 1.4 | 0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | 0.24px | `--text-heading-sm` |
-| heading | 42px | 1.1 | -0.42px | `--text-heading` |
-| heading-lg | 82px | 1.05 | -0.82px | `--text-heading-lg` |
-| display | 96px | 1 | -0.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.2px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | 0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | 0.24px | `--text-heading-sm` |
+| heading | — | — | 42px | 1.1 | -0.42px | `--text-heading` |
+| heading-lg | — | — | 82px | 1.05 | -0.82px | `--text-heading-lg` |
+| display | — | — | 96px | 1 | -0.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Letters is a medical letterwriting tool that opens with an open-sky gradient hero — a soft blue atmospheric band that sets a calm, clinical tone before dropping into a clean white workspace. The system is 99% monochrome: pure white canvas, near-black text (#070709), pill-shaped dark CTAs, and 18px rounded cards floating on hairline shadows. One vivid blue (#2597d0) is reserved for functional punctuation — icons, micro-graphics, waveform players — never for buttons or large fills. Typography leans on Open Runde, a geometric humanist sans with aggressive negative tracking at display sizes (-0.04em at 80px) that tightens headlines into confident blocks. Components feel medical-instrument light: thin borders, generous card padding, pill buttons, and a reserved use of elevation that lets the sky hero do the emotional work.
 
 ## Tokens — Colors
@@ -82,16 +84,16 @@ Letters is a medical letterwriting tool that opens with an open-sky gradient her
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.01px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.01px | `--text-body-sm` |
-| body | 16px | 1.49 | -0.01px | `--text-body` |
-| body-lg | 18px | 1.4 | -0.01px | `--text-body-lg` |
-| subheading | 20px | 1.4 | -0.04px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | -0.04px | `--text-heading-sm` |
-| heading | 44px | 1.1 | -0.04px | `--text-heading` |
-| display | 80px | 0.9 | -0.04px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.01px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.01px | `--text-body-sm` |
+| body | — | — | 16px | 1.49 | -0.01px | `--text-body` |
+| body-lg | — | — | 18px | 1.4 | -0.01px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | -0.04px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | -0.04px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.1 | -0.04px | `--text-heading` |
+| display | — | — | 80px | 0.9 | -0.04px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

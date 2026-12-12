@@ -99,7 +99,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -109,7 +110,8 @@
         "fontFamily": "Silka Medium",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -119,7 +121,8 @@
         "fontFamily": "Silka SemiBold",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -129,7 +132,8 @@
         "fontFamily": "Silka SemiBold",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -139,7 +143,8 @@
         "fontFamily": "Silka Regular",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -149,7 +154,8 @@
         "fontFamily": "Silka Medium",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -159,7 +165,8 @@
         "fontFamily": "Silka Medium",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -169,7 +176,8 @@
         "fontFamily": "Silka SemiBold",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -179,7 +187,8 @@
         "fontFamily": "Silka Medium",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -189,7 +198,8 @@
         "fontFamily": "Silka SemiBold",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -199,7 +209,8 @@
         "fontFamily": "Silka SemiBold",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -209,7 +220,8 @@
         "fontFamily": "Silka SemiBold",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -219,7 +231,8 @@
         "fontFamily": "Silka Regular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -229,7 +242,8 @@
         "fontFamily": "Silka Medium",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -239,7 +253,8 @@
         "fontFamily": "Silka Medium Italic",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -249,7 +264,8 @@
         "fontFamily": "Silka Regular",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -259,7 +275,8 @@
         "fontFamily": "HK Sentiments Bold",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.017em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -269,7 +286,8 @@
         "fontFamily": "HK Sentiments Bold",
         "fontSize": "28px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.018em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -279,7 +297,8 @@
         "fontFamily": "HK Sentiments Bold",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"

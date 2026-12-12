@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 VEED reads as a creator's studio on a clean white wall: calm matte surfaces, a single electric lime accent that ignites action, and a typographic contrast between a clinical neo-grotesque UI face and an editorial serif that lends unexpected sophistication. The page breathes — generous white canvas interrupted by full-bleed dark bands and large media cards — but the controls themselves stay compact and tool-like, sitting close together inside pill-shaped and softly rounded containers. Color is rationed: greens are reserved for active states, the AI creation prompt, and hero CTAs, while 99% of the interface stays achromatic. The signature move is the interplay between the vivid neon green and the warm near-black text (#0c0a09) — a creator-tool energy crossed with editorial polish.
 
 ## Tokens — Colors
@@ -44,13 +46,13 @@ VEED reads as a creator's studio on a clean white wall: calm matte surfaces, a s
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | 0.01px | `--text-caption` |
-| body | 16px | 1.5 | -0.016px | `--text-body` |
-| subheading | 40px | 1 | -0.025px | `--text-subheading` |
-| heading | 44px | 0.9 | -0.04px | `--text-heading` |
-| display | 54px | 0.88 | -0.05px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 0.01px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.016px | `--text-body` |
+| subheading | — | — | 40px | 1 | -0.025px | `--text-subheading` |
+| heading | — | — | 44px | 0.9 | -0.04px | `--text-heading` |
+| display | — | — | 54px | 0.88 | -0.05px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

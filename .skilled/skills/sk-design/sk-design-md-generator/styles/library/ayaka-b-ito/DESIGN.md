@@ -5,6 +5,8 @@ A tactile, magazine-like atmosphere where oversized serif type and flat color pl
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ayaka B. Ito presents an editorial portfolio language: full-bleed warm-toned pages flipping between a dust-pink cover collage, a terracotta-rust intro spread, and oversized serif display panels. The system reads like a printed magazine — flat color planes, hairline rules, and one custom display serif that swells to extreme positive tracking on hero copy. Color is used as whole-page atmosphere rather than UI accent: terracotta, olive, teal, gold, and dusty pink each take over entire sections to signal project boundaries. Components are reduced to their editorial primitives — a top bar of bare category links, tiny parenthesized section tags, and pill-shaped language toggles — with no shadows, no cards, and almost no raised surfaces. The page breathes with generous vertical rhythm and lets typography do all the structural work.
 
 ## Tokens — Colors
@@ -53,14 +55,14 @@ Ayaka B. Ito presents an editorial portfolio language: full-bleed warm-toned pag
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.82 | -0.41px | `--text-caption` |
-| body | 18px | 1.67 | 0.27px | `--text-body` |
-| subheading | 25px | 1.16 | 2.5px | `--text-subheading` |
-| heading-sm | 32px | 1.1 | 4.35px | `--text-heading-sm` |
-| heading | 40px | 1.05 | 10.9px | `--text-heading` |
-| display | 68px | 1 | 27.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.82 | -0.41px | `--text-caption` |
+| body | — | — | 18px | 1.67 | 0.27px | `--text-body` |
+| subheading | — | — | 25px | 1.16 | 2.5px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.1 | 4.35px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.05 | 10.9px | `--text-heading` |
+| display | — | — | 68px | 1 | 27.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

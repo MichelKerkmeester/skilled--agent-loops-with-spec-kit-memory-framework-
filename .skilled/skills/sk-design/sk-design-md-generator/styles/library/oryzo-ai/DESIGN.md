@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The ORYZO visual system treats a single product object like a museum artifact: full-bleed warm-dark canvas, cream typography floating in generous negative space, and zero UI chrome competing with the form. Every text element is uppercase at weight 500, with the sole exception of body copy at 29px/400 which is the system's only conversational voice. A single vivid orange appears only for credit lines and the studio link — never for buttons or CTAs — earning its rarity. The layout alternates between two modes: photographic hero (the product in context with tools and materials) and void-mode reveal (the product isolated on warm dark), connected by hairline dashed dividers and pill-shaped controls.
 
 ## Tokens — Colors
@@ -37,13 +39,13 @@ The ORYZO visual system treats a single product object like a museum artifact: f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| subheading | 18px | 1 | — | `--text-subheading` |
-| heading-sm | 24px | 1.09 | — | `--text-heading-sm` |
-| body | 29px | 1.26 | — | `--text-body` |
-| heading | 41px | 0.9 | — | `--text-heading` |
-| display | 51px | 0.9 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| subheading | — | — | 18px | 1 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.09 | 0px | `--text-heading-sm` |
+| body | — | — | 29px | 1.26 | 0px | `--text-body` |
+| heading | — | — | 41px | 0.9 | 0px | `--text-heading` |
+| display | — | — | 51px | 0.9 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -247,14 +249,19 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-subheading: 18px;
   --leading-subheading: 1;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.09;
+  --tracking-heading-sm: 0px;
   --text-body: 29px;
   --leading-body: 1.26;
+  --tracking-body: 0px;
   --text-heading: 41px;
   --leading-heading: 0.9;
+  --tracking-heading: 0px;
   --text-display: 51px;
   --leading-display: 0.9;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -320,14 +327,19 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-subheading: 18px;
   --leading-subheading: 1;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.09;
+  --tracking-heading-sm: 0px;
   --text-body: 29px;
   --leading-body: 1.26;
+  --tracking-body: 0px;
   --text-heading: 41px;
   --leading-heading: 0.9;
+  --tracking-heading: 0px;
   --text-display: 51px;
   --leading-display: 0.9;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-6: 6px;

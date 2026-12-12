@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Seed uses a botanical-clinical language: warm snow-white canvas, deep forest green surfaces, and whisper-light headline weights (300–350) that read more like a peer-reviewed journal than a supplement brand. The palette is almost monochrome — 93% achromatic — with a single vivid lime (#d3fa99) used as functional punctuation for badges and 'New' tags. Components are deliberately weightless: pill-shaped controls, 16px-radius cards, no drop shadows, no gradients, no decorative borders. The visual restraint IS the brand — scientific credibility earned through typographic confidence and chromatic silence, not through visual volume.
 
 ## Tokens — Colors
@@ -42,18 +44,18 @@ Seed uses a botanical-clinical language: warm snow-white canvas, deep forest gre
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1 | — | `--text-micro` |
-| label | 12px | 1.5 | — | `--text-label` |
-| caption | 14px | 1.4 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.3 | -0.18px | `--text-body` |
-| subheading | 24px | 1.2 | -0.48px | `--text-subheading` |
-| heading-sm | 32px | 1.5 | — | `--text-heading-sm` |
-| heading | 36px | 1 | — | `--text-heading` |
-| heading-lg | 40px | 1.1 | -0.4px | `--text-heading-lg` |
-| display | 48px | 1.1 | -0.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1 | 0px | `--text-micro` |
+| label | — | — | 12px | 1.5 | 0px | `--text-label` |
+| caption | — | — | 14px | 1.4 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 1.3 | -0.18px | `--text-body` |
+| subheading | — | — | 24px | 1.2 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.5 | 0px | `--text-heading-sm` |
+| heading | — | — | 36px | 1 | 0px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | -0.4px | `--text-heading-lg` |
+| display | — | — | 48px | 1.1 | -0.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -261,12 +263,16 @@ Seed Sans at weights 300–350 for display sizes is the most distinctive typogra
   /* Typography — Scale */
   --text-micro: 10px;
   --leading-micro: 1;
+  --tracking-micro: 0px;
   --text-label: 12px;
   --leading-label: 1.5;
+  --tracking-label: 0px;
   --text-caption: 14px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.3;
   --tracking-body: -0.18px;
@@ -275,8 +281,10 @@ Seed Sans at weights 300–350 for display sizes is the most distinctive typogra
   --tracking-subheading: -0.48px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.1;
   --tracking-heading-lg: -0.4px;
@@ -357,12 +365,16 @@ Seed Sans at weights 300–350 for display sizes is the most distinctive typogra
   /* Typography — Scale */
   --text-micro: 10px;
   --leading-micro: 1;
+  --tracking-micro: 0px;
   --text-label: 12px;
   --leading-label: 1.5;
+  --tracking-label: 0px;
   --text-caption: 14px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.3;
   --tracking-body: -0.18px;
@@ -371,8 +383,10 @@ Seed Sans at weights 300–350 for display sizes is the most distinctive typogra
   --tracking-subheading: -0.48px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.1;
   --tracking-heading-lg: -0.4px;

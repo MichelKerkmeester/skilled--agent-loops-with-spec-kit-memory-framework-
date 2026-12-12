@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A designer's personal monograph rendered as a quiet, text-first portfolio on white paper. The visual language is almost typographic: a single dark gray on warm white, a tiny blue square logo stamp, underlined links in muted indigo, and paper-warm dividers — like reading someone's printed case studies. Color only enters as illustration accent: a Stripe section with flowing yellow and orange arrows weaving through cobalt gradient blocks, a Casper product photo on bare white, a Dropbox phone mockup with carousel UI. The system deliberately refuses visual noise — no shadows, no gradients on UI, no decorative borders. What breaks the monochrome is meaningful: project imagery and the signature blue stamp that anchors identity.
 
 ## Tokens — Colors
@@ -33,14 +35,14 @@ A designer's personal monograph rendered as a quiet, text-first portfolio on whi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.5 | — | `--text-body` |
-| subheading | 24px | 1.4 | — | `--text-subheading` |
-| heading | 40px | 1.2 | — | `--text-heading` |
-| heading-lg | 48px | 1.2 | — | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | — | `--text-body` |
+| subheading | — | — | 24px | 1.4 | — | `--text-subheading` |
+| heading | — | — | 40px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | — | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 

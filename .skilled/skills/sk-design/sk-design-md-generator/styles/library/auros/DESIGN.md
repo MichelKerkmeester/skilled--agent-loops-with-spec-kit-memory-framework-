@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Auros operates as an abyssal fintech terminal: near-black teal canvas with bioluminescent data orbs and teal-to-pink light gradients that suggest depth, liquidity, and flow. The interface is sparse and cinematic, relying on a single custom display face (Matter) at medium weight with aggressive negative tracking to create scale without shouting. Color is rationed — achromatic whites and silvers carry almost all content, while the chromatic palette is reserved for atmospheric gradients, card surface differentiation, and one signature pill button that morphs from teal-cyan to lavender-pink. Cards float on subtle teal-tinted surface lifts (16px radius, no shadows) rather than using elevation, so the hierarchy reads as depth-of-water rather than shadow-on-paper. Components feel engineered and instrument-like: uppercase tracked labels, thin geometric arrow icons, large numerical stats in pale pink.
 
 ## Tokens — Colors
@@ -40,14 +42,14 @@ Auros operates as an abyssal fintech terminal: near-black teal canvas with biolu
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 1.5px | `--text-caption` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 24px | 1.3 | -0.48px | `--text-subheading` |
-| heading | 36px | 1 | — | `--text-heading` |
-| heading-lg | 61px | 1 | -2.44px | `--text-heading-lg` |
-| display | 96px | 1 | -3.84px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 1.5px | `--text-caption` |
+| body | — | — | 16px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 24px | 1.3 | -0.48px | `--text-subheading` |
+| heading | — | — | 36px | 1 | 0px | `--text-heading` |
+| heading-lg | — | — | 61px | 1 | -2.44px | `--text-heading-lg` |
+| display | — | — | 96px | 1 | -3.84px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -256,11 +258,13 @@ Full-bleed dark canvas with max-width 1440px content. Hero is a centered text st
   --tracking-caption: 1.5px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.48px;
   --text-heading: 36px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-heading-lg: 61px;
   --leading-heading-lg: 1;
   --tracking-heading-lg: -2.44px;
@@ -341,11 +345,13 @@ Full-bleed dark canvas with max-width 1440px content. Hero is a centered text st
   --tracking-caption: 1.5px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.48px;
   --text-heading: 36px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-heading-lg: 61px;
   --leading-heading-lg: 1;
   --tracking-heading-lg: -2.44px;

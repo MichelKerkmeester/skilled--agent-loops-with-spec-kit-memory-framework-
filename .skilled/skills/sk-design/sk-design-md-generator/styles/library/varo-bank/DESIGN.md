@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Varo Bank reads like a confident consumer-finance poster series printed on colored cardstock: pure white canvases interrupted by full-bleed bands of violet, lime, coral, and cream, each carrying chunky ultra-compressed display type. The visual system is deliberately loud — National 2 Compressed at 96–147px drives every headline with near-zero leading, making text behave like a graphic block rather than prose. A single saturated violet (#8c58d0) is the only true interactive color; everything else chromatic is decorative atmosphere, and the only neutrals that matter are true black and white. Borders are hairline and dark, radii are universally 4px, and shadows are absent — depth comes from flat color collision, not elevation. The whole product feels Gen-Z native: playful, financial-literacy-forward, and graphically assertive without feeling corporate.
 
 ## Tokens — Colors
@@ -62,17 +64,17 @@ Varo Bank reads like a confident consumer-finance poster series printed on color
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 0.24px | `--text-caption` |
-| body-sm | 14px | 1.2 | -0.004px | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.28 | — | `--text-subheading` |
-| heading-sm | 28px | 1.2 | — | `--text-heading-sm` |
-| heading | 36px | 1.17 | — | `--text-heading` |
-| heading-lg | 52px | 1.11 | -0.676px | `--text-heading-lg` |
-| display | 96px | 0.95 | -0.96px | `--text-display` |
-| display-xl | 147px | 0.8 | -1.47px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | -0.004px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | — | `--text-body` |
+| subheading | — | — | 20px | 1.28 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.17 | — | `--text-heading` |
+| heading-lg | — | — | 52px | 1.11 | -0.676px | `--text-heading-lg` |
+| display | — | — | 96px | 0.95 | -0.96px | `--text-display` |
+| display-xl | — | — | 147px | 0.8 | -1.47px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

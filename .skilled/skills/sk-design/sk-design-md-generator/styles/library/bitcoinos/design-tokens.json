@@ -64,7 +64,8 @@
         "fontFamily": "Kalice",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -74,7 +75,8 @@
         "fontFamily": "Review",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -84,7 +86,8 @@
         "fontFamily": "Review",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -94,7 +97,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -104,7 +108,8 @@
         "fontFamily": "Kalice",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -114,7 +119,8 @@
         "fontFamily": "Review",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -124,7 +130,8 @@
         "fontFamily": "Kalice",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -134,7 +141,8 @@
         "fontFamily": "Review",
         "fontSize": "32px",
         "fontWeight": 900,
-        "lineHeight": 0.88
+        "lineHeight": 0.88,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -144,7 +152,8 @@
         "fontFamily": "Review",
         "fontSize": "32px",
         "fontWeight": 900,
-        "lineHeight": 0.75
+        "lineHeight": 0.75,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -154,7 +163,8 @@
         "fontFamily": "Review Condensed",
         "fontSize": "72px",
         "fontWeight": 900,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 72px"
@@ -164,7 +174,8 @@
         "fontFamily": "Review Condensed",
         "fontSize": "128px",
         "fontWeight": 900,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 128px"

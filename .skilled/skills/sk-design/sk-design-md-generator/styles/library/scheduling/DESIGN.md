@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 GlossGenius operates in a near-monochrome editorial register: a warm-black ink (#17150e) stamped onto white and a faint mint-cream (#f0f7f6) canvas, with a single chartreuse-yellow (#cccc25) that functions like a highlighter pen — appearing sparingly on primary CTAs, metric callouts, and decorative washes. The typography is the brand's loudest element: a custom Basel pairing where the grotesque Grotesk handles UI and body while Classic — a sharper, slightly serifed display face — drops in only at 96–144px for editorial statements, tightened to 0.8–0.95 line-height so letterforms stack like vinyl. Components are deliberately lightweight: flat 8px-radius cards, no shadows, pill-shaped buttons at 1440px, and 1.5px hairline dividers. Sections breathe generously (80–120px gaps) and alternate between pure white and the mint tint, creating the cadence of a magazine spread rather than a product dashboard.
 
 ## Tokens — Colors
@@ -41,15 +43,15 @@ GlossGenius operates in a near-monochrome editorial register: a warm-black ink (
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.4 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 22px | 1.2 | -0.44px | `--text-subheading` |
-| heading-sm | 32px | 1.1 | -0.64px | `--text-heading-sm` |
-| heading | 40px | 1 | -1.2px | `--text-heading` |
-| heading-lg | 72px | 0.97 | -2.16px | `--text-heading-lg` |
-| display | 96px | 0.95 | -2.88px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.4 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 22px | 1.2 | -0.44px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.1 | -0.64px | `--text-heading-sm` |
+| heading | — | — | 40px | 1 | -1.2px | `--text-heading` |
+| heading-lg | — | — | 72px | 0.97 | -2.16px | `--text-heading-lg` |
+| display | — | — | 96px | 0.95 | -2.88px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -268,8 +270,10 @@ Solar Yellow (#cccc25) is rationed. It appears as: (1) exactly one filled pill b
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.44px;
@@ -360,8 +364,10 @@ Solar Yellow (#cccc25) is rationed. It appears as: (1) exactly one filled pill b
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.44px;

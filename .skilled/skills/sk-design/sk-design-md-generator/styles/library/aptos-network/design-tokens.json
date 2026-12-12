@@ -69,7 +69,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 9px"
@@ -79,7 +80,8 @@
         "fontFamily": "Akkurat Mono-dea851e1d19028b9",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 9px"
@@ -89,7 +91,8 @@
         "fontFamily": "Akkurat Mono-dea851e1d19028b9",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 11px"
@@ -99,7 +102,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -109,7 +113,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "16px",
         "fontWeight": 358,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -119,7 +124,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "16px",
         "fontWeight": 358,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -129,7 +135,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "18px",
         "fontWeight": 358,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -139,7 +146,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "20px",
         "fontWeight": 444,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -149,7 +157,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "24px",
         "fontWeight": 420,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -159,7 +168,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "55px",
         "fontWeight": 420,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 55px"
@@ -169,7 +179,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "55px",
         "fontWeight": 420,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 55px"
@@ -179,7 +190,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "90px",
         "fontWeight": 335,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 90px"
@@ -189,7 +201,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "90px",
         "fontWeight": 340,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 90px"
@@ -199,7 +212,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "90px",
         "fontWeight": 363,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 90px"
@@ -209,7 +223,8 @@
         "fontFamily": "Season Serif-4de1940e3ab1f834",
         "fontSize": "120px",
         "fontWeight": 335,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 120px"

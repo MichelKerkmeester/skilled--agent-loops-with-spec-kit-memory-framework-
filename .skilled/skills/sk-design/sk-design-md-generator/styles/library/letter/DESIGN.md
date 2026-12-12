@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Letter is a private-banking platform that reads like a gallery exhibition for high-net-worth finance. The visual system pivots between a deep ink-black hero stage and a bright editorial body, with 3D metallic and prismatic renders as the recurring sculptural accent. Typography is split into two deliberate registers: a wide grotesque for interface text and navigation, and a high-contrast serif at 80px for headlines that read like magazine cover titles. Color is used as architectural punctuation — three near-gray tinted panels (peach, mint, lavender) act as gallery walls, while teal, violet, and blue claim the action buttons as discrete brand moments. Components are square and confident: 2px corner radii, generous horizontal button padding, and zero decorative shadow — the renders and typography do all the emotional work.
 
 ## Tokens — Colors
@@ -42,14 +44,14 @@ Letter is a private-banking platform that reads like a gallery exhibition for hi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.4 | — | `--text-caption` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 22px | 1.2 | 0.44px | `--text-subheading` |
-| heading-sm | 28px | 1.3 | — | `--text-heading-sm` |
-| heading | 46px | 1.2 | 0.92px | `--text-heading` |
-| display | 80px | 1.1 | 1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.4 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 22px | 1.2 | 0.44px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.3 | 0px | `--text-heading-sm` |
+| heading | — | — | 46px | 1.2 | 0.92px | `--text-heading` |
+| display | — | — | 80px | 1.1 | 1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -239,13 +241,16 @@ The 3D renders share a consistent material vocabulary that functions as the bran
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.2;
   --tracking-subheading: 0.44px;
   --text-heading-sm: 28px;
   --leading-heading-sm: 1.3;
+  --tracking-heading-sm: 0px;
   --text-heading: 46px;
   --leading-heading: 1.2;
   --tracking-heading: 0.92px;
@@ -318,13 +323,16 @@ The 3D renders share a consistent material vocabulary that functions as the bran
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.2;
   --tracking-subheading: 0.44px;
   --text-heading-sm: 28px;
   --leading-heading-sm: 1.3;
+  --tracking-heading-sm: 0px;
   --text-heading: 46px;
   --leading-heading: 1.2;
   --tracking-heading: 0.92px;

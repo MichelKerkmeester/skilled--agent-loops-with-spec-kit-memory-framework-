@@ -79,7 +79,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "10px",
         "fontWeight": 550,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -89,7 +90,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -99,7 +101,8 @@
         "fontFamily": "Joby Sans Display",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -109,7 +112,8 @@
         "fontFamily": "jobyText",
         "fontSize": "12px",
         "fontWeight": 450,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -119,7 +123,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -129,7 +134,8 @@
         "fontFamily": "jobyText",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -139,7 +145,8 @@
         "fontFamily": "jobyText",
         "fontSize": "14px",
         "fontWeight": 550,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -149,7 +156,8 @@
         "fontFamily": "jobyText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -159,7 +167,8 @@
         "fontFamily": "jobyText",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 0.89
+        "lineHeight": 0.89,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -169,7 +178,8 @@
         "fontFamily": "jobyText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -179,7 +189,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -189,7 +200,8 @@
         "fontFamily": "jobyText",
         "fontSize": "18px",
         "fontWeight": 450,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -199,7 +211,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -209,7 +222,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "28px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -219,7 +233,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "40px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -229,7 +244,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "48px",
         "fontWeight": 550,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -239,7 +255,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 48px"
@@ -249,7 +266,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "64px",
         "fontWeight": 550,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 64px"
@@ -259,7 +277,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "80px",
         "fontWeight": 550,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 80px"
@@ -269,7 +288,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "141px",
         "fontWeight": 550,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 141px"
@@ -279,7 +299,8 @@
         "fontFamily": "jobyDisplay",
         "fontSize": "207px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 207px"

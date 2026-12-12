@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Helloivy uses a warm-cream editorial canvas with near-monochrome ink-black typography, giving the product a print-magazine feel rather than typical SaaS sterility. The display typeface (Unbounded) is geometric and slightly playful, carrying personality that the restrained palette deliberately withholds; Inter does the quiet labor of body, UI, and labels. Surfaces are flat — no shadows, no gradients — and the only elevation comes from filled black pills sitting on cream, or muted gray cards containing product commentary. Color is rationed: the cream canvas (#faf6f0) anchors the page, black owns headlines and primary actions, a single slate gray (#5e697f) handles secondary text, and white is reserved for product mockup surfaces. Everything else is space, type, and the occasional thin hairline border.
 
 ## Tokens — Colors
@@ -53,17 +55,17 @@ Helloivy uses a warm-cream editorial canvas with near-monochrome ink-black typog
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.6 | -0.32px | `--text-body` |
-| subheading | 18px | 1.6 | -0.36px | `--text-subheading` |
-| heading-sm | 24px | 1.5 | -0.48px | `--text-heading-sm` |
-| heading | 27px | 1.4 | -0.54px | `--text-heading` |
-| heading-lg | 34px | 1.2 | 0.34px | `--text-heading-lg` |
-| display | 62px | 1.2 | 0.62px | `--text-display` |
-| display-lg | 82px | 1.1 | 1.64px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | -0.32px | `--text-body` |
+| subheading | — | — | 18px | 1.6 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.5 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 27px | 1.4 | -0.54px | `--text-heading` |
+| heading-lg | — | — | 34px | 1.2 | 0.34px | `--text-heading-lg` |
+| display | — | — | 62px | 1.2 | 0.62px | `--text-display` |
+| display-lg | — | — | 82px | 1.1 | 1.64px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

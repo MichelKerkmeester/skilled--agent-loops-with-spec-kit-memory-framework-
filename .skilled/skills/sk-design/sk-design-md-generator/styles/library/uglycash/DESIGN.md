@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 UGLYCASH runs a sticker-bombed Gen-Z finance language: warm light canvas, oversized black display type, and a riot of vivid accent panels (hot pink, electric cyan, toxic lime, dusty khaki) splashed across mostly achromatic layouts. The signature move is a heavy black hairline (1px) that traces every surface — cards, phone frames, buttons, illustrations — giving the impression of printed stickers peeled onto a page. Radii are exaggerated (16px for controls, 38–46px for hero cards) to amplify the soft, toy-like feel, while the palette stays disciplined: one neutral canvas, one neutral surface, and three or four saturated brand colors used as full-bleed card fills rather than thin accents. Headlines shout at 85–164px with negative tracking; body text retreats to 14–18px Inter. Everything reads as fast, loud, and deliberately unpolished.
 
 ## Tokens — Colors
@@ -55,16 +57,16 @@ UGLYCASH runs a sticker-bombed Gen-Z finance language: warm light canvas, oversi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.29 | — | `--text-body-sm` |
-| body | 18px | 1.33 | -0.36px | `--text-body` |
-| subheading | 20px | 1.2 | -0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.22 | -0.48px | `--text-heading-sm` |
-| heading | 64px | 0.94 | -1.28px | `--text-heading` |
-| heading-lg | 85px | 0.85 | -2.81px | `--text-heading-lg` |
-| display | 164px | 0.85 | -5.41px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.29 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.33 | -0.36px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.22 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 64px | 0.94 | -1.28px | `--text-heading` |
+| heading-lg | — | — | 85px | 0.85 | -2.81px | `--text-heading-lg` |
+| display | — | — | 164px | 0.85 | -5.41px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

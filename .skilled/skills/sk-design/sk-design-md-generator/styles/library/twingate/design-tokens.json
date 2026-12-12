@@ -119,7 +119,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.023em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -129,7 +130,8 @@
         "fontFamily": "TT Hoves Regular",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.014em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 11px"
@@ -139,7 +141,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -149,7 +152,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -159,7 +163,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.012em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -169,7 +174,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -179,7 +185,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -189,7 +196,8 @@
         "fontFamily": "Inter",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -199,7 +207,8 @@
         "fontFamily": "TT Hoves Regular",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -209,7 +218,8 @@
         "fontFamily": "Basis Grotesque Mono Pro Regular",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -219,7 +229,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -229,7 +240,8 @@
         "fontFamily": "Basis Grotesque Mono Pro Regular",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -239,7 +251,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.012em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -249,7 +262,8 @@
         "fontFamily": "Basis Grotesque Mono Pro Medium",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 13px"
@@ -259,7 +273,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -269,7 +284,8 @@
         "fontFamily": "TT Hoves Regular",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -279,7 +295,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -289,7 +306,8 @@
         "fontFamily": "TT Hoves Regular",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -299,7 +317,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-10 at 14px"
@@ -309,7 +328,8 @@
         "fontFamily": "TT Hoves Regular",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.31
+        "lineHeight": 1.31,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-11 at 14px"
@@ -319,7 +339,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-12 at 14px"
@@ -329,7 +350,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.04
+        "lineHeight": 1.04,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-13 at 14px"
@@ -339,7 +361,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-14 at 14px"
@@ -349,7 +372,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -359,7 +383,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -369,7 +394,8 @@
         "fontFamily": "TT Hoves Regular",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -379,7 +405,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -389,7 +416,8 @@
         "fontFamily": "TT Hoves Regular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -399,7 +427,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -409,7 +438,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -419,7 +449,8 @@
         "fontFamily": "TT Hoves Regular",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -429,7 +460,8 @@
         "fontFamily": "TT Hoves Regular",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.7
+        "lineHeight": 1.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 17px"
@@ -439,7 +471,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -449,7 +482,8 @@
         "fontFamily": "Basis Grotesque Mono Pro Regular",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -459,7 +493,8 @@
         "fontFamily": "TT Hoves Light",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 22px"
@@ -469,7 +504,8 @@
         "fontFamily": "TT Hoves Light",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -479,7 +515,8 @@
         "fontFamily": "TT Hoves Medium",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -489,7 +526,8 @@
         "fontFamily": "TT Hoves Light",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -499,7 +537,8 @@
         "fontFamily": "TT Hoves Light",
         "fontSize": "54px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.009em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 54px"
@@ -509,7 +548,8 @@
         "fontFamily": "TT Hoves Light",
         "fontSize": "55px",
         "fontWeight": 300,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.018em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 55px"
@@ -519,7 +559,8 @@
         "fontFamily": "TT Hoves Light",
         "fontSize": "62px",
         "fontWeight": 300,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.016em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 62px"
@@ -529,7 +570,8 @@
         "fontFamily": "TT Hoves Light",
         "fontSize": "68px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 68px"

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hyper Branding operates as an editorial design agency portfolio that swings between theatrical and austere: a full-bleed black hero dominated by massive chrome 3D lettering, then crisp white gallery sections where product photography and oversized Aeonik headlines do the storytelling. The system is deliberately monochrome at its bones — black, white, a single mid-gray — with a vivid red used as deliberate punctuation for navigation, kicker labels, and the agency wordmark, and a vivid green reserved for the rotating brand badge. Typography is the primary surface: a custom geometric sans rendered at whisper-light weights (300) at near-paragraph-line-heights (0.90–1.00), with aggressive negative tracking on display sizes that lets letterforms lock into sculptural compositions. Everything is sharp-edged — zero border-radius across the system — reinforcing the gallery-meets-manifesto posture rather than a soft consumer-product feel.
 
 ## Tokens — Colors
@@ -35,15 +37,15 @@ Hyper Branding operates as an editorial design agency portfolio that swings betw
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.7 | 0.26px | `--text-caption` |
-| subheading | 20px | 1.45 | 0.2px | `--text-subheading` |
-| heading-sm | 27px | 1.16 | -0.27px | `--text-heading-sm` |
-| heading | 30px | 1.11 | -0.3px | `--text-heading` |
-| heading-lg | 35px | 1.11 | -0.7px | `--text-heading-lg` |
-| display | 75px | 1 | -3.98px | `--text-display` |
-| display-xl | 90px | 0.9 | -4.77px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.7 | 0.26px | `--text-caption` |
+| subheading | — | — | 20px | 1.45 | 0.2px | `--text-subheading` |
+| heading-sm | — | — | 27px | 1.16 | -0.27px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.11 | -0.3px | `--text-heading` |
+| heading-lg | — | — | 35px | 1.11 | -0.7px | `--text-heading-lg` |
+| display | — | — | 75px | 1 | -3.98px | `--text-display` |
+| display-xl | — | — | 90px | 0.9 | -4.77px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

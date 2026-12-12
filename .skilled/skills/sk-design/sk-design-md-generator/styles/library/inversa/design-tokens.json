@@ -49,7 +49,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "13px",
         "fontWeight": 300,
-        "lineHeight": 1.28
+        "lineHeight": 1.28,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -59,7 +60,8 @@
         "fontFamily": "NB International Pro",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -69,7 +71,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -79,7 +82,8 @@
         "fontFamily": "NB International Pro",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -89,7 +93,8 @@
         "fontFamily": "NB International Pro",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.62
+        "lineHeight": 1.62,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -99,7 +104,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -109,7 +115,8 @@
         "fontFamily": "NB International Pro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -119,7 +126,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "29px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 29px"
@@ -129,7 +137,8 @@
         "fontFamily": "NB International Pro",
         "fontSize": "58px",
         "fontWeight": 400,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 58px"
@@ -139,7 +148,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "65px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 65px"
@@ -149,7 +159,8 @@
         "fontFamily": "NB International Pro",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 72px"

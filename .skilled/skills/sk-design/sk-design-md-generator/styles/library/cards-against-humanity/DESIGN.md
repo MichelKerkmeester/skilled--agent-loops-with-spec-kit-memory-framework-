@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cards Against Humanity uses a game-night table aesthetic: near-black canvas, white card surfaces scattered at chaotic angles, and a tight three-color accent system (signal red, royal violet, antique gold) applied as thick borders rather than fills. Typography is uniformly heavy — Helvetica Neue LT at weight 800 even for mid-size copy — treating the screen like a punchline card rather than a SaaS dashboard. Buttons are chunky pills with 2px inset borders that read as physical objects sitting on the felt, not flat UI controls. The card metaphor saturates everything: content blocks, decorative backgrounds, badges, even borders adopt card-like geometry. Density is spacious but the large display sizes (55-80px) keep the vertical rhythm from feeling airy — each line lands like a card being dealt.
 
 ## Tokens — Colors
@@ -39,18 +41,18 @@ Cards Against Humanity uses a game-night table aesthetic: near-black canvas, whi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 2 | — | `--text-caption` |
-| body-sm | 14px | 2.1 | — | `--text-body-sm` |
-| body | 16px | 2.38 | — | `--text-body` |
-| subheading | 20px | 1.29 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | — | `--text-heading-sm` |
-| heading | 28px | 1.3 | — | `--text-heading` |
-| heading-lg | 40px | 1.07 | — | `--text-heading-lg` |
-| display-sm | 55px | 1.05 | — | `--text-display-sm` |
-| display | 65px | 1 | — | `--text-display` |
-| display-lg | 80px | 0.98 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 2.1 | — | `--text-body-sm` |
+| body | — | — | 16px | 2.38 | — | `--text-body` |
+| subheading | — | — | 20px | 1.29 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1.3 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.07 | — | `--text-heading-lg` |
+| display-sm | — | — | 55px | 1.05 | — | `--text-display-sm` |
+| display | — | — | 65px | 1 | — | `--text-display` |
+| display-lg | — | — | 80px | 0.98 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

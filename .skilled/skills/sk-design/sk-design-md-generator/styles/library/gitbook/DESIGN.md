@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 GitBook projects the calm authority of a well-edited reference book: warm-white pages, generous breathing room, and near-black type that commands without shouting. A single vivid orange acts as a highlighter — appearing only in badges, the 'New' pill, the floating Ask widget, and the kinetic 3D shapes that bleed into the hero screenshot. The interface stays almost entirely monochromatic; color is punctuation, not atmosphere. Typography is the visual identity: a geometric bold display face at 45-55px with tight negative tracking creates editorial weight, while Inter handles the dense body copy. Components are paper-like — flat cards, hairline borders, pill buttons, minimal shadow. Everything reads as a knowledge product: structured, legible, confident.
 
 ## Tokens — Colors
@@ -77,17 +79,17 @@ GitBook projects the calm authority of a well-edited reference book: warm-white 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.3 | -0.03px | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.6 | -0.01px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | -0.01px | `--text-heading-sm` |
-| heading | 24px | 1.3 | -0.01px | `--text-heading` |
-| heading-lg | 32px | 1.2 | -0.02px | `--text-heading-lg` |
-| display | 45px | 1.1 | -0.03px | `--text-display` |
-| hero | 55px | 1 | -0.04px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.3 | -0.03px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.6 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | -0.01px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.3 | -0.01px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.2 | -0.02px | `--text-heading-lg` |
+| display | — | — | 45px | 1.1 | -0.03px | `--text-display` |
+| hero | — | — | 55px | 1 | -0.04px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

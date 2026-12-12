@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Lattice reads like a botanical field journal rendered in product form: a warm parchment canvas (#f7f6f2) carries the entire site, with a single near-black forest ink (#001f1f) doing the heavy lifting as both primary text and primary action surface. The signature is a system of pastel-tinted feature cards — mint, lime, lavender, buttercream — each color-coding a product module like a specimen tray, paired with dark filled and outlined buttons in the same forest green. Typography is a single geometric sans (Matter) at compact sizes, with tight tracking on large display copy and wide tracking on small uppercase labels. Everything sits on generous rounded corners (14–29px), soft 1px-tinted shadows, and zero decorative noise — color appears as functional punctuation, not ornament.
 
 ## Tokens — Colors
@@ -45,15 +47,15 @@ Lattice reads like a botanical field journal rendered in product form: a warm pa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.3 | 0.88px | `--text-caption` |
-| body-sm | 14px | 1.3 | — | `--text-body-sm` |
-| body | 16px | 1.3 | — | `--text-body` |
-| subheading | 19px | 1.2 | — | `--text-subheading` |
-| heading-sm | 22px | 1.2 | — | `--text-heading-sm` |
-| heading | 47px | 1 | -1.13px | `--text-heading` |
-| display | 72px | 0.9 | -1.73px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.3 | 0.88px | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.3 | — | `--text-body` |
+| subheading | — | — | 19px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 47px | 1 | -1.13px | `--text-heading` |
+| display | — | — | 72px | 0.9 | -1.73px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

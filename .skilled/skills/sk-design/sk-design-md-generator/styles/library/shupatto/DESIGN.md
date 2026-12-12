@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Shupatto's digital presence operates like a quiet museum vitrine for a single physical product. The visual system is almost entirely achromatic — a canvas of white interrupted by hairline charcoal lines, generous negative space, and minuscule typography that whispers rather than shouts. Everything is set in uppercase with dramatically wide letter-spacing, transforming even body copy into editorial display text. The only chromatic note is a soft periwinkle blue that functions less as a brand color and more as a faint pressure point — a tag, a selected state, a small badge. The interface is a study in restraint: no shadows, no gradients, no rounded corners beyond 3px, no decorative imagery competing with the product. Line work and typographic rhythm do all the work.
 
 ## Tokens — Colors
@@ -63,12 +65,12 @@ Shupatto's digital presence operates like a quiet museum vitrine for a single ph
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.29 | 1.28px | `--text-body` |
-| subheading | 18px | 1.25 | 1.44px | `--text-subheading` |
-| heading-sm | 21px | 1.22 | 2.52px | `--text-heading-sm` |
-| heading-lg | 28px | 1 | 2.24px | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.29 | 1.28px | `--text-body` |
+| subheading | — | — | 18px | 1.25 | 1.44px | `--text-subheading` |
+| heading-sm | — | — | 21px | 1.22 | 2.52px | `--text-heading-sm` |
+| heading-lg | — | — | 28px | 1 | 2.24px | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SST's design language reads like a developer's terminal wrapped in a polished product page. A monospaced code block anchors the hero — the syntax-highlighted config is the visual hero, not a decorative illustration. Typography is strictly two-family: IBM Plex Mono carries every code surface, technical label, and inline command, while Rubik Variable handles all prose, navigation, and UI chrome. The palette is austere and off-black: a signature dark indigo-violet (#303055) drives headings, body, and links, sitting on a pure white canvas with a barely-tinted lavender-gray (#e8e8f2) as the only soft surface accent. Code syntax uses four muted-but-distinct hues (purple, blue, teal, red-brown) that never bleed into the surrounding UI. Components are minimal and flat: 4px-rounded ghost buttons, pill-shaped nav controls, hairline borders, zero decorative shadows.
 
 ## Tokens — Colors
@@ -41,13 +43,13 @@ SST's design language reads like a developer's terminal wrapped in a polished pr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body | 14px | 1.8 | — | `--text-body` |
-| heading-sm | 18px | 1.5 | — | `--text-heading-sm` |
-| heading | 20px | 1.5 | — | `--text-heading` |
-| display | 48px | 1.1 | -1.01px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body | — | — | 14px | 1.8 | — | `--text-body` |
+| heading-sm | — | — | 18px | 1.5 | — | `--text-heading-sm` |
+| heading | — | — | 20px | 1.5 | — | `--text-heading` |
+| display | — | — | 48px | 1.1 | -1.01px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

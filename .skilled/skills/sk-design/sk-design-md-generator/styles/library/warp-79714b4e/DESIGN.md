@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Warp operates as a dimmed control room: warm near-black canvases, terminal-derived product surfaces, and tight geometric typography that reads like a command line rendered in print. The palette is almost entirely achromatic with a warm undertone — no cool blues or sterile grays — giving every screen the amber cast of a late-night coding session. Accent color is rationed ruthlessly: a single muted gold and a single blue-gray appear only where the terminal needs syntax punctuation or a link must surface. Components are flat, dense, and weightless — no decorative shadows, no skeuomorphic depth, no rounded pillowy buttons. Every element earns its place through typographic precision and generous negative tracking at display sizes.
 
 ## Tokens — Colors
@@ -79,16 +81,16 @@ Warp operates as a dimmed control room: warm near-black canvases, terminal-deriv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption-tracked | 11px | 1.2 | 2.2px | `--text-caption-tracked` |
-| body-sm | 14px | 1.38 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.38 | 0.16px | `--text-body` |
-| subheading | 20px | 1.3 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.19 | -0.64px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -1.44px | `--text-heading-lg` |
-| display | 68px | 1 | -2.04px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption-tracked | — | — | 11px | 1.2 | 2.2px | `--text-caption-tracked` |
+| body-sm | — | — | 14px | 1.38 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.38 | 0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.19 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -1.44px | `--text-heading-lg` |
+| display | — | — | 68px | 1 | -2.04px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SVZ operates in the visual register of a high-fashion editorial: pitch-black canvas, oversized display typography that dominates the viewport, and a single arterial red that appears like a wound in the monochrome. The interface is deliberately sparse — most surfaces carry no chrome at all, letting type, photographic collage, and oversized background shapes do the work. Text is primarily white on near-black, with an off-white (#f3efef) reserved for inverted bodies and footers. Hierarchy is achieved through scale (160px display stepping down to 10px labels) and weight contrast (300 whisper-thin body against 700 blocky caps), never through color or chrome. Every interactive element is ghost or hairline-bordered — the system refuses to shout with buttons, preferring arrows and discover-call links that feel like editorial pull-quotes.
 
 ## Tokens — Colors
@@ -58,16 +60,16 @@ SVZ operates in the visual register of a high-fashion editorial: pitch-black can
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.8px | `--text-caption` |
-| body | 14px | 1.5 | -0.24px | `--text-body` |
-| subheading | 24px | 1.1 | -0.91px | `--text-subheading` |
-| heading-sm | 32px | 1.05 | -1.6px | `--text-heading-sm` |
-| heading | 42px | 1.05 | -2px | `--text-heading` |
-| heading-lg | 64px | 1 | -4.8px | `--text-heading-lg` |
-| display | 80px | 0.9 | -6px | `--text-display` |
-| display-xl | 160px | 0.9 | -12.8px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.8px | `--text-caption` |
+| body | — | — | 14px | 1.5 | -0.24px | `--text-body` |
+| subheading | — | — | 24px | 1.1 | -0.91px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.05 | -1.6px | `--text-heading-sm` |
+| heading | — | — | 42px | 1.05 | -2px | `--text-heading` |
+| heading-lg | — | — | 64px | 1 | -4.8px | `--text-heading-lg` |
+| display | — | — | 80px | 0.9 | -6px | `--text-display` |
+| display-xl | — | — | 160px | 0.9 | -12.8px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

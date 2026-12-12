@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Allier Ho is an editorial creative-portfolio system built like a quiet art monograph: a warm off-white canvas (#fcfcfc) holds deep black ink and two whisper-quiet chromatic accents — a dusty mauve (#6c5f7d) and a pale sage (#cee6cc) — used as hairline borders and occasional heading tints rather than as fills. The signature typographic move pairs Crimson Pro at weight 300 for display headlines (an anti-conventionally light serif that whispers instead of projects) with Azeret Mono for body and label text, producing a technical-editorial tone uncommon for agency portfolios. All interactive elements share a single 200px pill radius, reinforcing a tactile, button-as-pebble language, and imagery is dominated by full-bleed sculptural 3D renders and project photography that anchor the generous negative space. Density is compact in micro-typography (10px gaps, 12px labels) but breathes widely between sections, creating a gallery-walk rhythm rather than a scrolling-page rhythm.
 
 ## Tokens — Colors
@@ -44,12 +46,12 @@ Allier Ho is an editorial creative-portfolio system built like a quiet art monog
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.12px | `--text-caption` |
-| body | 18px | 1.2 | -0.18px | `--text-body` |
-| heading | 44px | 1.15 | -1.5px | `--text-heading` |
-| display | 50px | 0.95 | -1.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.12px | `--text-caption` |
+| body | — | — | 18px | 1.2 | -0.18px | `--text-body` |
+| heading | — | — | 44px | 1.15 | -1.5px | `--text-heading` |
+| display | — | — | 50px | 0.95 | -1.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

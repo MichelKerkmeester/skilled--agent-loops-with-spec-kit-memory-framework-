@@ -15,10 +15,13 @@
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 24;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 28;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 32;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 30;
   --tracking-heading-sm: -0.72px;

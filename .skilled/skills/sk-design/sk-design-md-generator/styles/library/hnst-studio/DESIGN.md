@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 HNST Studio speaks in a warm, earthy editorial language: bone-white canvases tinted with raw silk cream, a single rust accent that anchors every interactive moment, and gallery-style uppercase typography that lets the photography breathe. The site treats full-bleed fashion imagery as the primary surface — text and chrome are whisper-thin, positioned like museum placards around the visual work. Two type families divide labor cleanly: Raleway handles UI, navigation, and body copy in humanist proportions, while Poppins takes display headings with extreme letter-spacing, turning section labels like 'TRENDING' into printed gallery signage. Components are stripped to essentials — thin borders, soft sand-toned badges, charcoal ink for action, no shadows, no gradients — so the rust accent lands with editorial gravity against the otherwise neutral palette.
 
 ## Tokens — Colors
@@ -39,11 +41,11 @@ HNST Studio speaks in a warm, earthy editorial language: bone-white canvases tin
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.25 | 1.69px | `--text-caption` |
-| heading-sm | 20px | 1.2 | 1.82px | `--text-heading-sm` |
-| display | 62px | 1.15 | 9.55px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.25 | 1.69px | `--text-caption` |
+| heading-sm | — | — | 20px | 1.2 | 1.82px | `--text-heading-sm` |
+| display | — | — | 62px | 1.15 | 9.55px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

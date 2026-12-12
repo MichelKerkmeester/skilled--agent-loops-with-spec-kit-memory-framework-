@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Handshake runs on a monochrome canvas punched open by one radioactive lime (#d3fb52) that acts less like a brand color and more like a highlighter dragged across white paper. The system is deliberately binary: almost everything is black text on white surfaces, and then the accent ignites — on nav pills, primary actions, and the hero's cyan-to-lime radial glow. Custom NoiGrotesk carries the UI with tight tracking and three stylistic sets (ss03, ss06, ss12) active everywhere, while SansPlomb at 201px declares the page in display headlines so large they feel architectural rather than typographic. Surfaces are pillow-soft (24px on cards and inputs), buttons are compact (8px), and the overall density is comfortable — the page breathes because the typography and gradient do the heavy emotional work, not ornament.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Handshake runs on a monochrome canvas punched open by one radioactive lime (#d3f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.015px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.015px | `--text-body` |
-| subheading | 20px | 1.4 | -0.015px | `--text-subheading` |
-| heading-sm | 22px | 1.1 | -0.02px | `--text-heading-sm` |
-| heading | 28px | 1.1 | -0.02px | `--text-heading` |
-| heading-lg | 40px | 0.85 | -0.025px | `--text-heading-lg` |
-| display | 201px | 0.8 | -0.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.015px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.015px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.015px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.1 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.1 | -0.02px | `--text-heading` |
+| heading-lg | — | — | 40px | 0.85 | -0.025px | `--text-heading-lg` |
+| display | — | — | 201px | 0.8 | -0.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

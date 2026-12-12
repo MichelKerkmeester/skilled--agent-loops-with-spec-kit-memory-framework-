@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Control operates as an editorial design tool: white canvas, hard black borders, and a near-monochrome palette punctured by vivid green, orange, and yellow accents that feel like editorial highlighter marks. The signature is a brutalist typographic contrast — massive Melange display type (71–146px) at near-zero tracking set against tiny uppercase Favorit Mono labels (9–10px) with tight negative letter-spacing. Every surface is flat; depth comes from black border outlines (1–2px), not shadows. The aesthetic reads like a Swiss editorial spread rebuilt for software: grid-anchored, unapologetically geometric, and confident in its asymmetry.
 
 ## Tokens — Colors
@@ -51,13 +53,13 @@ Control operates as an editorial design tool: white canvas, hard black borders, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.52 | -0.37px | `--text-body` |
-| subheading | 25px | 1.2 | -0.58px | `--text-subheading` |
-| heading | 36px | 1.07 | -1.84px | `--text-heading` |
-| heading-lg | 71px | 1.06 | -3.55px | `--text-heading-lg` |
-| display | 146px | 1.01 | -8.47px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.52 | -0.37px | `--text-body` |
+| subheading | — | — | 25px | 1.2 | -0.58px | `--text-subheading` |
+| heading | — | — | 36px | 1.07 | -1.84px | `--text-heading` |
+| heading-lg | — | — | 71px | 1.06 | -3.55px | `--text-heading-lg` |
+| display | — | — | 146px | 1.01 | -8.47px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

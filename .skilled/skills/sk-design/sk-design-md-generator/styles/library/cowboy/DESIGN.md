@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cowboy's visual system is editorial restraint taken to its logical extreme: a near-monochrome canvas where the only chromatic signal comes from product photography and press logos. SuisseIntl at near-poster sizes (72–100px) with aggressive negative tracking gives every headline a magazine-cover gravity, while 8px radii and 9999px pill buttons keep the chrome physically quiet. Surfaces are white porcelain; structure is communicated through hairline #e5e7eb borders rather than shadows or filled panels. The interface is designed to disappear so the bicycle — and the word — can carry the room.
 
 ## Tokens — Colors
@@ -54,17 +56,17 @@ Cowboy's visual system is editorial restraint taken to its logical extreme: a ne
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.25 | -0.3px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.36px | `--text-heading-sm` |
-| heading | 36px | 1.05 | — | `--text-heading` |
-| heading-lg | 44px | 1.05 | -0.88px | `--text-heading-lg` |
-| display | 72px | 1 | -1.8px | `--text-display` |
-| display-xl | 100px | 0.9 | -2.5px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.25 | -0.3px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.05 | — | `--text-heading` |
+| heading-lg | — | — | 44px | 1.05 | -0.88px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -1.8px | `--text-display` |
+| display-xl | — | — | 100px | 0.9 | -2.5px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

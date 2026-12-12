@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cora pairs a romantic plein-air sky painting with a precision product interface — the page feels like looking up through clouds at freedom, then returning to a calm desk. The signature move is full-bleed atmospheric illustration as the canvas, not as a banner: tree branches, cumulus clouds, and birds occupy the entire viewport, with UI elements floating on top like cards laid against a window. Typography is literary: a light-weight serif (signifier) for headlines whispers where most SaaS sites shout, and a workhorse sans (switzer) handles the product surface. Color stays minimal — vivid cerulean sky, one deep navy for filled actions, warm red as a single ink-stamp accent — so the painting and the type do the emotional work, not the palette.
 
 ## Tokens — Colors
@@ -46,15 +48,15 @@ Cora pairs a romantic plein-air sky painting with a precision product interface 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.24 | — | `--text-body-sm` |
-| body | 16px | 1.2 | — | `--text-body` |
-| subheading | 22px | 1.2 | — | `--text-subheading` |
-| heading-sm | 34px | 1.18 | — | `--text-heading-sm` |
-| heading | 45px | 1.02 | — | `--text-heading` |
-| display | 55px | 1.02 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.24 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.2 | — | `--text-body` |
+| subheading | — | — | 22px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 34px | 1.18 | — | `--text-heading-sm` |
+| heading | — | — | 45px | 1.02 | — | `--text-heading` |
+| display | — | — | 55px | 1.02 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

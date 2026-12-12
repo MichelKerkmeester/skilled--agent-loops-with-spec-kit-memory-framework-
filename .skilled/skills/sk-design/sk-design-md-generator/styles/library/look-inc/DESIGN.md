@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Look inc operates as a monochrome editorial gallery — the absence of color is the brand. The interface is a white canvas where serif headlines (Old Standard) and geometric sans (GT America) frame full-bleed project photography, letting the work itself supply all visual interest. Typography is the entire decorative system: a classical serif headline next to a modern grotesque body creates editorial tension that mirrors the agency's positioning as 'a non-traditional agency with roots in journalism.' Components are austere — no cards with shadows, no rounded containers, no accent buttons — just image tiles sitting directly on white with a small caption stack beneath. The grid is the design: equal-weight rectangular tiles arranged in rows, each tile a self-contained editorial spread.
 
 ## Tokens — Colors
@@ -39,13 +41,13 @@ Look inc operates as a monochrome editorial gallery — the absence of color is 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 15px | 1.65 | — | `--text-body-sm` |
-| body | 18px | 1.7 | — | `--text-body` |
-| subheading | 21px | 1.3 | — | `--text-subheading` |
-| heading | 23px | 1.2 | — | `--text-heading` |
-| display | 32px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 15px | 1.65 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.7 | — | `--text-body` |
+| subheading | — | — | 21px | 1.3 | — | `--text-subheading` |
+| heading | — | — | 23px | 1.2 | — | `--text-heading` |
+| display | — | — | 32px | 1.1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

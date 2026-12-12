@@ -49,7 +49,8 @@
         "fontFamily": "General Grotesque Mono Regular",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 9px"
@@ -59,7 +60,8 @@
         "fontFamily": "General Grotesque Mono Regular",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -69,7 +71,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -79,7 +82,8 @@
         "fontFamily": "Bagoss Standard Regular",
         "fontSize": "14px",
         "fontWeight": 385,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -89,7 +93,8 @@
         "fontFamily": "Bagoss Standard Medium",
         "fontSize": "14px",
         "fontWeight": 520,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -99,7 +104,8 @@
         "fontFamily": "Bagoss Standard Medium",
         "fontSize": "20px",
         "fontWeight": 520,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -109,7 +115,8 @@
         "fontFamily": "Bagoss Standard Regular",
         "fontSize": "20px",
         "fontWeight": 385,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -119,7 +126,8 @@
         "fontFamily": "Bagoss Standard Medium",
         "fontSize": "59px",
         "fontWeight": 520,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 59px"
@@ -129,7 +137,8 @@
         "fontFamily": "Bagoss Standard Medium",
         "fontSize": "63px",
         "fontWeight": 400,
-        "lineHeight": 0.98
+        "lineHeight": 0.98,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 63px"

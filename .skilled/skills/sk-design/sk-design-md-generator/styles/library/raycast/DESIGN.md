@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Raycast reads as a dark power-tool cockpit: an almost-black canvas (#040506) with barely-visible elevation steps, a single warm coral accent (#ff6363) that carries brand identity, and quiet white/gray typography in Inter. Components are defined less by shadows and more by hairline borders, inset highlight strokes, and the distinctive 'keyboard key' inner-shadow treatment that makes cards feel pressed and tactile rather than floating. Color is rationed — the page is 98% achromatic, and the coral appears only in the logo, hero artwork, AI badge, and the occasional warm-tinted surface. Navigation floats with a glass-blur effect, and most interactive surfaces are neutral light-gray buttons on dark, not chromatic CTAs. The hero abandons the system entirely with large red/blue gradient geometry, then the rest of the page returns to the austere dark surface — contrast through atmosphere, not decoration.
 
 ## Tokens — Colors
@@ -63,16 +65,16 @@ Raycast reads as a dark power-tool cockpit: an almost-black canvas (#040506) wit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 11px | 0.91 | 0.8px | `--text-eyebrow` |
-| body | 16px | 1.15 | — | `--text-body` |
-| body-lg | 18px | 1.15 | — | `--text-body-lg` |
-| subheading | 20px | 1.2 | 0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.15 | — | `--text-heading-sm` |
-| heading | 32px | 1.15 | — | `--text-heading` |
-| heading-lg | 56px | 1.17 | 0.22px | `--text-heading-lg` |
-| display | 64px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 11px | 0.91 | 0.8px | `--text-eyebrow` |
+| body | — | — | 16px | 1.15 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.15 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.2 | 0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.15 | 0px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.15 | 0px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.17 | 0.22px | `--text-heading-lg` |
+| display | — | — | 64px | 1.1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -307,20 +309,25 @@ Example Component Prompts:
   --tracking-eyebrow: 0.8px;
   --text-body: 16px;
   --leading-body: 1.15;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.15;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: 0.2px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.15;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.15;
+  --tracking-heading: 0px;
   --text-heading-lg: 56px;
   --leading-heading-lg: 1.17;
   --tracking-heading-lg: 0.22px;
   --text-display: 64px;
   --leading-display: 1.1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;
@@ -433,20 +440,25 @@ Example Component Prompts:
   --tracking-eyebrow: 0.8px;
   --text-body: 16px;
   --leading-body: 1.15;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.15;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: 0.2px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.15;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.15;
+  --tracking-heading: 0px;
   --text-heading-lg: 56px;
   --leading-heading-lg: 1.17;
   --tracking-heading-lg: 0.22px;
   --text-display: 64px;
   --leading-display: 1.1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

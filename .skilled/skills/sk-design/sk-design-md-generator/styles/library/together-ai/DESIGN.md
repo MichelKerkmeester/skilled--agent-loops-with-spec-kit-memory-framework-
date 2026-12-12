@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Together AI reads as a research-grade console on glacier-white paper: stark black-on-white typography, near-zero chrome, and pastel data cards (blush, peach, sky, mint) that act as colored sticky-notes on an otherwise monochrome page. The single dark band — a near-black navy research section — is the dramatic inversion that gives the system its contrast and signals depth-of-work. Hierarchy is built through type weight and scale rather than color, and a thin periwinkle accent (#bdbbff) appears as small dashes and underlines to mark active states. Pastel backgrounds are decorative, not decorative-only: they tag metric categories. Components are sharp-cornered (4px), low-elevation, and rely on the monospace label family to feel like a lab notebook.
 
 ## Tokens — Colors
@@ -40,15 +42,15 @@ Together AI reads as a research-grade console on glacier-white paper: stark blac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.25 | -0.14px | `--text-caption` |
-| body-sm | 16px | 1.3 | -0.16px | `--text-body-sm` |
-| body | 18px | 1.3 | -0.18px | `--text-body` |
-| subheading | 22px | 1.25 | -0.22px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | -0.42px | `--text-heading-sm` |
-| heading | 40px | 1.15 | -0.8px | `--text-heading` |
-| display | 64px | 1.1 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.25 | -0.14px | `--text-caption` |
+| body-sm | — | — | 16px | 1.3 | -0.16px | `--text-body-sm` |
+| body | — | — | 18px | 1.3 | -0.18px | `--text-body` |
+| subheading | — | — | 22px | 1.25 | -0.22px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | -0.42px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.15 | -0.8px | `--text-heading` |
+| display | — | — | 64px | 1.1 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

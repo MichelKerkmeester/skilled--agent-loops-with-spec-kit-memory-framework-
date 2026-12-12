@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"monochrome fashion editorial"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/97cb09de-c61e-4b51-aefb-5bbe7f85a6b3.jpg)
 - **Style UUID:** `f401f04f-c45b-4261-9441-f502c6569a29`
-- **Captured:** 2026-07-18T09:02:09.625Z
+- **Captured:** 2026-12-12T11:21:12.961Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `filling-pieces-canonical.json`

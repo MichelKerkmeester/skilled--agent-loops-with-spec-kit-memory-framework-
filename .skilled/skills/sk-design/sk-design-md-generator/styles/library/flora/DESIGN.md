@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 FLORA is a black-velvet gallery for AI-generated imagery: a pure #000000 canvas where the only color comes from the images themselves. The interface is austere and editorial — no chromatic brand accent, no decorative gradients, no icon color. Geist carries every functional surface with quiet efficiency while Redaction 10 and Redaction 50 Italic lend expressive typographic weight to the few moments that need to feel curated (the hero question, the section openers). Components float on #191919 cards with hairline #b4b4b4 borders and 24px radii, looking more like matted photographs than software panels. The entire system is designed to disappear so that the generated visual output — the actual product — becomes the only vivid thing on screen.
 
 ## Tokens — Colors
@@ -69,17 +71,17 @@ FLORA is a black-velvet gallery for AI-generated imagery: a pure #000000 canvas 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.37 | -0.14px | `--text-body-sm` |
-| body-lg | 16px | 1.4 | -0.16px | `--text-body-lg` |
-| subheading | 20px | 1.2 | -0.34px | `--text-subheading` |
-| heading-sm | 22px | 1.15 | -0.66px | `--text-heading-sm` |
-| heading | 30px | 1.1 | — | `--text-heading` |
-| display | 42px | 1.1 | -1.01px | `--text-display` |
-| display-lg | 60px | 1 | -1.5px | `--text-display-lg` |
-| display-xl | 80px | 1 | -2.4px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.37 | -0.14px | `--text-body-sm` |
+| body-lg | — | — | 16px | 1.4 | -0.16px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.2 | -0.34px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.15 | -0.66px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.1 | — | `--text-heading` |
+| display | — | — | 42px | 1.1 | -1.01px | `--text-display` |
+| display-lg | — | — | 60px | 1 | -1.5px | `--text-display-lg` |
+| display-xl | — | — | 80px | 1 | -2.4px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

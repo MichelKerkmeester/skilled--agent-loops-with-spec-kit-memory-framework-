@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 PostNew operates as an after-hours gallery: a near-black canvas (#1a1a1a) acts as a quiet vitrine frame, while full-bleed editorial spreads detonate with color, photography, and bold display type when content opens. The system is ruthlessly achromatic on the structural layer — only five near-grayscale tokens carry the entire UI — and delegates all chromatic expression to the content itself. Typography is intentionally scarce: ABC Diatype Medium at two sizes for editorial moments, system sans at 12px for chrome. The feeling is curated rather than designed: a portfolio shell that disappears so the work can perform.
 
 ## Tokens — Colors
@@ -35,11 +37,11 @@ PostNew operates as an after-hours gallery: a near-black canvas (#1a1a1a) acts a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 18px | 1.13 | -0.45px | `--text-body` |
-| heading | 22px | 1.15 | -0.55px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 18px | 1.13 | -0.45px | `--text-body` |
+| heading | — | — | 22px | 1.15 | -0.55px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -210,6 +212,7 @@ ABC Diatype Medium is activated with these OpenType features: "blwf", "cv03", "c
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.13;
   --tracking-body: -0.45px;
@@ -268,6 +271,7 @@ ABC Diatype Medium is activated with these OpenType features: "blwf", "cv03", "c
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.13;
   --tracking-body: -0.45px;

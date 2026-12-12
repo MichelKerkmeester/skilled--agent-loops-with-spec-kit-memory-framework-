@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"white-walled gallery placard with one giant black eye"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/e226f08f-a2c7-43ac-bcfc-e21cf42bc010.jpg)
 - **Style UUID:** `16a8de02-a4c6-4077-9d3a-ef6b5c10db12`
-- **Captured:** 2026-07-18T07:51:04.390Z
+- **Captured:** 2026-12-12T08:26:25.675Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `intra-canonical.json`

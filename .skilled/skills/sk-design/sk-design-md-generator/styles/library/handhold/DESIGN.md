@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Handhold operates in an almost purely editorial register: a warm cream canvas (#f2f1ed) replaces the SaaS-standard pure white, and a custom serif at weight 200 does all the headline work while Inter at a single weight (400) handles everything else. The palette is strictly monochrome — 0% colorfulness detected — so hierarchy is built entirely through scale, tracking, and the serif/sans contrast rather than color. Surfaces are flat with no shadows; structure comes from generous border-radius (24-32px on cards, fully pill-shaped buttons) and tight tracking on the serif. The result reads like a design studio monograph or a luxury print catalog, not a typical B2B SaaS landing page. Density stays comfortable — 4px base, 48px section gaps, 28-32px card padding — with one centered column hero that breathes.
 
 ## Tokens — Colors
@@ -37,15 +39,15 @@ Handhold operates in an almost purely editorial register: a warm cream canvas (#
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 16 | -0.01px | `--text-caption` |
-| body-sm | 14px | 20 | -0.11px | `--text-body-sm` |
-| body | 16px | 24 | -0.18px | `--text-body` |
-| subheading | 20px | 20 | -0.6px | `--text-subheading` |
-| heading-sm | 28px | 28 | -0.84px | `--text-heading-sm` |
-| heading | 40px | 40 | -1.2px | `--text-heading` |
-| display | 72px | 72 | -2.16px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 16 | -0.01px | `--text-caption` |
+| body-sm | — | — | 14px | 20 | -0.11px | `--text-body-sm` |
+| body | — | — | 16px | 24 | -0.18px | `--text-body` |
+| subheading | — | — | 20px | 20 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 28px | 28 | -0.84px | `--text-heading-sm` |
+| heading | — | — | 40px | 40 | -1.2px | `--text-heading` |
+| display | — | — | 72px | 72 | -2.16px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

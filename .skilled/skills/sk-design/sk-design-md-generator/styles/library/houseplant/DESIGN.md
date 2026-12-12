@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Houseplant operates in a warm, earthy monochrome — deep walnut brown on aged cream, with the product photography doing all the chromatic work. The system reads like a vintage housewares catalog: tight custom typography, generous breathing room, no decorative gradients, and almost no accent color. The dark brown #321e1 is both text and surface, flipping between background and foreground depending on context, while the cream #f4f1e1 plays canvas. Components are minimal — solid filled buttons, hairline dividers, soft cards with a single subtle shadow. The signature move is the oversized custom wordmark that anchors the page footer, treating the brand name as a graphic element rather than a logo.
 
 ## Tokens — Colors
@@ -48,16 +50,16 @@ Houseplant operates in a warm, earthy monochrome — deep walnut brown on aged c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.71 | -0.02px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.02px | `--text-body-sm` |
-| body | 18px | 1.44 | -0.02px | `--text-body` |
-| subheading | 21px | 1.33 | -0.02px | `--text-subheading` |
-| heading-sm | 28px | 1.3 | -0.02px | `--text-heading-sm` |
-| heading | 32px | 1.3 | -0.021px | `--text-heading` |
-| heading-lg | 45px | 1.15 | -0.047px | `--text-heading-lg` |
-| display | 70px | 1 | -0.05px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.71 | -0.02px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.02px | `--text-body-sm` |
+| body | — | — | 18px | 1.44 | -0.02px | `--text-body` |
+| subheading | — | — | 21px | 1.33 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.3 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.3 | -0.021px | `--text-heading` |
+| heading-lg | — | — | 45px | 1.15 | -0.047px | `--text-heading-lg` |
+| display | — | — | 70px | 1 | -0.05px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

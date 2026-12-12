@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 HBO Max is a cinema-dark streaming interface: deep black canvas, content poster art as the primary visual unit, and a single steel-blue accent that powers every interactive element. The design is deliberately sparse — white text floats on black, pricing cards flip the polarity to white-on-light to signal commerce zones, and typography does the heavy lifting through size and spacing rather than color. Components stay flat and minimal: 8px-radius buttons, hairline borders, no shadows, no gradients. The custom Max Sans typeface carries a slight positive letter-spacing on small labels, giving even utility text a cinematic, editorial quality.
 
 ## Tokens — Colors
@@ -32,16 +34,16 @@ HBO Max is a cinema-dark streaming interface: deep black canvas, content poster 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.6 | 0.83px | `--text-caption` |
-| body | 14px | 1.25 | — | `--text-body` |
-| body-lg | 16px | 1.2 | — | `--text-body-lg` |
-| subheading | 18px | 1.23 | — | `--text-subheading` |
-| heading-sm | 24px | 1.11 | — | `--text-heading-sm` |
-| heading | 28px | 1.1 | — | `--text-heading` |
-| heading-lg | 35px | 1 | — | `--text-heading-lg` |
-| display | 56px | 0.8 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.6 | 0.83px | `--text-caption` |
+| body | — | — | 14px | 1.25 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.2 | — | `--text-body-lg` |
+| subheading | — | — | 18px | 1.23 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.11 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 35px | 1 | — | `--text-heading-lg` |
+| display | — | — | 56px | 0.8 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

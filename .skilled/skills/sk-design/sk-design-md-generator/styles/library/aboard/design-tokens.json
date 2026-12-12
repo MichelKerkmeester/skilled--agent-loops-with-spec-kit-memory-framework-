@@ -84,7 +84,8 @@
         "fontFamily": "Atkinson Hyperlegible Mono",
         "fontSize": "10px",
         "fontWeight": 300,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -94,7 +95,8 @@
         "fontFamily": "Atkinson Hyperlegible Mono",
         "fontSize": "10px",
         "fontWeight": 300,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -104,7 +106,8 @@
         "fontFamily": "Work Sans",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.83
+        "lineHeight": 1.83,
+        "letterSpacing": "-0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -114,7 +117,8 @@
         "fontFamily": "Work Sans",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.83
+        "lineHeight": 1.83,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -124,7 +128,8 @@
         "fontFamily": "Atkinson Hyperlegible Mono",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.83
+        "lineHeight": 1.83,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -134,7 +139,8 @@
         "fontFamily": "Atkinson Hyperlegible Mono",
         "fontSize": "14px",
         "fontWeight": 300,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -144,7 +150,8 @@
         "fontFamily": "ui-sans-serif",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -154,7 +161,8 @@
         "fontFamily": "Work Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -164,7 +172,8 @@
         "fontFamily": "Atkinson Hyperlegible Mono",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -174,7 +183,8 @@
         "fontFamily": "Tobias",
         "fontSize": "24px",
         "fontWeight": 300,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -184,7 +194,8 @@
         "fontFamily": "Tobias",
         "fontSize": "32px",
         "fontWeight": 300,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -194,7 +205,8 @@
         "fontFamily": "Tobias",
         "fontSize": "72px",
         "fontWeight": 300,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 72px"

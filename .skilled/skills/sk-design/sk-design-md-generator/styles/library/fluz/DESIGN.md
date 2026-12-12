@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fluz runs a warm, opulent financial interface built on a single near-black brand color (#1a0000) that replaces pure black with a hint of cocoa, making the dense condensed display typography feel rich rather than clinical. The hero is maximalist — a full-bleed prismatic gradient (sky blue → lavender → mint → emerald) behind a Greed Condensed headline scaled to 96–203px, floating with 3D gems and butterflies — while every other section stays quiet, white, and typographically disciplined. Buttons are aggressively pill-shaped (200px radius) in the warm-black fill, creating a tactile, almost candy-like contrast against the minimal product card grid. The system deliberately oscillates between two registers: a one-screen burst of playful abundance, and a long, cream-toned product showcase that trusts tight tracking and condensed display type to carry the brand.
 
 ## Tokens — Colors
@@ -65,16 +67,16 @@ Fluz runs a warm, opulent financial interface built on a single near-black brand
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.27 | — | `--text-caption` |
-| body-sm | 14px | 1.29 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 24px | 1.25 | -0.38px | `--text-subheading` |
-| heading-sm | 42px | 1.2 | -0.84px | `--text-heading-sm` |
-| heading | 64px | 1.15 | -1.22px | `--text-heading` |
-| heading-lg | 96px | 1 | -2.4px | `--text-heading-lg` |
-| display | 203px | 0.79 | -5.08px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.27 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.29 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 24px | 1.25 | -0.38px | `--text-subheading` |
+| heading-sm | — | — | 42px | 1.2 | -0.84px | `--text-heading-sm` |
+| heading | — | — | 64px | 1.15 | -1.22px | `--text-heading` |
+| heading-lg | — | — | 96px | 1 | -2.4px | `--text-heading-lg` |
+| display | — | — | 203px | 0.79 | -5.08px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -281,10 +283,13 @@ Max-width 1200px centered container with comfortable 64px section gaps. The hero
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.27;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.29;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.25;
   --tracking-subheading: -0.38px;
@@ -380,10 +385,13 @@ Max-width 1200px centered container with comfortable 64px section gaps. The hero
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.27;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.29;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.25;
   --tracking-subheading: -0.38px;

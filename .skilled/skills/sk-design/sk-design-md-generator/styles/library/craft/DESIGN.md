@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Craft operates as a botanical conservatory on warm parchment: a cream canvas (#f7f5f2) carries the whole body, punctuated by a single deep-forest hero (#1d3023) that swallows the viewport behind a flowing organic green shape. Type is the primary voice — a custom condensed serif at 180px whispers the brand promise in tight -0.03em tracking, then a lighter Arizona Flare handles everything else at human scale. Color is used as punctuation, not decoration: the cream surface dominates, a near-black plum-brown carries all text, and a vivid lime green (#26d862) appears only on action, inline links, and the occasional accent word inside headlines. Components stay flat and unshadowed — the hierarchy comes from type size, generous whitespace (56px section gaps), and 8px-radius cards that hold full-bleed flower photography. The rhythm is editorial: one dramatic dark hero, then a stream of quiet cream sections with centered serif statements, 4-column stat strips, and image grids that let the botanical subjects do the work.
 
 ## Tokens — Colors
@@ -39,17 +41,17 @@ Craft operates as a botanical conservatory on warm parchment: a cream canvas (#f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.18 | -0.12px | `--text-caption` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.18px | `--text-body-lg` |
-| subheading | 20px | 1.08 | -0.4px | `--text-subheading` |
-| heading-sm | 26px | 1.08 | -0.52px | `--text-heading-sm` |
-| heading | 32px | 1.25 | -0.48px | `--text-heading` |
-| heading-lg | 48px | 0.95 | -1.2px | `--text-heading-lg` |
-| display | 104px | 0.85 | -3.12px | `--text-display` |
-| display-xl | 180px | 0.85 | -5.4px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.18 | -0.12px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.08 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.08 | -0.52px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 48px | 0.95 | -1.2px | `--text-heading-lg` |
+| display | — | — | 104px | 0.85 | -3.12px | `--text-display` |
+| display-xl | — | — | 180px | 0.85 | -5.4px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

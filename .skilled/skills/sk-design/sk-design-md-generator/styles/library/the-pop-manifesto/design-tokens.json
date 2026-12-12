@@ -49,7 +49,8 @@
         "fontFamily": "Roobert",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -59,7 +60,8 @@
         "fontFamily": "Roobert Bold",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -69,7 +71,8 @@
         "fontFamily": "Roobert",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -79,7 +82,8 @@
         "fontFamily": "Roobert",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -89,7 +93,8 @@
         "fontFamily": "Roobert",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -99,7 +104,8 @@
         "fontFamily": "Roobert",
         "fontSize": "33px",
         "fontWeight": 400,
-        "lineHeight": 0.7
+        "lineHeight": 0.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 33px"

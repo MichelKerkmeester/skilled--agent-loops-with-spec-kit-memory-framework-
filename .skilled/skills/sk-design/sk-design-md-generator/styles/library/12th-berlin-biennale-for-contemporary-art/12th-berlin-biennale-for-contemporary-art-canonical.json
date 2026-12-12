@@ -3,7 +3,7 @@
   "uuid": "1c2d4a33-7ee4-4b61-a77e-dab91631d19b",
   "name": "12th Berlin Biennale for Contemporary Art",
   "northStar": "Iris-and-ink broadsheet — violet skies over monumental black type on white paper.",
-  "capturedAt": "2026-07-18T08:50:39.450Z",
+  "capturedAt": "2026-12-12T09:18:22.211Z",
   "meta": {
     "url": "https://12.berlinbiennale.de",
     "siteName": "12th Berlin Biennale for Contemporary Art",
@@ -285,7 +285,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$29"
+        "content": "$2e"
       }
     ],
     "elevationPhilosophy": "The system deliberately avoids box-shadow elevation. Visual hierarchy is built through type scale, color contrast, overlapping flat shapes, and hairline 1px borders. Components feel printed rather than floating."
@@ -1475,5 +1475,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/19eeb89d-03d6-477c-8ffd-78ba779b3542.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/aa567739-753f-4192-b946-4b0f2080fbf4.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/1c2d4a33-7ee4-4b61-a77e-dab91631d19b#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"12th Berlin Biennale for Contemporary Art design system\",\"item\":\"https://styles.refero.design/style/1c2d4a33-7ee4-4b61-a77e-dab91631d19b\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/1c2d4a33-7ee4-4b61-a77e-dab91631d19b#style-reference\",\"name\":\"12th Berlin Biennale for Contemporary Art design system reference\",\"headline\":\"12th Berlin Biennale for Conte design system | Refero Styles\",\"description\":\"Explore 12th Berlin Biennale for Contemporary Art's light Agency design system: Iris Violet #7373ff, Deep Iris #23234d colors, ABCMonumentGrotesk,...\",\"url\":\"https://styles.refero.design/style/1c2d4a33-7ee4-4b61-a77e-dab91631d19b\",\"mainEntityOfPage\":\"https://styles.refero.design/style/1c2d4a33-7ee4-4b61-a77e-dab91631d19b\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"12th Berlin Biennale for Contemporary Art\",\"url\":\"https://12.berlinbiennale.de\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/1c2d4a33-7ee4-4b61-a77e-dab91631d19b#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/aa567739-753f-4192-b946-4b0f2080fbf4.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/aa567739-753f-4192-b946-4b0f2080fbf4.jpg\",\"caption\":\"Screenshot of 12th Berlin Biennale for Contemporary Art\"},\"image\":\"https://images.refero.design/styles/refero.design/image/aa567739-753f-4192-b946-4b0f2080fbf4.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"12th Berlin Biennale for Contemporary Art design system\",\"12th Berlin Biennale for Contemporary Art website design\",\"12th Berlin Biennale for Contemporary Art colors\",\"12th Berlin Biennale for Contemporary Art typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Agency design system\",\"Iris Violet\",\"Deep Iris\",\"Obsidian\",\"Paper White\",\"ABCMonumentGrotesk\",\"BradfordLL\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"12th Berlin Biennale for Contemporary Art design system\"},{\"@type\":\"Thing\",\"name\":\"12th Berlin Biennale for Contemporary Art website design\"},{\"@type\":\"Thing\",\"name\":\"12th Berlin Biennale for Contemporary Art colors\"},{\"@type\":\"Thing\",\"name\":\"12th Berlin Biennale for Contemporary Art typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Agency design system\"}],\"datePublished\":\"2026-04-30T02:40:05.176Z\",\"dateModified\":\"2026-04-30T02:40:05.176Z\"}]}"
+  "agentPromptGuide": null
 }

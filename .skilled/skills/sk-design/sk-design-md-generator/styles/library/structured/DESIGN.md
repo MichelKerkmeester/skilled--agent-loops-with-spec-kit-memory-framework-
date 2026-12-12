@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Structured treats finance as a gallery exhibition: a warm putty-beige canvas, stark black accents, and classical oil-painting imagery that reframes Bitcoin yield as high art. Typography is the protagonist — a custom serif at display sizes up to 374px carries the brand voice with dramatic negative tracking, while a neutral grotesk handles utility. Sections alternate between light editorial spreads and pitch-black rooms, with no gradients, no shadows, and almost no color. Every surface is flat, every border is hairline, and the only accent is the warm cream/black contrast that runs through everything. The aesthetic borrows from museum wall labels and Renaissance folios: restrained, authoritative, slightly precious.
 
 ## Tokens — Colors
@@ -37,14 +39,14 @@ Structured treats finance as a gallery exhibition: a warm putty-beige canvas, st
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 15px | 1.5 | — | `--text-body-sm` |
-| subheading | 22px | 1.33 | -0.11px | `--text-subheading` |
-| heading-sm | 26px | 1.33 | -0.13px | `--text-heading-sm` |
-| heading | 43px | 1.1 | -0.215px | `--text-heading` |
-| heading-lg | 52px | 1 | -0.47px | `--text-heading-lg` |
-| display | 374px | 0.84 | -3.37px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 15px | 1.5 | — | `--text-body-sm` |
+| subheading | — | — | 22px | 1.33 | -0.11px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.33 | -0.13px | `--text-heading-sm` |
+| heading | — | — | 43px | 1.1 | -0.215px | `--text-heading` |
+| heading-lg | — | — | 52px | 1 | -0.47px | `--text-heading-lg` |
+| display | — | — | 374px | 0.84 | -3.37px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

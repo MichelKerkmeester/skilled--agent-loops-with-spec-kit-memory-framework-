@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Framer operates as a near-total darkness — a black canvas where content floats like neon signage in a gallery opening. Headlines set in GT Walsheim Medium with tight 0.8–1.1 line-height and aggressive negative tracking (-0.04em at 54px) create compressed display type that pushes forward instead of sitting politely on the page. A single electric blue (#0099ff) provides all functional accent — borders, glows, badges, active states — while the rest of the interface stays achromatic, relying on subtle gray steppings (#111, #171717, #242424) to carve depth out of pure black. Components feel engineered rather than decorated: rounded 8–25px radii, 1px hairline borders, minimal shadows, and ghost/translucent surfaces that let the void show through.
 
 ## Tokens — Colors
@@ -88,16 +90,16 @@ Framer operates as a near-total darkness — a black canvas where content floats
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.444px | `--text-caption` |
-| body-sm | 14px | 1 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.35 | -0.16px | `--text-body` |
-| subheading | 20px | 1.2 | -0.8px | `--text-subheading` |
-| body-lg | 22px | 1.4 | -0.594px | `--text-body-lg` |
-| heading | 44px | 1.1 | -1.76px | `--text-heading` |
-| heading-lg | 54px | 0.8 | -2.16px | `--text-heading-lg` |
-| display | 68px | 1 | -3.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.444px | `--text-caption` |
+| body-sm | — | — | 14px | 1 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.35 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.8px | `--text-subheading` |
+| body-lg | — | — | 22px | 1.4 | -0.594px | `--text-body-lg` |
+| heading | — | — | 44px | 1.1 | -1.76px | `--text-heading` |
+| heading-lg | — | — | 54px | 0.8 | -2.16px | `--text-heading-lg` |
+| display | — | — | 68px | 1 | -3.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

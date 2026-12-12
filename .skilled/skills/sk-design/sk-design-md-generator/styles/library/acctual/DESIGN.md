@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Acctual runs a white-canvas invoicing product on a near-monochrome foundation: paper-white surfaces, dense near-black text, and a single electric blue (#0098f2) used as functional punctuation for checkmarks, rates, and inline highlights. The brand voice is geometric and confident — pill-shaped controls, generous 16px card radii, and rounded invoice mockups floating against pure white. Color is deployed sparingly: most screens stay achromatic so the blue, violet, and pink decorative chips read as deliberate accents rather than noise. Typography is built on Open Runde at weight 600, with tight -0.03em tracking on display sizes that gives headlines a compressed, almost monolinear feel, paired with handwritten Caveat signatures for testimonial contrast.
 
 ## Tokens — Colors
@@ -68,17 +70,17 @@ Acctual runs a white-canvas invoicing product on a near-monochrome foundation: p
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 11px | 1.62 | 0.22px | `--text-eyebrow` |
-| body-sm | 14px | 1.43 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| body-lg | 22px | 1.29 | — | `--text-body-lg` |
-| subheading | 24px | 1.33 | -0.72px | `--text-subheading` |
-| heading-sm | 32px | 1.25 | -0.96px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -1.2px | `--text-heading` |
-| heading-lg | 48px | 1.17 | -1.44px | `--text-heading-lg` |
-| display | 64px | 1.13 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 11px | 1.62 | 0.22px | `--text-eyebrow` |
+| body-sm | — | — | 14px | 1.43 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| body-lg | — | — | 22px | 1.29 | 0px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.33 | -0.72px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.25 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -1.2px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.17 | -1.44px | `--text-heading-lg` |
+| display | — | — | 64px | 1.13 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -319,6 +321,7 @@ Imagery is minimal and product-focused: flat-lay photography of office objects (
   --tracking-body: -0.32px;
   --text-body-lg: 22px;
   --leading-body-lg: 1.29;
+  --tracking-body-lg: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.72px;
@@ -437,6 +440,7 @@ Imagery is minimal and product-focused: flat-lay photography of office objects (
   --tracking-body: -0.32px;
   --text-body-lg: 22px;
   --leading-body-lg: 1.29;
+  --tracking-body-lg: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.72px;

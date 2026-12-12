@@ -59,7 +59,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -69,7 +70,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -79,7 +81,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -89,7 +92,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -99,7 +103,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -109,7 +114,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -119,7 +125,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.65
+        "lineHeight": 1.65,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -129,7 +136,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "28px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.046em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -139,7 +147,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "34px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.038em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 34px"
@@ -149,7 +158,8 @@
         "fontFamily": "Graphik Cond Web",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -159,7 +169,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "40px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.032em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -169,7 +180,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "51px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 51px"
@@ -179,7 +191,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "62px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 62px"
@@ -189,7 +202,8 @@
         "fontFamily": "Graphik web",
         "fontSize": "104px",
         "fontWeight": 700,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 104px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Adanola is a gallery-like fashion canvas where the product photography is the entire visual language and the UI almost disappears. The interface is near-monochrome — white surfaces, black text, and a single thin sans-serif typeface (Favorit) — letting the color of the garments themselves become the only chromatic accent on most pages. Components are deliberately lightweight: no shadows, no gradients, no decorative borders, just hairline rules, ghost outlines on primary actions, and 4px corner radii that read as crisp rather than soft. Spacing is compact and consistent (4px base), but the generous whitespace around imagery creates a calm, editorial rhythm that treats every product shot as a full-bleed editorial spread. The overall feel is closer to a high-end print lookbook than a typical e-commerce grid.
 
 ## Tokens — Colors
@@ -64,11 +66,11 @@ Adanola is a gallery-like fashion canvas where the product photography is the en
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 14px | 1.33 | 0.35px | `--text-body` |
-| heading | 20px | 1.2 | 0.5px | `--text-heading` |
-| display | 30px | 1.2 | 0.75px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 14px | 1.33 | 0.35px | `--text-body` |
+| heading | — | — | 20px | 1.2 | 0.5px | `--text-heading` |
+| display | — | — | 30px | 1.2 | 0.75px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

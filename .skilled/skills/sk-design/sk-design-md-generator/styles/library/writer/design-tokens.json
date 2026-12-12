@@ -84,7 +84,8 @@
         "fontFamily": "Poppins",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.091em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -94,7 +95,8 @@
         "fontFamily": "Poppins",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -104,7 +106,8 @@
         "fontFamily": "Poppins",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -114,7 +117,8 @@
         "fontFamily": "Poppins",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -124,7 +128,8 @@
         "fontFamily": "Poppins",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -134,7 +139,8 @@
         "fontFamily": "Poppins",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.66
+        "lineHeight": 1.66,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -144,7 +150,8 @@
         "fontFamily": "Poppins",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -154,7 +161,8 @@
         "fontFamily": "Poppins",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -164,7 +172,8 @@
         "fontFamily": "Poppins",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.077em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -174,7 +183,8 @@
         "fontFamily": "Poppins",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -184,7 +194,8 @@
         "fontFamily": "Poppins",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.3em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -194,7 +205,8 @@
         "fontFamily": "Poppins",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.143em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -204,7 +216,8 @@
         "fontFamily": "CanelaDeck",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -214,7 +227,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -224,7 +238,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -234,7 +249,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -244,7 +260,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -254,7 +271,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -264,7 +282,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -274,7 +293,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -284,7 +304,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -294,7 +315,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-10 at 16px"
@@ -304,7 +326,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-11 at 16px"
@@ -314,7 +337,8 @@
         "fontFamily": "Poppins",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-12 at 16px"
@@ -324,7 +348,8 @@
         "fontFamily": "Poppins",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -334,7 +359,8 @@
         "fontFamily": "Poppins",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -344,7 +370,8 @@
         "fontFamily": "Poppins",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -354,7 +381,8 @@
         "fontFamily": "Poppins",
         "fontSize": "25px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 25px"
@@ -364,7 +392,8 @@
         "fontFamily": "Poppins",
         "fontSize": "40px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -374,7 +403,8 @@
         "fontFamily": "Poppins",
         "fontSize": "44px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 44px"
@@ -384,7 +414,8 @@
         "fontFamily": "Poppins",
         "fontSize": "64px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 64px"

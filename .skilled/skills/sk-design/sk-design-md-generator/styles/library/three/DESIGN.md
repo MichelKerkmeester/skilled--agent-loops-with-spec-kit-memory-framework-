@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ThreeTools is a matte-black developer canvas lit by a single molten-orange spark. The interface is overwhelmingly achromatic — near-black surfaces, white text, gray hairline borders — and the only chromatic element is a vivid #ff4300 reserved exclusively for primary action surfaces and decorative emphasis. Typography is aggressively bold: the system font is set at weight 700 across every size from 9px badges to 68px display headlines, with tight negative tracking that intensifies as type grows. Components are softly rounded with 15–25px radii on controls and cards, 50–999px on inputs and pills, giving a friendly counterweight to the otherwise austere dark background. The design system is minimal, monochromatic, and lets the brand-orange carry 100% of the chromatic narrative — a single warm point in a sea of graphite.
 
 ## Tokens — Colors
@@ -33,14 +35,14 @@ ThreeTools is a matte-black developer canvas lit by a single molten-orange spark
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 14px | 1.25 | -0.14px | `--text-body` |
-| body-lg | 16px | 1.25 | -0.24px | `--text-body-lg` |
-| subheading | 20px | 1.25 | -0.3px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.36px | `--text-heading-sm` |
-| heading | 46px | 1 | -1.15px | `--text-heading` |
-| display | 68px | 1 | -3.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 14px | 1.25 | -0.14px | `--text-body` |
+| body-lg | — | — | 16px | 1.25 | -0.24px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.25 | -0.3px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 46px | 1 | -1.15px | `--text-heading` |
+| display | — | — | 68px | 1 | -3.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

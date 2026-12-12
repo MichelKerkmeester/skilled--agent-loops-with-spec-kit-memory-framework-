@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Studio Gruhl runs on a dark, text-first portfolio language: massive GreedStandard type bleeds edge-to-edge while UI chrome recedes into matte black surfaces. The interface is essentially achromatic — white text, charcoal surfaces, and a muted ash gray — so that case-study video and imagery carry all the chromatic weight. Components are minimal and compact: pill-shaped navigation at 9999px, a 12px radius as the universal workhorse for cards and buttons, and almost no decorative chrome. The work IS the decoration; the framework simply provides a quiet, full-bleed stage.
 
 ## Tokens — Colors
@@ -33,12 +35,12 @@ Studio Gruhl runs on a dark, text-first portfolio language: massive GreedStandar
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.15 | — | `--text-caption` |
-| body-sm | 15px | 1.15 | — | `--text-body-sm` |
-| body | 16px | 1.15 | — | `--text-body` |
-| body-lg | 80px | 1.15 | — | `--text-body-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.15 | — | `--text-caption` |
+| body-sm | — | — | 15px | 1.15 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.15 | — | `--text-body` |
+| body-lg | — | — | 80px | 1.15 | — | `--text-body-lg` |
 
 ## Tokens — Spacing & Shapes
 

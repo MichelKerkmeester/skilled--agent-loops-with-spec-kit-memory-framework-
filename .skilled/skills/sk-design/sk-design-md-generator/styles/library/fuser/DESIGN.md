@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fuser is a light, airy creative-canvas interface that treats the page itself like a scattered studio mood board: white surfaces, thin hairline borders, generous breathing room, and a single confident violet accent. The visual grammar is polaroids-on-paper — floating image cards, subtle shadows, soft 16px radii — layered over a faint grid that implies infinite workspace. Typography pairs a humanist serif display face (Marund) with a utilitarian sans (Inter) so headlines feel editorial while UI stays neutral. Color is used as functional punctuation, not decoration: violet for connection and action, a vivid green for live/connected node markers, and an almost-achromatic neutral scale for everything else. The aesthetic signals creative-tool-with-serious-substance — playful in composition, disciplined in execution.
 
 ## Tokens — Colors
@@ -53,18 +55,18 @@ Fuser is a light, airy creative-canvas interface that treats the page itself lik
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.2 | 1.4px | `--text-micro` |
-| eyebrow | 12px | 1.4 | 1.68px | `--text-eyebrow` |
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.5 | — | `--text-body` |
-| subheading | 24px | 1.33 | -0.6px | `--text-subheading` |
-| heading-sm | 30px | 1.25 | -0.75px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.9px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -1.2px | `--text-heading-lg` |
-| display | 96px | 1 | -4.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.2 | 1.4px | `--text-micro` |
+| eyebrow | — | — | 12px | 1.4 | 1.68px | `--text-eyebrow` |
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 24px | 1.33 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.25 | -0.75px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.9px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -1.2px | `--text-heading-lg` |
+| display | — | — | 96px | 1 | -4.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -312,10 +314,13 @@ The page is a full-bleed light canvas with sections stacked vertically and gener
   --tracking-eyebrow: 1.68px;
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.6px;
@@ -438,10 +443,13 @@ The page is a full-bleed light canvas with sections stacked vertically and gener
   --tracking-eyebrow: 1.68px;
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.6px;

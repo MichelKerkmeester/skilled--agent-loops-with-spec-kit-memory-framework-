@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dala operates as a dark-stage environment where black voids meet a single vivid violet accent, punctuated by amber sparks. Typography is monolithic and weightless — PPNeueMontreal at weight 400 dominates every heading at outsized scales (78–113px) with aggressive negative tracking, so headlines feel sculptural rather than informational. The visual centerpiece is a constellation of tiny multicolored triangular particles forming an organic brain shape, which acts as the brand's signature gesture: knowledge visualized as distributed intelligence rather than hierarchical data. Layout follows a spacious two-column rhythm — oversized left-aligned headlines paired with generous body copy, floating on pure black with no panels, borders, or cards. Components are intentionally reduced to their most essential form: one violet pill button, ghost text links, and large-format text blocks.
 
 ## Tokens — Colors
@@ -30,18 +32,18 @@ Dala operates as a dark-stage environment where black voids meet a single vivid 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| nav-label | 14px | 1.2 | 0.35px | `--text-nav-label` |
-| body | 18px | 1.5 | — | `--text-body` |
-| heading-2xs | 24px | 1.25 | -0.48px | `--text-heading-2xs` |
-| heading-xs | 27px | 1 | — | `--text-heading-xs` |
-| subheading | 36px | 1.2 | — | `--text-subheading` |
-| heading-sm | 42px | 1.2 | -1.68px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -1.68px | `--text-heading` |
-| heading-lg | 78px | 1.1 | -3.12px | `--text-heading-lg` |
-| display | 113px | 1.1 | -4.52px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| nav-label | — | — | 14px | 1.2 | 0.35px | `--text-nav-label` |
+| body | — | — | 18px | 1.5 | — | `--text-body` |
+| heading-2xs | — | — | 24px | 1.25 | -0.48px | `--text-heading-2xs` |
+| heading-xs | — | — | 27px | 1 | — | `--text-heading-xs` |
+| subheading | — | — | 36px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 42px | 1.2 | -1.68px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -1.68px | `--text-heading` |
+| heading-lg | — | — | 78px | 1.1 | -3.12px | `--text-heading-lg` |
+| display | — | — | 113px | 1.1 | -4.52px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

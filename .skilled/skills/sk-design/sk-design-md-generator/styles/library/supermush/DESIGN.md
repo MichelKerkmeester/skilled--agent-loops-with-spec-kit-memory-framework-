@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SuperMush runs on a sun-drenched DTC wellness playbook: a warm bone canvas, electric cobalt as the singular action color, and a tri-color accent system (cobalt, ember orange, volt lime) that shouts without cluttering. Layout breathes between quiet white product grids and explosive full-bleed lifestyle photography, with colored bands — a lime promo bar up top, an orange retailer strip in the middle — acting as visual exclamation points. Typography is geometric and confident, leaning on tight line-heights at large sizes so headlines feel like stickers slapped onto the page rather than typed paragraphs. Components are flat and pill-shaped; the 50px button radius and near-total absence of shadows produce a tactile, high-energy feel that mirrors the packaging itself, and the orange product body color is allowed to bleed into the brand skin (retailer bar, sale flags) without ever crossing into button territory.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ SuperMush runs on a sun-drenched DTC wellness playbook: a warm bone canvas, elec
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.6 | — | `--text-body` |
-| body-lg | 18px | 1.4 | — | `--text-body-lg` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| heading | 32px | 1.21 | — | `--text-heading` |
-| heading-lg | 40px | 1.15 | — | `--text-heading-lg` |
-| display | 48px | 1.04 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.4 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.25 | — | `--text-subheading` |
+| heading | — | — | 32px | 1.21 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.15 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.04 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

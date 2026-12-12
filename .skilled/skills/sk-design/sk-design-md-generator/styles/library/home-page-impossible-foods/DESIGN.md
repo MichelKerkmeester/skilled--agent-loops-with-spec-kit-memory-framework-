@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Impossible Foods runs a dark, wine-dark canvas flooded with blood-red accents — the visual register of a punk-rock manifesto printed on butcher paper. Typography is the loudest voice: display text is enormous, brutally tight (line-height 0.73), and slightly opened in tracking, shouting product names like 'STEAK (FROM PLANTS)' in a custom condensed sans that fills the viewport. The single red (#e10600) carries all action and emphasis, with a soft blush pink (#ffc7c6) providing tonal relief and a near-black burgundy (#4f0423/#260212) for depth. Surfaces are flat, borders are crisp black hairline strokes, and food photography is presented in irregular mask-cut shapes that float around the type rather than inside conventional frames. The overall rhythm is aggressive but disciplined: massive display moments punctuated by compact product grids and pill-shaped toggle controls.
 
 ## Tokens — Colors
@@ -28,16 +30,16 @@ Impossible Foods runs a dark, wine-dark canvas flooded with blood-red accents �
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 0.02px | `--text-caption` |
-| body-sm | 14px | 1.4 | 0.02px | `--text-body-sm` |
-| body | 18px | 1.4 | 0.02px | `--text-body` |
-| subheading | 24px | 1.15 | 0.02px | `--text-subheading` |
-| heading-sm | 32px | 1.1 | 0.02px | `--text-heading-sm` |
-| heading | 48px | 0.9 | 0.02px | `--text-heading` |
-| heading-lg | 103px | 0.75 | 0.03px | `--text-heading-lg` |
-| display | 160px | 0.73 | 0.06px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 0.02px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0.02px | `--text-body-sm` |
+| body | — | — | 18px | 1.4 | 0.02px | `--text-body` |
+| subheading | — | — | 24px | 1.15 | 0.02px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.1 | 0.02px | `--text-heading-sm` |
+| heading | — | — | 48px | 0.9 | 0.02px | `--text-heading` |
+| heading-lg | — | — | 103px | 0.75 | 0.03px | `--text-heading-lg` |
+| display | — | — | 160px | 0.73 | 0.06px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

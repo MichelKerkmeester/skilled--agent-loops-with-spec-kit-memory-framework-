@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Relate renders as a cool-white SaaS surface with near-black headline ink and one vivid royal-blue accent that does all the brand talking. The product UI is shown through soft rounded cards floating on a pale lavender wash, with colored status dots (blue/green/red/orange) punctuating pipeline columns like Kanban tickets. Typography is tight: Inter at 56–80px with strong negative tracking whispers scale, body copy sits compact at 14–16px on generous line-height, and spacing leans dense (8–12px gaps) rather than airy. Everything lives in pill and rounded-rect containers; hard corners are absent.
 
 ## Tokens — Colors
@@ -83,16 +85,16 @@ Relate renders as a cool-white SaaS surface with near-black headline ink and one
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.63 | — | `--text-body` |
-| subheading | 20px | 1.4 | -0.16px | `--text-subheading` |
-| heading-sm | 22px | 1.4 | -0.2px | `--text-heading-sm` |
-| heading | 40px | 1.05 | -1.48px | `--text-heading` |
-| heading-lg | 56px | 1.05 | -1.51px | `--text-heading-lg` |
-| display | 80px | 1.05 | -1.52px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.63 | — | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.16px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.4 | -0.2px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.05 | -1.48px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.05 | -1.51px | `--text-heading-lg` |
+| display | — | — | 80px | 1.05 | -1.52px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -332,6 +334,7 @@ Motion is restrained and functional: timing-function is ease across all transiti
   --leading-caption: 1.2;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.63;
   --text-subheading: 20px;
@@ -456,6 +459,7 @@ Motion is restrained and functional: timing-function is ease across all transiti
   --leading-caption: 1.2;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.63;
   --text-subheading: 20px;

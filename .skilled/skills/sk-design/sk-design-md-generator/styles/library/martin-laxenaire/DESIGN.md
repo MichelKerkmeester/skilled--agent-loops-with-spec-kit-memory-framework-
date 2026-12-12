@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Martin Laxenaire's site operates as a kinetic poster on a white gallery wall: a near-monochrome interface where one massive black display typeface (MonumentExtended UltraBold) at sizes up to 419px does all the shouting, surrounded by generous negative space. The rest of the typography collapses into a tiny, tight utility voice (Swiss 16–21px) for links, buttons, and body — the hierarchy is binary, either whisper or roar. A single soft pink (#f9d9f7) provides the canvas for an abstract, organic wave-field of fluid color shapes that the headline text crashes through, creating the site's signature collision of brutalist black letterpress against liquid color. Components are minimal — pill-shaped controls, hairline borders, and almost no surface differentiation. The system feels like a print designer's portfolio disguised as a web dev portfolio: editorial in restraint, explosive in the focal pieces.
 
 ## Tokens — Colors
@@ -38,17 +40,17 @@ Martin Laxenaire's site operates as a kinetic poster on a white gallery wall: a 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.2 | — | `--text-caption` |
-| body | 19px | 1.2 | — | `--text-body` |
-| subheading | 21px | 1.2 | — | `--text-subheading` |
-| heading-sm | 26px | 0.85 | — | `--text-heading-sm` |
-| heading | 31px | 1.2 | — | `--text-heading` |
-| heading-lg | 63px | 0.85 | — | `--text-heading-lg` |
-| display | 94px | 0.85 | — | `--text-display` |
-| display-xl | 167px | 0.75 | — | `--text-display-xl` |
-| poster | 419px | 0.75 | — | `--text-poster` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.2 | — | `--text-caption` |
+| body | — | — | 19px | 1.2 | — | `--text-body` |
+| subheading | — | — | 21px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 26px | 0.85 | — | `--text-heading-sm` |
+| heading | — | — | 31px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 63px | 0.85 | — | `--text-heading-lg` |
+| display | — | — | 94px | 0.85 | — | `--text-display` |
+| display-xl | — | — | 167px | 0.75 | — | `--text-display-xl` |
+| poster | — | — | 419px | 0.75 | — | `--text-poster` |
 
 ## Tokens — Spacing & Shapes
 

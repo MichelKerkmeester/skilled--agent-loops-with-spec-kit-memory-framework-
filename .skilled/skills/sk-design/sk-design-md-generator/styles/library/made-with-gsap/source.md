@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"editorial ink on warm concrete"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/e24d3228-c202-461a-a07d-6d3cbbee2c7f.jpg)
 - **Style UUID:** `44e4d78b-d78a-4d00-bd10-94b14ac083c9`
-- **Captured:** 2026-07-18T09:36:00.013Z
+- **Captured:** 2026-12-12T11:57:42.327Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `made-with-gsap-canonical.json`

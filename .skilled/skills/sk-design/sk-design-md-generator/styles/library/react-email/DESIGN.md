@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 React Email presents itself as an obsidian workshop where developer tools feel handcrafted: deep black canvases, precise white typography, and a single cyan accent that glows through product imagery like light through aquarium glass. The visual rhythm is editorial — generous section gaps, left-aligned text blocks, and right-aligned product visuals that drift in and out of focus through subtle radial glows. Components feel engineered rather than decorated: thin hairline borders, inset white edge highlights that read as machined metal, and near-zero elevation. Code is first-class citizen — monospace badges sit inline with CTAs, terminal commands share visual weight with button labels, and the Inter / CommitMono pairing bridges marketing copy and developer documentation without tonal shift.
 
 ## Tokens — Colors
@@ -51,16 +53,16 @@ React Email presents itself as an obsidian workshop where developer tools feel h
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.55 | -0.008px | `--text-caption` |
-| body-sm | 14px | 1.55 | -0.008px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.008px | `--text-body` |
-| subheading | 18px | 1.4 | -0.01px | `--text-subheading` |
-| heading-sm | 20px | 1.33 | — | `--text-heading-sm` |
-| heading | 24px | 1.2 | — | `--text-heading` |
-| heading-lg | 35px | 1 | -0.025px | `--text-heading-lg` |
-| display | 68px | 0.94 | -0.05px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.55 | -0.008px | `--text-caption` |
+| body-sm | — | — | 14px | 1.55 | -0.008px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.008px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 35px | 1 | -0.025px | `--text-heading-lg` |
+| display | — | — | 68px | 0.94 | -0.05px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

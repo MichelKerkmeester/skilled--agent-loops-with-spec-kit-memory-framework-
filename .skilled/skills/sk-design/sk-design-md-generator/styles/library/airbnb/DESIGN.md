@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Airbnb operates on a white-canvas, photograph-first vocabulary: nearly every screen is a quiet monochrome frame that lets full-bleem property imagery carry the experience, with a single saturated coral-red accent (Rausch) as the only chromatic punctuation for action. Typography is set in a custom geometric sans (Airbnb Cereal VF) at mostly small, confident sizes — 14px body, 16px UI, 22–28px section titles — with tight negative tracking and generous line-height that keeps dense listing cards readable. The interface is flat, borderless, and rounded: 12–14px radii on cards and controls, pill-shaped circular buttons, and soft layered shadows only for elevated overlays like the search bar. Everything else — cards, list items, links — relies on whitespace and hairlines rather than chrome.
 
 ## Tokens — Colors
@@ -32,13 +34,13 @@ Airbnb operates on a white-canvas, photograph-first vocabulary: nearly every scr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.18 | — | `--text-caption` |
-| ui | 16px | 1.25 | — | `--text-ui` |
-| subheading | 20px | 1.2 | -0.18px | `--text-subheading` |
-| heading-sm | 22px | 1.18 | -0.44px | `--text-heading-sm` |
-| heading | 28px | 1.43 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.18 | 0px | `--text-caption` |
+| ui | — | — | 16px | 1.25 | 0px | `--text-ui` |
+| subheading | — | — | 20px | 1.2 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.18 | -0.44px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.43 | 0px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -254,8 +256,10 @@ text: #222222 (Hof) · background: #ffffff (Card) / #f7f7f7 (Canvas) · border: 
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.18;
+  --tracking-caption: 0px;
   --text-ui: 16px;
   --leading-ui: 1.25;
+  --tracking-ui: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.18px;
@@ -264,6 +268,7 @@ text: #222222 (Hof) · background: #ffffff (Card) / #f7f7f7 (Canvas) · border: 
   --tracking-heading-sm: -0.44px;
   --text-heading: 28px;
   --leading-heading: 1.43;
+  --tracking-heading: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -342,8 +347,10 @@ text: #222222 (Hof) · background: #ffffff (Card) / #f7f7f7 (Canvas) · border: 
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.18;
+  --tracking-caption: 0px;
   --text-ui: 16px;
   --leading-ui: 1.25;
+  --tracking-ui: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.18px;
@@ -352,6 +359,7 @@ text: #222222 (Hof) · background: #ffffff (Card) / #f7f7f7 (Canvas) · border: 
   --tracking-heading-sm: -0.44px;
   --text-heading: 28px;
   --leading-heading: 1.43;
+  --tracking-heading: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

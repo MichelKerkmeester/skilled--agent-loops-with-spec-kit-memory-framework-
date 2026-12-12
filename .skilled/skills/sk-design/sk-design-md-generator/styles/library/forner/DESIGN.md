@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Forner operates as a sun-baked design atelier: an almost entirely warm-earth palette, a single custom grotesque carrying 95% of the voice, and typography so oversized it abandons hierarchy for atmosphere. The canvas is a dry cream; the ink is a deep roast brown; every accent lives in the same brown-to-bone spectrum. There is no chromatic brand color — the warmth itself is the brand. Surfaces are flat with hairline borders, corners are surgically sharp at 4px, and breathing room is generous (100px+ between sections). Custom serif italics appear sparingly as hand-set annotations against the grotesque's mechanical rhythm.
 
 ## Tokens — Colors
@@ -47,14 +49,14 @@ Forner operates as a sun-baked design atelier: an almost entirely warm-earth pal
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 17px | 1.13 | 0.34px | `--text-caption` |
-| body | 22px | 1.35 | 0.24px | `--text-body` |
-| subheading | 29px | 1.1 | -0.29px | `--text-subheading` |
-| heading | 45px | 1.03 | -0.45px | `--text-heading` |
-| heading-lg | 56px | 0.98 | -2.24px | `--text-heading-lg` |
-| display | 112px | 0.98 | -5.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 17px | 1.13 | 0.34px | `--text-caption` |
+| body | — | — | 22px | 1.35 | 0.24px | `--text-body` |
+| subheading | — | — | 29px | 1.1 | -0.29px | `--text-subheading` |
+| heading | — | — | 45px | 1.03 | -0.45px | `--text-heading` |
+| heading-lg | — | — | 56px | 0.98 | -2.24px | `--text-heading-lg` |
+| display | — | — | 112px | 0.98 | -5.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

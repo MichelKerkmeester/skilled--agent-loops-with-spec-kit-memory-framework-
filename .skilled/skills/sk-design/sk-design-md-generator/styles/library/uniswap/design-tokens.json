@@ -94,7 +94,8 @@
         "fontFamily": "Basel",
         "fontSize": "11px",
         "fontWeight": 535,
-        "lineHeight": 3
+        "lineHeight": 3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -104,7 +105,8 @@
         "fontFamily": "Basel",
         "fontSize": "12px",
         "fontWeight": 535,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -114,7 +116,8 @@
         "fontFamily": "Basel",
         "fontSize": "12px",
         "fontWeight": 485,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -124,7 +127,8 @@
         "fontFamily": "Basel",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -134,7 +138,8 @@
         "fontFamily": "Basel",
         "fontSize": "14px",
         "fontWeight": 535,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -144,7 +149,8 @@
         "fontFamily": "Basel",
         "fontSize": "14px",
         "fontWeight": 535,
-        "lineHeight": 1.49
+        "lineHeight": 1.49,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -154,7 +160,8 @@
         "fontFamily": "Basel",
         "fontSize": "14px",
         "fontWeight": 485,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -164,7 +171,8 @@
         "fontFamily": "Basel",
         "fontSize": "16px",
         "fontWeight": 485,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -174,7 +182,8 @@
         "fontFamily": "Basel",
         "fontSize": "16px",
         "fontWeight": 485,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -184,7 +193,8 @@
         "fontFamily": "Basel",
         "fontSize": "16px",
         "fontWeight": 485,
-        "lineHeight": 0.75
+        "lineHeight": 0.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -194,7 +204,8 @@
         "fontFamily": "Basel",
         "fontSize": "16px",
         "fontWeight": 485,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -204,7 +215,8 @@
         "fontFamily": "Basel",
         "fontSize": "16px",
         "fontWeight": 535,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -214,7 +226,8 @@
         "fontFamily": "Basel",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -224,7 +237,8 @@
         "fontFamily": "Basel",
         "fontSize": "16px",
         "fontWeight": 535,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -234,7 +248,8 @@
         "fontFamily": "Basel",
         "fontSize": "18px",
         "fontWeight": 485,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -244,7 +259,8 @@
         "fontFamily": "Basel",
         "fontSize": "18px",
         "fontWeight": 535,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -254,7 +270,8 @@
         "fontFamily": "Basel",
         "fontSize": "18px",
         "fontWeight": 485,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -264,7 +281,8 @@
         "fontFamily": "Basel",
         "fontSize": "24px",
         "fontWeight": 535,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -274,7 +292,8 @@
         "fontFamily": "Basel",
         "fontSize": "24px",
         "fontWeight": 535,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -284,7 +303,8 @@
         "fontFamily": "Basel",
         "fontSize": "24px",
         "fontWeight": 485,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -294,7 +314,8 @@
         "fontFamily": "Basel",
         "fontSize": "36px",
         "fontWeight": 485,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -304,7 +325,8 @@
         "fontFamily": "Basel",
         "fontSize": "36px",
         "fontWeight": 485,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 36px"
@@ -314,7 +336,8 @@
         "fontFamily": "Basel",
         "fontSize": "36px",
         "fontWeight": 485,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 36px"
@@ -324,7 +347,8 @@
         "fontFamily": "Basel",
         "fontSize": "52px",
         "fontWeight": 485,
-        "lineHeight": 0.96
+        "lineHeight": 0.96,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 52px"
@@ -334,7 +358,8 @@
         "fontFamily": "Basel",
         "fontSize": "52px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 52px"
@@ -344,7 +369,8 @@
         "fontFamily": "Basel",
         "fontSize": "52px",
         "fontWeight": 485,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 52px"
@@ -354,7 +380,8 @@
         "fontFamily": "Basel",
         "fontSize": "64px",
         "fontWeight": 485,
-        "lineHeight": 1.19
+        "lineHeight": 1.19,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 64px"

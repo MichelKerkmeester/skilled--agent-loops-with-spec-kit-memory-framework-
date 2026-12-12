@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Winamp's visual system is an exercise in near-total color restraint — a bone-white canvas, ink-black type, and thin neutral hairlines carry every screen. The Poppins geometric sans does the heavy lifting, scaling from a whisper-thin 12px caption up to a 69px display headline that anchors the hero. The only chromatic moment is a small ember-orange lightning bolt reserved for the logo, making the brand mark feel like a switch being thrown against an otherwise monochrome room. Form language is rectilinear and modest: 8px on controls, 16px on cards, no shadows, no gradients. The signature move is the layered, slightly tilted device mockups in the hero — flat rectangles rotated a few degrees to create depth without resorting to elevation, giving the page a playful, almost paper-craft dimensionality.
 
 ## Tokens — Colors
@@ -49,14 +51,14 @@ Winamp's visual system is an exercise in near-total color restraint — a bone-w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.264px | `--text-caption` |
-| body | 15px | 1.6 | -0.33px | `--text-body` |
-| subheading | 19px | 1.5 | -0.418px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.528px | `--text-heading-sm` |
-| heading | 34px | 1.25 | -0.748px | `--text-heading` |
-| display | 69px | 1.13 | -1.518px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.264px | `--text-caption` |
+| body | — | — | 15px | 1.6 | -0.33px | `--text-body` |
+| subheading | — | — | 19px | 1.5 | -0.418px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.528px | `--text-heading-sm` |
+| heading | — | — | 34px | 1.25 | -0.748px | `--text-heading` |
+| display | — | — | 69px | 1.13 | -1.518px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

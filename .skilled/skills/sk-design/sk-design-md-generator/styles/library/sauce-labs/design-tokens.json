@@ -84,7 +84,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 9px"
@@ -94,7 +95,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -104,7 +106,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -114,7 +117,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -124,7 +128,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -134,7 +139,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -144,7 +150,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -154,7 +161,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -164,7 +172,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -174,7 +183,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -184,7 +194,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -194,7 +205,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -204,7 +216,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -214,7 +227,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -224,7 +238,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -234,7 +249,8 @@
         "fontFamily": "Aeonik",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -244,7 +260,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -254,7 +271,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -264,7 +282,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -274,7 +293,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -284,7 +304,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -294,7 +315,8 @@
         "fontFamily": "AeonikFono",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Passionfroot operates as a dusk-lit creative workspace: warm parchment canvas (#f8f7f2), a custom serif (new-kansas) for editorial-grade headlines, and a full-spectrum accent palette that treats color as joyful punctuation rather than corporate branding. Screens often open against a twilight sky gradient (deep violet bleeding into coral) before resolving into cream cards and content. The visual language is compact, rounded, and tactile — 12px radii everywhere, pill-shaped interactive chips, warm-toned layered shadows (oklch-tinted, not pure gray) that feel like sunlight on paper, and a 3D mascot that anchors the dreamy atmosphere. Components stay lightweight: thin 1px borders, ghost buttons, white elevated surfaces, no heavy drop-shadows. Color appears as small functional sprinkles — pastel card backgrounds, vivid icon strokes, chromatic borders — never as a single dominant brand color.
 
 ## Tokens — Colors
@@ -58,15 +60,15 @@ Passionfroot operates as a dusk-lit creative workspace: warm parchment canvas (#
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.01px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.011px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.011px | `--text-body` |
-| subheading | 20px | 1.4 | -0.012px | `--text-subheading` |
-| heading-sm | 28px | 1.35 | -0.01px | `--text-heading-sm` |
-| heading | 48px | 1.2 | -0.013px | `--text-heading` |
-| display | 64px | 1.2 | -0.023px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.01px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.011px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.011px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.012px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.35 | -0.01px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.2 | -0.013px | `--text-heading` |
+| display | — | — | 64px | 1.2 | -0.023px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

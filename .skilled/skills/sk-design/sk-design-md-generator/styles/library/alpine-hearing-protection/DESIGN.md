@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Alpine uses a warm Scandinavian-editorial language: an off-white canvas bathed in cinnamon undertones, a near-black cocoa ink for text, and a single electric red accent that appears only in the brand bar and product badges. The system feels like a print magazine spread — generous full-bleed photography sits next to tight, sharp-cornered product cards with minimal rounding (2.23px) and no decorative elevation. Typography is custom and slightly compressed (Antarctica), pulling headlines close for editorial tension. Warm cream surfaces (#f8f0ec, #f3e7e2, #fde3d6) layer underneath product imagery like a gallery wall. The visual mood is calm, premium, and tactile — photography does the emotional work while UI components stay near-flat and information-dense. Red is rationed: a logo bar, a badge, a guarantee bar — never buttons. The only filled action color is the warm cocoa (#200e0e), which replaces what most sites would use as black.
 
 ## Tokens — Colors
@@ -38,14 +40,14 @@ Alpine uses a warm Scandinavian-editorial language: an off-white canvas bathed i
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| heading-sm | 18px | 1.3 | -0.18px | `--text-heading-sm` |
-| heading | 24px | 1.2 | -0.24px | `--text-heading` |
-| heading-lg | 27px | 1.15 | -0.27px | `--text-heading-lg` |
-| display | 42px | 1.1 | -0.84px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0px | `--text-body` |
+| heading-sm | — | — | 18px | 1.3 | -0.18px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | -0.24px | `--text-heading` |
+| heading-lg | — | — | 27px | 1.15 | -0.27px | `--text-heading-lg` |
+| display | — | — | 42px | 1.1 | -0.84px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -248,8 +250,10 @@ Full-bleed hero photograph (100% viewport width) with white headline overlaid bo
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.3;
   --tracking-heading-sm: -0.18px;
@@ -334,8 +338,10 @@ Full-bleed hero photograph (100% viewport width) with white headline overlaid bo
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.3;
   --tracking-heading-sm: -0.18px;

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 OFFFICE operates as a black-walled gallery where typography is architecture: a single custom sans-serif (ak) scales from 12px micro-labels to 216px display blocks that bleed off the viewport edges, with line-heights collapsing to 0.80 to stack text into wall-like slabs. The entire palette is near-black canvas against near-white ink — no accent color, no semantic hues, no gradients. A second custom serif (gs) appears only inside the project archive, bringing a subtle editorial counterpoint to the otherwise austere sans system. Product is presented as a single sculptural 3D object centered in the void, overlapping text in the scroll sequence to create depth without any shadow or elevation system. Everything is flat, full-bleed, and typographically loud.
 
 ## Tokens — Colors
@@ -31,15 +33,15 @@ OFFFICE operates as a black-walled gallery where typography is architecture: a s
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 18px | 1.33 | — | `--text-body` |
-| subheading | 20px | 1.1 | — | `--text-subheading` |
-| heading | 58px | 1 | — | `--text-heading` |
-| heading-lg | 72px | 0.9 | — | `--text-heading-lg` |
-| display | 216px | 0.8 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.33 | — | `--text-body` |
+| subheading | — | — | 20px | 1.1 | — | `--text-subheading` |
+| heading | — | — | 58px | 1 | — | `--text-heading` |
+| heading-lg | — | — | 72px | 0.9 | — | `--text-heading-lg` |
+| display | — | — | 216px | 0.8 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

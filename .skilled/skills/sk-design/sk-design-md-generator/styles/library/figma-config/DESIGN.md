@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Figma Config operates in a stark typographic gallery mode: pure black canvas, one near-white text color, and a single ultra-tight custom sans-serif that does all the visual work. There is no decorative chrome, no soft cards, no color coding — hierarchy comes from scale jumps (16px to 80px) and extremely tight tracking, not from fills or elevation. Navigation is reduced to a logo and three ghost-bordered text links, and CTAs are inverted-outline buttons rather than filled pills, so the user feels they are walking through a modernist poster exhibit rather than using a product UI. The colored squares and abstract shapes that appear in error/empty states are event-specific illustration, not interface tokens — the system itself is almost entirely achromatic. Density is compact and edges are hard: borders are hairline, corners are sharp, and the only texture is the rhythm of oversized type sitting on void.
 
 ## Tokens — Colors
@@ -34,13 +36,13 @@ Figma Config operates in a stark typographic gallery mode: pure black canvas, on
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.3 | -0.32px | `--text-caption` |
-| body | 18px | 1.25 | -0.36px | `--text-body` |
-| subheading | 20px | 1.25 | -0.4px | `--text-subheading` |
-| heading | 32px | 1.1 | -0.96px | `--text-heading` |
-| display | 80px | 0.95 | -2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.3 | -0.32px | `--text-caption` |
+| body | — | — | 18px | 1.25 | -0.36px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | -0.4px | `--text-subheading` |
+| heading | — | — | 32px | 1.1 | -0.96px | `--text-heading` |
+| display | — | — | 80px | 0.95 | -2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

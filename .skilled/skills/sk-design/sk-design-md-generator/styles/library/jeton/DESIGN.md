@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Jeton operates as a fintech operating system on a near-blank canvas: vast white space, one searing orange-red accent, and typography that does all the talking. The interface is deliberately flat — no heavy elevations, no decorative borders — relying on generous whitespace, rounded geometric cards, and a single warm hue (#f73b20) to create visual punctuation. Headlines are oversized and tight-set (line-height 0.9–1.0 at 100+px), giving the page a confident, editorial rhythm rather than a dense SaaS feel. Color appears sparingly: orange for brand voice, near-black brown (#360802) for body text, and the occasional pastel wash for feature cards. The result reads like a magazine spread for financial infrastructure — restrained, spacious, and unmistakably bold.
 
 ## Tokens — Colors
@@ -35,16 +37,16 @@ Jeton operates as a fintech operating system on a near-blank canvas: vast white 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.36px | `--text-caption` |
-| body-sm | 14px | 1.4 | 0.42px | `--text-body-sm` |
-| body | 16px | 1 | — | `--text-body` |
-| subheading | 23px | 1.2 | 0.23px | `--text-subheading` |
-| heading-sm | 33px | 1.2 | 0.33px | `--text-heading-sm` |
-| heading | 44px | 1.2 | 0.44px | `--text-heading` |
-| heading-lg | 72px | 1 | 0.72px | `--text-heading-lg` |
-| display | 106px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.36px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0.42px | `--text-body-sm` |
+| body | — | — | 16px | 1 | — | `--text-body` |
+| subheading | — | — | 23px | 1.2 | 0.23px | `--text-subheading` |
+| heading-sm | — | — | 33px | 1.2 | 0.33px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.2 | 0.44px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | 0.72px | `--text-heading-lg` |
+| display | — | — | 106px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

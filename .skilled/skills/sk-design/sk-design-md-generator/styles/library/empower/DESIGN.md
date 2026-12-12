@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tilt is a high-contrast financial brand built on three tonal registers: deep matte-black stages for emotional photography, warm cream paper for product education, and a single punchy chartreuse (#e4e24e) that acts as the system's only chromatic voice. The visual hierarchy is extreme — a 205px Gravity display headline commands the dark hero while supporting text settles into an unusually narrow extended sans-serif (GTAmericaExtendedRegular) that gives body copy a condensed, almost editorial feel. Photography is documentary-style real people, shot close, annotated with hand-placed price-tag pills (+$200, +$900) — the product literally hangs from their collars. The system feels like a fintech zine: confident, slightly retro, paper-warm, with yellow used sparingly to make CTAs feel switched on rather than branded.
 
 ## Tokens — Colors
@@ -61,16 +63,16 @@ Tilt is a high-contrast financial brand built on three tonal registers: deep mat
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | 1.1px | `--text-caption` |
-| body | 16px | 1.5 | -0.304px | `--text-body` |
-| body-lg | 18px | 1.48 | -0.342px | `--text-body-lg` |
-| subheading | 21px | 1.38 | -0.63px | `--text-subheading` |
-| heading-sm | 26px | 1.33 | -0.78px | `--text-heading-sm` |
-| heading | 36px | 1.11 | -0.252px | `--text-heading` |
-| display | 96px | 1 | -2.016px | `--text-display` |
-| display-xl | 205px | 1 | -1.23px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 1.1px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.304px | `--text-body` |
+| body-lg | — | — | 18px | 1.48 | -0.342px | `--text-body-lg` |
+| subheading | — | — | 21px | 1.38 | -0.63px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.33 | -0.78px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.11 | -0.252px | `--text-heading` |
+| display | — | — | 96px | 1 | -2.016px | `--text-display` |
+| display-xl | — | — | 205px | 1 | -1.23px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

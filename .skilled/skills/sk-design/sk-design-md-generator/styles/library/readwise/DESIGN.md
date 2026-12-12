@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Readwise presents a literary productivity workspace: a near-white canvas with a single editorial blue accent and warm yellow highlighter washes that literally visualize the product's purpose. The type system pairs a transitional serif (Charter) for headlines with a humanist sans (Mulish) for everything else, creating a bookish-but-modern reading-room atmosphere rather than a typical SaaS dashboard feel. Surfaces are flat and quiet — cards float on a cool paper-white (#f1f5f8) with hairline borders, almost no shadows, and rounded corners that feel like printed cards rather than app tiles. Yellow (#fff7ca) functions as a literal highlighter behind in-line emphasized text, not as a decorative accent — the product's identity IS the act of marking what matters. Components stay compact and text-forward, with one filled blue button carrying all the weight and everything else rendered in ghost or text-link form.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@ Readwise presents a literary productivity workspace: a near-white canvas with a 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.09 | -0.22px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 18px | 1.5 | -0.36px | `--text-subheading` |
-| heading-sm | 22px | 1.25 | -0.44px | `--text-heading-sm` |
-| heading | 29px | 1.13 | — | `--text-heading` |
-| display | 50px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.09 | -0.22px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.25 | -0.44px | `--text-heading-sm` |
+| heading | — | — | 29px | 1.13 | 0px | `--text-heading` |
+| display | — | — | 50px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -249,8 +251,10 @@ The serif/sans pairing is the single most distinctive choice in this system. Cha
   --tracking-heading-sm: -0.44px;
   --text-heading: 29px;
   --leading-heading: 1.13;
+  --tracking-heading: 0px;
   --text-display: 50px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -329,8 +333,10 @@ The serif/sans pairing is the single most distinctive choice in this system. Cha
   --tracking-heading-sm: -0.44px;
   --text-heading: 29px;
   --leading-heading: 1.13;
+  --tracking-heading: 0px;
   --text-display: 50px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

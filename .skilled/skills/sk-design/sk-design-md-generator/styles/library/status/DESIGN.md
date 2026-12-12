@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Status presents an encrypted-vault aesthetic: a near-black canvas (#09101c) with steel-toned borders and elevated slate surfaces that read as private infrastructure rather than consumer app. Color is rationed tightly — Status Violet (#7140fd) owns brand identity moments while Signal Blue (#2a4af5) carries the only filled action, and everything else stays in an achromatic 95% palette. Inter handles every typographic role, with display 88px headlines tracking at -0.021em that feel engineered rather than set. Comfortable 4px-based rhythm, 20-24px card radii, and 12px pill-shaped controls create a deliberate, security-first surface language. Product mockups (wallet, messenger) are the primary visual content — the device IS the hero, not lifestyle photography.
 
 ## Tokens — Colors
@@ -35,14 +37,14 @@ Status presents an encrypted-vault aesthetic: a near-black canvas (#09101c) with
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 16 | -0.03px | `--text-caption` |
-| body-md | 16px | 23.5 | -0.08px | `--text-body-md` |
-| subheading | 19px | 26.6 | -0.17px | `--text-subheading` |
-| heading-sm | 27px | 32.1 | -0.43px | `--text-heading-sm` |
-| heading | 64px | 67.8 | -1.28px | `--text-heading` |
-| display | 88px | 83.6 | -1.85px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 16 | -0.03px | `--text-caption` |
+| body-md | — | — | 16px | 23.5 | -0.08px | `--text-body-md` |
+| subheading | — | — | 19px | 26.6 | -0.17px | `--text-subheading` |
+| heading-sm | — | — | 27px | 32.1 | -0.43px | `--text-heading-sm` |
+| heading | — | — | 64px | 67.8 | -1.28px | `--text-heading` |
+| display | — | — | 88px | 83.6 | -1.85px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

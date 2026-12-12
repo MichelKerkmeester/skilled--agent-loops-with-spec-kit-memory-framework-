@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Thisispam operates as a Swiss-influenced editorial design system: a warm butter-yellow canvas paired with stark black ink typography and almost zero chrome. The visual language borrows from print broadsheets — large, confident display headlines sit in tight uppercase clusters, while project images float in a strict grid with caption-level metadata beneath. Color is used with extreme discipline: #fff3b8 functions as both page ground and emphasis highlight, leaving black to carry all text and white to separate content blocks. No shadows, no rounding, no gradients — the system relies on typographic scale, generous whitespace, and the unusual warm background to create atmosphere. Sections alternate between yellow paper, pure white, and ink black, creating a rhythmic editorial flow.
 
 ## Tokens — Colors
@@ -33,11 +35,11 @@ Thisispam operates as a Swiss-influenced editorial design system: a warm butter-
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.43 | — | `--text-caption` |
-| heading | 32px | 1 | — | `--text-heading` |
-| display | 58px | 0.9 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.43 | 0px | `--text-caption` |
+| heading | — | — | 32px | 1 | 0px | `--text-heading` |
+| display | — | — | 58px | 0.9 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -230,10 +232,13 @@ OT Neue Montreal at weight 700 is the display and heading voice at every size fr
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-heading: 32px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-display: 58px;
   --leading-display: 0.9;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -293,10 +298,13 @@ OT Neue Montreal at weight 700 is the display and heading voice at every size fr
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-heading: 32px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-display: 58px;
   --leading-display: 0.9;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

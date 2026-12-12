@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ventriloc speaks in a quiet, editorial voice: warm paper-white canvas, monospaced-precision data cards, and a single orange ember that punctuates the monochrome like a highlighter on a printed report. The system pairs a custom neo-grotesque (PolySans) at weight 400 for headings — unusual restraint that trades authority-through-volume for authority-through-precision — against Inter for body and UI chrome. Surfaces are warm grays and ivory rather than cool tech-blue, cards wear asymmetric corner radii (sharp top-right, soft elsewhere), and interactive elements split into two clear dialects: sharp-cornered text-style buttons and pill-shaped navigation containers. Color is rationed: pages should read 95% achromatic with orange appearing only as functional punctuation for highlights, link underlines, and decorative data accents.
 
 ## Tokens — Colors
@@ -39,13 +41,13 @@ Ventriloc speaks in a quiet, editorial voice: warm paper-white canvas, monospace
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| subheading | 18px | 1.25 | — | `--text-subheading` |
-| heading | 32px | 1.19 | -0.64px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -0.8px | `--text-heading-lg` |
-| display | 66px | 0.91 | -1.32px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| subheading | — | — | 18px | 1.25 | 0px | `--text-subheading` |
+| heading | — | — | 32px | 1.19 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -0.8px | `--text-heading-lg` |
+| display | — | — | 66px | 0.91 | -1.32px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -250,8 +252,10 @@ The most distinctive structural choice in this system is the asymmetric border-r
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.25;
+  --tracking-subheading: 0px;
   --text-heading: 32px;
   --leading-heading: 1.19;
   --tracking-heading: -0.64px;
@@ -329,8 +333,10 @@ The most distinctive structural choice in this system is the asymmetric border-r
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.25;
+  --tracking-subheading: 0px;
   --text-heading: 32px;
   --leading-heading: 1.19;
   --tracking-heading: -0.64px;

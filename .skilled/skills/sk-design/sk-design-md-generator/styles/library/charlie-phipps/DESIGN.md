@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Charlie Phipps is a London graphic designer's portfolio rendered as an oversized editorial poster system: full-bleed photography as hero canvas, one monumental Helvetica Neue headline per screen, and near-total chromatic silence. The site reads like a printed zine blown up to wall scale — weight 400 at 162px is a deliberate anti-convention (no bold shout, just confident whisper-thin letters) paired with aggressive negative tracking that lets the headline crop the viewport. The base canvas is near-black (#101011) to make photographic color explosions land harder, but content sections flip to white with the same dramatic restraint. No buttons, no rounded corners, no shadows, no color tokens — interaction is implied by thin underlines and cursor states, and navigation is reduced to three thin links in a corner. Whitespace is the primary structural device, not cards or dividers.
 
 ## Tokens — Colors
@@ -37,15 +39,15 @@ Charlie Phipps is a London graphic designer's portfolio rendered as an oversized
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | — | `--text-caption` |
-| body-sm | 16px | 1.2 | -0.06px | `--text-body-sm` |
-| subheading | 19px | 1.2 | -0.08px | `--text-subheading` |
-| heading-sm | 21px | 1.2 | -0.21px | `--text-heading-sm` |
-| heading | 52px | 1 | -0.62px | `--text-heading` |
-| heading-lg | 64px | 1 | -0.83px | `--text-heading-lg` |
-| display | 162px | 0.9 | -3.89px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.2 | -0.06px | `--text-body-sm` |
+| subheading | — | — | 19px | 1.2 | -0.08px | `--text-subheading` |
+| heading-sm | — | — | 21px | 1.2 | -0.21px | `--text-heading-sm` |
+| heading | — | — | 52px | 1 | -0.62px | `--text-heading` |
+| heading-lg | — | — | 64px | 1 | -0.83px | `--text-heading-lg` |
+| display | — | — | 162px | 0.9 | -3.89px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -224,6 +226,7 @@ The page model alternates between two states: (1) a full-bleed dark photographic
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.2;
   --tracking-body-sm: -0.06px;
@@ -294,6 +297,7 @@ The page model alternates between two states: (1) a full-bleed dark photographic
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.2;
   --tracking-body-sm: -0.06px;

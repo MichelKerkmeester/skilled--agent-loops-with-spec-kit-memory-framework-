@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 PlanetScale's design system is a developer-first, terminal-flavored monospace UI: the entire interface speaks in fixed-width type, giving every screen the texture of a well-formatted README. The palette is overwhelmingly achromatic — deep charcoal text on near-white canvas, with a vivid orange as the sole action accent and a restrained blue for links. Surfaces are flat and borderless; hierarchy is built through type weight, spacing, and the occasional hairline rule rather than shadow or elevation. Components feel lightweight and utilitarian: pill-shaped buttons, plain text links, raw grid tables, and no decorative chrome. The result reads like a developer tool's reference page, not a marketing brochure — confidence comes from typographic discipline and generous whitespace, not from color or illustration.
 
 ## Tokens — Colors
@@ -31,13 +33,13 @@ PlanetScale's design system is a developer-first, terminal-flavored monospace UI
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 21 | -0.084px | `--text-body-sm` |
-| body | 16px | 24 | -0.096px | `--text-body` |
-| subheading | 18px | 27 | -0.108px | `--text-subheading` |
-| heading-sm | 24px | 32 | -0.144px | `--text-heading-sm` |
-| heading | 32px | 40 | -0.192px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 21 | -0.084px | `--text-body-sm` |
+| body | — | — | 16px | 24 | -0.096px | `--text-body` |
+| subheading | — | — | 18px | 27 | -0.108px | `--text-subheading` |
+| heading-sm | — | — | 24px | 32 | -0.144px | `--text-heading-sm` |
+| heading | — | — | 32px | 40 | -0.192px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

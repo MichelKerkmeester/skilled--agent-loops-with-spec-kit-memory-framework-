@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ambrook speaks in the visual dialect of American heartland: warm parchment canvas, ink-dark type, and a single harvest-amber accent that warms every primary action. The palette is deliberately desaturated — olive greens, wheat tans, bark browns — as if the interface itself were printed on recycled butcher paper and stamped with soy ink. Headlines use a custom display face with quiet authority (weight 500, not the expected 700), and every section opens with a small uppercase eyebrow that breathes across the page on wide tracking. Photography is documentary, not aspirational — welders, ranchers, truckers, unposed and full-sun. The result is an interface that feels rooted, not glossy: trustworthy through warmth rather than through chrome.
 
 ## Tokens — Colors
@@ -51,17 +53,17 @@ Ambrook speaks in the visual dialect of American heartland: warm parchment canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | 0.107px | `--text-caption` |
-| eyebrow | 13px | 1.6 | 0.058px | `--text-eyebrow` |
-| body | 15px | 1.71 | — | `--text-body` |
-| body-lg | 17px | 1.6 | — | `--text-body-lg` |
-| subheading | 19px | 1.43 | -0.21px | `--text-subheading` |
-| heading-sm | 30px | 1.33 | -0.33px | `--text-heading-sm` |
-| heading | 38px | 1.14 | -0.42px | `--text-heading` |
-| heading-lg | 53px | 1.1 | -0.58px | `--text-heading-lg` |
-| display | 68px | 1 | -0.75px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 0.107px | `--text-caption` |
+| eyebrow | — | — | 13px | 1.6 | 0.058px | `--text-eyebrow` |
+| body | — | — | 15px | 1.71 | 0px | `--text-body` |
+| body-lg | — | — | 17px | 1.6 | 0px | `--text-body-lg` |
+| subheading | — | — | 19px | 1.43 | -0.21px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.33 | -0.33px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.14 | -0.42px | `--text-heading` |
+| heading-lg | — | — | 53px | 1.1 | -0.58px | `--text-heading-lg` |
+| display | — | — | 68px | 1 | -0.75px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -257,8 +259,10 @@ Centered, max-width 1200px contained layout with generous vertical breathing roo
   --tracking-eyebrow: 0.058px;
   --text-body: 15px;
   --leading-body: 1.71;
+  --tracking-body: 0px;
   --text-body-lg: 17px;
   --leading-body-lg: 1.6;
+  --tracking-body-lg: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.43;
   --tracking-subheading: -0.21px;
@@ -346,8 +350,10 @@ Centered, max-width 1200px contained layout with generous vertical breathing roo
   --tracking-eyebrow: 0.058px;
   --text-body: 15px;
   --leading-body: 1.71;
+  --tracking-body: 0px;
   --text-body-lg: 17px;
   --leading-body-lg: 1.6;
+  --tracking-body-lg: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.43;
   --tracking-subheading: -0.21px;

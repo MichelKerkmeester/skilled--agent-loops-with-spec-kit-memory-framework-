@@ -37,13 +37,16 @@
   --tracking-heading-sm: 1.2px;
   --text-heading: 40px;
   --leading-heading: 0.85;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1;
   --tracking-heading-lg: -2.26px;
   --text-display: 70px;
   --leading-display: 0.85;
+  --tracking-display: 0px;
   --text-display-lg: 80px;
   --leading-display-lg: 1;
+  --tracking-display-lg: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

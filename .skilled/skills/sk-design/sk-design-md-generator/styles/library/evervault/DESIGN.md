@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Evervault is a nocturnal crypto-vault interface: an almost-black canvas pierced by ultraviolet light, where every surface feels like brushed obsidian. The palette is 95% achromatic, leaning on cool gray-violet tints (#dfe1f4, #ececfb) rather than pure white, with a single vivid violet (#b88cff) acting as the encryption key — it appears on links, icons, gradient washes, and a glowing portal in the hero. Typography is the brand's quiet flex: Roobert for headlines with aggressive negative tracking that pulls characters into each other, Inter for body/UI at a comfortable density, and Roboto Mono for code that signals developer-first credibility. Components are floating and layered — a pill-shaped nav bar, 12–16px-radius cards with inset shadow stacks, pill CTAs — and the layout alternates between deep canvas and luminous gradient bands to create a sense of moving through encrypted chambers.
 
 ## Tokens — Colors
@@ -56,16 +58,16 @@ Evervault is a nocturnal crypto-vault interface: an almost-black canvas pierced 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.55 | — | `--text-caption` |
-| body | 14px | 1.76 | — | `--text-body` |
-| body-lg | 16px | 1.94 | — | `--text-body-lg` |
-| subheading | 18px | 1.5 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.36px | `--text-heading-sm` |
-| heading | 32px | 1.25 | -0.64px | `--text-heading` |
-| heading-lg | 48px | 1.13 | -1.2px | `--text-heading-lg` |
-| display | 56px | 1.13 | -1.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.55 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.76 | 0px | `--text-body` |
+| body-lg | — | — | 16px | 1.94 | 0px | `--text-body-lg` |
+| subheading | — | — | 18px | 1.5 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.13 | -1.2px | `--text-heading-lg` |
+| display | — | — | 56px | 1.13 | -1.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -300,10 +302,13 @@ Background #2a2b3a, 8px radius, 6px 10px padding. Text in Roboto Mono 11px weigh
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.55;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.76;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.94;
+  --tracking-body-lg: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
   --tracking-subheading: -0.18px;
@@ -417,10 +422,13 @@ Background #2a2b3a, 8px radius, 6px 10px padding. Text in Roboto Mono 11px weigh
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.55;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.76;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.94;
+  --tracking-body-lg: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
   --tracking-subheading: -0.18px;

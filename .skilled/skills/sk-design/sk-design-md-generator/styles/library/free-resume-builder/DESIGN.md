@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Resume.io is a confident, document-first utility: a near-pure white canvas where a single vivid blue is the only voice allowed to interrupt the page. The system is built on a restricted chromatic diet — one near-black ink, one primary blue, one violet — with every other surface expressed as the faintest wash of color (mint, peach, lavender) to separate content blocks without adding noise. Typography is geometric and tightly set: a custom sans (TT Commons) carries the entire hierarchy from 14px helper text to a 67px display, and the lack of drop shadows or gradients keeps everything feeling like a productivity tool rather than a marketing site. The result reads like a fresh worksheet — clean paper, blue ballpoint annotations, the occasional green check.
 
 ## Tokens — Colors
@@ -40,15 +42,15 @@ Resume.io is a confident, document-first utility: a near-pure white canvas where
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | 0.29px | `--text-caption` |
-| body | 16px | 1.25 | 0.336px | `--text-body` |
-| subheading | 19px | 1.22 | 0.399px | `--text-subheading` |
-| heading-sm | 24px | 1.17 | 0.504px | `--text-heading-sm` |
-| heading | 31px | 1.14 | 0.651px | `--text-heading` |
-| heading-lg | 40px | 1.07 | 0.84px | `--text-heading-lg` |
-| display | 67px | 0.96 | 1.407px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0.29px | `--text-caption` |
+| body | — | — | 16px | 1.25 | 0.336px | `--text-body` |
+| subheading | — | — | 19px | 1.22 | 0.399px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.17 | 0.504px | `--text-heading-sm` |
+| heading | — | — | 31px | 1.14 | 0.651px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.07 | 0.84px | `--text-heading-lg` |
+| display | — | — | 67px | 0.96 | 1.407px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

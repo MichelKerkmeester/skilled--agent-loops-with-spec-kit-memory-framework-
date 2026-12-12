@@ -24,22 +24,28 @@
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;
   --text-subheading: 18px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.17;
   --tracking-heading-sm: -0.24px;
   --text-heading: 28px;
   --leading-heading: 1.14;
+  --tracking-heading: 0px;
   --text-heading-lg: 44px;
   --leading-heading-lg: 1.16;
+  --tracking-heading-lg: 0px;
   --text-display: 48px;
   --leading-display: 1.17;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

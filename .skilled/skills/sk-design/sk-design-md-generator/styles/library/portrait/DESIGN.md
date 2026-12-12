@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Portrait is a sunlit, deeply personal canvas for identity: a near-white page where a single deep-navy ink carries almost all text and structural lines, and color appears only as warm pastel surface washes or a signature rainbow that bleeds through italicized words, button borders, and small decorative strokes. The type system is two-voice — Switzer for steady UI, Basier Circle for giant display headlines that compress tight against each other — and the geometry favors generous rounding (24px cards, 28px pill buttons) with barely-there shadows that let content float rather than stamp itself. Everything reads like a scrapbook: scattered tilted photo cards, mint and peach and sky-blue tints, a thin rainbow border around the Sign up button, and a sticky pill nav that hovers above the page with a whisper of elevation. The overall density is comfortable, the rhythm is calm, and the brand voice is warm but restrained — let the user be loud, keep the frame quiet.
 
 ## Tokens — Colors
@@ -52,16 +54,16 @@ Portrait is a sunlit, deeply personal canvas for identity: a near-white page whe
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 1.4px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.45 | — | `--text-body-lg` |
-| subheading | 20px | 1.43 | -0.26px | `--text-subheading` |
-| heading-sm | 31px | 1.1 | -0.4px | `--text-heading-sm` |
-| heading | 44px | 1.08 | -1.15px | `--text-heading` |
-| heading-lg | 49px | 1.04 | -1.96px | `--text-heading-lg` |
-| display | 76px | 1 | -4.25px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 1.4px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.45 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.43 | -0.26px | `--text-subheading` |
+| heading-sm | — | — | 31px | 1.1 | -0.4px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.08 | -1.15px | `--text-heading` |
+| heading-lg | — | — | 49px | 1.04 | -1.96px | `--text-heading-lg` |
+| display | — | — | 76px | 1 | -4.25px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -309,8 +311,10 @@ Icons are 1.5–2px stroke, rounded line caps, drawn from a single outlined set.
   --tracking-caption: 1.4px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.45;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.43;
   --tracking-subheading: -0.26px;
@@ -430,8 +434,10 @@ Icons are 1.5–2px stroke, rounded line caps, drawn from a single outlined set.
   --tracking-caption: 1.4px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.45;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.43;
   --tracking-subheading: -0.26px;

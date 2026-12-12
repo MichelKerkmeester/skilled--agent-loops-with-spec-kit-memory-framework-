@@ -49,7 +49,8 @@
         "fontFamily": "NeueHaasText",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -59,7 +60,8 @@
         "fontFamily": "NeueHaasText",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -69,7 +71,8 @@
         "fontFamily": "NeueHaasText",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -79,7 +82,8 @@
         "fontFamily": "NeueHaasDisplay",
         "fontSize": "46px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 46px"
@@ -89,7 +93,8 @@
         "fontFamily": "NeueHaasDisplay",
         "fontSize": "156px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 156px"

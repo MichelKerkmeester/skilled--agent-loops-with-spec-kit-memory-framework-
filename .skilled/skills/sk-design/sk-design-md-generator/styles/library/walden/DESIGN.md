@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Walden is a meditation and ritual-object brand whose interface behaves like a quiet gallery wall. The canvas is pure white; nearly every surface, border, and control is rendered in warm grayscale, with no chromatic accent anywhere in the system. Type is small, tight, and lowercase-leaning, and the only structural cues are hairline strokes in stone-gray (#d3cec5) — no drop shadows, no elevation tricks, no gradients. Full-bleed nature and product photography carries the entire emotional load, so the chrome around it must stay almost invisible. Components feel handmade, not templated: a 2px button radius, a 16px max radius on cards, and 1px inset rings as the only shadows in the system.
 
 ## Tokens — Colors
@@ -42,12 +44,12 @@ Walden is a meditation and ritual-object brand whose interface behaves like a qu
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| heading-sm | 18px | 1.3 | — | `--text-heading-sm` |
-| heading | 20px | 1.2 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | — | `--text-caption` |
+| body | — | — | 14px | 1.5 | — | `--text-body` |
+| heading-sm | — | — | 18px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 20px | 1.2 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

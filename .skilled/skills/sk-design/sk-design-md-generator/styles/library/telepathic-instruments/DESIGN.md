@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Telepathic Instruments operates in a studio-dark, broadcast-crisp visual register: full-bleed atmospheric photography gives way to white product surfaces and pill-shaped controls, with a single vivid orange as the only chromatic punctuation in an otherwise monochrome world. Typography is the brand's loudest instrument — Suisse Intl set at near-display sizes with aggressive negative tracking (up to -0.03em) creates headlines that read as engineering specimens rather than marketing copy. The aesthetic borrows from audio hardware UIs and Bauhaus signage: hairline borders, flat surfaces, one functional accent, generous negative space. Components stay low-weight and gestural — pill buttons, ghost links, soft 24px card radii — letting product imagery and music equipment screenshots carry visual weight.
 
 ## Tokens — Colors
@@ -38,15 +40,15 @@ Telepathic Instruments operates in a studio-dark, broadcast-crisp visual registe
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.25 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 20px | 1.25 | -0.4px | `--text-heading-sm` |
-| heading | 24px | 1.2 | -0.48px | `--text-heading` |
-| display | 100px | 0.85 | -3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.25 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | 0px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.25 | -0.4px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | -0.48px | `--text-heading` |
+| display | — | — | 100px | 0.85 | -3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -240,12 +242,16 @@ The 8px base unit governs all spacing. Buttons use 8-16px vertical padding with 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.25;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.4px;
@@ -322,12 +328,16 @@ The 8px base unit governs all spacing. Buttons use 8-16px vertical padding with 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.25;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.4px;

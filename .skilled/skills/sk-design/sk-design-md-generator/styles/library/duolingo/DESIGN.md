@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Duolingo's interface treats the page like a children's storybook: white paper canvas, chubby rounded display type, and a single saturated green that reads as 'correct answer' the moment it appears. Body copy stays calm in mid-gray so the green and its accent blue can do all the emotional work — green for progress and headings, blue for interactive links and secondary actions. Components are pill-shaped or chunky-rounded with thick 2px borders in black or color, giving every button the feel of a sticker pressed onto the page rather than a flat UI control.
 
 ## Tokens — Colors
@@ -44,15 +46,15 @@ Duolingo's interface treats the page like a children's storybook: white paper ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.23 | — | `--text-caption` |
-| nav-label | 15px | 1.33 | 0.795px | `--text-nav-label` |
-| body | 17px | 1.18 | — | `--text-body` |
-| subheading | 19px | 1.4 | — | `--text-subheading` |
-| heading-sm | 32px | 1.2 | — | `--text-heading-sm` |
-| heading | 48px | 1.2 | -0.96px | `--text-heading` |
-| display | 64px | 1.2 | -1.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.23 | — | `--text-caption` |
+| nav-label | — | — | 15px | 1.33 | 0.795px | `--text-nav-label` |
+| body | — | — | 17px | 1.18 | — | `--text-body` |
+| subheading | — | — | 19px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 48px | 1.2 | -0.96px | `--text-heading` |
+| display | — | — | 64px | 1.2 | -1.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

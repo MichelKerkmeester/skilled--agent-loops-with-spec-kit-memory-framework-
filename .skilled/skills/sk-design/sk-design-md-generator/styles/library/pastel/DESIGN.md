@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pastel is a quiet, paper-warm canvas interrupted by one vivid blue stamp. The interface is nearly monochrome — deep near-black text on a stone-white background, with cool gray-blue borders doing the structural work that shadows do elsewhere. A single cobalt accent surfaces only at decision points: the primary CTA, active link, and a few brand marks. The unusual 8.8px corner radius is the signature — softer than a 6px tech feel, tighter than a 12px consumer feel, it signals 'serious tool, friendly enough'. Figtree carries negative tracking at every size, pulling headlines into compact, confident shapes rather than letting them sprawl. Density is generous; whitespace is treated as a structural element, not a luxury. Components are flat with hairline borders, never elevated with shadows.
 
 ## Tokens — Colors
@@ -41,15 +43,15 @@ Pastel is a quiet, paper-warm canvas interrupted by one vivid blue stamp. The in
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.5 | — | `--text-body-lg` |
-| subheading | 21px | 1.5 | — | `--text-subheading` |
-| heading-sm | 35px | 1.25 | -0.56px | `--text-heading-sm` |
-| heading | 45px | 1.25 | -0.63px | `--text-heading` |
-| display | 58px | 1.1 | -0.93px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | 0px | `--text-body-lg` |
+| subheading | — | — | 21px | 1.5 | 0px | `--text-subheading` |
+| heading-sm | — | — | 35px | 1.25 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 45px | 1.25 | -0.63px | `--text-heading` |
+| display | — | — | 58px | 1.1 | -0.93px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -256,12 +258,16 @@ The border-radius system pivots on 8.8px — a deliberately non-round number tha
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 35px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.56px;
@@ -347,12 +353,16 @@ The border-radius system pivots on 8.8px — a deliberately non-round number tha
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 35px;
   --leading-heading-sm: 1.25;
   --tracking-heading-sm: -0.56px;

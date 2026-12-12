@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Moderne operates as a creative-zine-meets-SaaS: a warm blush-paper canvas (#f3eae5) hosts large confident Mabry Pro headlines, while a single full-bleed deep-indigo hero band (#000647) acts as the dramatic opening spread before the page returns to cream. The color system is deliberately polychrome — a riot of coral, violet, magenta, teal, and orange accents painted across expressive hand-drawn illustrations and gradient headline fills, never reduced to a single brand hue. Typography is oversized and weight-500, giving every section an editorial poster feel rather than a dashboard feel. UI chrome stays light: 4px radii, thin dark borders, ghost buttons on the dark hero, filled coral buttons on the light sections, and illustrations do the heavy emotional lifting.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Moderne operates as a creative-zine-meets-SaaS: a warm blush-paper canvas (#f3ea
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.56 | — | `--text-caption` |
-| body | 16px | 1.56 | — | `--text-body` |
-| body-lg | 18px | 1.33 | — | `--text-body-lg` |
-| subheading | 22px | 1.2 | — | `--text-subheading` |
-| heading-sm | 27px | 1.2 | — | `--text-heading-sm` |
-| heading | 43px | 1.06 | — | `--text-heading` |
-| heading-lg | 56px | 1.02 | — | `--text-heading-lg` |
-| display | 83px | 0.95 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.56 | — | `--text-caption` |
+| body | — | — | 16px | 1.56 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.33 | — | `--text-body-lg` |
+| subheading | — | — | 22px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 27px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 43px | 1.06 | — | `--text-heading` |
+| heading-lg | — | — | 56px | 1.02 | — | `--text-heading-lg` |
+| display | — | — | 83px | 0.95 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

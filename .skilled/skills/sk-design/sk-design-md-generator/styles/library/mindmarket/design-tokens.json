@@ -69,7 +69,8 @@
         "fontFamily": "Inter",
         "fontSize": "9px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 9px"
@@ -79,7 +80,8 @@
         "fontFamily": "Inter",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -89,7 +91,8 @@
         "fontFamily": "Inter",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -99,7 +102,8 @@
         "fontFamily": "Inter",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -109,7 +113,8 @@
         "fontFamily": "Inter",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -119,7 +124,8 @@
         "fontFamily": "Inter",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -129,7 +135,8 @@
         "fontFamily": "Inter",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 18px"
@@ -139,7 +146,8 @@
         "fontFamily": "Inter",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -149,7 +157,8 @@
         "fontFamily": "Inter",
         "fontSize": "30px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -159,7 +168,8 @@
         "fontFamily": "Inter",
         "fontSize": "53px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 53px"
@@ -169,7 +179,8 @@
         "fontFamily": "Inter",
         "fontSize": "81px",
         "fontWeight": 500,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 81px"
@@ -179,7 +190,8 @@
         "fontFamily": "Inter",
         "fontSize": "140px",
         "fontWeight": 500,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 140px"
@@ -189,7 +201,8 @@
         "fontFamily": "Inter",
         "fontSize": "144px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.06em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 144px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Figma operates as a pure white canvas for creativity: an achromatic interface where black text, white surfaces, and a single electric indigo accent do all the work. The visual system stays out of the way so that user-generated design work can speak — bold display headlines, light weight body text, and pill-shaped controls create a quiet, confident stage. Color appears sparingly as functional punctuation (CTAs, hover states, the Figma logo) while the surrounding page is deliberately blank, almost gallery-like. Elevation is reduced to one soft drop shadow on elevated cards; the rest of the hierarchy is built with whitespace, weight contrast, and scale. The rhythm alternates between vast breathing-room sections and tightly packed card grids, producing a museum-meets-workspace feel.
 
 ## Tokens — Colors
@@ -46,14 +48,14 @@ Figma operates as a pure white canvas for creativity: an achromatic interface wh
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | 0.48px | `--text-caption` |
-| body-sm | 16px | 1.45 | -0.11px | `--text-body-sm` |
-| body | 18px | 1.4 | -0.18px | `--text-body` |
-| heading | 24px | 1.35 | -0.24px | `--text-heading` |
-| heading-lg | 56px | 1.1 | -0.84px | `--text-heading-lg` |
-| display | 72px | 1.1 | -1.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | 0.48px | `--text-caption` |
+| body-sm | — | — | 16px | 1.45 | -0.11px | `--text-body-sm` |
+| body | — | — | 18px | 1.4 | -0.18px | `--text-body` |
+| heading | — | — | 24px | 1.35 | -0.24px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.1 | -0.84px | `--text-heading-lg` |
+| display | — | — | 72px | 1.1 | -1.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,7 +3,7 @@
   "uuid": "04961c7d-8ca6-4e87-ba88-6ad7ffa3b245",
   "name": "Home page | Impossible Foods",
   "northStar": "Blood-red punk poster in velvet darkness. A custom condensed display face bleeds across a wine-dark canvas while single-color red CTAs punch through like a price tag on a butcher's chalkboard.",
-  "capturedAt": "2026-07-18T08:13:38.015Z",
+  "capturedAt": "2026-12-12T08:46:05.254Z",
   "meta": {
     "url": "https://impossiblefoods.com",
     "siteName": "Home page | Impossible Foods",
@@ -272,7 +272,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$29"
+        "content": "$2c"
       },
       {
         "title": "Display Type Philosophy",
@@ -1935,5 +1935,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/b005870c-2339-4ed7-8bbe-1ac4e0d89262.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/84a7269e-f221-4a1c-94c4-2de4c1a16b54.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/04961c7d-8ca6-4e87-ba88-6ad7ffa3b245#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Home page | Impossible Foods design system\",\"item\":\"https://styles.refero.design/style/04961c7d-8ca6-4e87-ba88-6ad7ffa3b245\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/04961c7d-8ca6-4e87-ba88-6ad7ffa3b245#style-reference\",\"name\":\"Home page | Impossible Foods design system reference\",\"headline\":\"Home page | Impossible Foods design system | Refero Styles\",\"description\":\"Explore Home page | Impossible Foods's dark E-commerce design system: Velvet Wine #260212, Burgundy Stage #4f0423 colors, sans-meat typography, and...\",\"url\":\"https://styles.refero.design/style/04961c7d-8ca6-4e87-ba88-6ad7ffa3b245\",\"mainEntityOfPage\":\"https://styles.refero.design/style/04961c7d-8ca6-4e87-ba88-6ad7ffa3b245\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Home page | Impossible Foods\",\"url\":\"https://impossiblefoods.com\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/04961c7d-8ca6-4e87-ba88-6ad7ffa3b245#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/84a7269e-f221-4a1c-94c4-2de4c1a16b54.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/84a7269e-f221-4a1c-94c4-2de4c1a16b54.jpg\",\"caption\":\"Screenshot of Home page | Impossible Foods\"},\"image\":\"https://images.refero.design/styles/refero.design/image/84a7269e-f221-4a1c-94c4-2de4c1a16b54.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Home page | Impossible Foods design system\",\"Home page | Impossible Foods website design\",\"Home page | Impossible Foods colors\",\"Home page | Impossible Foods typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"E-commerce design system\",\"Velvet Wine\",\"Burgundy Stage\",\"Impossible Red\",\"Blush Highlight\",\"sans-meat\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Home page | Impossible Foods design system\"},{\"@type\":\"Thing\",\"name\":\"Home page | Impossible Foods website design\"},{\"@type\":\"Thing\",\"name\":\"Home page | Impossible Foods colors\"},{\"@type\":\"Thing\",\"name\":\"Home page | Impossible Foods typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"E-commerce design system\"}],\"datePublished\":\"2026-04-30T00:37:32.742Z\",\"dateModified\":\"2026-04-30T00:37:32.742Z\"}]}"
+  "agentPromptGuide": null
 }

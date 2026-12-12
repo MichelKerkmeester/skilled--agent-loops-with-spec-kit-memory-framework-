@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Spring/Summer is an editorial agency annual printed on celadon paper: a single pale sage canvas, massive compressed display type in deep plum, and a near-monochrome palette where the only color decisions are paper, ink, and image. The design is calm and confident — pages breathe with generous whitespace, navigation stays in a whisper-thin top bar, and the display face does all the heavy lifting by being absurdly large rather than by adding weight, gradient, or decoration. Projects are presented as oversized image cards with small white overlay labels, like spreads in a printed portfolio. Color never decorates; it only separates ink from paper.
 
 ## Tokens — Colors
@@ -34,15 +36,15 @@ Spring/Summer is an editorial agency annual printed on celadon paper: a single p
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.24px | `--text-caption` |
-| body | 14px | 1.5 | 0.32px | `--text-body` |
-| body-lg | 18px | 1.4 | 0.36px | `--text-body-lg` |
-| heading-sm | 40px | 0.76 | — | `--text-heading-sm` |
-| subheading | 43px | 1.1 | 0.86px | `--text-subheading` |
-| display | 170px | 0.75 | — | `--text-display` |
-| display-lg | 386px | 0.75 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.24px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0.32px | `--text-body` |
+| body-lg | — | — | 18px | 1.4 | 0.36px | `--text-body-lg` |
+| heading-sm | — | — | 40px | 0.76 | 0px | `--text-heading-sm` |
+| subheading | — | — | 43px | 1.1 | 0.86px | `--text-subheading` |
+| display | — | — | 170px | 0.75 | 0px | `--text-display` |
+| display-lg | — | — | 386px | 0.75 | 0px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -240,13 +242,16 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-body-lg: 0.36px;
   --text-heading-sm: 40px;
   --leading-heading-sm: 0.76;
+  --tracking-heading-sm: 0px;
   --text-subheading: 43px;
   --leading-subheading: 1.1;
   --tracking-subheading: 0.86px;
   --text-display: 170px;
   --leading-display: 0.75;
+  --tracking-display: 0px;
   --text-display-lg: 386px;
   --leading-display-lg: 0.75;
+  --tracking-display-lg: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -317,13 +322,16 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-body-lg: 0.36px;
   --text-heading-sm: 40px;
   --leading-heading-sm: 0.76;
+  --tracking-heading-sm: 0px;
   --text-subheading: 43px;
   --leading-subheading: 1.1;
   --tracking-subheading: 0.86px;
   --text-display: 170px;
   --leading-display: 0.75;
+  --tracking-display: 0px;
   --text-display-lg: 386px;
   --leading-display-lg: 0.75;
+  --tracking-display-lg: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

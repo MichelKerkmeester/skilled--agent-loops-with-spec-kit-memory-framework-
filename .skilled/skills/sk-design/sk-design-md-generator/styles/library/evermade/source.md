@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Editorial punk on cream paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/ba6575f2-2e57-4544-9adf-e6ef6f2d42d0.jpg)
 - **Style UUID:** `b22f68eb-7ed1-47b6-995e-2c0afc79ac7e`
-- **Captured:** 2026-07-18T09:04:22.544Z
+- **Captured:** 2026-12-12T11:23:44.301Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `evermade-canonical.json`

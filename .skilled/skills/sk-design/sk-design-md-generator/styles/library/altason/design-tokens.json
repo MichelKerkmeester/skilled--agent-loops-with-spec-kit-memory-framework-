@@ -39,7 +39,8 @@
         "fontFamily": "haas-grotesk-tx-pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -49,7 +50,8 @@
         "fontFamily": "haas-grotesk-tx-pro",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -59,7 +61,8 @@
         "fontFamily": "haas-grotesk-tx-pro",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -69,7 +72,8 @@
         "fontFamily": "haas-grotesk-tx-pro",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -79,7 +83,8 @@
         "fontFamily": "haas-grotesk-tx-pro",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -89,7 +94,8 @@
         "fontFamily": "haas-grotesk-tx-pro",
         "fontSize": "36px",
         "fontWeight": 500,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -99,7 +105,8 @@
         "fontFamily": "haas-grotesk-ds-pro",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -109,7 +116,8 @@
         "fontFamily": "haas-grotesk-ds-pro",
         "fontSize": "106px",
         "fontWeight": 500,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 106px"
@@ -119,7 +127,8 @@
         "fontFamily": "haas-grotesk-ds-pro",
         "fontSize": "230px",
         "fontWeight": 500,
-        "lineHeight": 0.77
+        "lineHeight": 0.77,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 230px"
@@ -129,7 +138,8 @@
         "fontFamily": "haas-grotesk-ds-pro",
         "fontSize": "288px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 288px"

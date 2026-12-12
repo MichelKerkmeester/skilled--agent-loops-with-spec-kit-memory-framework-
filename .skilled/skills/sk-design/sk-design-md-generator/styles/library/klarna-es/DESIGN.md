@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Klarna's visual system is a confident dark-meets-light duality: a near-black plum (#0b051d) anchors brand presence across the hero and display type, set against a warm bone-white canvas (#f9f8f5) that keeps content sections approachable rather than clinical. Oversized custom display typography at 90px commands the hero, while compact body text at 16px stays quiet and legible. Playful accent colors — bubblegum pink, lavender, lime, deep plum — appear as small punctuation on cards and CTAs, never as structural or background elements. Generous rounded corners (16-32px on cards, pill-shaped buttons), near-zero shadows, and hairline borders create a premium, almost gallery-like feel where depth comes from color contrast and scale, not from elevation.
 
 ## Tokens — Colors
@@ -50,16 +52,16 @@ Klarna's visual system is a confident dark-meets-light duality: a near-black plu
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.003px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.003px | `--text-body` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| heading-sm | 40px | 1.1 | — | `--text-heading-sm` |
-| heading | 52px | 1.06 | — | `--text-heading` |
-| heading-lg | 58px | 1.05 | — | `--text-heading-lg` |
-| display | 90px | 1.05 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.003px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.003px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | — | `--text-subheading` |
+| heading-sm | — | — | 40px | 1.1 | — | `--text-heading-sm` |
+| heading | — | — | 52px | 1.06 | — | `--text-heading` |
+| heading-lg | — | — | 58px | 1.05 | — | `--text-heading-lg` |
+| display | — | — | 90px | 1.05 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

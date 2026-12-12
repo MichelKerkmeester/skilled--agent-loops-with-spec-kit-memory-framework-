@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Woset reads as a curated art-supply shop rendered as a gallery wall: soft warm-gray canvas (#e5e7eb), monochrome black-on-gray chrome, and a single golden-yellow accent (#ecca53) that activates filter pills and key actions. Typography anchors on Macan, a geometric sans used at a whisper-tight -0.04em tracking — the 95px display headline is the loudest element on the page, then everything collapses to a quiet 15px body. The product grid trades glossy photography for hand-drawn illustrations in a generous 3-column layout with no card borders, no drop shadows, and 30px pill-radius controls. The system is intentionally restrained: one warm color, one typeface, zero elevation — every screen should feel like a well-lit page in a stationery boutique.
 
 ## Tokens — Colors
@@ -48,11 +50,11 @@ Woset reads as a curated art-supply shop rendered as a gallery wall: soft warm-g
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 15px | 20.25 | -0.3px | `--text-body` |
-| product-title | 24px | 32.4 | 1.6px | `--text-product-title` |
-| display | 95px | 95 | -3.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 15px | 20.25 | -0.3px | `--text-body` |
+| product-title | — | — | 24px | 32.4 | 1.6px | `--text-product-title` |
+| display | — | — | 95px | 95 | -3.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

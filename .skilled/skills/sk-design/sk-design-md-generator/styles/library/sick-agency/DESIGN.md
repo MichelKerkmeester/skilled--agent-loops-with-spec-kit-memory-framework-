@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sick Agency treats the browser as a printed broadside, not a software interface. The system is unapologetically maximalist: three saturated color fields (voltage yellow, radioactive orange, electric blue) alternate as full-bleed section backgrounds, and those colors do not play a supporting role — they are the surface. Display typography is the primary content: condensed black-weight faces at 122–229px are set with line-heights as tight as 0.70, filling the viewport edge-to-edge with no margin for safety. There are no cards, no shadows, no neutral grays, no subtle elevation — the visual hierarchy comes from color contrast and type scale jumps of 5–10x, not from spacing or depth. Interactive elements are pill-shaped and stark, not soft. The overall logic is poster-first: every screen should look like a layer of a zine spread.
 
 ## Tokens — Colors
@@ -48,13 +50,13 @@ Sick Agency treats the browser as a printed broadside, not a software interface.
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.15 | — | `--text-caption` |
-| body | 16px | 1.44 | -0.24px | `--text-body` |
-| subheading | 24px | 1.1 | -0.36px | `--text-subheading` |
-| display | 122px | 1 | — | `--text-display` |
-| display-lg | 229px | 0.7 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.15 | — | `--text-caption` |
+| body | — | — | 16px | 1.44 | -0.24px | `--text-body` |
+| subheading | — | — | 24px | 1.1 | -0.36px | `--text-subheading` |
+| display | — | — | 122px | 1 | — | `--text-display` |
+| display-lg | — | — | 229px | 0.7 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

@@ -29,7 +29,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -39,7 +40,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -49,7 +51,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -59,7 +62,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -69,7 +73,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -79,7 +84,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -89,7 +95,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -99,7 +106,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -109,7 +117,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -119,7 +128,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -129,7 +139,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 0.83
+        "lineHeight": 0.83,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -139,7 +150,8 @@
         "fontFamily": "Waka Sans",
         "fontSize": "560px",
         "fontWeight": 700,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.09em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 560px"

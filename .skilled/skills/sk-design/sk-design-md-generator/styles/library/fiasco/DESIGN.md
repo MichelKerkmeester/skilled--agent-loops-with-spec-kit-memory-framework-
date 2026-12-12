@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fiasco operates in an editorial, gallery-like register: a warm off-white canvas (#f8f9f3) with near-black text (#1d1e19) creates a hushed paper feel, while every project card introduces a single vivid color field that acts as wayfinding rather than decoration. The type system pairs a geometric sans (area-normal) for body and interface with a more characterful display family (Gooper) for headlines, giving the page an italic, magazine-like confidence. Components are deliberately unembellished — pill-shaped buttons (800px radius), 8px-cornered cards, 3px input fields, and a 40px radius reserved for hero and feature surfaces. Color appears as sparse, deliberate punctuation: yellow, pink, blue, orange, green blocks behind work, while the rest of the system stays in warm neutrals so the colored surfaces read as the loudest thing in the room.
 
 ## Tokens — Colors
@@ -59,16 +61,16 @@ Fiasco operates in an editorial, gallery-like register: a warm off-white canvas 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 14.4 | -0.15px | `--text-caption` |
-| body-sm | 14px | 20 | -0.07px | `--text-body-sm` |
-| body | 18px | 25.2 | -0.23px | `--text-body` |
-| subheading | 20px | 28 | -0.4px | `--text-subheading` |
-| heading-sm | 30px | 36 | -0.9px | `--text-heading-sm` |
-| heading | 40px | 32 | -1px | `--text-heading` |
-| heading-lg | 60px | 66 | -1.74px | `--text-heading-lg` |
-| display | 80px | 88 | -2.32px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 14.4 | -0.15px | `--text-caption` |
+| body-sm | — | — | 14px | 20 | -0.07px | `--text-body-sm` |
+| body | — | — | 18px | 25.2 | -0.23px | `--text-body` |
+| subheading | — | — | 20px | 28 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 30px | 36 | -0.9px | `--text-heading-sm` |
+| heading | — | — | 40px | 32 | -1px | `--text-heading` |
+| heading-lg | — | — | 60px | 66 | -1.74px | `--text-heading-lg` |
+| display | — | — | 80px | 88 | -2.32px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

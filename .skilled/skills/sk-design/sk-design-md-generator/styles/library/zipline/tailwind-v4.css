@@ -25,12 +25,16 @@
   --tracking-subheading: -0.22px;
   --text-heading-sm: 40px;
   --leading-heading-sm: 0.85;
+  --tracking-heading-sm: 0px;
   --text-heading: 90px;
   --leading-heading: 0.85;
+  --tracking-heading: 0px;
   --text-heading-lg: 120px;
   --leading-heading-lg: 0.85;
+  --tracking-heading-lg: 0px;
   --text-display: 150px;
   --leading-display: 0.85;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

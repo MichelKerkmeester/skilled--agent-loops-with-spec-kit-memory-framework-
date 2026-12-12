@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Relief uses a warm nautical-sky language: a cream canvas (#f9f7f0) replaces the default stark white, and a single vivid sky blue (#2e96ff) carries every interactive moment. Information architecture flips the usual light-card-on-white pattern — deep navy (#134f26f) feature and testimonial cards sit on cream like buoys on sand, creating bold visual blocks. The headline font Gilroy runs at tight -0.018em tracking across every size, giving text a compact, rounded confidence. Buttons earn their weight not from gradients or glow, but from a chunky 7px solid blue drop-shadow that makes the sky-blue fill appear to physically lift off the page.
 
 ## Tokens — Colors
@@ -37,16 +39,16 @@ Relief uses a warm nautical-sky language: a cream canvas (#f9f7f0) replaces the 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.22px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.25px | `--text-body-sm` |
-| body | 16px | 1.6 | -0.29px | `--text-body` |
-| subheading | 18px | 1.5 | -0.32px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | -0.36px | `--text-heading-sm` |
-| heading | 32px | 1.29 | -0.58px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -0.72px | `--text-heading-lg` |
-| display | 58px | 1.1 | -1.04px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.22px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.25px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | -0.29px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | -0.32px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.29 | -0.58px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -0.72px | `--text-heading-lg` |
+| display | — | — | 58px | 1.1 | -1.04px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

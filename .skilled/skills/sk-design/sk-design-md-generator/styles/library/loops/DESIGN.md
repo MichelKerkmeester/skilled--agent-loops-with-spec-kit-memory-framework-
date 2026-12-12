@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Loops runs a warm, editorial light interface — cream paper (#faf9f7) instead of cold white, a serif display face (Newsreader) that gives marketing screens a magazine-cover gravity, and a single orange (#f97316) that barely appears, like a wax seal on an envelope. The product itself stays almost entirely achromatic: dark pill buttons, hairline stone-toned borders, and flat surfaces with no decorative gradients. Components feel like printed editorial stationery — generous line-height, tight tracking on display, small tags as 999px pills, and elevation reduced to a single hairline inset shadow. An AI agent should treat orange as a signal, not a chrome — it should only fire on the logo, status pips, and small icon accents — while the primary action is always the dark charcoal pill (#1c1917 fill, white text).
 
 ## Tokens — Colors
@@ -70,15 +72,15 @@ Loops runs a warm, editorial light interface — cream paper (#faf9f7) instead o
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | 0.96px | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body-lg | 17px | 1.6 | — | `--text-body-lg` |
-| subheading | 20px | 1.45 | — | `--text-subheading` |
-| heading | 28px | 1.25 | -0.56px | `--text-heading` |
-| heading-lg | 34px | 1.2 | -1.02px | `--text-heading-lg` |
-| display | 80px | 1 | -3.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | 0.96px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0px | `--text-body-sm` |
+| body-lg | — | — | 17px | 1.6 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.45 | 0px | `--text-subheading` |
+| heading | — | — | 28px | 1.25 | -0.56px | `--text-heading` |
+| heading-lg | — | — | 34px | 1.2 | -1.02px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -3.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -305,10 +307,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.96px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body-lg: 17px;
   --leading-body-lg: 1.6;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.45;
+  --tracking-subheading: 0px;
   --text-heading: 28px;
   --leading-heading: 1.25;
   --tracking-heading: -0.56px;
@@ -408,10 +413,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.96px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body-lg: 17px;
   --leading-body-lg: 1.6;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.45;
+  --tracking-subheading: 0px;
   --text-heading: 28px;
   --leading-heading: 1.25;
   --tracking-heading: -0.56px;

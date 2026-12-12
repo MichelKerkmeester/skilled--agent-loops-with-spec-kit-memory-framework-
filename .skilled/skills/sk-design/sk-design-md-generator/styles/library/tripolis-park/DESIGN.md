@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tripolis-Park uses a luminous violet-to-lavender gradient as its signature atmosphere — a soft, otherworldly wash that fills hero surfaces and section dividers, making the brand feel like a portal rather than a corporate site. Against this atmospheric purple, the interface stays strictly achromatic: pure white surfaces, black text, and hairline borders do all the structural work. Typography is custom and editorial — a humanist sans (Matter) paired with a refined serif (IvarHeadline) — set with tight negative tracking on display sizes to create confident, tight headlines. Components are minimal and borderless by default, with thin rectangular frames (no radius) used as deliberate compositional devices, not decoration.
 
 ## Tokens — Colors
@@ -56,12 +58,12 @@ Tripolis-Park uses a luminous violet-to-lavender gradient as its signature atmos
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | — | `--text-caption` |
-| body-lg | 18px | 1.25 | — | `--text-body-lg` |
-| subheading | 27px | 1.25 | — | `--text-subheading` |
-| heading | 47px | 1.12 | -0.7px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | — | `--text-caption` |
+| body-lg | — | — | 18px | 1.25 | — | `--text-body-lg` |
+| subheading | — | — | 27px | 1.25 | — | `--text-subheading` |
+| heading | — | — | 47px | 1.12 | -0.7px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

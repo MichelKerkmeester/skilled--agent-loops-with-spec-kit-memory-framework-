@@ -84,7 +84,8 @@
         "fontFamily": "GTAmericaExpandedMedium",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.82
+        "lineHeight": 1.82,
+        "letterSpacing": "-0.023em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -94,7 +95,8 @@
         "fontFamily": "GTAmericaExtendedRegular",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 11px"
@@ -104,7 +106,8 @@
         "fontFamily": "GTAmericaExpandedMedium",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -114,7 +117,8 @@
         "fontFamily": "GTAmericaExpandedMedium",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -124,7 +128,8 @@
         "fontFamily": "GTAmericaExpandedMedium",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.54
+        "lineHeight": 1.54,
+        "letterSpacing": "-0.019em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -134,7 +139,8 @@
         "fontFamily": "GTAmericaExtendedRegular",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -144,7 +150,8 @@
         "fontFamily": "GTAmericaExtendedRegular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -154,7 +161,8 @@
         "fontFamily": "Gravity",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -164,7 +172,8 @@
         "fontFamily": "EmpowerSerif",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -174,7 +183,8 @@
         "fontFamily": "GTAmericaExpandedMedium",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.094em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -184,7 +194,8 @@
         "fontFamily": "GTAmericaExtendedRegular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -194,7 +205,8 @@
         "fontFamily": "GTAmericaExtendedRegular",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.028em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -204,7 +216,8 @@
         "fontFamily": "GTAmericaExtendedRegular",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -214,7 +227,8 @@
         "fontFamily": "GTAmericaExtendedRegular",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.48
+        "lineHeight": 1.48,
+        "letterSpacing": "-0.019em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -224,7 +238,8 @@
         "fontFamily": "Gravity",
         "fontSize": "24px",
         "fontWeight": 900,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -234,7 +249,8 @@
         "fontFamily": "GTAmericaExtendedRegular",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -244,7 +260,8 @@
         "fontFamily": "GTAmericaExtendedMedium",
         "fontSize": "36px",
         "fontWeight": 500,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -254,7 +271,8 @@
         "fontFamily": "EmpowerSerif",
         "fontSize": "40px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -264,7 +282,8 @@
         "fontFamily": "Gravity",
         "fontSize": "40px",
         "fontWeight": 900,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 40px"
@@ -274,7 +293,8 @@
         "fontFamily": "Gravity",
         "fontSize": "48px",
         "fontWeight": 900,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -284,7 +304,8 @@
         "fontFamily": "Gravity",
         "fontSize": "96px",
         "fontWeight": 900,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 96px"
@@ -294,7 +315,8 @@
         "fontFamily": "EmpowerSerif",
         "fontSize": "96px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 96px"
@@ -304,7 +326,8 @@
         "fontFamily": "Gravity",
         "fontSize": "205px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 205px"
@@ -314,7 +337,8 @@
         "fontFamily": "EmpowerSerif",
         "fontSize": "205px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 205px"

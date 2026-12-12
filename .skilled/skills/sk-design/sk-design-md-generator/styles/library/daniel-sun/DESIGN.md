@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Daniel Sun's portfolio is a typographic monolith: an almost entirely achromatic canvas where a single yellow light beam cuts diagonally across the hero, and the designer's name is set at 246px in an ultra-condensed 900-weight display face that nearly spans the viewport. The system is a designer's gallery — white paper, concrete gray, obsidian type, with one solar accent that doubles as the only chromatic element. Reddit Sans Condensed 900 carries every load-bearing headline at a near-architectural scale, Inter Display 500 handles secondary headings and body, and Caveat 700 injects handwritten intimacy for personal asides like 'From 2020 til today.' Surfaces are flat, shadows are almost absent, and the navigation lives inside a single dark pill capsule that floats at the top of every page. Everything is generous, quiet, and typographically assertive — the page reads as a single confident statement rather than a grid of components.
 
 ## Tokens — Colors
@@ -68,17 +70,17 @@ Daniel Sun's portfolio is a typographic monolith: an almost entirely achromatic 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | -0.5px | `--text-body-sm` |
-| body | 18px | 1.3 | — | `--text-body` |
-| subheading | 20px | 1.2 | -0.32px | `--text-subheading` |
-| heading-sm | 26px | 1.1 | — | `--text-heading-sm` |
-| heading | 30px | 1.1 | — | `--text-heading` |
-| heading-lg | 36px | 0.96 | -2.63px | `--text-heading-lg` |
-| display | 88px | 0.9 | -2.99px | `--text-display` |
-| display-xl | 246px | 1 | -6.89px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | -0.5px | `--text-body-sm` |
+| body | — | — | 18px | 1.3 | — | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.32px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.1 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 36px | 0.96 | -2.63px | `--text-heading-lg` |
+| display | — | — | 88px | 0.9 | -2.99px | `--text-display` |
+| display-xl | — | — | 246px | 1 | -6.89px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

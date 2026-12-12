@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Acme's interface is a deliberately austere stage: a near-monochrome gallery wall of concrete gray and hairline black, where the only color in the room comes from the ceramic products themselves. The 148px Helvetica Neue wordmark and all-caps uppercase labels behave like a magazine cover or museum catalog rather than a typical storefront. Structural separation is done with 1px borders rather than shadows, every corner sits at 3px, and product photography does the emotional work that color, gradients, and illustration would otherwise do. The result reads as editorial, architectural, and confident — restraint as a design statement.
 
 ## Tokens — Colors
@@ -30,15 +32,15 @@ Acme's interface is a deliberately austere stage: a near-monochrome gallery wall
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 0.2px | `--text-caption` |
-| body | 14px | 1.43 | — | `--text-body` |
-| heading-sm | 20px | 1.3 | — | `--text-heading-sm` |
-| heading | 26px | 1.2 | -0.23px | `--text-heading` |
-| heading-lg | 30px | 1.15 | -0.27px | `--text-heading-lg` |
-| display | 48px | 1.04 | -0.43px | `--text-display` |
-| wordmark | 148px | 1 | -1.33px | `--text-wordmark` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 0.2px | `--text-caption` |
+| body | — | — | 14px | 1.43 | — | `--text-body` |
+| heading-sm | — | — | 20px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 26px | 1.2 | -0.23px | `--text-heading` |
+| heading-lg | — | — | 30px | 1.15 | -0.27px | `--text-heading-lg` |
+| display | — | — | 48px | 1.04 | -0.43px | `--text-display` |
+| wordmark | — | — | 148px | 1 | -1.33px | `--text-wordmark` |
 
 ## Tokens — Spacing & Shapes
 

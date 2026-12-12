@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 AngelList operates as a midnight greenhouse: an almost-black teal canvas (#001d21) is the floor, mint-green serif display type (#e0fee6) glows as if bioluminescent, and one lavender-violet accent (#cdcbff) punctuates the interface like a dawn light. The visual system is dark-first — the entire page sits on the deep teal, including cards, navigation, and footer — creating a nocturnal, private-banking atmosphere rather than a typical SaaS light mode. Typography is the hero: a custom serif display face renders numerical and headline copy at extreme sizes (90–216px) with tight negative tracking, while a neutral sans handles all UI chrome. Surfaces are flat with minimal elevation; depth comes from tonal shifts between near-black teals and occasional earth-toned full-bleed bands (olive grove, mint wash). Photography is warm-toned lifestyle — people in natural light, working — contained within rounded cards that sit on the dark canvas.
 
 ## Tokens — Colors
@@ -46,14 +48,14 @@ AngelList operates as a midnight greenhouse: an almost-black teal canvas (#001d2
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | 0.08px | `--text-caption` |
-| heading-sm | 18px | 1.4 | -0.005px | `--text-heading-sm` |
-| heading | 28px | 1.25 | -0.04px | `--text-heading` |
-| heading-lg | 38px | 1.2 | -0.04px | `--text-heading-lg` |
-| display | 90px | 1.1 | -0.05px | `--text-display` |
-| display-xl | 216px | 0.9 | -0.05px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 0.08px | `--text-caption` |
+| heading-sm | — | — | 18px | 1.4 | -0.005px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.25 | -0.04px | `--text-heading` |
+| heading-lg | — | — | 38px | 1.2 | -0.04px | `--text-heading-lg` |
+| display | — | — | 90px | 1.1 | -0.05px | `--text-display` |
+| display-xl | — | — | 216px | 0.9 | -0.05px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

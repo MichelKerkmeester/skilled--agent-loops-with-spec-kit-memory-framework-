@@ -5,6 +5,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Voiceflow operates as an editorial product canvas: a generous near-white surface where a whisper-weight serif (Tiempos Headline at 300) carries the voice and a humanist sans (Selecta) handles the machinery. The system is overwhelmingly achromatic — warm off-whites, graphite text, hairline borders — with a single vivid blue (#397dff) that acts as the 'on' switch for primary actions, and a burnt orange (#f55c15) that paints decorative strokes, badge outlines, and icon accents. Components are pill-shaped at the interactive level (999px buttons, 100px nav pills) and softly rounded at the surface level (20px cards), creating a language where controls feel touched and surfaces feel held. The overall rhythm is spacious, confident, and editorial — headlines breathe at 56–64px while body text sits at 16px with generous tracking, producing a magazine-meets-product aesthetic.
 
 ## Tokens — Colors
@@ -49,15 +51,15 @@ Voiceflow operates as an editorial product canvas: a generous near-white surface
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | 0.33px | `--text-caption` |
-| body | 16px | 1.55 | 0.4px | `--text-body` |
-| subheading | 18px | 1.47 | 0.45px | `--text-subheading` |
-| heading-sm | 20px | 1.3 | -0.34px | `--text-heading-sm` |
-| heading | 40px | 1.16 | -0.8px | `--text-heading` |
-| heading-lg | 56px | 1.13 | -1.12px | `--text-heading-lg` |
-| display | 64px | 1 | -2.56px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0.33px | `--text-caption` |
+| body | — | — | 16px | 1.55 | 0.4px | `--text-body` |
+| subheading | — | — | 18px | 1.47 | 0.45px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.3 | -0.34px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.16 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.13 | -1.12px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -2.56px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

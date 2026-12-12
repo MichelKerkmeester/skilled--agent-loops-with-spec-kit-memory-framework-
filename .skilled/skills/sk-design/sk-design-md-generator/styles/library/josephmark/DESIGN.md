@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Josephmark operates as a midnight editorial gallery for digital craftsmanship: dark-dominant canvases, oversized Scto Grotesk set tight with aggressive negative tracking, and an almost entirely achromatic palette where a single warm taupe (#a9a498) acts as the only chromatic relief. The system prizes restraint over decoration — flat surfaces, hairline borders, pill-shaped buttons, zero shadows, and text that does the heavy lifting through scale and weight rather than color. Screens alternate between deep charcoal stages and cream-paper inserts, creating a rhythm of dark void and quiet warmth. Content is allowed to be loud (the case study artwork, the orange RCA piece, the Walking Dead illustration) while the chrome around it stays nearly invisible — a museum wall, not a website chrome.
 
 ## Tokens — Colors
@@ -29,15 +31,15 @@ Josephmark operates as a midnight editorial gallery for digital craftsmanship: d
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.23px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.38 | -0.32px | `--text-body` |
-| subheading | 20px | 1.25 | -0.5px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | -0.76px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -1.08px | `--text-heading` |
-| display | 70px | 1.1 | -2.45px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.23px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.38 | -0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | -0.5px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | -0.76px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -1.08px | `--text-heading` |
+| display | — | — | 70px | 1.1 | -2.45px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

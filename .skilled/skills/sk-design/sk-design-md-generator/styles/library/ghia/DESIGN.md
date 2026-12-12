@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ghia expresses itself as a Mediterranean aperitivo label in digital form: warm cream canvases, deep wine-burgundy sections, and coral-pink CTAs that feel like vintage packaging. The type system pairs a humanist transitional serif (Vivey) for warmth and readability with a condensed display sans (FHA Condensed) for editorial all-caps headlines — the same contrast you'd find on an Italian spirits label. Components are rounded and tactile: pill buttons, circular product frames, and full-bleed product photography. The page alternates between sun-warmed cream surfaces and dark burgundy statement blocks, with color used sparingly to make the pink CTAs and blue accent moments pop. Density is relaxed and editorial — generous margins, large display headlines, and product photography that takes visual priority over text.
 
 ## Tokens — Colors
@@ -39,17 +41,17 @@ Ghia expresses itself as a Mediterranean aperitivo label in digital form: warm c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.3 | — | `--text-caption` |
-| body | 14px | 1.43 | — | `--text-body` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| subheading | 18px | 1.56 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 32px | 1.2 | — | `--text-heading` |
-| heading-lg | 44px | 1.15 | — | `--text-heading-lg` |
-| heading-xl | 52px | 1.1 | — | `--text-heading-xl` |
-| display | 72px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.3 | — | `--text-caption` |
+| body | — | — | 14px | 1.43 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 18px | 1.56 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 44px | 1.15 | — | `--text-heading-lg` |
+| heading-xl | — | — | 52px | 1.1 | — | `--text-heading-xl` |
+| display | — | — | 72px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

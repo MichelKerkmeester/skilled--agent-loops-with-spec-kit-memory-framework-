@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Stargazer's dark observatory"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/34dc9f23-a285-4ba4-8544-959b24498c72.jpg)
 - **Style UUID:** `606d4af9-9d8c-41ea-a122-f515f38f20e5`
-- **Captured:** 2026-07-18T07:14:46.292Z
+- **Captured:** 2026-12-12T07:54:36.952Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `home-606d4af9-canonical.json`

@@ -104,7 +104,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -114,7 +115,8 @@
         "fontFamily": "Martian Mono Nr xLt",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -124,7 +126,8 @@
         "fontFamily": "Martian Mono Extra-light",
         "fontSize": "12px",
         "fontWeight": 200,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -134,7 +137,8 @@
         "fontFamily": "Martian Mono sWd Rg",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -144,7 +148,8 @@
         "fontFamily": "Basis Grotesque Pro Regular",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -154,7 +159,8 @@
         "fontFamily": "Martian Mono ExtraLight",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -164,7 +170,8 @@
         "fontFamily": "Martian Mono Std xLt",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -174,7 +181,8 @@
         "fontFamily": "Martian Mono sWd Rg",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -184,7 +192,8 @@
         "fontFamily": "Basis Grotesque Pro Regular",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -194,7 +203,8 @@
         "fontFamily": "Martian Mono Std xLt Extra-light",
         "fontSize": "18px",
         "fontWeight": 200,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -204,7 +214,8 @@
         "fontFamily": "Martian Mono Std xLt Extra-light",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -214,7 +225,8 @@
         "fontFamily": "Basis Grotesque Pro Regular",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -224,7 +236,8 @@
         "fontFamily": "Basis Grotesque Pro Regular",
         "fontSize": "35px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 35px"
@@ -234,7 +247,8 @@
         "fontFamily": "Basis Grotesque Pro Regular",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.008em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -244,7 +258,8 @@
         "fontFamily": "Basis Grotesque Pro Regular",
         "fontSize": "42px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 42px"
@@ -254,7 +269,8 @@
         "fontFamily": "Basis Grotesque Pro Regular",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.003em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"
@@ -264,7 +280,8 @@
         "fontFamily": "Basis Grotesque Pro Regular",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 80px"
@@ -274,7 +291,8 @@
         "fontFamily": "OZIK Black",
         "fontSize": "358px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 358px"
@@ -284,7 +302,8 @@
         "fontFamily": "OZIK Black",
         "fontSize": "358px",
         "fontWeight": 400,
-        "lineHeight": 0.83
+        "lineHeight": 0.83,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 358px"

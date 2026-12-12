@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Contractbook operates on a quiet, paper-white canvas with a single saturated ultramarine (#1009f6) carrying all brand weight — used sparingly on feature cards, headlines, and the primary footer CTA. The yellow (#ffba09) is a warm functional accent for high-emphasis actions against the monochromatic field. Typography is uniformly Abcwhyte (a single sans-serif family) at all sizes, which gives the system a calm, document-like coherence rather than the typical display/body font split. Components lean soft and round: 24px cards, 40px hero panels, 999px pill buttons — nothing has sharp corners. The whole experience reads like a well-designed printed contract on heavy cream stock.
 
 ## Tokens — Colors
@@ -49,16 +51,16 @@ Contractbook operates on a quiet, paper-white canvas with a single saturated ult
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.87 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 25px | 1.3 | — | `--text-subheading` |
-| heading-sm | 28px | 1.3 | — | `--text-heading-sm` |
-| heading | 32px | 1.3 | — | `--text-heading` |
-| heading-lg | 40px | 1.2 | — | `--text-heading-lg` |
-| display | 48px | 1.25 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.87 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 25px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.3 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.25 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

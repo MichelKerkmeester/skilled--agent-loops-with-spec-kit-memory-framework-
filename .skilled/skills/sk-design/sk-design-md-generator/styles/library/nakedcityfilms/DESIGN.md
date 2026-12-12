@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Naked City Films operates as a high-contrast editorial production brand: a flat, shadowless canvas that swings between cool gray daylight and near-black midnight, anchored by a single electric blue (#0004eb) that functions as both voice and verb. Typography is the entire interface — an ultralight-to-medium neo-grotesque pairs against an italic display serif for category labels, creating a magazine-spread rhythm where giant 68px headlines sit beside 13px navigation in the same family. Layout is deliberately asymmetric, floating UI panels over full-bleed cinematic media, with generous negative space used as a compositional element rather than leftover. The system rejects decoration: no shadows, no gradients, no rounded corners — confidence comes from type weight contrast, color commitment, and scale.
 
 ## Tokens — Colors
@@ -35,14 +37,14 @@ Naked City Films operates as a high-contrast editorial production brand: a flat,
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.67 | -0.12px | `--text-caption` |
-| body | 16px | 1.67 | -0.16px | `--text-body` |
-| subheading | 18px | 1.67 | -0.216px | `--text-subheading` |
-| heading-sm | 26px | 1.11 | -0.39px | `--text-heading-sm` |
-| heading | 44px | 1.1 | -1.32px | `--text-heading` |
-| display | 68px | 1 | -2.04px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.67 | -0.12px | `--text-caption` |
+| body | — | — | 16px | 1.67 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.67 | -0.216px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.11 | -0.39px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.1 | -1.32px | `--text-heading` |
+| display | — | — | 68px | 1 | -2.04px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

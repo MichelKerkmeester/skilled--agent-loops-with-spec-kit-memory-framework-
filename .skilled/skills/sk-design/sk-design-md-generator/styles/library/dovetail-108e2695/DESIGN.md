@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dovetail operates in a midnight command-center language: a near-black canvas structured by a faint blueprint grid, with white type and a single soft indigo accent. Surfaces stack from pure black to charcoal, each step subtle enough to feel like elevation through luminance rather than shadow. The system is compact and data-dense — Inter carries every reading load, JetBrains Mono stamps categorical labels, and 8px radii keep containers crisp rather than soft. Color is rationed: most of the interface stays achromatic, with #6798ff appearing only as functional punctuation on icons, stat markers, and chart elements.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ Dovetail operates in a midnight command-center language: a near-black canvas str
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.85px | `--text-caption` |
-| body-sm | 14px | 1.57 | -0.25px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.25px | `--text-body` |
-| heading-sm | 20px | 1.33 | -0.42px | `--text-heading-sm` |
-| heading | 24px | 1.29 | -0.6px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -0.84px | `--text-heading-lg` |
-| display-sm | 56px | 1.14 | -1.74px | `--text-display-sm` |
-| display | 64px | 1.13 | -2.3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.85px | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | -0.25px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.25px | `--text-body` |
+| heading-sm | — | — | 20px | 1.33 | -0.42px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.29 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -0.84px | `--text-heading-lg` |
+| display-sm | — | — | 56px | 1.14 | -1.74px | `--text-display-sm` |
+| display | — | — | 64px | 1.13 | -2.3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

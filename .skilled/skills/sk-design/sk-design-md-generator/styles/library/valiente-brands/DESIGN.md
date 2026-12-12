@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Valiente Brands is a brutalist broadcast — a single chromatic signal (vivid red-orange) fired across a sun-warmed clay canvas, with almost no UI surface treatment at all. The page is a vertical scroll of oversized monospace-feeling type, corner-pinned navigation labels, full-bleed cinematic video stills, and portrait grids. The aesthetic borrows from emergency signage and typesetter's proof sheets: everything is uppercase, aggressively tracked-negative at display sizes, and stripped of decoration. There are no cards, no shadows, no gradients, no rounded corners — the whole interface reads like a single printed broadside where one color does all the work. White space and type scale do the hierarchy, not containers or elevation.
 
 ## Tokens — Colors
@@ -34,18 +36,18 @@ Valiente Brands is a brutalist broadcast — a single chromatic signal (vivid re
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.06px | `--text-caption` |
-| body-sm | 14px | 1.2 | -0.07px | `--text-body-sm` |
-| body | 16px | 1.2 | -0.08px | `--text-body` |
-| subheading | 18px | 1.2 | -0.09px | `--text-subheading` |
-| subheading-lg | 20px | 1.2 | -0.5px | `--text-subheading-lg` |
-| heading | 48px | 1 | -1.44px | `--text-heading` |
-| heading-lg | 95px | 0.82 | -3.52px | `--text-heading-lg` |
-| display-sm | 128px | 0.82 | -5.12px | `--text-display-sm` |
-| display | 190px | 0.8 | -8.17px | `--text-display` |
-| display-xl | 245px | 0.8 | -12.25px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.06px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | -0.07px | `--text-body-sm` |
+| body | — | — | 16px | 1.2 | -0.08px | `--text-body` |
+| subheading | — | — | 18px | 1.2 | -0.09px | `--text-subheading` |
+| subheading-lg | — | — | 20px | 1.2 | -0.5px | `--text-subheading-lg` |
+| heading | — | — | 48px | 1 | -1.44px | `--text-heading` |
+| heading-lg | — | — | 95px | 0.82 | -3.52px | `--text-heading-lg` |
+| display-sm | — | — | 128px | 0.82 | -5.12px | `--text-display-sm` |
+| display | — | — | 190px | 0.8 | -8.17px | `--text-display` |
+| display-xl | — | — | 245px | 0.8 | -12.25px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

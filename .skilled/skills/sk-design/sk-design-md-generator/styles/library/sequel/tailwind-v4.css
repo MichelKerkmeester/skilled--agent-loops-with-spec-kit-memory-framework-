@@ -17,13 +17,16 @@
   --tracking-label-sm: 0.55px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 20px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 30px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.75px;
   --text-heading: 54px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 57px;
   --leading-heading-lg: 1;
   --tracking-heading-lg: -2.85px;

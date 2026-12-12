@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aaru operates as a dark-mode scientific observatory: pure black canvas interrupted by one vivid electric-blue section and a single acid-yellow-green accent that reads like an instrument-panel indicator light. Typography is deliberately inverted from convention — weight 330 ultra-light runs through every role, body text carries positive letter-spacing (0.025–0.080em) for a data-label cadence, and only display headings tighten to negative tracking. Surfaces are flat and shadowless; hierarchy is built through thin 1px borders, generous whitespace, and numbered annotations rather than elevation. The visual language is terminal, measured, and anti-decorative — every element earns its place like a readout on a control panel.
 
 ## Tokens — Colors
@@ -40,15 +42,15 @@ Aaru operates as a dark-mode scientific observatory: pure black canvas interrupt
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 0.96px | `--text-caption` |
-| body | 15px | 1.5 | 0.6px | `--text-body` |
-| subheading | 20px | 1.25 | -0.5px | `--text-subheading` |
-| heading-sm | 30px | 1.25 | -0.75px | `--text-heading-sm` |
-| heading | 34px | 1.25 | -0.85px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -2px | `--text-heading-lg` |
-| display | 50px | 1.2 | -1.25px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0.96px | `--text-caption` |
+| body | — | — | 15px | 1.5 | 0.6px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | -0.5px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.25 | -0.75px | `--text-heading-sm` |
+| heading | — | — | 34px | 1.25 | -0.85px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -2px | `--text-heading-lg` |
+| display | — | — | 50px | 1.2 | -1.25px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

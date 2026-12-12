@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Workleap Officevibe speaks in a calm editorial register: a warm cream canvas, generous whitespace, and serif display type that lends the product a literary, almost handwritten authority. The palette pivots between two blues — a deep ink-navy for headings, dark cards, and editorial weight, and a vivid electric blue reserved for buttons and interactive punctuation. Surfaces are paper-soft with cream borders rather than gray; corners are gently rounded (16px cards, 100px pill buttons). The italicized serif words inside otherwise sans-serif headlines ("not paying attention", "Everything") are the signature: they break the corporate SaaS voice and make the interface feel like a well-edited magazine. Density stays comfortable; the chat widget anchored at the bottom of every screen is part of the identity, not an afterthought.
 
 ## Tokens — Colors
@@ -51,17 +53,17 @@ Workleap Officevibe speaks in a calm editorial register: a warm cream canvas, ge
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.6 | — | `--text-body-sm` |
-| body | 16px | 1.6 | — | `--text-body` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.4 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.4 | -0.64px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -0.8px | `--text-heading-lg` |
-| display | 48px | 1.1 | -2.4px | `--text-display` |
-| display-lg | 64px | 1 | -3.2px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.6 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.4 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -0.8px | `--text-heading-lg` |
+| display | — | — | 48px | 1.1 | -2.4px | `--text-display` |
+| display-lg | — | — | 64px | 1 | -3.2px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -256,12 +258,16 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.6;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.4;
   --tracking-heading-sm: -0.48px;
@@ -347,12 +353,16 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.6;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.4;
   --tracking-heading-sm: -0.48px;

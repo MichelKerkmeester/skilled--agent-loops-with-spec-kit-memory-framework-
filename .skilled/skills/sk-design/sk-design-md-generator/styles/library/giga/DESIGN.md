@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Giga is a cinematic, dark-mode enterprise brand that reads like a luxury watch ad crossed with an AI lab. The canvas is near-black (#0f0d0d) and the type is whisper-thin — emilioDisplay at weight 300 sets a 48–66px headline that floats above full-bleed atmospheric photography with the confidence of a film title card. The interface is restrained and quiet: pill-shaped controls, glass-effect badges, monochrome logo strips, and a single ember-red accent (#fe2c02) that acts as punctuation rather than branding chrome. Every surface feels like it was pulled from a darkened showroom — matte blacks, hairline white-alpha borders, soft 16px card corners, and 9999px button radii that read as physical, not digital. Density is comfortable but the negative space is architectural, not empty: a section gap feels like turning a page in a coffee-table book.
 
 ## Tokens — Colors
@@ -68,16 +70,16 @@ Giga is a cinematic, dark-mode enterprise brand that reads like a luxury watch a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 2 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 22px | 1.5 | — | `--text-subheading` |
-| heading-sm | 30px | 1.33 | — | `--text-heading-sm` |
-| heading | 48px | 1.3 | -0.96px | `--text-heading` |
-| heading-lg | 60px | 1.2 | -1.8px | `--text-heading-lg` |
-| display | 66px | 1.2 | -1.98px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 22px | 1.5 | 0px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.33 | 0px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.3 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 60px | 1.2 | -1.8px | `--text-heading-lg` |
+| display | — | — | 66px | 1.2 | -1.98px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -290,14 +292,19 @@ Full-bleed sections with no visible max-width container on the hero — the atmo
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 30px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 48px;
   --leading-heading: 1.3;
   --tracking-heading: -0.96px;
@@ -389,14 +396,19 @@ Full-bleed sections with no visible max-width container on the hero — the atmo
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 30px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 48px;
   --leading-heading: 1.3;
   --tracking-heading: -0.96px;

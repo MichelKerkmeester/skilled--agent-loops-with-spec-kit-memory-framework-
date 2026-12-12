@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Gallery wall on bone-white plaster"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/02081c7f-f99f-44c1-9415-e39c52dae51a.jpg)
 - **Style UUID:** `d5017f8f-fa0f-4241-9319-527b0751f66f`
-- **Captured:** 2026-07-18T06:23:54.988Z
+- **Captured:** 2026-12-12T07:39:34.646Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `be-cane-canonical.json`

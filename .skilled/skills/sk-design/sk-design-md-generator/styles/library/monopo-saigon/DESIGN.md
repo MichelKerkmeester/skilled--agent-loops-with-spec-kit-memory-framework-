@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Monopo Saigon runs on radical monochrome discipline: pure black and white with whisper-thin grays, wrapped around massive Roobert typography that breathes across full-bleed canvases. The signature contrast lives between austere editorial restraint (sharp 0px corners on navigation and text links, generous whitespace, 4px-based rhythm) and a single expressive gesture — full-pill 75px-radius buttons that float like liquid over imagery. Hero environments lean into iridescent, fluid, chromatic atmospheres (greens dissolving into amber into deep oxblood) while the interface itself never picks up a hue, creating the feeling of a black-and-white editorial gallery floating on a river of liquid light. Type sets the temperature: weight 300 at 78px whispers, weight 400 at 225px fills the viewport, and weight 400 at 11px labels everything else with confident minimalism. Motion is expressive but patient — cubic-bezier(0.19, 1, 0.22, 1) ease curves stretching up to 1.25s transform transitions, letting elements glide rather than snap.
 
 ## Tokens — Colors
@@ -42,17 +44,17 @@ Monopo Saigon runs on radical monochrome discipline: pure black and white with w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.19 | — | `--text-caption` |
-| body-sm | 16px | 1.15 | — | `--text-body-sm` |
-| body | 18px | 1.21 | — | `--text-body` |
-| subheading | 39px | 1.19 | — | `--text-subheading` |
-| subheading-lg | 45px | 1.15 | — | `--text-subheading-lg` |
-| heading-sm | 54px | 1.39 | — | `--text-heading-sm` |
-| heading | 78px | 1.1 | — | `--text-heading` |
-| heading-lg | 94px | 0.76 | — | `--text-heading-lg` |
-| display | 225px | 1.25 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.19 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.15 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 1.21 | 0px | `--text-body` |
+| subheading | — | — | 39px | 1.19 | 0px | `--text-subheading` |
+| subheading-lg | — | — | 45px | 1.15 | 0px | `--text-subheading-lg` |
+| heading-sm | — | — | 54px | 1.39 | 0px | `--text-heading-sm` |
+| heading | — | — | 78px | 1.1 | 0px | `--text-heading` |
+| heading-lg | — | — | 94px | 0.76 | 0px | `--text-heading-lg` |
+| display | — | — | 225px | 1.25 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -259,22 +261,31 @@ Motion is expressive but unhurried — the system treats transitions as slow cam
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.19;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.15;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.21;
+  --tracking-body: 0px;
   --text-subheading: 39px;
   --leading-subheading: 1.19;
+  --tracking-subheading: 0px;
   --text-subheading-lg: 45px;
   --leading-subheading-lg: 1.15;
+  --tracking-subheading-lg: 0px;
   --text-heading-sm: 54px;
   --leading-heading-sm: 1.39;
+  --tracking-heading-sm: 0px;
   --text-heading: 78px;
   --leading-heading: 1.1;
+  --tracking-heading: 0px;
   --text-heading-lg: 94px;
   --leading-heading-lg: 0.76;
+  --tracking-heading-lg: 0px;
   --text-display: 225px;
   --leading-display: 1.25;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;
@@ -339,22 +350,31 @@ Motion is expressive but unhurried — the system treats transitions as slow cam
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.19;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.15;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.21;
+  --tracking-body: 0px;
   --text-subheading: 39px;
   --leading-subheading: 1.19;
+  --tracking-subheading: 0px;
   --text-subheading-lg: 45px;
   --leading-subheading-lg: 1.15;
+  --tracking-subheading-lg: 0px;
   --text-heading-sm: 54px;
   --leading-heading-sm: 1.39;
+  --tracking-heading-sm: 0px;
   --text-heading: 78px;
   --leading-heading: 1.1;
+  --tracking-heading: 0px;
   --text-heading-lg: 94px;
   --leading-heading-lg: 0.76;
+  --tracking-heading-lg: 0px;
   --text-display: 225px;
   --leading-display: 1.25;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

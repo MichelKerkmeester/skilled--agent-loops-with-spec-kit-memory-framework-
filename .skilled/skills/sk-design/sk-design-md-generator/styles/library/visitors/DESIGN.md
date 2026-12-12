@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Visitors is a bright white-canvas analytics product with a restrained grayscale spine and a single lavender accent (#918df6) that does the heavy lifting as a CTA color. Typography is confident and geometric — OpenRunde at heavy display weights with tight negative tracking, creating headlines that feel engineered rather than editorial. The interface lives flat: hairline borders, subtle surface tinting, minimal elevation, and pill-shaped controls that read as light and fast. Color appears as functional punctuation — green for positive deltas, amber for neutral data, pink and blue for feature categories — never as decoration on chrome.
 
 ## Tokens — Colors
@@ -37,15 +39,15 @@ Visitors is a bright white-canvas analytics product with a restrained grayscale 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.32px | `--text-caption` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 18px | 1.33 | -0.32px | `--text-subheading` |
-| heading-sm | 24px | 1.17 | -0.31px | `--text-heading-sm` |
-| heading | 36px | 1.22 | -0.61px | `--text-heading` |
-| heading-lg | 48px | 1 | -0.34px | `--text-heading-lg` |
-| display | 60px | 1.13 | -3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.32px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 18px | 1.33 | -0.32px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.17 | -0.31px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.22 | -0.61px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | -0.34px | `--text-heading-lg` |
+| display | — | — | 60px | 1.13 | -3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

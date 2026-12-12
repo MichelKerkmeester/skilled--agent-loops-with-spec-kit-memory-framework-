@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Strut treats its interface as a sheet of warm paper rather than a software screen: a continuous cream canvas carries oversized editorial type, hairline-bordered flat cards, and a single amber accent that punctuates like a highlighter stroke. GT Pressura anchors the voice — its geometric, slightly utilitarian forms at 100–136px turn every headline into a broadsheet masthead, while Inter quietly handles body and UI at 14–16px. Components are deliberately weightless: 1px borders do the work of shadows, 28px corners soften without rounding into pill territory, and vertical rhythm opens up to 80–120px between sections so the page reads like a printed spread. Color is rationed — the amber appears as decorative micro-touches (active icon strokes, brand mark, tag dots) while text and structure stay in warm neutrals from #2e2d2b ink to #ead7b8 paper.
 
 ## Tokens — Colors
@@ -38,18 +40,18 @@ Strut treats its interface as a sheet of warm paper rather than a software scree
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro-label | 10px | 1.6 | 2.5px | `--text-micro-label` |
-| caption | 12px | 1.43 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | 3px | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | 2px | `--text-subheading` |
-| heading-sm | 32px | 1.25 | — | `--text-heading-sm` |
-| heading | 48px | 1.17 | — | `--text-heading` |
-| heading-lg | 68px | 1 | — | `--text-heading-lg` |
-| display | 104px | 0.92 | 7.4px | `--text-display` |
-| display-xl | 136px | 0.92 | 9.7px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro-label | — | — | 10px | 1.6 | 2.5px | `--text-micro-label` |
+| caption | — | — | 12px | 1.43 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 3px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 2px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 48px | 1.17 | — | `--text-heading` |
+| heading-lg | — | — | 68px | 1 | — | `--text-heading-lg` |
+| display | — | — | 104px | 0.92 | 7.4px | `--text-display` |
+| display-xl | — | — | 136px | 0.92 | 9.7px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 VSCO's visual system reads as a monochrome photography gallery: a near-pure black-and-white canvas where a single warm amber accent punctuates action. Display type is narrow, geometric, and enormous — hero headlines push 89-98px, commanding attention through scale and tight tracking rather than through color or ornament. The palette stays disciplined: white sections frame black product bands, and full-bleed photography carries emotional weight that decoration never tries to. Buttons are pill-shaped and unflinching — black fills for default actions, amber for the single moment of warmth. The design is deliberately flat: no shadows, no gradients, no skeuomorphic depth. Elevation comes from surface contrast (white → black bands) and image bleed, not from layered depth effects.
 
 ## Tokens — Colors
@@ -32,16 +34,16 @@ VSCO's visual system reads as a monochrome photography gallery: a near-pure blac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | 1.1px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 24px | 1.29 | -1.2px | `--text-subheading` |
-| heading-sm | 29px | 1.2 | -1.45px | `--text-heading-sm` |
-| heading | 36px | 1.14 | -1.8px | `--text-heading` |
-| heading-lg | 54px | 1.08 | -2.7px | `--text-heading-lg` |
-| display | 89px | 0.95 | -4.45px | `--text-display` |
-| display-xl | 98px | 0.93 | -4.9px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | 1.1px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 24px | 1.29 | -1.2px | `--text-subheading` |
+| heading-sm | — | — | 29px | 1.2 | -1.45px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.14 | -1.8px | `--text-heading` |
+| heading-lg | — | — | 54px | 1.08 | -2.7px | `--text-heading-lg` |
+| display | — | — | 89px | 0.95 | -4.45px | `--text-display` |
+| display-xl | — | — | 98px | 0.93 | -4.9px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -241,6 +243,7 @@ Max-width 1280px centered for content blocks, with full-bleed photography bands 
   --tracking-caption: 1.1px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.29;
   --tracking-subheading: -1.2px;
@@ -329,6 +332,7 @@ Max-width 1280px centered for content blocks, with full-bleed photography bands 
   --tracking-caption: 1.1px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.29;
   --tracking-subheading: -1.2px;

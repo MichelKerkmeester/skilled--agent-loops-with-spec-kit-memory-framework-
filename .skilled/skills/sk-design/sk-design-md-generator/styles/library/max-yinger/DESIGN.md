@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Yinger's personal site operates as a midnight engineer's terminal: a near-black canvas with warm bone-white type, a single hero 3D artifact floating in negative space, and text pushed aggressively to the edges of the viewport. The system is brutally compact — 4px gaps, 12px labels, 80px displays — creating a cockpit density where every pixel is load-bearing. Color is nearly absent: one warm off-white does all the work, with a whisper of pink-coral bleeding from the 3D rendering as the only chromatic punctuation. Typography is the personality: a chunky custom display face for the masthead and time, a monospaced technical face for telemetry-style labels, and a contrast face for readable prose.
 
 ## Tokens — Colors
@@ -40,12 +42,12 @@ Yinger's personal site operates as a midnight engineer's terminal: a near-black 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 15 | -0.6px | `--text-caption` |
-| body | 16px | 20 | — | `--text-body` |
-| subheading | 30px | 34 | — | `--text-subheading` |
-| display | 80px | 56 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 15 | -0.6px | `--text-caption` |
+| body | — | — | 16px | 20 | 0px | `--text-body` |
+| subheading | — | — | 30px | 34 | 0px | `--text-subheading` |
+| display | — | — | 80px | 56 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -209,10 +211,13 @@ Full-bleed edge-to-edge layout with no max-width container. Content is distribut
   --tracking-caption: -0.6px;
   --text-body: 16px;
   --leading-body: 20;
+  --tracking-body: 0px;
   --text-subheading: 30px;
   --leading-subheading: 34;
+  --tracking-subheading: 0px;
   --text-display: 80px;
   --leading-display: 56;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -267,10 +272,13 @@ Full-bleed edge-to-edge layout with no max-width container. Content is distribut
   --tracking-caption: -0.6px;
   --text-body: 16px;
   --leading-body: 20;
+  --tracking-body: 0px;
   --text-subheading: 30px;
   --leading-subheading: 34;
+  --tracking-subheading: 0px;
   --text-display: 80px;
   --leading-display: 56;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

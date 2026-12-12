@@ -19,6 +19,7 @@
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 2.3;
+  --tracking-caption: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.69;
   --tracking-body-lg: 0.048px;

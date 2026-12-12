@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sigma's site reads like a museum exhibition catalog for precision optical instruments — entirely weight-400 typography, vast whitespace, and a single vivid cobalt-blue accent that punctuates an otherwise purely monochrome experience. Product photography dominates at near-full-bleed scale, shot against dark studio gradients that let matte-black lens bodies dissolve into shadow and re-emerge as sculptural objects. The editorial restraint — centered serif headlines, tiny all-caps section labels, text-only CTAs — signals confidence through quietness, with the single blue button (#0048ff) functioning as the only raised voice in an otherwise whispered conversation. Sharp corners, no shadows, no gradients, no decorative motion: every screen is a frame around a piece of glass and metal.
 
 ## Tokens — Colors
@@ -65,11 +67,11 @@ Sigma's site reads like a museum exhibition catalog for precision optical instru
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| heading-sm | 24px | 1.25 | — | `--text-heading-sm` |
-| heading | 48px | 1.25 | -0.3px | `--text-heading` |
-| display | 88px | 1.1 | -0.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| heading-sm | — | — | 24px | 1.25 | 0px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.25 | -0.3px | `--text-heading` |
+| display | — | — | 88px | 1.1 | -0.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -277,6 +279,7 @@ The page is a vertical sequence of full-bleed product vignettes separated by nar
   /* Typography — Scale */
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.25;
+  --tracking-heading-sm: 0px;
   --text-heading: 48px;
   --leading-heading: 1.25;
   --tracking-heading: -0.3px;
@@ -351,6 +354,7 @@ The page is a vertical sequence of full-bleed product vignettes separated by nar
   /* Typography — Scale */
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.25;
+  --tracking-heading-sm: 0px;
   --text-heading: 48px;
   --leading-heading: 1.25;
   --tracking-heading: -0.3px;

@@ -64,7 +64,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -74,7 +75,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -84,7 +86,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -94,7 +97,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -104,7 +108,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -114,7 +119,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -124,7 +130,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -134,7 +141,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.88
+        "lineHeight": 1.88,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -144,7 +152,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -154,7 +163,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -164,7 +174,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -174,7 +185,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.78
+        "lineHeight": 1.78,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -184,7 +196,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -194,7 +207,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -204,7 +218,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.9
+        "lineHeight": 1.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -214,7 +229,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 20px"
@@ -224,7 +240,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 20px"
@@ -234,7 +251,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-6 at 20px"
@@ -244,7 +262,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.8
+        "lineHeight": 1.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-7 at 20px"
@@ -254,7 +273,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-8 at 20px"
@@ -264,7 +284,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "48px",
         "fontWeight": 700,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -274,7 +295,8 @@
         "fontFamily": "Gilroy",
         "fontSize": "56px",
         "fontWeight": 700,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 56px"

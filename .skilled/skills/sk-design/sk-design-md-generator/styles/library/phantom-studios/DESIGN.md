@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Phantom Studios operates as a near-totalist dark canvas: a single black field with one centered white text mark and a thin green horizon line anchoring the bottom of the viewport. The aesthetic is terminal-meets-poster — almost no chrome, no images, no navigation visible in the fold, just type on void with one signal color doing all the work. Typography is split between a geometric workhorse (Helvetica Now) for UI and display, and a tiny monospace face (ballinger-mono) for metadata, taglines, and trademark marks — the pairing reads as coded rather than designed. Everything is uppercase, everything is small, and the green line acts as a system indicator or cursor rather than decoration. The page makes you look harder than usual because there is almost nothing to look at; restraint is the product.
 
 ## Tokens — Colors
@@ -33,14 +35,14 @@ Phantom Studios operates as a near-totalist dark canvas: a single black field wi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.1 | — | `--text-caption` |
-| body | 16px | 1.2 | — | `--text-body` |
-| subheading | 18px | 1.2 | — | `--text-subheading` |
-| heading | 22px | 1.2 | — | `--text-heading` |
-| heading-lg | 24px | 1.2 | — | `--text-heading-lg` |
-| display | 56px | 0.93 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.1 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.2 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.2 | 0px | `--text-subheading` |
+| heading | — | — | 22px | 1.2 | 0px | `--text-heading` |
+| heading-lg | — | — | 24px | 1.2 | 0px | `--text-heading-lg` |
+| display | — | — | 56px | 0.93 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -205,16 +207,22 @@ Phantom Studios treats the page as a terminal screen, not a website. There is no
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.1;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading: 22px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 24px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 56px;
   --leading-display: 0.93;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -268,16 +276,22 @@ Phantom Studios treats the page as a terminal screen, not a website. There is no
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.1;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading: 22px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 24px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 56px;
   --leading-display: 0.93;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

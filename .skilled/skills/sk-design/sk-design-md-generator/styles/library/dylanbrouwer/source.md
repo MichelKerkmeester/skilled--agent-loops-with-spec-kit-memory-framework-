@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Brutalist type foundry at dusk"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/d8f02b48-e00c-4c90-bb58-cdbd4e90af4e.jpg)
 - **Style UUID:** `b1e82907-d1cf-46cd-8ae7-3561c5b15fd0`
-- **Captured:** 2026-07-18T06:24:24.679Z
+- **Captured:** 2026-12-12T07:39:51.514Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `dylanbrouwer-canonical.json`

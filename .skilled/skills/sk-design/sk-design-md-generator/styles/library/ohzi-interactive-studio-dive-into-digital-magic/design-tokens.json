@@ -39,7 +39,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "14px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.071em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -49,7 +50,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -59,7 +61,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -69,7 +72,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.125em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -79,7 +83,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.188em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -89,7 +94,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "17px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.118em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -99,7 +105,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.111em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -109,7 +116,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "19px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -119,7 +127,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "23px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.087em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 23px"
@@ -129,7 +138,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -139,7 +149,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "30px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.067em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -149,7 +160,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -159,7 +171,8 @@
         "fontFamily": "Unbounded",
         "fontSize": "38px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.132em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Anna Jóna speaks in a hushed, single-color voice: a blush-pink canvas washed warm and soft, with one vivid coral-red doing all the talking for type, icons, and accents. The page reads like a folded letter — generous whitespace, oversized display headings in a custom condensed serif, and angled full-bleed image cuts that bleed warm interior photography into the pink field. Every interface element is weightless: no shadows, no cards with elevation, no border treatments. Structure comes from typography scale and spatial rhythm alone, with large rounded shapes (90px) and a single pill button (300px) as the only geometric gestures. The mood is intimate, editorial, and slightly melancholic — a closing tribute rendered as quiet visual poetry.
 
 ## Tokens — Colors
@@ -41,14 +43,14 @@ Anna Jóna speaks in a hushed, single-color voice: a blush-pink canvas washed wa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 18px | 1.5 | — | `--text-body` |
-| body-lg | 25px | 1.5 | — | `--text-body-lg` |
-| heading-sm | 28px | 1.17 | -0.56px | `--text-heading-sm` |
-| heading | 39px | 1.14 | -0.78px | `--text-heading` |
-| heading-lg | 49px | 1.11 | -0.98px | `--text-heading-lg` |
-| display | 70px | 1.06 | -1.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 18px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 25px | 1.5 | 0px | `--text-body-lg` |
+| heading-sm | — | — | 28px | 1.17 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 39px | 1.14 | -0.78px | `--text-heading` |
+| heading-lg | — | — | 49px | 1.11 | -0.98px | `--text-heading-lg` |
+| display | — | — | 70px | 1.06 | -1.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -221,8 +223,10 @@ Max-width ~1200px centered for text columns, but images break full-bleed. The pa
   /* Typography — Scale */
   --text-body: 18px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 25px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-heading-sm: 28px;
   --leading-heading-sm: 1.17;
   --tracking-heading-sm: -0.56px;
@@ -296,8 +300,10 @@ Max-width ~1200px centered for text columns, but images break full-bleed. The pa
   /* Typography — Scale */
   --text-body: 18px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 25px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-heading-sm: 28px;
   --leading-heading-sm: 1.17;
   --tracking-heading-sm: -0.56px;

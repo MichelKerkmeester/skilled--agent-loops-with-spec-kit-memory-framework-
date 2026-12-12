@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Drive Capital's Summer Drive is an editorial event-poster system built on a warm cream canvas and a single electric blue accent. The type pairing is the soul: a hairline didone serif (Editorial New at weight 100) delivers monumental headlines at 77–120px, while a low-weight grotesk (Founders Grotesk 300/400) handles everything else with quiet confidence. Tracking is uniformly tight at -0.02em, giving even body text a compressed, magazine-grade feel. Surfaces are flat — no shadows, no gradients — with hairline gray (#e2e8f0) dividers doing the structural work. Buttons are 60px-radius pills, always outlined in blue, never filled. The overall rhythm is generous: 144px page margins, 150px section padding, with body copy in a narrow column. The result reads like a printed invite dropped into a browser — warm, confident, and deliberately minimal.
 
 ## Tokens — Colors
@@ -36,16 +38,16 @@ Drive Capital's Summer Drive is an editorial event-poster system built on a warm
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.5 | -0.32px | `--text-body-sm` |
-| body | 18px | 1.5 | -0.36px | `--text-body` |
-| body-lg | 21px | 1.5 | -0.42px | `--text-body-lg` |
-| subheading | 28px | 1.2 | -0.56px | `--text-subheading` |
-| heading-sm | 38px | 1.2 | -0.76px | `--text-heading-sm` |
-| heading | 62px | 1 | -1.24px | `--text-heading` |
-| heading-lg | 77px | 0.95 | -1.54px | `--text-heading-lg` |
-| display | 120px | 0.95 | -2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.5 | -0.32px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.36px | `--text-body` |
+| body-lg | — | — | 21px | 1.5 | -0.42px | `--text-body-lg` |
+| subheading | — | — | 28px | 1.2 | -0.56px | `--text-subheading` |
+| heading-sm | — | — | 38px | 1.2 | -0.76px | `--text-heading-sm` |
+| heading | — | — | 62px | 1 | -1.24px | `--text-heading` |
+| heading-lg | — | — | 77px | 0.95 | -1.54px | `--text-heading-lg` |
+| display | — | — | 120px | 0.95 | -2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

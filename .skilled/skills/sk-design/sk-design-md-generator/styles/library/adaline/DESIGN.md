@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Adaline operates as a naturalist's field journal beside a developer terminal: warm linen canvas, sage-green annotations, and a single literary serif headline anchoring the top of the page. Color is used sparingly and organically — dark forest ink carries body text and CTA fills, while muted sage, teal, and crimson appear as specimen-card backgrounds and category labels rather than as flat accent washes. The type system pairs a neo-grotesque workhorse (Akkurat) with a whisper-light editorial serif (Newsreader) and a tracked monospace (Fragment Mono) that acts as field-note tagging across badges, buttons, and inline labels. Surfaces are flat with hairline borders instead of shadows; photography appears as full-bleed landscape plates between content sections, turning the page into a sequence of specimen sheets rather than dashboard panels.
 
 ## Tokens — Colors
@@ -83,16 +85,16 @@ Adaline operates as a naturalist's field journal beside a developer terminal: wa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| tag | 11px | 1.33 | 0.22px | `--text-tag` |
-| caption | 14px | 1.29 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.24px | `--text-body-sm` |
-| subheading | 18px | 1.44 | — | `--text-subheading` |
-| heading-sm | 26px | 1 | -0.52px | `--text-heading-sm` |
-| heading | 30px | 1.16 | -0.6px | `--text-heading` |
-| heading-lg | 53px | 1.21 | -2.12px | `--text-heading-lg` |
-| display | 108px | 0.98 | -3.46px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| tag | — | — | 11px | 1.33 | 0.22px | `--text-tag` |
+| caption | — | — | 14px | 1.29 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.24px | `--text-body-sm` |
+| subheading | — | — | 18px | 1.44 | — | `--text-subheading` |
+| heading-sm | — | — | 26px | 1 | -0.52px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.16 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 53px | 1.21 | -2.12px | `--text-heading-lg` |
+| display | — | — | 108px | 0.98 | -3.46px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

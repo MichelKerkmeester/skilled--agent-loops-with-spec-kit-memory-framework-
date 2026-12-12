@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Charlie Le Maignan's portfolio is a brutalist editorial canvas: pure black void as the page, oversized white type as the only architecture, and one punishing red slab that detonates against the monochrome. The visual language is a collision of a custom sliced display face (Brasparz) at absurd scale against a restrained neo-grotesque (NeueHaas) doing the quiet labor. Everything is allowed to be massive — line-height compressed to 0.70, letter-spacing driven to -0.079em — so type bleeds across the viewport rather than sitting inside it. The single red hero block functions as the only color punctuation in the entire system; everything else stays achromatic. Surfaces are flat with no elevation, no gradients, no decorative shadow — the design communicates through scale, contrast, and a single chromatic detonation.
 
 ## Tokens — Colors
@@ -44,12 +46,12 @@ Charlie Le Maignan's portfolio is a brutalist editorial canvas: pure black void 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 19px | 1.32 | — | `--text-body-sm` |
-| subheading | 40px | 1.08 | — | `--text-subheading` |
-| display | 145px | 0.7 | -29px | `--text-display` |
-| display-xl | 360px | 0.7 | -28.4px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 19px | 1.32 | 0px | `--text-body-sm` |
+| subheading | — | — | 40px | 1.08 | 0px | `--text-subheading` |
+| display | — | — | 145px | 0.7 | -29px | `--text-display` |
+| display-xl | — | — | 360px | 0.7 | -28.4px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -219,8 +221,10 @@ The system's core tension is between Brasparz (maximalist, architectural, scream
   /* Typography — Scale */
   --text-body-sm: 19px;
   --leading-body-sm: 1.32;
+  --tracking-body-sm: 0px;
   --text-subheading: 40px;
   --leading-subheading: 1.08;
+  --tracking-subheading: 0px;
   --text-display: 145px;
   --leading-display: 0.7;
   --tracking-display: -29px;
@@ -281,8 +285,10 @@ The system's core tension is between Brasparz (maximalist, architectural, scream
   /* Typography — Scale */
   --text-body-sm: 19px;
   --leading-body-sm: 1.32;
+  --tracking-body-sm: 0px;
   --text-subheading: 40px;
   --leading-subheading: 1.08;
+  --tracking-subheading: 0px;
   --text-display: 145px;
   --leading-display: 0.7;
   --tracking-display: -29px;

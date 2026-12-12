@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pentagram's interface behaves like a curated gallery catalog: pure achromatic canvas where the only color that appears is the work itself. Every structural decision is typographic — no icons, no badges, no filled buttons, no decorative chrome. The site alternates between white and near-black bands with massive compressed type, then presents projects as oversized solid blocks that read as color swatches before resolving into actual work. Navigation is a single row of text links. Cards are borderless or hairline-bordered. The system earns its authority through restraint: the same tight tracking and modest weights across every role, so a 52px display heading feels as composed as 13px caption text.
 
 ## Tokens — Colors
@@ -32,14 +34,14 @@ Pentagram's interface behaves like a curated gallery catalog: pure achromatic ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.25 | -0.13px | `--text-caption` |
-| body-sm | 16px | 1.32 | -0.16px | `--text-body-sm` |
-| subheading | 19px | 1.2 | -0.19px | `--text-subheading` |
-| heading-sm | 27px | 1.19 | -0.54px | `--text-heading-sm` |
-| heading | 32px | 1.05 | -0.64px | `--text-heading` |
-| display | 52px | 1 | -1.04px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.25 | -0.13px | `--text-caption` |
+| body-sm | — | — | 16px | 1.32 | -0.16px | `--text-body-sm` |
+| subheading | — | — | 19px | 1.2 | -0.19px | `--text-subheading` |
+| heading-sm | — | — | 27px | 1.19 | -0.54px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.05 | -0.64px | `--text-heading` |
+| display | — | — | 52px | 1 | -1.04px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

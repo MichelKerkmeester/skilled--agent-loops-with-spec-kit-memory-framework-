@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Champions4good is a dark-first club poster: deep plum canvas, one screaming lavender accent, and ultra-condensed display type that fills the screen like a vintage sports broadside. The visual hierarchy is brutally simple — everything chromatic is lavender-pink (#e894ff) against the plum ground, and supporting accents (mint, amber) appear as small functional punctuation rather than competing for attention. Body sections break to white canvas with the same condensed display type rendered in dense black, creating a high-contrast section rhythm. The type attitude is anti-restraint: Druk Condensed at 200-300px with tight tracking and tight line-height pushes the display copy to the edges of its container, while Neue Montreal handles UI chrome at human sizes. Components are minimal — pill toggles, a single filled lavender button, sparse navigation — letting the typography and the plum-to-white contrast do the work.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ Champions4good is a dark-first club poster: deep plum canvas, one screaming lave
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.43 | -0.22px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.22px | `--text-body-sm` |
-| subheading | 24px | 1 | 0.05px | `--text-subheading` |
-| heading-sm | 32px | 0.85 | 0.05px | `--text-heading-sm` |
-| heading | 58px | 1.1 | -0.22px | `--text-heading` |
-| display | 187px | 0.85 | 0.05px | `--text-display` |
-| display-xl | 317px | 0.78 | 0.05px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.43 | -0.22px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.22px | `--text-body-sm` |
+| subheading | — | — | 24px | 1 | 0.05px | `--text-subheading` |
+| heading-sm | — | — | 32px | 0.85 | 0.05px | `--text-heading-sm` |
+| heading | — | — | 58px | 1.1 | -0.22px | `--text-heading` |
+| display | — | — | 187px | 0.85 | 0.05px | `--text-display` |
+| display-xl | — | — | 317px | 0.78 | 0.05px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

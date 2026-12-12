@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"open meadow in morning light"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/3469c5b5-a723-497d-ad85-382c1986e82d.jpg)
 - **Style UUID:** `4a248569-2b5a-4416-bb2a-c78890218b9f`
-- **Captured:** 2026-07-18T07:47:48.218Z
+- **Captured:** 2026-12-12T08:23:31.811Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `zipline-canonical.json`

@@ -74,7 +74,8 @@
         "fontFamily": "Helvetica",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -84,7 +85,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -94,7 +96,8 @@
         "fontFamily": "Helvetica",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -104,7 +107,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -114,7 +118,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -124,7 +129,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -134,7 +140,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -144,7 +151,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -154,7 +162,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "46px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 46px"
@@ -164,7 +173,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "62px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 62px"
@@ -174,7 +184,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"
@@ -184,7 +195,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "121px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.035em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 121px"
@@ -194,7 +206,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "205px",
         "fontWeight": 400,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 205px"
@@ -204,7 +217,8 @@
         "fontFamily": "Helvetica",
         "fontSize": "224px",
         "fontWeight": 400,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 224px"
@@ -214,7 +228,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "224px",
         "fontWeight": 400,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 224px"
@@ -224,7 +239,8 @@
         "fontFamily": "Instagram Sans",
         "fontSize": "389px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 389px"
@@ -234,7 +250,8 @@
         "fontFamily": "Instagram Sans Headline",
         "fontSize": "468px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 468px"

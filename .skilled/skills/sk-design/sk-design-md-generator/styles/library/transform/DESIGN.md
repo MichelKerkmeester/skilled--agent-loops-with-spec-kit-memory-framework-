@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Transform uses a theatrical broadside language: a warm blush cream canvas carries the entire site while oversized geometric headlines shout in heavy Walsheim weights. The palette is intentionally limited to three loud accents — spotlight magenta, festival violet, and stage orange — deployed like a punk poster printer's ink set, each one earning its place on a flat, unshadowed surface. Depth comes from full-bleed color blocking, not elevation, so sections read like clipped broadsheets stacked on warm paper. Components are weighty and rectangular; only links and a few interactive chips receive the 50px pill radius, making them feel like stickers pressed onto the page. Typography does the emotional work: weight 700–900 at 56–80px carries theatrical volume, while tight -0.02em tracking keeps the heavy forms from sprawling.
 
 ## Tokens — Colors
@@ -30,15 +32,15 @@ Transform uses a theatrical broadside language: a warm blush cream canvas carrie
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.45 | -0.32px | `--text-body-sm` |
-| body | 18px | 1.45 | -0.36px | `--text-body` |
-| subheading | 22px | 1.38 | -0.44px | `--text-subheading` |
-| heading-sm | 24px | 1.38 | -0.48px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -0.8px | `--text-heading` |
-| heading-lg | 56px | 1.1 | -1.12px | `--text-heading-lg` |
-| display | 80px | 1 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.45 | -0.32px | `--text-body-sm` |
+| body | — | — | 18px | 1.45 | -0.36px | `--text-body` |
+| subheading | — | — | 22px | 1.38 | -0.44px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.38 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.1 | -1.12px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

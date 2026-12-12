@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Album Colors is a color-first editorial canvas: the entire viewport is a single saturated wash that changes on refresh, and everything else — type, images, UI — defers to it. The design language is brutally minimal: one custom geometric sans (Helvetica LT Pro) in a single weight, set at extraordinary sizes with aggressively tight leading, producing headline blocks that read as solid shapes rather than text. Color is the product, the navigation, and the identity — the only chrome is a small record-button icon in the corner and a rotated label urging the viewer to refresh. Album covers float on the colored field as unframed tiles; the page is closer to a poster than a website.
 
 ## Tokens — Colors
@@ -40,12 +42,12 @@ Album Colors is a color-first editorial canvas: the entire viewport is a single 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.6 | -0.8px | `--text-caption` |
-| subheading | 21px | 1.2 | -1.05px | `--text-subheading` |
-| heading | 75px | 0.8 | -3.75px | `--text-heading` |
-| display | 137px | 0.79 | -6.85px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.6 | -0.8px | `--text-caption` |
+| subheading | — | — | 21px | 1.2 | -1.05px | `--text-subheading` |
+| heading | — | — | 75px | 0.8 | -3.75px | `--text-heading` |
+| display | — | — | 137px | 0.79 | -6.85px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

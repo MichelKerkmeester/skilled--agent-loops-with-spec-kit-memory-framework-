@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Evernote is a warm-paper productivity workspace: a cream canvas (#f9f6f2) replaces the typical white SaaS background, giving every screen the feel of a sunlit notebook page. The interface stays nearly monochrome — charcoal text, white elevated cards, hairline gray borders — with one vivid lime green (#94e130) acting as the singular energy accent for CTAs, icons, and highlights. Display headlines use Figtree at 300 weight with tight tracking, reading as editorial and airy rather than corporate. The visual rhythm is calm: centered hero stacks, generous section gaps, card carousels with small colored category squares, and a single dark contrast band (black with organic gradient blobs) that breaks the cream monotony for high-energy moments.
 
 ## Tokens — Colors
@@ -41,16 +43,16 @@ Evernote is a warm-paper productivity workspace: a cream canvas (#f9f6f2) replac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.48px | `--text-body` |
-| subheading | 20px | 1.4 | -0.6px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.72px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -2px | `--text-heading` |
-| heading-lg | 50px | 1.1 | -2.5px | `--text-heading-lg` |
-| display | 72px | 1 | -3.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.48px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -2px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.1 | -2.5px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -3.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -69,7 +69,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -79,7 +80,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -89,7 +91,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -99,7 +102,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -109,7 +113,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -119,7 +124,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -129,7 +135,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -139,7 +146,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -149,7 +157,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 2.64
+        "lineHeight": 2.64,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -159,7 +168,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -169,7 +179,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.88
+        "lineHeight": 1.88,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -179,7 +190,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -189,7 +201,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -199,7 +212,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -209,7 +223,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -219,7 +234,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -229,7 +245,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "23px",
         "fontWeight": 700,
-        "lineHeight": 1.28
+        "lineHeight": 1.28,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 23px"
@@ -239,7 +256,8 @@
         "fontFamily": "Gt Standard L",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -249,7 +267,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "30px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -259,7 +278,8 @@
         "fontFamily": "Gt Standard L",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -269,7 +289,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "40px",
         "fontWeight": 700,
-        "lineHeight": 0.75
+        "lineHeight": 0.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -279,7 +300,8 @@
         "fontFamily": "Gt Standard S",
         "fontSize": "50px",
         "fontWeight": 400,
-        "lineHeight": 0.6
+        "lineHeight": 0.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 50px"
@@ -289,7 +311,8 @@
         "fontFamily": "Gt Standard L",
         "fontSize": "56px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 56px"
@@ -299,7 +322,8 @@
         "fontFamily": "Gt Standard L",
         "fontSize": "120px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 120px"

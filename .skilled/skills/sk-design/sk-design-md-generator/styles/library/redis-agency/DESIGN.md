@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Redis Agency is a darkroom editorial system: a pitch-black canvas where massive Times New Roman display type and a single warm coral accent do all the talking. The visual language borrows from fashion magazine spreads and surrealist art direction — surreal food photography, organic green botanical forms, oversized serif headlines that feel cropped and overlapping rather than neatly typeset. Body and UI copy sit in a clean humanist sans (Suisse Intl) at modest sizes, which makes the display serif feel even more theatrical. The page stays nearly monochrome — black canvas, white type, a mid-gray for secondary text and hairline borders, and a coral red (#eb516d) that acts like a single brushstroke across an otherwise austere composition. Components are minimal: pill-shaped buttons, hairline borders, generous whitespace. Everything feels curated rather than generated — this is brand craft, not a SaaS dashboard.
 
 ## Tokens — Colors
@@ -42,14 +44,14 @@ Redis Agency is a darkroom editorial system: a pitch-black canvas where massive 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | — | `--text-caption` |
-| body | 16px | 1.4 | -0.13px | `--text-body` |
-| subheading | 18px | 1.2 | -0.14px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.19px | `--text-heading-sm` |
-| heading | 36px | 1.16 | -0.29px | `--text-heading` |
-| display | 90px | 0.82 | -0.9px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | Editorial New | — | 14px | 1.2 | 0px | `--text-caption` |
+| body | Suisse Intl WebM | — | 16px | 1.4 | -0.13px | `--text-body` |
+| subheading | Suisse Intl WebM | — | 18px | 1.2 | -0.14px | `--text-subheading` |
+| heading-sm | Suisse Intl WebM | — | 24px | 1.2 | -0.19px | `--text-heading-sm` |
+| heading | Suisse Intl WebM | — | 36px | 1.16 | -0.29px | `--text-heading` |
+| display | Times New Roman | — | 90px | 0.82 | -0.9px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -252,6 +254,7 @@ The system has exactly one chromatic color: #eb516d Radish Bloom. It must remain
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
   --tracking-body: -0.13px;
@@ -332,6 +335,7 @@ The system has exactly one chromatic color: #eb516d Radish Bloom. It must remain
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
   --tracking-body: -0.13px;

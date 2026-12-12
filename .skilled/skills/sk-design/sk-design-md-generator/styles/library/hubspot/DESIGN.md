@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 HubSpot's design system is a warm, editorial enterprise aesthetic built on cream-paper canvases rather than stark white. A single vivid orange (#ff4800) serves as the sole chromatic accent — appearing in CTAs, icons, the logo sprocket, and even the period punctuation on the hero headline — while everything else stays in a carefully graded neutral scale from off-white to near-black. Typography pairs a custom sans (HubSpot Sans) for UI and body with a custom serif (HubSpot Serif) for headlines, a deliberate choice that signals editorial confidence over typical SaaS utility. Cards float on warm parchment with soft 16px corners and hairline borders rather than heavy shadows, and generous vertical breathing room between sections gives the whole site a calm, unhurried rhythm. The 2% colorfulness score is structural: orange is never decorative chrome, it's functional punctuation that always means "act here" or "this is HubSpot."
 
 ## Tokens — Colors
@@ -46,17 +48,17 @@ HubSpot's design system is a warm, editorial enterprise aesthetic built on cream
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | — | `--text-caption` |
-| body-sm | 14px | 1.57 | — | `--text-body-sm` |
-| body | 16px | 1.56 | — | `--text-body` |
-| subheading | 18px | 1.67 | — | `--text-subheading` |
-| heading-sm | 22px | 1.45 | — | `--text-heading-sm` |
-| heading | 24px | 1.42 | — | `--text-heading` |
-| heading-lg | 40px | 1.15 | — | `--text-heading-lg` |
-| heading-xl | 48px | 1.1 | — | `--text-heading-xl` |
-| display | 80px | 1.19 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.56 | — | `--text-body` |
+| subheading | — | — | 18px | 1.67 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.45 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.42 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.15 | — | `--text-heading-lg` |
+| heading-xl | — | — | 48px | 1.1 | — | `--text-heading-xl` |
+| display | — | — | 80px | 1.19 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

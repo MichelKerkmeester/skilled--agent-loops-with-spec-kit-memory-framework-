@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pangram Pangram Foundry is a type foundry that lets the typefaces speak: an editorial canvas of near-pure grayscale, with one saturated orange-red acting as a hot accent. Hero sections are full-bleed photographic plates with massive display type overlaid in white — the type IS the product, so the UI recedes. Surfaces stay quiet (#fafafa and #ededed), borders are hairline black at 1px, and the only chromatic punctuation is the single #ff2f00 accent used for status badges, icons, and tag chrome. Components are lightweight: pill-shaped controls, ghost buttons, soft card containers, and almost no elevation. The overall effect is a curatorial print catalogue translated to screen — restrained, confident, type-first.
 
 ## Tokens — Colors
@@ -119,17 +121,17 @@ Pangram Pangram Foundry is a type foundry that lets the typefaces speak: an edit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | — | `--text-caption` |
-| body-sm | 14px | 1.3 | — | `--text-body-sm` |
-| body | 16px | 1.2 | — | `--text-body` |
-| subheading | 18px | 1.2 | — | `--text-subheading` |
-| heading-sm | 22px | 1.17 | — | `--text-heading-sm` |
-| heading | 36px | 1.17 | — | `--text-heading` |
-| heading-lg | 48px | 1.1 | — | `--text-heading-lg` |
-| display | 121px | 1 | — | `--text-display` |
-| display-xl | 145px | 1 | — | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.2 | — | `--text-body` |
+| subheading | — | — | 18px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.17 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.17 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | — | `--text-heading-lg` |
+| display | — | — | 121px | 1 | — | `--text-display` |
+| display-xl | — | — | 145px | 1 | — | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ProtoPie uses a sunlit prototyping-workshop language: a white canvas, near-black ink, and one confident violet that functions as the only chromatic voice in the system. Display type is set in Gilroy at generous sizes (48–62px) with weight 700, giving headlines a friendly, designer-made feel rather than a corporate one. The interface stays predominantly monochrome; violet appears as functional accent on buttons, links, icons, and active states, never as decorative tint. Components feel like tools in a studio tray: 16px card radius, 12px button radius, pill-shaped tags, and a single near-imperceptible shadow that lifts without announcing itself. Backgrounds are white with whisper-soft radial gradient washes in pastel teal and lavender, creating depth that never competes with content.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ ProtoPie uses a sunlit prototyping-workshop language: a white canvas, near-black
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.56 | — | `--text-body` |
-| subheading | 20px | 1.45 | — | `--text-subheading` |
-| heading-sm | 24px | 1.4 | — | `--text-heading-sm` |
-| heading | 28px | 1.33 | — | `--text-heading` |
-| heading-lg | 48px | 1.29 | — | `--text-heading-lg` |
-| display | 62px | 1.16 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.56 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.45 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | 0px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.33 | 0px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.29 | 0px | `--text-heading-lg` |
+| display | — | — | 62px | 1.16 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -282,20 +284,28 @@ Marketing-site structure, max-width 1200px centered with 24–40px outer padding
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.56;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.45;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.4;
+  --tracking-heading-sm: 0px;
   --text-heading: 28px;
   --leading-heading: 1.33;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.29;
+  --tracking-heading-lg: 0px;
   --text-display: 62px;
   --leading-display: 1.16;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -379,20 +389,28 @@ Marketing-site structure, max-width 1200px centered with 24–40px outer padding
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.56;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.45;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.4;
+  --tracking-heading-sm: 0px;
   --text-heading: 28px;
   --leading-heading: 1.33;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.29;
+  --tracking-heading-lg: 0px;
   --text-display: 62px;
   --leading-display: 1.16;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

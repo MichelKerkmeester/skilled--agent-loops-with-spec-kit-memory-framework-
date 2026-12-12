@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Luro operates as a dark cinematic showcase where the product floats on near-obsidian canvas and every card emits a hot crimson halo. The signature isn't a surface color — it's a shadow: a wide pink plasma glow that lifts cards off the void and makes the UI feel like neon signage in a dark room. Typography is geometric and tightly tracked in Graphik, with negative letter-spacing pulling the large display headlines into a single dense block. Layout is spacious and centered, with a product screenshot hero above a 4-up media grid, then alternating feature blocks. The visual economy is extreme: a few card variants, a pill button, and one consistent glow shadow do all the work.
 
 ## Tokens — Colors
@@ -39,17 +41,17 @@ Luro operates as a dark cinematic showcase where the product floats on near-obsi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | -0.012px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.012px | `--text-body-sm` |
-| body | 18px | 1.5 | -0.012px | `--text-body` |
-| subheading | 28px | 1.3 | -0.021px | `--text-subheading` |
-| heading-sm | 34px | 1.25 | -0.021px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -0.025px | `--text-heading` |
-| heading-lg | 51px | 1.2 | -0.032px | `--text-heading-lg` |
-| display | 62px | 1.1 | -0.038px | `--text-display` |
-| display-lg | 104px | 0.95 | -0.046px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | -0.012px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.012px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.012px | `--text-body` |
+| subheading | — | — | 28px | 1.3 | -0.021px | `--text-subheading` |
+| heading-sm | — | — | 34px | 1.25 | -0.021px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -0.025px | `--text-heading` |
+| heading-lg | — | — | 51px | 1.2 | -0.032px | `--text-heading-lg` |
+| display | — | — | 62px | 1.1 | -0.038px | `--text-display` |
+| display-lg | — | — | 104px | 0.95 | -0.046px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

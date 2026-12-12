@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apple's product page language is a luminous white gallery: every pixel of chrome is stripped away so the photographed product and one bold typographic statement own the screen. Headlines in SF Pro Display at 64–96px do nearly all of the work, set in near-black (#1d1d1f) with selectively tinted words — a green verb for one emotion, a blue verb for another — that turn the headline itself into a micro-product story. Surfaces are paper-flat: no shadows, no gradients, no decorative borders, only hairline rules and generous whitespace. Interaction is reduced to two button archetypes — a blue pill (#0071e3) for the purchase moment and a subtle neutral pill (#e2e2e5) for everything else — surrounded by a sea of 28px-rounded cards that float on a #f5f5f7 canvas. The whole system is engineered to feel weightless, confident, and barely-designed: the brand is the product, and the design system is the silence around it.
 
 ## Tokens — Colors
@@ -48,16 +50,16 @@ Apple's product page language is a luminous white gallery: every pixel of chrome
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.036px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.14px | `--text-body-sm` |
-| body | 17px | 1.47 | -0.272px | `--text-body` |
-| subheading | 21px | 1.33 | 0.231px | `--text-subheading` |
-| heading-sm | 28px | 1.14 | -0.252px | `--text-heading-sm` |
-| heading | 39px | 1.07 | -0.351px | `--text-heading` |
-| heading-lg | 64px | 1.06 | -0.96px | `--text-heading-lg` |
-| display | 96px | 1.04 | -1.824px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.036px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.14px | `--text-body-sm` |
+| body | — | — | 17px | 1.47 | -0.272px | `--text-body` |
+| subheading | — | — | 21px | 1.33 | 0.231px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.14 | -0.252px | `--text-heading-sm` |
+| heading | — | — | 39px | 1.07 | -0.351px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.06 | -0.96px | `--text-heading-lg` |
+| display | — | — | 96px | 1.04 | -1.824px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

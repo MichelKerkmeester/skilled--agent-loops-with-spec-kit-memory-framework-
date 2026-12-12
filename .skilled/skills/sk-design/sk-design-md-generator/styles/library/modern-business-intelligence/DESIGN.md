@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mode uses a botanical-editorial language: a pale sage canvas (#eef2e3) replaces the usual sterile SaaS white, and a single chartreuse accent (#c8f169) punctuates actions with a sharp, almost fluorescent pop. The headline font is a custom serif (Grenette) at 56–96px with aggressive negative tracking — the words feel pulled tight, almost condensed, and they read like a magazine cover rather than a dashboard. Depth comes from a three-layer color stack (sage → forest green → chartreuse) rather than shadows; surfaces sit flat against each other and rely on hue contrast for hierarchy. Interactive elements use small 4px corner radii while cards and large surfaces use 16px, creating a consistent geometric vocabulary. The mood is confident, warm, and intellectual — BI without the corporate coldness.
 
 ## Tokens — Colors
@@ -51,16 +53,16 @@ Mode uses a botanical-editorial language: a pale sage canvas (#eef2e3) replaces 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.72px | `--text-caption` |
-| body-sm | 14px | 1.3 | — | `--text-body-sm` |
-| body | 16px | 1.3 | — | `--text-body` |
-| subheading | 18px | 1.44 | — | `--text-subheading` |
-| heading-sm | 22px | 1.2 | — | `--text-heading-sm` |
-| heading | 36px | 1.1 | -0.72px | `--text-heading` |
-| heading-lg | 56px | 1.1 | -1.68px | `--text-heading-lg` |
-| display | 96px | 0.9 | -2.98px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.72px | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.3 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.44 | 0px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | 0px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.1 | -0.72px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.1 | -1.68px | `--text-heading-lg` |
+| display | — | — | 96px | 0.9 | -2.98px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -270,12 +272,16 @@ Max-width 1200px centered content within a full-bleed sage canvas. The hero is a
   --tracking-caption: 0.72px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.3;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.3;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.44;
+  --tracking-subheading: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.2;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1.1;
   --tracking-heading: -0.72px;
@@ -361,12 +367,16 @@ Max-width 1200px centered content within a full-bleed sage canvas. The hero is a
   --tracking-caption: 0.72px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.3;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.3;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.44;
+  --tracking-subheading: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.2;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1.1;
   --tracking-heading: -0.72px;

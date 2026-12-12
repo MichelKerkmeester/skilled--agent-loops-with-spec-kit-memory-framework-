@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Basedash presents a dark-mode command surface for data work: pure black canvas, near-black elevated cards, and white type that reads like a terminal. The brand voice is calm and technical — Inter does all functional labor at tight tracking, while a custom display serif (Alpha Lyrae) carries hero headlines at exactly 48px, giving the page a quiet editorial accent against the monochrome interface. Two chromatic notes — a vivid violet and a vivid green — appear sparingly as chart and accent fills, never as decoration. Buttons invert the usual dark-mode expectation: filled actions are white pills on black, outlined actions are ghost links, which makes the single primary action glow. Layout is centered and generous, with cards floating on the void at 16px radius and buttons cut to 6px, a split that signals 'card is a container, button is a tool.'
 
 ## Tokens — Colors
@@ -47,16 +49,16 @@ Basedash presents a dark-mode command surface for data work: pure black canvas, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.36px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.42px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.48px | `--text-body` |
-| body-lg | 18px | 1.56 | -0.54px | `--text-body-lg` |
-| subheading | 24px | 1.25 | -0.6px | `--text-subheading` |
-| heading-sm | 30px | 1.2 | -0.9px | `--text-heading-sm` |
-| heading | 34px | 1.2 | -1.02px | `--text-heading` |
-| display | 48px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.36px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.42px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.48px | `--text-body` |
+| body-lg | — | — | 18px | 1.56 | -0.54px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.25 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | -0.9px | `--text-heading-sm` |
+| heading | — | — | 34px | 1.2 | -1.02px | `--text-heading` |
+| display | — | — | 48px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -280,6 +282,7 @@ Full-page max-width 1200px centered layout on a pure black canvas. Hero is a cen
   --tracking-heading: -1.02px;
   --text-display: 48px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;
@@ -372,6 +375,7 @@ Full-page max-width 1200px centered layout on a pure black canvas. Hero is a cen
   --tracking-heading: -1.02px;
   --text-display: 48px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

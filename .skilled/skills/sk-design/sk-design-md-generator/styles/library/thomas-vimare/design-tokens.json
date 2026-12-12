@@ -29,7 +29,8 @@
         "fontFamily": "HelveticaNowDisplay-Light",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -39,7 +40,8 @@
         "fontFamily": "HelveticaNowDisplay-Light",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.008em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -49,7 +51,8 @@
         "fontFamily": "HelveticaNowDisplay-Light",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.008em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -59,7 +62,8 @@
         "fontFamily": "HelveticaNowDisplay-Light",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -69,7 +73,8 @@
         "fontFamily": "HelveticaNowDisplay-Light",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -79,7 +84,8 @@
         "fontFamily": "HelveticaNowDisplay-Light",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 28px"
@@ -89,7 +95,8 @@
         "fontFamily": "HelveticaNowDisplay-Light",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -99,7 +106,8 @@
         "fontFamily": "HelveticaNowDisplay-Light",
         "fontSize": "56px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.003em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"

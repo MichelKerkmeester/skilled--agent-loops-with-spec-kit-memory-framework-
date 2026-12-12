@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Qatchup uses a near-achromatic canvas where the only color is emotional: a washed-out grid of gray ink on warm white, with the product almost entirely communicated through type, spacing, and a single handwritten accent. The system is defined by restraint — a custom display sans (Aspekta) set tight with negative tracking, pill-shaped controls, and cards that float on layered hairline shadows rather than colored surfaces. Structure is established by border weight and vertical rhythm, not fills or gradients. A single script typeface (Fasthand) appears sparingly as a human signature — the 'Listen!' above the hero, the 'Open Letter' kicker — creating emotional warmth against an otherwise architectural grid. Components are minimal and ghosted: dark pill buttons for primary action, light pill buttons for secondary, bordered cards for content blocks, and thin dividers carrying the layout's load. The colorful hand-drawn illustration is decorative atmosphere, not a UI token system — the interface itself stays quiet and monochrome.
 
 ## Tokens — Colors
@@ -48,18 +50,18 @@ Qatchup uses a near-achromatic canvas where the only color is emotional: a washe
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.56 | -0.2px | `--text-body-lg` |
-| subheading | 20px | 1.4 | -0.34px | `--text-subheading` |
-| heading-sm | 24px | 1.38 | -0.38px | `--text-heading-sm` |
-| heading | 32px | 1.38 | -0.54px | `--text-heading` |
-| heading-lg | 40px | 1.25 | -0.8px | `--text-heading-lg` |
-| display | 48px | 1.2 | -1.44px | `--text-display` |
-| display-lg | 56px | 1.14 | -1.96px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.56 | -0.2px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | -0.34px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.38 | -0.38px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.38 | -0.54px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.25 | -0.8px | `--text-heading-lg` |
+| display | — | — | 48px | 1.2 | -1.44px | `--text-display` |
+| display-lg | — | — | 56px | 1.14 | -1.96px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

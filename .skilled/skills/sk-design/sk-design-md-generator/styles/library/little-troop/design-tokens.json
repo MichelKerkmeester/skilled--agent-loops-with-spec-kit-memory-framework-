@@ -29,7 +29,8 @@
         "fontFamily": "Arial Narrow",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 0.86
+        "lineHeight": 0.86,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -39,7 +40,8 @@
         "fontFamily": "Arial Narrow",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -49,7 +51,8 @@
         "fontFamily": "Arial Narrow",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -59,7 +62,8 @@
         "fontFamily": "Arial Narrow",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -69,7 +73,8 @@
         "fontFamily": "Arial Narrow",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -79,7 +84,8 @@
         "fontFamily": "Times Now",
         "fontSize": "76px",
         "fontWeight": 250,
-        "lineHeight": 0.79
+        "lineHeight": 0.79,
+        "letterSpacing": "-0.066em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 76px"

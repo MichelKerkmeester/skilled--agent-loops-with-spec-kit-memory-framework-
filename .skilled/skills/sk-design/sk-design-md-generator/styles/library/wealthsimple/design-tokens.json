@@ -69,7 +69,8 @@
         "fontFamily": "tiempos",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -79,7 +80,8 @@
         "fontFamily": "tiempos",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -89,7 +91,8 @@
         "fontFamily": "the-future",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -99,7 +102,8 @@
         "fontFamily": "wealthsimple-sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -109,7 +113,8 @@
         "fontFamily": "the-future",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -119,7 +124,8 @@
         "fontFamily": "tiempos",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -129,7 +135,8 @@
         "fontFamily": "the-future",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -139,7 +146,8 @@
         "fontFamily": "the-future",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -149,7 +157,8 @@
         "fontFamily": "the-future",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -159,7 +168,8 @@
         "fontFamily": "tiempos",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.24
+        "lineHeight": 1.24,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -169,7 +179,8 @@
         "fontFamily": "the-future",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -179,7 +190,8 @@
         "fontFamily": "the-future",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -189,7 +201,8 @@
         "fontFamily": "the-future",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -199,7 +212,8 @@
         "fontFamily": "tiempos",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -209,7 +223,8 @@
         "fontFamily": "tiempos",
         "fontSize": "56px",
         "fontWeight": 400,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"
@@ -219,7 +234,8 @@
         "fontFamily": "the-future",
         "fontSize": "56px",
         "fontWeight": 500,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 56px"
@@ -229,7 +245,8 @@
         "fontFamily": "the-future",
         "fontSize": "58px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 58px"
@@ -239,7 +256,8 @@
         "fontFamily": "tiempos",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 64px"
@@ -249,7 +267,8 @@
         "fontFamily": "tiempos",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 72px"
@@ -259,7 +278,8 @@
         "fontFamily": "tiempos",
         "fontSize": "84px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 84px"

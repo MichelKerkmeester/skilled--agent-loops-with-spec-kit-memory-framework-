@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Inversa operates as a dark conservation-tech command console: a near-black canvas saturated with aerial earth imagery, where massive editorial type and a single electric lime accent function like tactical highlights on a topo map. The visual language is sparse and deliberate — generous negative space, no shadows, near-zero radius — letting one vivid chromatic note (electric lime) cut through the otherwise binary warm-cream-on-near-black system. Typography does the heavy lifting: a humanist sans at near-architectural sizes (58–72px) speaks the narrative voice, while JetBrains Mono handles every data label, tag, and interface annotation as if reading coordinates. Components are utilitarian and unadorned — sharp 3.6px corners, no elevation, no decorative chrome — creating the feel of a field instrument rather than a marketing site.
 
 ## Tokens — Colors
@@ -36,13 +38,13 @@ Inversa operates as a dark conservation-tech command console: a near-black canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | — | `--text-caption` |
-| body | 18px | 1.62 | -0.54px | `--text-body` |
-| subheading | 29px | 1.28 | — | `--text-subheading` |
-| heading | 58px | 1.06 | -1.74px | `--text-heading` |
-| display | 72px | 0.9 | -2.16px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 18px | 1.62 | -0.54px | `--text-body` |
+| subheading | — | — | 29px | 1.28 | 0px | `--text-subheading` |
+| heading | — | — | 58px | 1.06 | -1.74px | `--text-heading` |
+| display | — | — | 72px | 0.9 | -2.16px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -216,11 +218,13 @@ Full-bleed dark canvas with content anchored to a max-width 1200px column. The h
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.62;
   --tracking-body: -0.54px;
   --text-subheading: 29px;
   --leading-subheading: 1.28;
+  --tracking-subheading: 0px;
   --text-heading: 58px;
   --leading-heading: 1.06;
   --tracking-heading: -1.74px;
@@ -285,11 +289,13 @@ Full-bleed dark canvas with content anchored to a max-width 1200px column. The h
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.62;
   --tracking-body: -0.54px;
   --text-subheading: 29px;
   --leading-subheading: 1.28;
+  --tracking-subheading: 0px;
   --text-heading: 58px;
   --leading-heading: 1.06;
   --tracking-heading: -1.74px;

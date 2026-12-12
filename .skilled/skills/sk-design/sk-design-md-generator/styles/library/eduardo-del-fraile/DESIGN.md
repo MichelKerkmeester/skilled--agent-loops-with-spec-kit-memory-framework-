@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Eduardo del Fraile is a portfolio built on radical subtraction: a pure black void where one custom grotesk and white text form the entire interface. The UI recedes almost entirely so that 3D renders float in negative space like objects under museum spotlights. Every typographic decision, every near-absence of color, every flat shadowless surface serves the same purpose — make the canvas feel infinite and weightless, then place one object inside it. Components are text-first and borderless; hierarchy comes from weight shifts in Akzidenz Grotesk alone, not from fills, elevations, or accent colors.
 
 ## Tokens — Colors
@@ -25,12 +27,12 @@ Eduardo del Fraile is a portfolio built on radical subtraction: a pure black voi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.3 | — | `--text-caption` |
-| body-sm | 15px | 1.3 | — | `--text-body-sm` |
-| body | 20px | 1.3 | — | `--text-body` |
-| body-lg | 21px | 1.3 | — | `--text-body-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.3 | — | `--text-caption` |
+| body-sm | — | — | 15px | 1.3 | — | `--text-body-sm` |
+| body | — | — | 20px | 1.3 | — | `--text-body` |
+| body-lg | — | — | 21px | 1.3 | — | `--text-body-lg` |
 
 ## Tokens — Spacing & Shapes
 

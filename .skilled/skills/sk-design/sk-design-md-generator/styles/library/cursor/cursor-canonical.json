@@ -1,8 +1,9 @@
 {
-  "uuid": "4e3b4717-84c8-4599-baaf-a343c3d619b6",
   "source": "https://styles.refero.design/style/4e3b4717-84c8-4599-baaf-a343c3d619b6",
+  "uuid": "4e3b4717-84c8-4599-baaf-a343c3d619b6",
   "name": "Cursor",
   "northStar": "Warm parchment atelier lit by embers",
+  "capturedAt": "2026-12-12T07:50:47.557Z",
   "meta": {
     "url": "https://cursor.com",
     "siteName": "Cursor",
@@ -364,7 +365,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "**Quick Color Reference**\n- text: #26251e\n- background: #f7f7f4\n- card surface: #f2f1ed\n- border: #cdcdc9\n- accent (links/emphasis): #f54e00\n- primary action: #26251e (filled action)\n\n**Example Component Prompts**\n\n1. *Hero headline block*: CursorGothic 72px weight 400, color #26251e, letter-spacing -2.16px, line-height 1.1, set on #f7f7f4 canvas with 80px top padding.\n\n2. Create a Primary Action Button: #26251e background, #ffffff text, 9999px radius, compact pill padding. Use this filled treatment for the main CTA.\n\n3. *Product mockup card*: background #f2f1ed, 4px radius, 1px solid border color-mix(in oklab, #26251e 5%, transparent), box-shadow 0 28px 70px rgba(0,0,0,0.14) + 0 14px 32px rgba(0,0,0,0.1), 24px internal padding, containing a macOS window frame with three gray dots and a centered title.\n\n4. *Feature section (text + screenshot)*: two-column grid, left column 40% width with heading-sm at 22px weight 400 tracking -0.11em and body at 16px weight 400 #26251e; right column 60% width with a product mockup card identical to prompt 3.\n\n5. *Inline accent link*: body text 16px CursorGothic #26251e with an inline link in #f54e00, no underline at rest, underline on hover, transition 150ms cubic-bezier(0.4, 0, 0.2, 1).\n\n6. *Terminal command snippet*: monospace block at #f2f1ed background, 4px radius, 1px border, padding 10px 12px, text in berkeleyMono 12px #26251e, prompt glyph ($) in #7a7974."
+        "content": "$1e"
       }
     ]
   },
@@ -2576,5 +2577,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/1ee3d75f-6e34-45f1-99e4-579bf1790d22.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/b72af7dc-36f5-4353-a0fe-98cdca18cb97.jpg"
   },
-  "agentPromptGuide": "**Quick Color Reference**\n- text: #26251e\n- background: #f7f7f4\n- card surface: #f2f1ed\n- border: #cdcdc9\n- accent (links/emphasis): #f54e00\n- primary action: #26251e (filled action)\n\n**Example Component Prompts**\n\n1. *Hero headline block*: CursorGothic 72px weight 400, color #26251e, letter-spacing -2.16px, line-height 1.1, set on #f7f7f4 canvas with 80px top padding.\n\n2. Create a Primary Action Button: #26251e background, #ffffff text, 9999px radius, compact pill padding. Use this filled treatment for the main CTA.\n\n3. *Product mockup card*: background #f2f1ed, 4px radius, 1px solid border color-mix(in oklab, #26251e 5%, transparent), box-shadow 0 28px 70px rgba(0,0,0,0.14) + 0 14px 32px rgba(0,0,0,0.1), 24px internal padding, containing a macOS window frame with three gray dots and a centered title.\n\n4. *Feature section (text + screenshot)*: two-column grid, left column 40% width with heading-sm at 22px weight 400 tracking -0.11em and body at 16px weight 400 #26251e; right column 60% width with a product mockup card identical to prompt 3.\n\n5. *Inline accent link*: body text 16px CursorGothic #26251e with an inline link in #f54e00, no underline at rest, underline on hover, transition 150ms cubic-bezier(0.4, 0, 0.2, 1).\n\n6. *Terminal command snippet*: monospace block at #f2f1ed background, 4px radius, 1px border, padding 10px 12px, text in berkeleyMono 12px #26251e, prompt glyph ($) in #7a7974."
+  "agentPromptGuide": null
 }

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Unicorn Studio lives in a near-black void where light itself becomes the product: the canvas is a matte charcoal, typography whispers in cool pearl grays, and the only chromatic voice is a violet WebGL aurora that bleeds through gradients, link borders, and hero atmospheres. Surfaces stack in barely-perceptible steps of darkness — #08080a → #0d0d12 → #17171c — so depth is communicated through value shifts rather than shadows, with a thin dark key-line (`#31313a`, -1px offset) doing the work of elevation on interactive elements. The display face is Overused Grotesk with aggressive negative tracking (up to -0.063em), pulling letters so close they almost touch, while body text stays in the system stack at a comfortable 16px with subtle -0.01em tightening. Interaction is restrained: light-filled cream buttons against the void, hairline violet underlines on links, and 3px micro-radii that keep the language architectural rather than friendly.
 
 ## Tokens — Colors
@@ -50,15 +52,15 @@ Unicorn Studio lives in a near-black void where light itself becomes the product
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.4 | -0.13px | `--text-caption` |
-| body | 16px | 1.4 | -0.16px | `--text-body` |
-| subheading | 18px | 1.4 | -0.18px | `--text-subheading` |
-| heading-sm | 26px | 1 | -0.78px | `--text-heading-sm` |
-| heading | 32px | 1 | -1.28px | `--text-heading` |
-| heading-lg | 48px | 1 | -1.92px | `--text-heading-lg` |
-| display | 64px | 0.99 | -4.03px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.4 | -0.13px | `--text-caption` |
+| body | — | — | 16px | 1.4 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1 | -0.78px | `--text-heading-sm` |
+| heading | — | — | 32px | 1 | -1.28px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | -1.92px | `--text-heading-lg` |
+| display | — | — | 64px | 0.99 | -4.03px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

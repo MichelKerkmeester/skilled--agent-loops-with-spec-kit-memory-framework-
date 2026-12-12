@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Nike.com operates as a product-first monochrome gallery: the UI stays nearly invisible so product photography can carry every screen. The entire interface is built from black, white, and three tints of gray — no accent color, no decorative gradient, no warm brand chrome. The Nike identity lives in the swoosh and the photography, never in the UI itself. Typography is compact and utilitarian, leaning on a custom Helvetica Now family at 12-20px with one oversized Nike Futura ND moment at 76px for hero headlines. Components are minimal: pill-shaped buttons at 30px radius, flat product cards, hairline borders, and almost zero elevation. The page alternates between pure white product surfaces and dramatic full-bleed dark editorial hero sections, creating rhythm through contrast rather than ornament.
 
 ## Tokens — Colors
@@ -60,14 +62,14 @@ Nike.com operates as a product-first monochrome gallery: the UI stays nearly inv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.75 | — | `--text-body-sm` |
-| body | 16px | 1.75 | — | `--text-body` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.2 | — | `--text-heading-sm` |
-| display | 76px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.75 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.75 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.5 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | 0px | `--text-heading-sm` |
+| display | — | — | 76px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -241,16 +243,22 @@ The page follows a full-bleed editorial rhythm: a dramatic dark viewport-height 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.75;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.75;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.2;
+  --tracking-heading-sm: 0px;
   --text-display: 76px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -316,16 +324,22 @@ The page follows a full-bleed editorial rhythm: a dramatic dark viewport-height 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.75;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.75;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.2;
+  --tracking-heading-sm: 0px;
   --text-display: 76px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

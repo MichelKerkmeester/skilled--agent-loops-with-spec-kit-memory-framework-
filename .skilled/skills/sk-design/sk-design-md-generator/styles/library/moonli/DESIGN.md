@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Moonli runs on radical color minimalism: a white canvas, black type, and one electrifying lime accent that appears as a single massive atmospheric block rather than scattered UI elements. The lime (#b8ff65) functions as a room, not a highlight — it floods the hero entirely and reappears in section backgrounds, never as a button fill or icon tint. Everything else is pure black-on-white, anchored by generous 30-40px border radii that soften the stark monochrome contrast. DM Sans carries the entire typographic system across a wide weight range, with tight letter-spacing that scales aggressively negative at display sizes (-0.05em at 58px). Line illustrations in black on the green surfaces add personality and warmth without breaking the two-color discipline. The result reads as confident, almost poster-like — like a single bright object in a gallery of white walls.
 
 ## Tokens — Colors
@@ -28,14 +30,14 @@ Moonli runs on radical color minimalism: a white canvas, black type, and one ele
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.75 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| subheading | 24px | 1.26 | — | `--text-subheading` |
-| heading-sm | 38px | 1.17 | — | `--text-heading-sm` |
-| heading | 48px | 1.13 | — | `--text-heading` |
-| display | 58px | 1.08 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.75 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| subheading | — | — | 24px | 1.26 | — | `--text-subheading` |
+| heading-sm | — | — | 38px | 1.17 | — | `--text-heading-sm` |
+| heading | — | — | 48px | 1.13 | — | `--text-heading` |
+| display | — | — | 58px | 1.08 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

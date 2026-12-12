@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Relieve Furniture uses a warm-stone canvas with a single deep forest-teal structural color and bright chartreuse sparks of sustainability energy. The visual language is grounded and organic: borders carry brand weight more than fills, the typeface is a whisper-thin neo-grotesque (Planar, weights 200-400), and surfaces are stacked as warm stone → mist → pure white. A vivid violet provides secondary energy for the asset calculator card and link accents. Components feel light and architectural — thin teal strokes, 8px radii, soft shadows used sparingly, and a 9999px pill for sustainability badges. Color appears as punctuation (lime badges, violet link underlines, teal borders) rather than as a painted backdrop; the page reads as an editorial product on limestone rather than a marketing surface.
 
 ## Tokens — Colors
@@ -37,14 +39,14 @@ Relieve Furniture uses a warm-stone canvas with a single deep forest-teal struct
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 0.18px | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| heading-sm | 22px | 1.2 | -0.55px | `--text-heading-sm` |
-| heading | 26px | 1.15 | -0.65px | `--text-heading` |
-| heading-lg | 32px | 1.15 | -0.8px | `--text-heading-lg` |
-| display | 36px | 1 | -0.9px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 0.18px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0px | `--text-body` |
+| heading-sm | — | — | 22px | 1.2 | -0.55px | `--text-heading-sm` |
+| heading | — | — | 26px | 1.15 | -0.65px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.15 | -0.8px | `--text-heading-lg` |
+| display | — | — | 36px | 1 | -0.9px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -257,6 +259,7 @@ The page is max-width contained at approximately 1200px, centered on a Warm Ston
   --tracking-caption: 0.18px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.2;
   --tracking-heading-sm: -0.55px;
@@ -350,6 +353,7 @@ The page is max-width contained at approximately 1200px, centered on a Warm Ston
   --tracking-caption: 0.18px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.2;
   --tracking-heading-sm: -0.55px;

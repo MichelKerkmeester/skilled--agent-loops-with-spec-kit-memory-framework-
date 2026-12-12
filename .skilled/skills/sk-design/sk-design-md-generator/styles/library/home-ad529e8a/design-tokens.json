@@ -104,7 +104,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -114,7 +115,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -124,7 +126,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -134,7 +137,8 @@
         "fontFamily": "Mabry Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -144,7 +148,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -154,7 +159,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -164,7 +170,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -174,7 +181,8 @@
         "fontFamily": "Mabry Pro",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 19px"
@@ -184,7 +192,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -194,7 +203,8 @@
         "fontFamily": "Mabry Pro",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.2em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -204,7 +214,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "22px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 22px"
@@ -214,7 +225,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "22px",
         "fontWeight": 500,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 22px"
@@ -224,7 +236,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "26px",
         "fontWeight": 500,
-        "lineHeight": 1.19
+        "lineHeight": 1.19,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -234,7 +247,8 @@
         "fontFamily": "Mabry Pro",
         "fontSize": "27px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 27px"
@@ -244,7 +258,8 @@
         "fontFamily": "Mabry Pro",
         "fontSize": "43px",
         "fontWeight": 400,
-        "lineHeight": 1.02
+        "lineHeight": 1.02,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 43px"
@@ -254,7 +269,8 @@
         "fontFamily": "Mabry Pro",
         "fontSize": "52px",
         "fontWeight": 400,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 52px"
@@ -264,7 +280,8 @@
         "fontFamily": "Mabry Pro",
         "fontSize": "56px",
         "fontWeight": 400,
-        "lineHeight": 0.93
+        "lineHeight": 0.93,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 56px"
@@ -274,7 +291,8 @@
         "fontFamily": "Mabry Pro",
         "fontSize": "69px",
         "fontWeight": 500,
-        "lineHeight": 0.93
+        "lineHeight": 0.93,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 69px"
@@ -284,7 +302,8 @@
         "fontFamily": "Mabry Pro",
         "fontSize": "83px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 83px"

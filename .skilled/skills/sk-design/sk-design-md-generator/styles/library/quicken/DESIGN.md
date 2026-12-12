@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Quicken's design system orbits a single electric violet — vivid #471cff — that acts as the power source for every interactive element against a clean white canvas. The visual personality is confident financial-tech: a custom geometric sans (Haffer) sets the voice with tight negative tracking that tightens further as type grows, creating density and authority without weight. Dark violet sections (#0f0733) alternate with white bands to create rhythm, while soft lavender card borders (#dbd3ff, #bbc5fa) replace the usual gray dividers and reinforce brand identity at every edge. Components lean rounded and pill-shaped: cards use 16px corners, buttons stretch to 400px radius, and shadows are nearly absent — depth comes from color contrast and border treatment, not elevation.
 
 ## Tokens — Colors
@@ -34,16 +36,16 @@ Quicken's design system orbits a single electric violet — vivid #471cff — th
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.03px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.03px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.03px | `--text-body` |
-| subheading | 20px | 1.31 | -0.03px | `--text-subheading` |
-| heading-sm | 26px | 1.2 | -0.033px | `--text-heading-sm` |
-| heading | 30px | 1.16 | -0.033px | `--text-heading` |
-| heading-lg | 48px | 1 | -0.045px | `--text-heading-lg` |
-| display | 60px | 1 | -0.045px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.03px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.03px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.03px | `--text-body` |
+| subheading | — | — | 20px | 1.31 | -0.03px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.2 | -0.033px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.16 | -0.033px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | -0.045px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -0.045px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Expo is a precision instrument for developers: near-monochrome canvas, generous pill-shaped radii, and a single signal-blue accent that lights up only when something matters. The visual language is text-first and utilitarian — Inter handles everything from UI labels to documentation prose, with weight doing the hierarchy work instead of size or color. Surfaces stay flat; separation comes from hairline borders and tonal steps in a narrow gray scale rather than shadows or gradients. Every interactive element leans toward the round — buttons, nav items, and tags all use 24-36px radii — making the UI feel softer than its developer-tool audience would expect. Color is rationed: near-black ink, three grays, white canvas, and one electric blue for the moments that need to register.
 
 ## Tokens — Colors
@@ -30,13 +32,13 @@ Expo is a precision instrument for developers: near-monochrome canvas, generous 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | -0.144px | `--text-caption` |
-| body-sm | 14px | 1.63 | -0.168px | `--text-body-sm` |
-| body | 16px | 1.75 | -0.192px | `--text-body` |
-| subheading | 18px | 1.4 | -0.216px | `--text-subheading` |
-| heading | 20px | 1.4 | -0.24px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | -0.144px | `--text-caption` |
+| body-sm | — | — | 14px | 1.63 | -0.168px | `--text-body-sm` |
+| body | — | — | 16px | 1.75 | -0.192px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.216px | `--text-subheading` |
+| heading | — | — | 20px | 1.4 | -0.24px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

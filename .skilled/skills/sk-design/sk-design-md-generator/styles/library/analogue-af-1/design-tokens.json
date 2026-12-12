@@ -74,7 +74,8 @@
         "fontFamily": "Graphik Medium",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -84,7 +85,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -94,7 +96,8 @@
         "fontFamily": "Graphik Medium",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -104,7 +107,8 @@
         "fontFamily": "Graphik Medium",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -114,7 +118,8 @@
         "fontFamily": "Graphik Medium",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -124,7 +129,8 @@
         "fontFamily": "Graphik Medium",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -134,7 +140,8 @@
         "fontFamily": "ITC Garamond Std Light Narrow",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -144,7 +151,8 @@
         "fontFamily": "Graphik Medium",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -154,7 +162,8 @@
         "fontFamily": "ITC Garamond Std Light Narrow",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.018em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -164,7 +173,8 @@
         "fontFamily": "Graphik Medium",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.045em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -174,7 +184,8 @@
         "fontFamily": "ITC Garamond Std Light Narrow",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.017em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -184,7 +195,8 @@
         "fontFamily": "Graphik Medium",
         "fontSize": "34px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.053em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 34px"
@@ -194,7 +206,8 @@
         "fontFamily": "Graphik Medium",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.045em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -204,7 +217,8 @@
         "fontFamily": "ITC Garamond Std Light Narrow",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -214,7 +228,8 @@
         "fontFamily": "ITC Garamond Std Light Narrow",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.023em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 64px"
@@ -224,7 +239,8 @@
         "fontFamily": "Graphik Medium",
         "fontSize": "150px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.067em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 150px"

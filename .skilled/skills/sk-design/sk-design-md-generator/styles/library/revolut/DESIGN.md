@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Revolut runs an editorial-monochrome banking language: the product UI is nearly entirely achromatic — white surfaces, #1f1f1f ink, hairline #c9c9cd dividers — and the entire color budget is outsourced to full-bleed sky photography that washes across hero sections. Aeonik Pro at weight 500 carries every display moment with aggressively tightened tracking (-0.024em at 88px), while Inter at 16px handles all UI density. Controls are exclusively pill-shaped (9999px) in four restrained variants, and the only chromatic element in the entire system is a single blue gradient reserved for the promotional bar. Surfaces prefer to float without shadows — edges do the work that elevation usually would.
 
 ## Tokens — Colors
@@ -38,17 +40,17 @@ Revolut runs an editorial-monochrome banking language: the product UI is nearly 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 18 | 0.18px | `--text-caption` |
-| body-sm | 14px | 22 | -0.07px | `--text-body-sm` |
-| body | 16px | 19.2 | — | `--text-body` |
-| subheading | 18px | 24 | — | `--text-subheading` |
-| heading-sm | 24px | 28 | -0.24px | `--text-heading-sm` |
-| heading | 32px | 38 | -0.32px | `--text-heading` |
-| heading-lg | 40px | 48 | -0.4px | `--text-heading-lg` |
-| display | 52px | 52 | -0.624px | `--text-display` |
-| display-xl | 88px | 88 | -2.112px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 18 | 0.18px | `--text-caption` |
+| body-sm | — | — | 14px | 22 | -0.07px | `--text-body-sm` |
+| body | — | — | 16px | 19.2 | — | `--text-body` |
+| subheading | — | — | 18px | 24 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 28 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 32px | 38 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 40px | 48 | -0.4px | `--text-heading-lg` |
+| display | — | — | 52px | 52 | -0.624px | `--text-display` |
+| display-xl | — | — | 88px | 88 | -2.112px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

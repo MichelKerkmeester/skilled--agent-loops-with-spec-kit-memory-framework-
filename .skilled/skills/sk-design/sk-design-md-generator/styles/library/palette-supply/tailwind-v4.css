@@ -29,6 +29,7 @@
   /* Typography — Scale */
   --text-mono-detail: 12px;
   --leading-mono-detail: 1.2;
+  --tracking-mono-detail: 0px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.22;
   --tracking-body-sm: -0.6px;

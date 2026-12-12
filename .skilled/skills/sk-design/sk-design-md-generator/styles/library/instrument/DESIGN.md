@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Instrument runs a stark monochrome editorial system: white canvas, near-black surfaces, a single mid-gray for secondary voice. Two custom type families carry the entire identity — a geometric sans for everything functional and a refined serif for emotional statements. The page rhythm is built on contrast: edge-to-edge massive wordmark, then a solid black cinematic hero, then breathing white space with serif-led editorial moments. Interactive elements are pill-shaped; content containers use a generous 24px radius. Color is never decorative here — it only signals hierarchy through value, not hue.
 
 ## Tokens — Colors
@@ -42,17 +44,17 @@ Instrument runs a stark monochrome editorial system: white canvas, near-black su
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.43 | 0.05px | `--text-caption` |
-| body-sm | 14px | 1.45 | -0.005px | `--text-body-sm` |
-| body | 16px | 1.43 | -0.005px | `--text-body` |
-| body-lg | 19px | 1.45 | -0.005px | `--text-body-lg` |
-| subheading | 23px | 1.33 | -0.01px | `--text-subheading` |
-| heading | 28px | 1.26 | -0.01px | `--text-heading` |
-| heading-lg | 36px | 1.22 | -0.025px | `--text-heading-lg` |
-| display-serif | 64px | 1.13 | -0.02px | `--text-display-serif` |
-| display | 352px | 0.85 | -0.05px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.43 | 0.05px | `--text-caption` |
+| body-sm | — | — | 14px | 1.45 | -0.005px | `--text-body-sm` |
+| body | — | — | 16px | 1.43 | -0.005px | `--text-body` |
+| body-lg | — | — | 19px | 1.45 | -0.005px | `--text-body-lg` |
+| subheading | — | — | 23px | 1.33 | -0.01px | `--text-subheading` |
+| heading | — | — | 28px | 1.26 | -0.01px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.22 | -0.025px | `--text-heading-lg` |
+| display-serif | — | — | 64px | 1.13 | -0.02px | `--text-display-serif` |
+| display | — | — | 352px | 0.85 | -0.05px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

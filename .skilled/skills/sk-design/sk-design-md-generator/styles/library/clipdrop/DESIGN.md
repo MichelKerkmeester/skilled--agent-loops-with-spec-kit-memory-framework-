@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Clipdrop reads like a contemporary art-book spread rendered as a working tool: bone-white canvas, oversized editorial serif headlines, a single vivid cobalt for actions, and generous negative space that lets the image-heavy content breathe. Surfaces are flat and borderless, with the visual system doing its work through typography, a 16px card radius, and pill-shaped controls rather than shadows or gradients. The checkerboard transparency pattern in the hero establishes the brand's image-tool DNA without competing with the photography. Color is rationed — almost the entire interface lives in three near-blacks and an off-white, with cobalt blue and a single warm orange used as precise functional punctuation for primary actions and brand marks.
 
 ## Tokens — Colors
@@ -56,14 +58,14 @@ Clipdrop reads like a contemporary art-book spread rendered as a working tool: b
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.2 | — | `--text-subheading` |
-| heading | 60px | 1.1 | -1.2px | `--text-heading` |
-| display | 96px | 1.1 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | 0px | `--text-subheading` |
+| heading | — | — | 60px | 1.1 | -1.2px | `--text-heading` |
+| display | — | — | 96px | 1.1 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -252,12 +254,16 @@ Example Component Prompts:
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading: 60px;
   --leading-heading: 1.1;
   --tracking-heading: -1.2px;
@@ -337,12 +343,16 @@ Example Component Prompts:
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading: 60px;
   --leading-heading: 1.1;
   --tracking-heading: -1.2px;

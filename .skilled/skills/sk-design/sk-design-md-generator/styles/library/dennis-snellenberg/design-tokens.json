@@ -44,7 +44,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "10px",
         "fontWeight": 450,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -54,7 +55,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "10px",
         "fontWeight": 450,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -64,7 +66,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "12px",
         "fontWeight": 450,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -74,7 +77,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "14px",
         "fontWeight": 450,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -84,7 +88,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "15px",
         "fontWeight": 450,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -94,7 +99,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "15px",
         "fontWeight": 450,
-        "lineHeight": 1.66
+        "lineHeight": 1.66,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -104,7 +110,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "15px",
         "fontWeight": 450,
-        "lineHeight": 1.66
+        "lineHeight": 1.66,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -114,7 +121,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "17px",
         "fontWeight": 450,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -124,7 +132,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "17px",
         "fontWeight": 450,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -134,7 +143,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "17px",
         "fontWeight": 450,
-        "lineHeight": 1.66
+        "lineHeight": 1.66,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 17px"
@@ -144,7 +154,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "33px",
         "fontWeight": 450,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 33px"
@@ -154,7 +165,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "33px",
         "fontWeight": 450,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 33px"
@@ -164,7 +176,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "60px",
         "fontWeight": 450,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"
@@ -174,7 +187,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "76px",
         "fontWeight": 450,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 76px"
@@ -184,7 +198,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "88px",
         "fontWeight": 450,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 88px"
@@ -194,7 +209,8 @@
         "fontFamily": "Dennis Sans",
         "fontSize": "216px",
         "fontWeight": 450,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 216px"

@@ -59,7 +59,8 @@
         "fontFamily": "PolySans",
         "fontSize": "12px",
         "fontWeight": 100,
-        "lineHeight": 2.67
+        "lineHeight": 2.67,
+        "letterSpacing": "0.2em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -69,7 +70,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -79,7 +81,8 @@
         "fontFamily": "PolySans",
         "fontSize": "24px",
         "fontWeight": 100,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -89,7 +92,8 @@
         "fontFamily": "PolySans",
         "fontSize": "24px",
         "fontWeight": 100,
-        "lineHeight": 2.5
+        "lineHeight": 2.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -99,7 +103,8 @@
         "fontFamily": "PolySans",
         "fontSize": "32px",
         "fontWeight": 100,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -109,7 +114,8 @@
         "fontFamily": "Canela Web",
         "fontSize": "40px",
         "fontWeight": 100,
-        "lineHeight": 2.4
+        "lineHeight": 2.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -119,7 +125,8 @@
         "fontFamily": "Canela Web",
         "fontSize": "50px",
         "fontWeight": 100,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 50px"
@@ -129,7 +136,8 @@
         "fontFamily": "Canela Web",
         "fontSize": "80px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 80px"
@@ -139,7 +147,8 @@
         "fontFamily": "PolySans",
         "fontSize": "187px",
         "fontWeight": 100,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 187px"

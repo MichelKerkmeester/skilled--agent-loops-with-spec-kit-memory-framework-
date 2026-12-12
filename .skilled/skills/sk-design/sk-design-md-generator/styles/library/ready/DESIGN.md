@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ready is a light, near-monochrome marketing surface where a single periwinkle violet (#7366fe) does all the chromatic work against warm off-white (#f5f3f2) and near-black text (#333333). The hierarchy is built by two contrasting type families: GT Walsheim 700 at 56-64px with 1.0 leading for headlines, and GT America at 300-500 for everything else, marked by a distinctive 0.167em tracking that gives body copy an open, slightly technical feel. Cards and product mocks sit on generous 32px radii with one soft shadow recipe, creating a gentle floating-above-paper effect rather than hard elevation. The product itself (shown in mocks) shifts into a darker, gradient-rich mode, but the marketing canvas stays quiet and confident — let the product screenshots carry the color drama.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@ Ready is a light, near-monochrome marketing surface where a single periwinkle vi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 2px | `--text-caption` |
-| body-sm | 14px | 1.43 | 2.3px | `--text-body-sm` |
-| body | 16px | 1.5 | 2.7px | `--text-body` |
-| subheading | 18px | 1.5 | 3px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | 4px | `--text-heading-sm` |
-| display | 56px | 1 | — | `--text-display` |
-| display-lg | 64px | 1 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 2.3px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 2.7px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 3px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | 4px | `--text-heading-sm` |
+| display | — | — | 56px | 1 | 0px | `--text-display` |
+| display-lg | — | — | 64px | 1 | 0px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -246,8 +248,10 @@ Centered hero with max-width 1200px canvas, eyebrow label + massive GT Walsheim 
   --tracking-heading-sm: 4px;
   --text-display: 56px;
   --leading-display: 1;
+  --tracking-display: 0px;
   --text-display-lg: 64px;
   --leading-display-lg: 1;
+  --tracking-display-lg: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;
@@ -336,8 +340,10 @@ Centered hero with max-width 1200px canvas, eyebrow label + massive GT Walsheim 
   --tracking-heading-sm: 4px;
   --text-display: 56px;
   --leading-display: 1;
+  --tracking-display: 0px;
   --text-display-lg: 64px;
   --leading-display-lg: 1;
+  --tracking-display-lg: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Slingshot runs on a confident B2B SaaS language: a near-white canvas, one saturated cobalt blue doing all the talking, and a display serif-like sans (Gopher) that hits hard at large sizes with 1.0 line-height. The interface is sparse and editorial — lots of breathing room, thin hairline borders, pill-shaped CTAs, and a single cool-blue wash (#ecf2ff) that gently segregates surface layers. Color is rationed: 95%+ of the page is neutral, and the blue appears as functional punctuation on buttons, announcement bars, and feature blocks. Product photography (swag items on white) carries the visual weight that illustration or gradients don't, so the system feels like a catalog more than a marketing page.
 
 ## Tokens — Colors
@@ -71,14 +73,14 @@ Slingshot runs on a confident B2B SaaS language: a near-white canvas, one satura
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.6 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 24px | 1 | — | `--text-subheading` |
-| heading-sm | 32px | 1 | — | `--text-heading-sm` |
-| display | 56px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.6 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 24px | 1 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 1 | — | `--text-heading-sm` |
+| display | — | — | 56px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

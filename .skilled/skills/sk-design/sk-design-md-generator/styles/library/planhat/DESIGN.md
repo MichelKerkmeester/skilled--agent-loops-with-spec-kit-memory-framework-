@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Planhat speaks in a near-monochrome editorial voice: a cinematic dark hero — photographic forest warmth fading into black — gives way to cool white space below, where content breathes between hairline borders and large, tightly-tracked display type. The system is almost entirely black, white, and a warm taupe; chromatic color is absent from the marketing surface, making any accent feel intentional when it appears. Type does the heavy lifting: a custom neo-grotesque variable face with aggressive negative tracking carries headlines up to 113px, while Inter handles UI and body at a compact rhythm. The overall feel is a printed annual report crossed with a darkroom — quiet authority, generous whitespace, and the confidence to leave large areas of the page nearly empty.
 
 ## Tokens — Colors
@@ -43,18 +45,18 @@ Planhat speaks in a near-monochrome editorial voice: a cinematic dark hero — p
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 10px | 1 | 1px | `--text-eyebrow` |
-| caption | 12px | 1.2 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.21px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| body-lg | 18px | 1.4 | -0.36px | `--text-body-lg` |
-| subheading | 24px | 1.2 | -0.48px | `--text-subheading` |
-| heading-sm | 32px | 1.25 | -0.96px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -1.68px | `--text-heading` |
-| heading-lg | 60px | 1.1 | -2.7px | `--text-heading-lg` |
-| display | 113px | 1 | -6.78px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 10px | 1 | 1px | `--text-eyebrow` |
+| caption | — | — | 12px | 1.2 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.21px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| body-lg | — | — | 18px | 1.4 | -0.36px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.25 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -1.68px | `--text-heading` |
+| heading-lg | — | — | 60px | 1.1 | -2.7px | `--text-heading-lg` |
+| display | — | — | 113px | 1 | -6.78px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

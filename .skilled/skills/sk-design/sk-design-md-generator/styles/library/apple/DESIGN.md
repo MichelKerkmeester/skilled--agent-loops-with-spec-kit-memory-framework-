@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apple's design language is a study in restraint: near-white canvas, generous breathing room, and one vivid blue accent that makes every action feel deliberate. Typography is the primary voice — SF Pro set with negative tracking that tightens as size grows, giving headlines architectural clarity without weight. The product IS the design: large product photography and lifestyle imagery dominate, while chrome recedes into thin borders, ghost navigation, and hairline rules. Sections alternate on a light gray canvas with full-bleed color washes for promotional blocks, creating rhythm through scale shifts rather than decoration.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Apple's design language is a study in restraint: near-white canvas, generous bre
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.264px | `--text-caption` |
-| body-sm | 14px | 1.29 | -0.224px | `--text-body-sm` |
-| body | 17px | 1.47 | -0.272px | `--text-body` |
-| subheading | 21px | 1.24 | -0.105px | `--text-subheading` |
-| heading-sm | 28px | 1.18 | 0.196px | `--text-heading-sm` |
-| heading | 40px | 1.14 | 0.44px | `--text-heading` |
-| heading-lg | 44px | 1.18 | -0.44px | `--text-heading-lg` |
-| display | 56px | 1.07 | 0.616px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.264px | `--text-caption` |
+| body-sm | — | — | 14px | 1.29 | -0.224px | `--text-body-sm` |
+| body | — | — | 17px | 1.47 | -0.272px | `--text-body` |
+| subheading | — | — | 21px | 1.24 | -0.105px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.18 | 0.196px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.14 | 0.44px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.18 | -0.44px | `--text-heading-lg` |
+| display | — | — | 56px | 1.07 | 0.616px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

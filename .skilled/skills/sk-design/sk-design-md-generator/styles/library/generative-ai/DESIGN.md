@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 fal uses a playful generative-canvas language: clean white surfaces, one bold geometric sans (focal) at compressed tracking, dark filled buttons that sit flat against brightly-colored full-bleed section bands, and scattered 8-bit pixel art decorations in lime, violet, and pink that break the otherwise minimal developer-tool grid. Color is used sectionally — each band gets its own flat wash (sky-blue hero, lime highlight, violet CTA strip, pink testimonial accent) — so the page reads like a series of colored panels stitched together by white gutters. Components stay flat and sharp: 4px button radii, 12px card radii, hairline #e5e7eb borders, no shadows, no gradients, no rounded-pill controls. The pixel creatures are the only decorative noise on an otherwise quiet, text-forward canvas — they signal 'creative playground' without ever competing with the type.
 
 ## Tokens — Colors
@@ -57,17 +59,17 @@ fal uses a playful generative-canvas language: clean white surfaces, one bold ge
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 18px | 1.56 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.4 | -0.24px | `--text-heading-sm` |
-| heading | 30px | 1.4 | -0.6px | `--text-heading` |
-| heading-lg | 48px | 1.11 | -0.96px | `--text-heading-lg` |
-| display | 60px | 1 | -1.5px | `--text-display` |
-| display-lg | 80px | 0.9 | -2px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.56 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.4 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.11 | -0.96px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -1.5px | `--text-display` |
+| display-lg | — | — | 80px | 0.9 | -2px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -276,8 +278,10 @@ Max-width 1200px centered content on a full-bleed white canvas. Hero is a full-v
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;
@@ -379,8 +383,10 @@ Max-width 1200px centered content on a full-bleed white canvas. Hero is a full-v
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Lens Protocol reads as a quiet developer platform: white paper background, a single cloud-black logo mark, and one mint-teal accent that powers every interactive surface. The system is overwhelmingly achromatic — graphite type on white with a pale neutral mid-gray border palette — so the teal CTA feels switched on rather than decorative. Pill-shaped controls (50px radius) dominate over square cards (16px), creating a soft, rounded interaction language. Feature cards use faint pastels (peach, mint, lavender, periwinkle) as backdrops for small monochrome icons, giving each capability its own colored tile without ever breaking the achromatic system. Typography pairs Saans (a humanist display sans with ss01 alternates) for headings and Inter for utility text, with both using tight negative tracking that makes the type feel engineered rather than editorial.
 
 ## Tokens — Colors
@@ -42,15 +44,15 @@ Lens Protocol reads as a quiet developer platform: white paper background, a sin
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | -0.006px | `--text-caption` |
-| body | 16px | 1.4 | -0.015px | `--text-body` |
-| subheading | 18px | 1.29 | -0.017px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | -0.022px | `--text-heading-sm` |
-| heading | 26px | 1.35 | 0.015px | `--text-heading` |
-| heading-lg | 28px | 1.2 | 0.015px | `--text-heading-lg` |
-| display | 46px | 1.2 | 0.015px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | -0.006px | `--text-caption` |
+| body | — | — | 16px | 1.4 | -0.015px | `--text-body` |
+| subheading | — | — | 18px | 1.29 | -0.017px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | -0.022px | `--text-heading-sm` |
+| heading | — | — | 26px | 1.35 | 0.015px | `--text-heading` |
+| heading-lg | — | — | 28px | 1.2 | 0.015px | `--text-heading-lg` |
+| display | — | — | 46px | 1.2 | 0.015px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

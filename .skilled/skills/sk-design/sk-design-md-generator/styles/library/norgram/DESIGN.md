@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Norgram operates as an editorial design studio: a pristine white canvas, zero chromatic color, and typography as the sole protagonist. The system is ruthlessly monochrome — every screen reads as a black-on-white publication layout, with imagery providing the only relief. Helvetica Now Display carries the entire voice: whisper-tight tracking at headline sizes (87px at -0.02em), compact 12px metadata, and generous line-height restraint (1.0–1.17). Components are flat, borderless or hairline-bordered, and reduced to their typographic skeleton. There are no fills, no accents, no shadows of consequence — the discipline is in what is omitted. Page rhythm comes from alternating hero-sized image plates against dense text columns, and a persistent bottom info bar that anchors every section like a museum placard.
 
 ## Tokens — Colors
@@ -40,14 +42,14 @@ Norgram operates as an editorial design studio: a pristine white canvas, zero ch
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.1 | -0.02px | `--text-micro` |
-| caption | 12px | 1.17 | -0.006px | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 36px | 1.17 | -0.008px | `--text-subheading` |
-| display | 87px | 1.1 | -0.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.1 | -0.02px | `--text-micro` |
+| caption | — | — | 12px | 1.17 | -0.006px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 36px | 1.17 | -0.008px | `--text-subheading` |
+| display | — | — | 87px | 1.1 | -0.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -257,8 +259,10 @@ Norgram reads like a printed art catalog: compact line-height (1.0 at display, 1
   --tracking-caption: -0.006px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 36px;
   --leading-subheading: 1.17;
   --tracking-subheading: -0.008px;
@@ -342,8 +346,10 @@ Norgram reads like a printed art catalog: compact line-height (1.0 at display, 1
   --tracking-caption: -0.006px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 36px;
   --leading-subheading: 1.17;
   --tracking-subheading: -0.008px;

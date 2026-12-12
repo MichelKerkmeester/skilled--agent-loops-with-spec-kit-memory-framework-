@@ -29,7 +29,8 @@
         "fontFamily": "LifeLTStd-Roman",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -39,7 +40,8 @@
         "fontFamily": "RomieLigatures-Regular",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -49,7 +51,8 @@
         "fontFamily": "LifeLTStd-Roman",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -59,7 +62,8 @@
         "fontFamily": "LifeLTStd-Roman",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -69,7 +73,8 @@
         "fontFamily": "RomieLigatures-Regular",
         "fontSize": "65px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 65px"
@@ -79,7 +84,8 @@
         "fontFamily": "RomieLigatures-Regular",
         "fontSize": "167px",
         "fontWeight": 400,
-        "lineHeight": 0.73
+        "lineHeight": 0.73,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 167px"

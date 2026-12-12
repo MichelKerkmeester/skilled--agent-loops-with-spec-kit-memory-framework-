@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Misuko operates as an editorial atelier for beverage branding: a warm cream canvas (#fcf9ee) carries a single custom serif-influenced sans (beausite) set in tight tracking, producing a magazine-spread calm. Every element speaks the same warm-monochrome dialect — black ink, warm-gray dividers, and beige paper — so color is reserved for product photography (cardboard tan) and the occasional pastel icon, never for chrome or decoration. The interface is almost entirely flat: no shadows, no gradients, no rounded corners beyond a single 20px pill on links, and no chromatic button fills — actions are ghost-outlined in black. Information density stays low; breathing room is generous and rhythm is dictated by large display headlines followed by narrow body columns, with three-column service grids and case-study cards doing the structural work.
 
 ## Tokens — Colors
@@ -28,13 +30,13 @@ Misuko operates as an editorial atelier for beverage branding: a warm cream canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 1.79 | -0.022px | `--text-body-sm` |
-| body | 21px | 1.36 | -0.022px | `--text-body` |
-| subheading | 30px | 1.2 | -0.024px | `--text-subheading` |
-| heading-sm | 34px | 1.08 | -0.024px | `--text-heading-sm` |
-| heading | 48px | 0.97 | -0.036px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 1.79 | -0.022px | `--text-body-sm` |
+| body | — | — | 21px | 1.36 | -0.022px | `--text-body` |
+| subheading | — | — | 30px | 1.2 | -0.024px | `--text-subheading` |
+| heading-sm | — | — | 34px | 1.08 | -0.024px | `--text-heading-sm` |
+| heading | — | — | 48px | 0.97 | -0.036px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

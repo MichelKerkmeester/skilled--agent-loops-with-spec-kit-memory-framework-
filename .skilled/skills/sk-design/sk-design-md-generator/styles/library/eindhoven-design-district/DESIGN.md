@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Eindhoven Design District reads as editorial brutalism on white paper: a near-monochrome canvas where typography does the heavy lifting and photography earns its space through scale and asymmetric placement. The entire interface is a conversation between massive HelveticaNow display type and quiet supporting text, with black-on-white doing 95% of the work. The only chromatic note is a single vivid red used as a content accent (article category labels) — never as UI chrome. Components are deliberately flat: pill-shaped ghost buttons, image-top article cards, hairline borders, zero shadows or gradients. The result is less a website and more a printed design journal that happens to be interactive.
 
 ## Tokens — Colors
@@ -27,16 +29,16 @@ Eindhoven Design District reads as editorial brutalism on white paper: a near-mo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.4 | 0.21px | `--text-caption` |
-| body-sm | 16px | 1.4 | 0.08px | `--text-body-sm` |
-| body | 18px | 1.31 | -0.07px | `--text-body` |
-| subheading | 23px | 1.2 | -0.39px | `--text-subheading` |
-| heading-sm | 35px | 1.15 | -0.7px | `--text-heading-sm` |
-| heading | 46px | 1 | -1.38px | `--text-heading` |
-| heading-lg | 50px | 1 | -1.5px | `--text-heading-lg` |
-| display | 150px | 0.93 | -7.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.4 | 0.21px | `--text-caption` |
+| body-sm | — | — | 16px | 1.4 | 0.08px | `--text-body-sm` |
+| body | — | — | 18px | 1.31 | -0.07px | `--text-body` |
+| subheading | — | — | 23px | 1.2 | -0.39px | `--text-subheading` |
+| heading-sm | — | — | 35px | 1.15 | -0.7px | `--text-heading-sm` |
+| heading | — | — | 46px | 1 | -1.38px | `--text-heading` |
+| heading-lg | — | — | 50px | 1 | -1.5px | `--text-heading-lg` |
+| display | — | — | 150px | 0.93 | -7.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

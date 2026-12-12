@@ -114,7 +114,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.8
+        "lineHeight": 1.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -124,7 +125,8 @@
         "fontFamily": "Geist",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -134,7 +136,8 @@
         "fontFamily": "Geist",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -144,7 +147,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.8
+        "lineHeight": 1.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -154,7 +158,8 @@
         "fontFamily": "Arial Black",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -164,7 +169,8 @@
         "fontFamily": "Geist",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -174,7 +180,8 @@
         "fontFamily": "Arial Black",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -184,7 +191,8 @@
         "fontFamily": "Geist",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -194,7 +202,8 @@
         "fontFamily": "Geist",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -204,7 +213,8 @@
         "fontFamily": "Geist",
         "fontSize": "60px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"
@@ -214,7 +224,8 @@
         "fontFamily": "Geist",
         "fontSize": "72px",
         "fontWeight": 500,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"

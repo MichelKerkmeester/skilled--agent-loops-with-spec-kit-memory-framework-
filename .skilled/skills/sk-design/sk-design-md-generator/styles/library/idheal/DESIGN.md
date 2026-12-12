@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 IDHEAL is an editorial architecture portfolio language: a stark white canvas where massive black sans-serif display type dominates the top of the page like a masthead, paired with full-bleed architectural photography. The visual system is deliberately sparse — surfaces are flat, dividers are hairline, and shadow is used minimally and only as a soft gray halo. Chromatic color appears almost exclusively as thin outline strokes (terracotta, magenta, olive), never as filled buttons or large blocks, creating the effect of colored pencil marks on a white page. The pairing of Helvetica Neue for display and New Century Schoolbook for body gives the site a magazine-spread tension — industrial sans for headlines, literary serif for reading — anchored by compact spacing that keeps everything gallery-tight.
 
 ## Tokens — Colors
@@ -68,15 +70,15 @@ IDHEAL is an editorial architecture portfolio language: a stark white canvas whe
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 16px | 1.1 | — | `--text-body` |
-| subheading | 20px | 1.2 | — | `--text-subheading` |
-| heading-sm | 23px | 1.1 | — | `--text-heading-sm` |
-| heading | 39px | 1.08 | — | `--text-heading` |
-| heading-lg | 67px | 1 | — | `--text-heading-lg` |
-| display | 105px | 0.8 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body | — | — | 16px | 1.1 | — | `--text-body` |
+| subheading | — | — | 20px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 23px | 1.1 | — | `--text-heading-sm` |
+| heading | — | — | 39px | 1.08 | — | `--text-heading` |
+| heading-lg | — | — | 67px | 1 | — | `--text-heading-lg` |
+| display | — | — | 105px | 0.8 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

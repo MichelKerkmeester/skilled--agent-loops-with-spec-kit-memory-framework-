@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Bigpicture Company is a monochrome editorial system that treats the webpage as a printed press kit laid out on raw paper. The interface strips away all chromatic color and relies entirely on black ink, white space, hairline rules, and a single crumpled-paper texture to carry atmosphere. Typography is the product: display headlines reach 274px at Helvetica Neue 700 with aggressive negative tracking, making text the dominant visual mass on every screen. Monospace labels ([01-N INTRODUCTION], CREATIVE/AGENCY) act as print-style captions, while four-pointed sparkle icons serve as the only ornament between sections. Layout is generous and zine-like — 72px section gaps, 144-250px horizontal padding, and full-bleed image blocks with 288px corners let the page breathe like a gallery wall rather than a software product.
 
 ## Tokens — Colors
@@ -49,14 +51,14 @@ Bigpicture Company is a monochrome editorial system that treats the webpage as a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 2 | — | `--text-caption` |
-| body | 17px | 1.29 | — | `--text-body` |
-| subheading | 20px | 1.2 | — | `--text-subheading` |
-| heading-sm | 22px | 1.2 | — | `--text-heading-sm` |
-| heading | 75px | 1.05 | -1.68px | `--text-heading` |
-| display | 274px | 1 | -10.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 2 | 0px | `--text-caption` |
+| body | — | — | 17px | 1.29 | — | `--text-body` |
+| subheading | — | — | 20px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 75px | 1.05 | -1.68px | `--text-heading` |
+| display | — | — | 274px | 1 | -10.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -256,6 +258,7 @@ Three voices coexist: Helvetica Neue (the workhorse, used for 95% of content inc
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 2;
+  --tracking-caption: 0px;
   --text-body: 17px;
   --leading-body: 1.29;
   --text-subheading: 20px;
@@ -332,6 +335,7 @@ Three voices coexist: Helvetica Neue (the workhorse, used for 95% of content inc
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 2;
+  --tracking-caption: 0px;
   --text-body: 17px;
   --leading-body: 1.29;
   --text-subheading: 20px;

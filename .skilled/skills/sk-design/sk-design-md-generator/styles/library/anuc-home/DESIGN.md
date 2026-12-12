@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Anuc Home is an editorial interior-design gallery: a near-monochrome warm-white canvas where oversized Instrument Serif headlines converse with quiet Instrument Sans UI, creating a magazine-meets-architectural-portfolio atmosphere. The signature move is the massive ANUC wordmark built from pure geometric shapes — full-radius arches and circles — that doubles as the brand's visual identity and its spatial language. The palette is deliberately restrained to 2% chromatic, letting photography of styled interiors carry all the warmth; the UI never competes, just frames. Components feel architectural rather than app-like: sharp corners, hairline borders, generous negative space, and no shadows. Density is compact in data sections but breathing in editorial sections, with 96px+ section gaps creating a gallery-walk rhythm.
 
 ## Tokens — Colors
@@ -40,13 +42,13 @@ Anuc Home is an editorial interior-design gallery: a near-monochrome warm-white 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 15px | 1.2 | — | `--text-caption` |
-| body-lg | 18px | 1.2 | — | `--text-body-lg` |
-| subheading | 32px | 1.1 | — | `--text-subheading` |
-| heading | 52px | 1.05 | — | `--text-heading` |
-| display | 74px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 15px | 1.2 | — | `--text-caption` |
+| body-lg | — | — | 18px | 1.2 | — | `--text-body-lg` |
+| subheading | — | — | 32px | 1.1 | — | `--text-subheading` |
+| heading | — | — | 52px | 1.05 | — | `--text-heading` |
+| display | — | — | 74px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

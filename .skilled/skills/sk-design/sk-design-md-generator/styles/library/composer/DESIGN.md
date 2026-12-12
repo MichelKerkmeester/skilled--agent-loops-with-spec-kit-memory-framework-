@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Composer speaks in the language of an editorial trading manifesto: a light ash canvas scattered with Bauhaus confetti — vivid blue, green, pink, and yellow rectangles that read as information shapes, not decoration. The Neue Haas Grotesk Display type stretches to 244px, letting headlines dominate like magazine covers while Inter handles the quiet, compact UI chrome below. The system is confident and maximalist for marketing surfaces but contracts to a clean, functional dashboard for product work — sharp 2px icon edges and pill-shaped 9999px buttons coexist without contradiction, because both serve clarity over softness. Color is deployed as functional punctuation: black text on near-white surfaces, hairline gray borders everywhere, and saturated chromatic blocks that mark emphasis, group information, and create visual rhythm across an otherwise monochrome grid.
 
 ## Tokens — Colors
@@ -56,17 +58,17 @@ Composer speaks in the language of an editorial trading manifesto: a light ash c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.3px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.35px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.4px | `--text-body` |
-| subheading | 20px | 1.33 | 0.5px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | 0.6px | `--text-heading-sm` |
-| heading | 32px | 1.2 | 0.8px | `--text-heading` |
-| heading-lg | 56px | 1.07 | 1.4px | `--text-heading-lg` |
-| display | 64px | 1.07 | 1.28px | `--text-display` |
-| display-xl | 244px | 1 | 2.44px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.4px | `--text-body` |
+| subheading | — | — | 20px | 1.33 | 0.5px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | 0.6px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | 0.8px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.07 | 1.4px | `--text-heading-lg` |
+| display | — | — | 64px | 1.07 | 1.28px | `--text-display` |
+| display-xl | — | — | 244px | 1 | 2.44px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

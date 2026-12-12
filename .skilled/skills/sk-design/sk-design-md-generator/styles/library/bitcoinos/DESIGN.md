@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 BitcoinOS is a monochrome dark cinematic system where a 3D-rendered fantasy world carries all the color and emotion while the UI stays austere and terminal-like. Headlines shout in a custom ultra-condensed display face at 72–128px weight 900 with near-zero line-height, while body and nav copy use a wide-tracked monospace-adjacent face (Kalice) at 12–16px with 0.04–0.06em spacing — the combination reads as a manifesto printed on obsidian. The only UI accent is #fffafa (Snow), used for borders, text, and the single filled CTA; every other surface is a step of charcoal (#101010 → #1a1a1a → #272727). There are no shadows, no gradients, no chromatic brand color — elevation is communicated by lighter grays and 1px white-alpha borders. Imagery is full-bleed and filmic, with the UI elements floating as minimal white type and pill-shaped controls.
 
 ## Tokens — Colors
@@ -51,16 +53,16 @@ BitcoinOS is a monochrome dark cinematic system where a 3D-rendered fantasy worl
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.48px | `--text-caption` |
-| body-sm | 14px | 0.88 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.6 | 0.96px | `--text-body` |
-| subheading | 18px | 1.1 | 0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.4 | 1.44px | `--text-heading-sm` |
-| heading | 32px | 1 | 0.64px | `--text-heading` |
-| display | 72px | 0.8 | — | `--text-display` |
-| display-lg | 128px | 0.8 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.48px | `--text-caption` |
+| body-sm | — | — | 14px | 0.88 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | 0.96px | `--text-body` |
+| subheading | — | — | 18px | 1.1 | 0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | 1.44px | `--text-heading-sm` |
+| heading | — | — | 32px | 1 | 0.64px | `--text-heading` |
+| display | — | — | 72px | 0.8 | 0px | `--text-display` |
+| display-lg | — | — | 128px | 0.8 | 0px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -277,8 +279,10 @@ All imagery must be full-bleed 3D-rendered cinematic scenes or pure 3D abstract 
   --tracking-heading: 0.64px;
   --text-display: 72px;
   --leading-display: 0.8;
+  --tracking-display: 0px;
   --text-display-lg: 128px;
   --leading-display-lg: 0.8;
+  --tracking-display-lg: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -364,8 +368,10 @@ All imagery must be full-bleed 3D-rendered cinematic scenes or pure 3D abstract 
   --tracking-heading: 0.64px;
   --text-display: 72px;
   --leading-display: 0.8;
+  --tracking-display: 0px;
   --text-display-lg: 128px;
   --leading-display-lg: 0.8;
+  --tracking-display-lg: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

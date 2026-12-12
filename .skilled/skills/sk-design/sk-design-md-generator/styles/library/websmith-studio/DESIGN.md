@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Websmith Studio is a quiet, almost monastic portfolio language built on warm cream paper and one near-black ink. The hero is typographic — a 96px sentence that carries the entire first screen — and everything else retreats to give it room. The interface is 99% achromatic; color appears only as three pastel card surfaces (powder blue, mint, blush) and a single vivid green status dot, used as functional punctuation rather than decoration. Components are flat and borderless, relying on generous whitespace, 12px image radii, and a single dark filled button to create rhythm. The system feels less like a website and more like a printed editorial spread — confident, restrained, and deliberately under-designed.
 
 ## Tokens — Colors
@@ -30,15 +32,15 @@ Websmith Studio is a quiet, almost monastic portfolio language built on warm cre
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | -0.35px | `--text-caption` |
-| body | 16px | 1.5 | -0.4px | `--text-body` |
-| subheading | 20px | 1.4 | -0.5px | `--text-subheading` |
-| heading | 30px | 1.2 | -0.75px | `--text-heading` |
-| heading-lg | 48px | 1.2 | -1.2px | `--text-heading-lg` |
-| display | 88px | 1 | -2.2px | `--text-display` |
-| display-xl | 96px | 1 | -2.4px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | -0.35px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.4px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.5px | `--text-subheading` |
+| heading | — | — | 30px | 1.2 | -0.75px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -1.2px | `--text-heading-lg` |
+| display | — | — | 88px | 1 | -2.2px | `--text-display` |
+| display-xl | — | — | 96px | 1 | -2.4px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

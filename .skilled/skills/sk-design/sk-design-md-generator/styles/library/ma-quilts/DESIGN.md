@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 MA Quilts is a crayon-bright textile-art studio: a flat, poster-like canvas where oversize Manrope headlines shout in tangerine against wash-yellow and blush-pink full-bleed blocks. The entire interface stays two-dimensional — no shadows, no gradients, no filled buttons — relying on thick chromatic borders, enormous letter-spaced type, and full-bleed color blocks to do all the visual work. Layout is spacious and gallery-like, with product imagery given room to breathe and labels in monospace caps. The system reads more like a zine or museum wall text than a SaaS dashboard, and any new page should preserve that paper-poster logic: chromatic borders instead of fills, type as ornament, and backgrounds that change like colored paper sheets rather than cards on a neutral surface.
 
 ## Tokens — Colors
@@ -39,16 +41,16 @@ MA Quilts is a crayon-bright textile-art studio: a flat, poster-like canvas wher
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.6 | — | `--text-caption` |
-| body-sm | 18px | 1.6 | — | `--text-body-sm` |
-| body | 23px | 1.4 | — | `--text-body` |
-| subheading | 30px | 1.2 | 1.8px | `--text-subheading` |
-| heading-sm | 36px | 1.2 | 2.16px | `--text-heading-sm` |
-| heading | 60px | 1 | 7.2px | `--text-heading` |
-| heading-lg | 72px | 1 | 8.64px | `--text-heading-lg` |
-| display | 126px | 1 | 15.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.6 | 0px | `--text-caption` |
+| body-sm | — | — | 18px | 1.6 | 0px | `--text-body-sm` |
+| body | — | — | 23px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 30px | 1.2 | 1.8px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.2 | 2.16px | `--text-heading-sm` |
+| heading | — | — | 60px | 1 | 7.2px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | 8.64px | `--text-heading-lg` |
+| display | — | — | 126px | 1 | 15.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -234,10 +236,13 @@ The system has zero elevation. There are no drop shadows, no inner shadows, no g
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.6;
+  --tracking-caption: 0px;
   --text-body-sm: 18px;
   --leading-body-sm: 1.6;
+  --tracking-body-sm: 0px;
   --text-body: 23px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 30px;
   --leading-subheading: 1.2;
   --tracking-subheading: 1.8px;
@@ -322,10 +327,13 @@ The system has zero elevation. There are no drop shadows, no inner shadows, no g
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.6;
+  --tracking-caption: 0px;
   --text-body-sm: 18px;
   --leading-body-sm: 1.6;
+  --tracking-body-sm: 0px;
   --text-body: 23px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 30px;
   --leading-subheading: 1.2;
   --tracking-subheading: 1.8px;

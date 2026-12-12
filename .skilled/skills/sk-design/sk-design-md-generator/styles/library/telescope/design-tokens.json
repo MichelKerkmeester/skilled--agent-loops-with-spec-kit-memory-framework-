@@ -49,7 +49,8 @@
         "fontFamily": "DM Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -59,7 +60,8 @@
         "fontFamily": "Beausite",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 19px"
@@ -69,7 +71,8 @@
         "fontFamily": "Beausite",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 19px"
@@ -79,7 +82,8 @@
         "fontFamily": "Beausite",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 23px"
@@ -89,7 +93,8 @@
         "fontFamily": "Beausite",
         "fontSize": "55px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 55px"
@@ -99,7 +104,8 @@
         "fontFamily": "Beausite",
         "fontSize": "57px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 57px"
@@ -109,7 +115,8 @@
         "fontFamily": "CM Geom",
         "fontSize": "250px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 250px"

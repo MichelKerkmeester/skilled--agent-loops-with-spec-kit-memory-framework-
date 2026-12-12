@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Suno operates in a warm nocturnal register: a near-black canvas (#101012) lit by a single dusk-gradient wash, with one cream-warm off-white (#f7f4ef) carrying all body and headline text. The whole product feels like a recording studio after midnight — quiet, matte, and slightly reflective, with color reserved as a single-function event (the coral Create button) that punctuates an otherwise monochromatic surface. Typography does the heavy lifting: Neue Montreal sets almost everything in compact 14–16px rows, while an Editorial New italic display voice breaks the dark with humanistic serifs at 72–140px, giving every screen one moment of warmth and scale. Components are low-elevation by default — soft cards, ghost controls, thin dividers — and the only true accent is the sunset gradient that bleeds behind the hero.
 
 ## Tokens — Colors
@@ -37,16 +39,16 @@ Suno operates in a warm nocturnal register: a near-black canvas (#101012) lit by
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.55 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | -0.26px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.31px | `--text-heading-sm` |
-| heading | 40px | 1.14 | -1.04px | `--text-heading` |
-| heading-lg | 72px | 1 | -1.87px | `--text-heading-lg` |
-| display | 140px | 0.87 | -3.64px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.55 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.26px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.31px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.14 | -1.04px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | -1.87px | `--text-heading-lg` |
+| display | — | — | 140px | 0.87 | -3.64px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

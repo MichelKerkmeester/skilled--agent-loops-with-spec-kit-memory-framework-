@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pravah's design system operates on a near-monochromatic warm-neutral palette anchored by a parchment-cream canvas and punctuated by deep aubergine-black sections. The visual language is closer to an engineering dossier than a SaaS landing page: wireframe grid illustrations, pointillist pixel-mapped photography, and uppercase tracked labels that read like field notes. Typography is single-family (ABCfavorit Book) and does all the expressive work through two weights, tight display tracking, and open uppercase badges. Contrast is achieved through tonal inversion — full sections flip from cream to near-black — rather than chromatic accents. The result feels measured, scientific, and quietly confident, like infrastructure software that doesn't need to perform.
 
 ## Tokens — Colors
@@ -31,16 +33,16 @@ Pravah's design system operates on a near-monochromatic warm-neutral palette anc
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.1px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body-lg | 17px | 1.5 | — | `--text-body-lg` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 28px | 1.3 | — | `--text-heading-sm` |
-| heading | 32px | 1.3 | -0.02px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -0.02px | `--text-heading-lg` |
-| display | 48px | 1.1 | -0.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.1px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body-lg | — | — | 17px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.3 | -0.02px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -0.02px | `--text-heading-lg` |
+| display | — | — | 48px | 1.1 | -0.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -49,7 +49,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.08em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -59,7 +60,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 11px"
@@ -69,7 +71,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 11px"
@@ -79,7 +82,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -89,7 +93,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -99,7 +104,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -109,7 +115,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.08em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -119,7 +126,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -129,7 +137,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -139,7 +148,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -149,7 +159,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -159,7 +170,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.07em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -169,7 +181,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -179,7 +192,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -189,7 +203,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -199,7 +214,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "21px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -209,7 +225,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "30px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -219,7 +236,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -229,7 +247,8 @@
         "fontFamily": "Bradford",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 32px"
@@ -239,7 +258,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-4 at 32px"
@@ -249,7 +269,8 @@
         "fontFamily": "Bradford",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-5 at 32px"
@@ -259,7 +280,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "54px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 54px"
@@ -269,7 +291,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "57px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 57px"
@@ -279,7 +302,8 @@
         "fontFamily": "Bradford",
         "fontSize": "57px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 57px"
@@ -289,7 +313,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "115px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 115px"
@@ -299,7 +324,8 @@
         "fontFamily": "VisueltPro",
         "fontSize": "128px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 128px"
@@ -309,7 +335,8 @@
         "fontFamily": "Bradford",
         "fontSize": "128px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 128px"

@@ -54,7 +54,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -64,7 +65,8 @@
         "fontFamily": "Ciutadella-Medium",
         "fontSize": "14px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -74,7 +76,8 @@
         "fontFamily": "Enreal",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -84,7 +87,8 @@
         "fontFamily": "Enreal",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -94,7 +98,8 @@
         "fontFamily": "Enreal",
         "fontSize": "24px",
         "fontWeight": 300,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "0.042em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Humble is a near-monochrome editorial system anchored by a single safety-orange accent. The canvas is warm off-white, type is set in Bricolage Grotesque with aggressive negative tracking that pulls the display sizes into poster-like blocks, and orange appears as a sharp marker-pen punctuation — a period at the end of a headline, a thin underline on a phrase, a flooded band between sections. Surfaces are flat with no shadows; hierarchy comes from generous whitespace, oversized type, and the orange accent that acts like a highlighter on a printed page. Components stay light: pill nav, ghost outlines, softly rounded product mockups, and dark filled CTAs that read as ink stamps rather than web buttons.
 
 ## Tokens — Colors
@@ -66,16 +68,16 @@ Humble is a near-monochrome editorial system anchored by a single safety-orange 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 1.2 | — | `--text-micro` |
-| caption | 14px | 1.4 | -0.1px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.16px | `--text-body-sm` |
-| body | 18px | 1.5 | -0.36px | `--text-body` |
-| subheading | 20px | 1.4 | -0.4px | `--text-subheading` |
-| heading | 32px | 1.2 | -0.96px | `--text-heading` |
-| heading-lg | 44px | 1.2 | -1.58px | `--text-heading-lg` |
-| display | 58px | 1.1 | -3.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 1.2 | 0px | `--text-micro` |
+| caption | — | — | 14px | 1.4 | -0.1px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.16px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.36px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.4px | `--text-subheading` |
+| heading | — | — | 32px | 1.2 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.2 | -1.58px | `--text-heading-lg` |
+| display | — | — | 58px | 1.1 | -3.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -292,6 +294,7 @@ The system is a study in chromatic restraint: 98% of the page is achromatic (bla
   /* Typography — Scale */
   --text-micro: 12px;
   --leading-micro: 1.2;
+  --tracking-micro: 0px;
   --text-caption: 14px;
   --leading-caption: 1.4;
   --tracking-caption: -0.1px;
@@ -399,6 +402,7 @@ The system is a study in chromatic restraint: 98% of the page is achromatic (bla
   /* Typography — Scale */
   --text-micro: 12px;
   --leading-micro: 1.2;
+  --tracking-micro: 0px;
   --text-caption: 14px;
   --leading-caption: 1.4;
   --tracking-caption: -0.1px;

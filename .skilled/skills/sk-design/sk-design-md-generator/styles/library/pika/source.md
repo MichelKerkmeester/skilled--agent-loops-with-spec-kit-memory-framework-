@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Cream diptych meets cinema void"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/4b2224ee-1200-4972-bcfd-a7406ff148b8.jpg)
 - **Style UUID:** `9fe9f106-44d2-45fc-9873-10c6ddcfa59b`
-- **Captured:** 2026-07-18T08:27:21.787Z
+- **Captured:** 2026-12-12T08:57:57.674Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `pika-canonical.json`

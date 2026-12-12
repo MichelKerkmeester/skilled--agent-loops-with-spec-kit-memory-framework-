@@ -54,7 +54,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -64,7 +65,8 @@
         "fontFamily": "TRJN DaVinci",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -74,7 +76,8 @@
         "fontFamily": "TRJN DaVinci",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 0.75
+        "lineHeight": 0.75,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -84,7 +87,8 @@
         "fontFamily": "TRJN DaVinci",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.19
+        "lineHeight": 1.19,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -94,7 +98,8 @@
         "fontFamily": "HelveticaNeue-Light",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 0.78
+        "lineHeight": 0.78,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -104,7 +109,8 @@
         "fontFamily": "HelveticaNeue-Light",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 0.42
+        "lineHeight": 0.42,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -114,7 +120,8 @@
         "fontFamily": "HelveticaNeue-Light",
         "fontSize": "112px",
         "fontWeight": 400,
-        "lineHeight": 0.18
+        "lineHeight": 0.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 112px"
@@ -124,7 +131,8 @@
         "fontFamily": "HelveticaNeue-Light",
         "fontSize": "112px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 112px"
@@ -134,7 +142,8 @@
         "fontFamily": "TRJN DaVinci",
         "fontSize": "300px",
         "fontWeight": 400,
-        "lineHeight": 0.73
+        "lineHeight": 0.73,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 300px"

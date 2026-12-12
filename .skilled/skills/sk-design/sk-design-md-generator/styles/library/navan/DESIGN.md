@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Navan operates a premium travel-portal visual language: a near-black violet (#15002c) anchors dark surfaces and text, while a single vivid violet (#6307f8) punctuates primary actions and brand moments. White and off-white surfaces dominate, giving the interface the airy feel of a business-class lounge, with editorial Sanomat serifs for headlines and neutral Neue Hass Grotesk for everything else. Components are light-touch: 14px radii on cards and buttons, pill-shaped CTAs, soft violet-tinted highlight cards, and atmospheric gradient washes that introduce the brand violet without flooding the page. The footer flips to a full-bleed deep-violet band, creating a bookend effect that reinforces the brand color as a destination rather than a decoration.
 
 ## Tokens — Colors
@@ -63,16 +65,16 @@ Navan operates a premium travel-portal visual language: a near-black violet (#15
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.36 | — | `--text-subheading` |
-| heading-sm | 22px | 1.31 | — | `--text-heading-sm` |
-| heading | 30px | 1.2 | — | `--text-heading` |
-| heading-lg | 42px | 1.12 | — | `--text-heading-lg` |
-| display | 45px | 1 | 0.04px | `--text-display` |
-| hero | 135px | 0.87 | 5.4px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | — | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.36 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.31 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 42px | 1.12 | — | `--text-heading-lg` |
+| display | — | — | 45px | 1 | 0.04px | `--text-display` |
+| hero | — | — | 135px | 0.87 | 5.4px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

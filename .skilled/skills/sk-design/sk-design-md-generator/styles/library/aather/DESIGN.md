@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 AATHER operates as an editorial candle studio rendered in near-total monochrome: white canvas, black ink, hairline rules, and photography doing all the emotional heavy lifting. The interface itself is austere to the point of being almost invisible — every typographic decision is calibrated toward whisper (weights 100–200) and air (tracking 0.036–0.056em), so the UI reads like a fashion magazine layout rather than a storefront. Warmth is never injected into the UI palette; instead, a single sand-toned surface (#dec39d) and full-bleed editorial photography carry the brand's tactile, hand-held mood. Components are reduced to their most elemental forms: text links with thin underlines stand in for buttons, 2px corners refuse decoration, and the centered wordmark navigation borrows directly from print editorial conventions.
 
 ## Tokens — Colors
@@ -48,13 +50,13 @@ AATHER operates as an editorial candle studio rendered in near-total monochrome:
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 14px | 1.22 | 0.36px | `--text-body` |
-| body-lg | 16px | 1.38 | — | `--text-body-lg` |
-| subheading | 20px | 1.35 | — | `--text-subheading` |
-| heading | 24px | 1.2 | — | `--text-heading` |
-| display | 35px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 14px | 1.22 | 0.36px | `--text-body` |
+| body-lg | — | — | 16px | 1.38 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.35 | 0px | `--text-subheading` |
+| heading | — | — | 24px | 1.2 | 0px | `--text-heading` |
+| display | — | — | 35px | 1.2 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -228,12 +230,16 @@ Three choices define this system's identity: (1) the ultra-light typography at w
   --tracking-body: 0.36px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.38;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.35;
+  --tracking-subheading: 0px;
   --text-heading: 24px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-display: 35px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-thin: 100;
@@ -292,12 +298,16 @@ Three choices define this system's identity: (1) the ultra-light typography at w
   --tracking-body: 0.36px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.38;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.35;
+  --tracking-subheading: 0px;
   --text-heading: 24px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-display: 35px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

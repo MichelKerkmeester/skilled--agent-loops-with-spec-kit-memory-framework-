@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tana is a midnight editorial: pure black canvas, one pale-lime signal, nothing else. The entire interface is monochrome — warm off-white type, a quiet scale of grays for hairlines and secondary text — with a single chromatic accent (#e1f0bd) reserved exclusively for the primary action. Headlines come from a custom high-contrast serif (tanaClassic) set tight at negative tracking, which creates a magazine-spread authority against the void. Category labels are pentagon-shaped tags (pointed left edge, flat right) that orbit around imagery like marginalia, turning product features into a printed index. Layout is centered and generous, with editorial photography used sparingly as a single warm focal point in an otherwise typographic page. Everything else is restraint.
 
 ## Tokens — Colors
@@ -43,17 +45,17 @@ Tana is a midnight editorial: pure black canvas, one pale-lime signal, nothing e
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | 0.13px | `--text-caption` |
-| body-sm | 16px | 1.5 | 0.16px | `--text-body-sm` |
-| body | 18px | 1.5 | 0.18px | `--text-body` |
-| body-lg | 21px | 1.75 | 0.21px | `--text-body-lg` |
-| subheading | 24px | 1.2 | 0.24px | `--text-subheading` |
-| heading-sm | 29px | 1.4 | 0.29px | `--text-heading-sm` |
-| heading | 38px | 1.2 | -1.14px | `--text-heading` |
-| heading-lg | 48px | 1.25 | -1.44px | `--text-heading-lg` |
-| display | 84px | 1.1 | -3.78px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0.13px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0.16px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | 0.18px | `--text-body` |
+| body-lg | — | — | 21px | 1.75 | 0.21px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | 0.24px | `--text-subheading` |
+| heading-sm | — | — | 29px | 1.4 | 0.29px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.2 | -1.14px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.25 | -1.44px | `--text-heading-lg` |
+| display | — | — | 84px | 1.1 | -3.78px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

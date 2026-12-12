@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Darkened record store at midnight — every surface recedes so the album art can glow."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/bd011f49-f4a9-4526-9edc-6011c829cd7b.jpg)
 - **Style UUID:** `cc59e195-fed0-4928-96d1-303752786073`
-- **Captured:** 2026-07-18T07:13:09.643Z
+- **Captured:** 2026-12-12T07:53:10.996Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `spotify-canonical.json`

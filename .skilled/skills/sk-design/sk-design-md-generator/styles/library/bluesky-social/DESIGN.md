@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Bluesky uses an austere reading-first language: near-white canvas, hairline borders, compact Inter typography, and a single saturated blue that punctuates action and identity. The interface deliberately strips visual noise — no shadows, no gradients, no decorative geometry — letting user-generated content carry every ounce of visual weight. Pill-shaped controls and fully rounded avatars inject warmth into what would otherwise be a clinical three-column grid, while cool desaturated grays keep the chrome recede behind the feed. This is a content-forward social surface where the system is nearly invisible and the posts are the only spectacle.
 
 ## Tokens — Colors
@@ -31,14 +33,14 @@ Bluesky uses an austere reading-first language: near-white canvas, hairline bord
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.25 | — | `--text-caption` |
-| body-sm | 12px | 1.25 | — | `--text-body-sm` |
-| body | 13px | 1.25 | — | `--text-body` |
-| body-lg | 15px | 1.25 | — | `--text-body-lg` |
-| heading-sm | 16px | 1.25 | — | `--text-heading-sm` |
-| heading | 24px | 1.25 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.25 | — | `--text-caption` |
+| body-sm | — | — | 12px | 1.25 | — | `--text-body-sm` |
+| body | — | — | 13px | 1.25 | — | `--text-body` |
+| body-lg | — | — | 15px | 1.25 | — | `--text-body-lg` |
+| heading-sm | — | — | 16px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.25 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Replay reads as a serious developer-tool brand dressed in quiet confidence: an almost entirely achromatic canvas where charcoal text and white surfaces do 95% of the work, and a single saturated coral-red acts as surgical punctuation on headlines, buttons, and the active nav state. The signature typographic move is emphatic color-splitting inside display headlines — a dark line in #111827 immediately followed by a line in the brand red — which makes the voice feel editorial and opinionated rather than corporate. Components stay lightweight: pill buttons, thin hairline borders, cards that float on soft elevation, and almost no decorative gradient beyond a thin top banner. Every surface earns its place; color is rationed like a resource, not applied as decoration.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Replay reads as a serious developer-tool brand dressed in quiet confidence: an a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 0.6px | `--text-caption` |
-| body-sm | 14px | 1.71 | — | `--text-body-sm` |
-| body | 16px | 1.75 | — | `--text-body` |
-| body-lg | 18px | 1.78 | — | `--text-body-lg` |
-| subheading | 20px | 1.6 | -0.4px | `--text-subheading` |
-| heading-sm | 40px | 1.17 | -1.2px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -1.2px | `--text-heading` |
-| display | 80px | 1.1 | -2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0.6px | `--text-caption` |
+| body-sm | — | — | 14px | 1.71 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.75 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.78 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.6 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 40px | 1.17 | -1.2px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -1.2px | `--text-heading` |
+| display | — | — | 80px | 1.1 | -2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

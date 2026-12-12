@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Palette Supply operates on the principle that color IS the product — the interface recedes so that swatches can speak. A warm cream canvas (#f2f0e9) acts like a designer's worktable, with matte rectangular swatches scattered at varying sizes and aspect ratios, each one a distinct earthy hue from a curated palette. The UI chrome is deliberately quiet: a deep ink black (#141212) for text, a single saturated blue-violet (#3051a8) reserved exclusively for actions and links, and zero shadows — every boundary is a hairline border or a color edge. Typography is custom and confident: 'esbuild' stamps oversized 64px display titles with extremely tight tracking, while 'ppsupply' handles everything else at whisper-light weights (100 and 300) that make the page feel airy and unhurried. The result reads less like a web app and more like a well-organized stationery catalog — generous whitespace, tactile surfaces, no gradients, no glassmorphism, no decorative noise.
 
 ## Tokens — Colors
@@ -66,12 +68,12 @@ Palette Supply operates on the principle that color IS the product — the inter
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| mono-detail | 12px | 1.2 | — | `--text-mono-detail` |
-| body-sm | 15px | 1.22 | -0.6px | `--text-body-sm` |
-| subheading | 18px | 1.25 | 0.36px | `--text-subheading` |
-| display | 64px | 0.94 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| mono-detail | — | — | 12px | 1.2 | 0px | `--text-mono-detail` |
+| body-sm | — | — | 15px | 1.22 | -0.6px | `--text-body-sm` |
+| subheading | — | — | 18px | 1.25 | 0.36px | `--text-subheading` |
+| display | — | — | 64px | 0.94 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -270,6 +272,7 @@ Full-bleed warm cream canvas with no hard container width; content floats as sca
   /* Typography — Scale */
   --text-mono-detail: 12px;
   --leading-mono-detail: 1.2;
+  --tracking-mono-detail: 0px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.22;
   --tracking-body-sm: -0.6px;
@@ -365,6 +368,7 @@ Full-bleed warm cream canvas with no hard container width; content floats as sca
   /* Typography — Scale */
   --text-mono-detail: 12px;
   --leading-mono-detail: 1.2;
+  --tracking-mono-detail: 0px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.22;
   --tracking-body-sm: -0.6px;

@@ -3,7 +3,7 @@
   "uuid": "7479c233-6fee-468b-af95-9169d01a293e",
   "name": "Modern Business Intelligence",
   "northStar": "Sunlit greenhouse editorial",
-  "capturedAt": "2026-07-18T09:11:26.977Z",
+  "capturedAt": "2026-12-12T11:32:43.999Z",
   "meta": {
     "url": "https://mode.com",
     "siteName": "Modern Business Intelligence",
@@ -312,7 +312,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$2a"
+        "content": "$2d"
       }
     ],
     "elevationPhilosophy": "This design intentionally avoids box-shadows entirely. Depth and hierarchy are achieved through a three-layer color system: Pale Sage canvas → Paper White elevated cards → Deep Forest dark sections. The Chartreuse Lime accent sits on top of all layers as the singular chromatic punctuation. Adding shadows would break the flat, editorial, magazine-like quality of the system."
@@ -1881,5 +1881,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/b822220b-4a1e-4232-bad0-f45004bc848a.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/5e1a3acc-9b10-4016-81aa-c9f0bf48b3b0.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/7479c233-6fee-468b-af95-9169d01a293e#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Modern Business Intelligence design system\",\"item\":\"https://styles.refero.design/style/7479c233-6fee-468b-af95-9169d01a293e\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/7479c233-6fee-468b-af95-9169d01a293e#style-reference\",\"name\":\"Modern Business Intelligence design system reference\",\"headline\":\"Modern Business Intelligence design system | Refero Styles\",\"description\":\"Explore Modern Business Intelligence's light SaaS design system: Pale Sage #eef2e3, Paper White #fcfcfc colors, Times (system serif fallback), Grenette...\",\"url\":\"https://styles.refero.design/style/7479c233-6fee-468b-af95-9169d01a293e\",\"mainEntityOfPage\":\"https://styles.refero.design/style/7479c233-6fee-468b-af95-9169d01a293e\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Modern Business Intelligence\",\"url\":\"https://mode.com\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/7479c233-6fee-468b-af95-9169d01a293e#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/5e1a3acc-9b10-4016-81aa-c9f0bf48b3b0.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/5e1a3acc-9b10-4016-81aa-c9f0bf48b3b0.jpg\",\"caption\":\"Screenshot of Modern Business Intelligence\"},\"image\":\"https://images.refero.design/styles/refero.design/image/5e1a3acc-9b10-4016-81aa-c9f0bf48b3b0.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Modern Business Intelligence design system\",\"Modern Business Intelligence website design\",\"Modern Business Intelligence colors\",\"Modern Business Intelligence typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"SaaS design system\",\"Pale Sage\",\"Paper White\",\"Ink Black\",\"Charcoal\",\"Times (system serif fallback)\",\"Grenette\",\"Graphik\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Modern Business Intelligence design system\"},{\"@type\":\"Thing\",\"name\":\"Modern Business Intelligence website design\"},{\"@type\":\"Thing\",\"name\":\"Modern Business Intelligence colors\"},{\"@type\":\"Thing\",\"name\":\"Modern Business Intelligence typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"SaaS design system\"}],\"datePublished\":\"2026-05-07T15:47:55.840Z\",\"dateModified\":\"2026-05-07T15:47:55.840Z\"}]}"
+  "agentPromptGuide": null
 }

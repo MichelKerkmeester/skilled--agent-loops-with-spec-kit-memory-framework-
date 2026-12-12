@@ -39,7 +39,8 @@
         "fontFamily": "America",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 19px"
@@ -49,7 +50,8 @@
         "fontFamily": "America",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -59,7 +61,8 @@
         "fontFamily": "America",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -69,7 +72,8 @@
         "fontFamily": "Helvetica Neue",
         "fontSize": "25px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 25px"
@@ -79,7 +83,8 @@
         "fontFamily": "Martin",
         "fontSize": "153px",
         "fontWeight": 400,
-        "lineHeight": 0.63
+        "lineHeight": 0.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 153px"

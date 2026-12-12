@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Silencio operates as a visual silence — a monochrome gallery where objects float on warm paper-white and typography does nearly all the talking. The system strips away every non-essential: no chromatic accents, no shadows, no decorative geometry; instead it relies on extreme type contrast (141px display whispers next to 9px metadata) and one warm gray (#dbdad9) as the only departure from pure black-on-white. Surfaces are paper-flat, separated by hairline rules and small radius (7.2px) rather than elevation. The brand voice reads like museum wall text: centered, brief, slightly italicized by silence, with monospaced labels (PT Mono, 11px) used as quiet signatures next to a custom Haas grotesque. Components feel like printed catalog pages more than web UI — buttons are full pill shapes (129.6px), cards have a single rounded corner, and the whole composition breathes with the confidence of a room with nothing on its walls.
 
 ## Tokens — Colors
@@ -39,13 +41,13 @@ Silencio operates as a visual silence — a monochrome gallery where objects flo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 22px | 1.1 | — | `--text-subheading` |
-| heading-sm | 39px | 1 | — | `--text-heading-sm` |
-| heading | 58px | 0.9 | — | `--text-heading` |
-| display | 141px | 0.9 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.4 | — | `--text-body` |
+| subheading | — | — | 22px | 1.1 | — | `--text-subheading` |
+| heading-sm | — | — | 39px | 1 | — | `--text-heading-sm` |
+| heading | — | — | 58px | 0.9 | — | `--text-heading` |
+| display | — | — | 141px | 0.9 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

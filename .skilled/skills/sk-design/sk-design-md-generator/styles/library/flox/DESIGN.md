@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Flox is a precision-instrument developer environment: a white canvas, near-black graphite text, and a single violet-to-pink gradient that ignites only where the system wants to be noticed. The product vocabulary borrows from terminals — code blocks, mono accents, sparkles as punctuation — wrapped in generous display typography that makes infrastructure feel like a product launch. Color is rationed: most surfaces stay achromatic; the gradient appears on the primary CTA and as decorative sparkle accents, while category icons (violet, orange, pink) segment the audience without competing for hierarchy. Components are compact and confident — 6px button radii, 12px card radii, hairline #e2e8f0 borders — letting content do the talking rather than chrome.
 
 ## Tokens — Colors
@@ -40,14 +42,14 @@ Flox is a precision-instrument developer environment: a white canvas, near-black
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 18px | 1.35 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.29px | `--text-heading-sm` |
-| display | 76px | 1 | -3.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.35 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.29px | `--text-heading-sm` |
+| display | — | — | 76px | 1 | -3.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

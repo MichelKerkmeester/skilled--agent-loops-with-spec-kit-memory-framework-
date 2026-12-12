@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tally's visual system reads as 'notebook doodles on warm paper' — a quiet, editorial interface where a warm gray canvas (#e0e0df) carries white card surfaces and almost everything else steps out of the way so that one vivid magenta-pink (#f81ce5) can do the emotional work. That pink is reserved for illustration strokes, icon outlines, and the occasional decorative border on a feature card — it never fills a button. Conversion is handled by a single classic blue (#0070d7), keeping brand expression and action expression separate. Typography is Inter in a wide weight range, tracked tight at -0.031em, with a 64px display headline that feels closer to a magazine masthead than a SaaS hero. Hand-drawn squiggles, underlines, and star/confetti motifs float around the margins, turning the page edges into a sketchbook rather than leaving them as dead space. Cards are flat white on warm gray with a subtle warm-tinted shadow stack, rounded at 10px, and the overall rhythm is comfortable — generous gaps, centered hero, then 2-up feature columns.
 
 ## Tokens — Colors
@@ -33,16 +35,16 @@ Tally's visual system reads as 'notebook doodles on warm paper' — a quiet, edi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | -0.4px | `--text-caption` |
-| body | 16px | 1.5 | -0.5px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.56px | `--text-body-lg` |
-| subheading | 22px | 1.25 | -0.68px | `--text-subheading` |
-| heading-sm | 26px | 1.25 | -0.81px | `--text-heading-sm` |
-| heading | 30px | 1.25 | -0.93px | `--text-heading` |
-| heading-lg | 36px | 1.15 | -1.12px | `--text-heading-lg` |
-| display | 64px | 1 | -1.98px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | -0.4px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.5px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.56px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.25 | -0.68px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.25 | -0.81px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.25 | -0.93px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.15 | -1.12px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -1.98px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

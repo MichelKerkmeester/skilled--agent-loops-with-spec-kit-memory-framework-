@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Arc operates as an industrial white gallery suspended above dark ocean. The page alternates between full-bleed aerial marine photography and monastic white space dominated by type, with a single deep teal-navy band used as a rhythmic counterpoint between sections. Components are deliberately skeletal: thin ghost buttons with hairline borders, 5px corner radii on controls, almost no shadow, and generous negative space that lets the imagery and oversized type do the storytelling. The Soehne family carries a weight-300 display voice at 48–140px that reads as confident and engineering-precise, while body text sits at 16–18px weight 400 with tight tracking. Color is used as restraint — the system is 99% achromatic plus two near-black teals (#031e25, #1d1d1e) for image-driven sections, with no chromatic accent at all. Photography is always contained within generously rounded 32px frames against the flat canvas.
 
 ## Tokens — Colors
@@ -29,16 +31,16 @@ Arc operates as an industrial white gallery suspended above dark ocean. The page
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.3 | 0.185px | `--text-caption` |
-| body-sm | 14px | 1.44 | — | `--text-body-sm` |
-| body | 16px | 1.44 | — | `--text-body` |
-| body-lg | 18px | 1.44 | -0.01px | `--text-body-lg` |
-| subheading | 22px | 1.33 | -0.012px | `--text-subheading` |
-| heading | 32px | 1.3 | -0.016px | `--text-heading` |
-| heading-lg | 48px | 1.16 | -0.021px | `--text-heading-lg` |
-| display | 140px | 1 | -0.043px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.3 | 0.185px | `--text-caption` |
+| body-sm | — | — | 14px | 1.44 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.44 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.44 | -0.01px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.33 | -0.012px | `--text-subheading` |
+| heading | — | — | 32px | 1.3 | -0.016px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.16 | -0.021px | `--text-heading-lg` |
+| display | — | — | 140px | 1 | -0.043px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

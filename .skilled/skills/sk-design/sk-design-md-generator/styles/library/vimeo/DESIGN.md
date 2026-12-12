@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Vimeo's visual language treats the page as a matte white gallery wall where one electric cyan accent acts as the only spotlight. The dominant canvas is near-white (#fafcfd) with a deep ink (#141a20) used sparingly for cinematic dark bands, and a single vivid #17d5ff cyan that appears exclusively on action elements — never on decoration, illustration, or background fills. Typography carries the brand's editorial weight: a custom neo-grotesque (ABCRepro) at 400/500/700 with aggressive negative tracking at display sizes (-0.05em at 72px), tight 1.20 leading on body, and 1.00 leading on oversized headlines that makes them feel architectural. The layout alternates between breathing light sections and dense dark platforms, creating a vertical rhythm that mirrors the site's own product (lightness for browsing, darkness for viewing). Components are flat, low-elevation, and slightly rounded — 8px on buttons and inputs, 16px on cards, 9999px on tags. Density is compact: 8px and 16px do the heavy lifting, with 24px marking section breaks rather than breathing room.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Vimeo's visual language treats the page as a matte white gallery wall where one 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.58 | — | `--text-body` |
-| subheading | 20px | 1.3 | -0.6px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.72px | `--text-heading-sm` |
-| heading | 32px | 1.14 | -1.15px | `--text-heading` |
-| heading-lg | 40px | 1.1 | -1.6px | `--text-heading-lg` |
-| display | 72px | 1 | -3.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.58 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.14 | -1.15px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | -1.6px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -3.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -242,10 +244,13 @@ Create a Primary Action Button: #17d5ff background, #000000 text, 9999px radius,
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.58;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.6px;
@@ -336,10 +341,13 @@ Create a Primary Action Button: #17d5ff background, #000000 text, 9999px radius,
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.58;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.6px;

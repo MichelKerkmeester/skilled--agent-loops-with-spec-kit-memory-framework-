@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Joby Aviation's design language is cinematic aviation editorial: full-bleed golden-hour photography carries the narrative, with a warm parchment canvas (#f5f4df) and near-black ink (#0e1620) doing all the structural work. The interface stays minimal and almost invisible so the imagery does the persuading — text overlays float over photographs with thin left-border accents rather than boxed containers. Vivid electric blue (#007ae5) appears only as functional punctuation on floating cards, the bottom tour strip, and select icon strokes, while the custom Joby Display type at near-200px sizes whispers the headline rather than shouts it. Components are light, floating, and round; even the tour card and small chips use generous 16px radii, and the navigation is reduced to a centered logomark with a hamburger and a single text link. The system never decorates — every surface is either a photograph, the warm cream canvas, or a single solid blue band.
 
 ## Tokens — Colors
@@ -55,17 +57,17 @@ Joby Aviation's design language is cinematic aviation editorial: full-bleed gold
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.36px | `--text-caption` |
-| body-sm | 14px | 1.3 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.4 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.3 | -0.18px | `--text-body-lg` |
-| subheading | 28px | 1.2 | -0.56px | `--text-subheading` |
-| heading-sm | 40px | 1.05 | -1.2px | `--text-heading-sm` |
-| heading | 64px | 1.05 | -1.92px | `--text-heading` |
-| heading-lg | 80px | 1 | -2.4px | `--text-heading-lg` |
-| display | 207px | 1 | -6.21px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.36px | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.3 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 28px | 1.2 | -0.56px | `--text-subheading` |
+| heading-sm | — | — | 40px | 1.05 | -1.2px | `--text-heading-sm` |
+| heading | — | — | 64px | 1.05 | -1.92px | `--text-heading` |
+| heading-lg | — | — | 80px | 1 | -2.4px | `--text-heading-lg` |
+| display | — | — | 207px | 1 | -6.21px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Overflow speaks in a near-whisper designer vernacular: a paper-cream canvas, one deep midnight-navy brand ink, a single sky-blue accent, and the rest rendered in honest monochrome. The page breathes — generous 80–120px section gaps, 24px card radii, 12px button radii, and very low-opacity shadows that barely register. Product UI is always shown in a macOS chrome frame floating over a soft indigo-to-sky gradient wash, signalling "this is a designer's tool for design people". Type is Inter at its tightest tracking — headings pull -0.025em, creating dense, confident blocks that sit beside lots of white space rather than filling it. The dark filled button is the only moment of full contrast on the page; everything else is quietly layered neutrals.
 
 ## Tokens — Colors
@@ -31,15 +33,15 @@ Overflow speaks in a near-whisper designer vernacular: a paper-cream canvas, one
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.071px | `--text-caption` |
-| body-sm | 14px | 1.57 | -0.08px | `--text-body-sm` |
-| subheading | 20px | 1.42 | -0.24px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.4px | `--text-heading-sm` |
-| heading | 32px | 1.25 | -0.6px | `--text-heading` |
-| heading-lg | 48px | 1.14 | -1px | `--text-heading-lg` |
-| display | 56px | 1.07 | -1.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.071px | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | -0.08px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.42 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.4px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.14 | -1px | `--text-heading-lg` |
+| display | — | — | 56px | 1.07 | -1.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

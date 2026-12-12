@@ -49,7 +49,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -59,7 +60,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -69,7 +71,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -79,7 +82,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -89,7 +93,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -99,7 +104,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 2.4
+        "lineHeight": 2.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -109,7 +115,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 2.4
+        "lineHeight": 2.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -119,7 +126,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -129,7 +137,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -139,7 +148,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.02
+        "lineHeight": 1.02,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -149,7 +159,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -159,7 +170,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -169,7 +181,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -179,7 +192,8 @@
         "fontFamily": "BradfordLLSub",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -189,7 +203,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -199,7 +214,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.02
+        "lineHeight": 1.02,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 22px"
@@ -209,7 +225,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 22px"
@@ -219,7 +236,8 @@
         "fontFamily": "BradfordLLSub",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-6 at 23px"
@@ -229,7 +247,8 @@
         "fontFamily": "BradfordLLSub",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-7 at 23px"
@@ -239,7 +258,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "25px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 25px"
@@ -249,7 +269,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 29px"
@@ -259,7 +280,8 @@
         "fontFamily": "BradfordLLSub",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -269,7 +291,8 @@
         "fontFamily": "ABCMonumentGroteskWeb",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Nornorm's visual system is a near-monochromatic Scandinavian showroom: a white canvas warmed by a bone surface, a single deep cobalt as the only chromatic voice, and a custom geometric typeface (Lunar) tracked tight at -0.03em across every size. The discipline is rationed color — the cobalt appears only on the logo, the primary CTA, and the active state, everything else lives in grayscale. Photography carries the brand's emotional weight: full-bleed editorial interiors, warm leather textures, sculptural paper-craft vignettes, and living office scenes do the storytelling so the interface can stay quiet. Components are flat, pill-shaped, and borderless — a cobalt-filled button next to a dark ghost button, no shadows, no gradients, no decoration beyond generous whitespace and a single accent.
 
 ## Tokens — Colors
@@ -30,16 +32,16 @@ Nornorm's visual system is a near-monochromatic Scandinavian showroom: a white c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.3 | -0.42px | `--text-caption` |
-| body-sm | 16px | 1.3 | -0.48px | `--text-body-sm` |
-| body | 20px | 1.3 | -0.6px | `--text-body` |
-| subheading | 24px | 1.3 | -0.72px | `--text-subheading` |
-| heading-sm | 32px | 1.3 | -0.96px | `--text-heading-sm` |
-| heading | 48px | 1 | -1.44px | `--text-heading` |
-| heading-lg | 64px | 1 | -1.92px | `--text-heading-lg` |
-| display | 112px | 1 | -3.36px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.3 | -0.42px | `--text-caption` |
+| body-sm | — | — | 16px | 1.3 | -0.48px | `--text-body-sm` |
+| body | — | — | 20px | 1.3 | -0.6px | `--text-body` |
+| subheading | — | — | 24px | 1.3 | -0.72px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.3 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 48px | 1 | -1.44px | `--text-heading` |
+| heading-lg | — | — | 64px | 1 | -1.92px | `--text-heading-lg` |
+| display | — | — | 112px | 1 | -3.36px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

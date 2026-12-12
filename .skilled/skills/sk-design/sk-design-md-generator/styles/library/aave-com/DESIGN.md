@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aave operates as a dual-mood system: a sunlit lavender hero dissolves into a near-black product surface, with vivid violet (#998eff) threading both halves as the sole chromatic accent. Typography runs on a custom display family (Aave Repro) held in a narrow 400–500 weight range — hierarchy comes from generous size jumps and aggressive negative tracking, not from going bold. Components are soft and pill-shaped by default: 20px is the workhorse corner radius, 1584px marks the full-pill CTA, and elevation is essentially absent — a single soft shadow recipe appears on floating elements only. The result reads as a fintech app that absorbed crypto's electric energy and SaaS's editorial restraint simultaneously, presenting dense DeFi mechanics through a calm, high-contrast canvas.
 
 ## Tokens — Colors
@@ -42,15 +44,15 @@ Aave operates as a dual-mood system: a sunlit lavender hero dissolves into a nea
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | 0.13px | `--text-caption` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.2 | -0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.6px | `--text-heading-sm` |
-| heading | 32px | 1.1 | -0.96px | `--text-heading` |
-| heading-lg | 40px | 1.05 | -1.24px | `--text-heading-lg` |
-| display | 72px | 1 | -3.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0.13px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.05 | -1.24px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -3.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

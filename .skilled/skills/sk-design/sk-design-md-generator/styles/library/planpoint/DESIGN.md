@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Planpoint uses a clean, white-canvas real estate blueprint aesthetic: generous whitespace, pill-shaped components, and bold confident display type that reads like a property floor plan drafted on quality paper. The interface is nearly monochromatic — near-black text (#1d1d1f) and white surfaces carry the entire structural weight — with a single vivid blue (#0f68ea) reserved exclusively for the primary action and a warm yellow (#ffcb00) that appears only as novelty punctuation. Components stay light and soft: large pill radii, one barely-there drop shadow at 6% opacity, and no decorative gradients or skeuomorphism. Typography is the dominant design element: Inter at extreme sizes (50–72px headlines, 144px display) with tight negative tracking gives the page architectural authority, while body text sits at a comfortable 16–18px with generous line height.
 
 ## Tokens — Colors
@@ -42,17 +44,17 @@ Planpoint uses a clean, white-canvas real estate blueprint aesthetic: generous w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | -0.98px | `--text-caption` |
-| body-sm | 16px | 1.6 | -1.07px | `--text-body-sm` |
-| body | 18px | 1.55 | -1.17px | `--text-body` |
-| subheading | 22px | 1.3 | -1.32px | `--text-subheading` |
-| heading-sm | 29px | 1.25 | -1.28px | `--text-heading-sm` |
-| heading | 43px | 1.15 | -1.55px | `--text-heading` |
-| heading-lg | 50px | 1.1 | -1.65px | `--text-heading-lg` |
-| display | 72px | 1 | -2.23px | `--text-display` |
-| display-xl | 144px | 0.9 | -3.89px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | -0.98px | `--text-caption` |
+| body-sm | — | — | 16px | 1.6 | -1.07px | `--text-body-sm` |
+| body | — | — | 18px | 1.55 | -1.17px | `--text-body` |
+| subheading | — | — | 22px | 1.3 | -1.32px | `--text-subheading` |
+| heading-sm | — | — | 29px | 1.25 | -1.28px | `--text-heading-sm` |
+| heading | — | — | 43px | 1.15 | -1.55px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.1 | -1.65px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -2.23px | `--text-display` |
+| display-xl | — | — | 144px | 0.9 | -3.89px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

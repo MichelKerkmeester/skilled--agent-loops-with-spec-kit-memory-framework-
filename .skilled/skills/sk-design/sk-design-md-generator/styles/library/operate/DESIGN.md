@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Operate reads like a research instrument placed on a herbarium paper: a muted green-gray canvas hosts data plots, dotted timelines, and axis-labeled diagrams as if the page itself were a botanical scatter chart. Typography is small-set and tight-tracked, with one decorative all-caps face (cinetype) reserved for axis labels, tags, and metadata — the effect is scientific, not promotional. Color is almost entirely a mono-green family: dark forest text on a sage paper background, with a single soft mint (#85c093) for the only filled action and occasional deep-emerald (#007010) for links and borders. Components are flat and hairlined: 4px and 12px radii, 0.5px inset borders instead of drop shadows, and almost no elevation. Density is compact and information-first — the page behaves like a control panel where whitespace is a measured gap, not a luxury.
 
 ## Tokens — Colors
@@ -54,15 +56,15 @@ Operate reads like a research instrument placed on a herbarium paper: a muted gr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.38 | -0.132px | `--text-caption` |
-| body | 14px | 1.5 | 0.168px | `--text-body` |
-| body-lg | 16px | 1.44 | 0.192px | `--text-body-lg` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 20px | 1.35 | — | `--text-heading-sm` |
-| heading | 32px | 1.17 | — | `--text-heading` |
-| display | 48px | 1.11 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.38 | -0.132px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0.168px | `--text-body` |
+| body-lg | — | — | 16px | 1.44 | 0.192px | `--text-body-lg` |
+| subheading | — | — | 18px | 1.4 | 0px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.35 | 0px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.17 | 0px | `--text-heading` |
+| display | — | — | 48px | 1.11 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -297,12 +299,16 @@ The page itself is a chart. Major sections should carry bracket axis labels at t
   --tracking-body-lg: 0.192px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.35;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.17;
+  --tracking-heading: 0px;
   --text-display: 48px;
   --leading-display: 1.11;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -400,12 +406,16 @@ The page itself is a chart. Major sections should carry bracket axis labels at t
   --tracking-body-lg: 0.192px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.35;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.17;
+  --tracking-heading: 0px;
   --text-display: 48px;
   --leading-display: 1.11;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

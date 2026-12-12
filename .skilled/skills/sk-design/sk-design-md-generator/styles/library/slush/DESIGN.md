@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Slush runs on a sticker-book logic: pastel paper canvas, huge inflated 3D ribbons in electric blue, and a full rainbow of vivid sticker accents scattered like confetti. Display type is enormous and crushed (Lateral 800 at 200–640px, line-height 0.75–0.80) so the words become sculptural objects, not sentences. The six saturated brand colors function as a shared sticker palette — every color appears as a filled sticker, a card surface, or a decorative wash, never as a restrained accent. Components are rounded to the point of softness (20–40px on cards, pill-shaped on nav) and outlined in black for a hand-cut feel. The result reads less like a fintech landing page and more like a physical collage pinned to a pale wall.
 
 ## Tokens — Colors
@@ -42,15 +44,15 @@ Slush runs on a sticker-book logic: pastel paper canvas, huge inflated 3D ribbon
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.56 | -0.01px | `--text-caption` |
-| body-lg | 15px | 1.39 | -0.01px | `--text-body-lg` |
-| subheading | 24px | 1.2 | -0.01px | `--text-subheading` |
-| heading-sm | 30px | 1.1 | -0.01px | `--text-heading-sm` |
-| heading | 64px | 1 | -0.01px | `--text-heading` |
-| display | 200px | 0.8 | — | `--text-display` |
-| display-lg | 640px | 0.75 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.56 | -0.01px | `--text-caption` |
+| body-lg | — | — | 15px | 1.39 | -0.01px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.1 | -0.01px | `--text-heading-sm` |
+| heading | — | — | 64px | 1 | -0.01px | `--text-heading` |
+| display | — | — | 200px | 0.8 | 0px | `--text-display` |
+| display-lg | — | — | 640px | 0.75 | 0px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -274,8 +276,10 @@ The marquee strip scrolls horizontally on a continuous loop. The 3D ribbons are 
   --tracking-heading: -0.01px;
   --text-display: 200px;
   --leading-display: 0.8;
+  --tracking-display: 0px;
   --text-display-lg: 640px;
   --leading-display-lg: 0.75;
+  --tracking-display-lg: 0px;
 
   /* Typography — Weights */
   --font-weight-medium: 500;
@@ -372,8 +376,10 @@ The marquee strip scrolls horizontally on a continuous loop. The 3D ribbons are 
   --tracking-heading: -0.01px;
   --text-display: 200px;
   --leading-display: 0.8;
+  --tracking-display: 0px;
   --text-display-lg: 640px;
   --leading-display-lg: 0.75;
+  --tracking-display-lg: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

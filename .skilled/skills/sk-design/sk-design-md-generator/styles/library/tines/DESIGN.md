@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tines is a violet-drenched observatory: a soft, warm-white canvas (#fcf9f5) layered with a deep iris (#4d3e78) that saturates borders, text, and iconography like ink on parchment. Reckless serif headlines sit at whisper-weights (300) with tight negative tracking, while Roobert sans carries all UI at near-equal weight. The system replaces typical flat SaaS chrome with hand-drawn whimsy: illustrated clouds, paper planes, and sprouts float across sections as decorative atmosphere. Cards are the signature element — pastel-tinted backgrounds paired with vivid, saturated 2px borders in pink, orange, green, or teal, creating a 'lab notebook' feeling where each story is its own labeled specimen. Buttons are quietly confident: ghost outlines on hero CTAs, pill-shaped deep-violet fills for booking, and zero drop-shadow elevation throughout.
 
 ## Tokens — Colors
@@ -50,17 +52,17 @@ Tines is a violet-drenched observatory: a soft, warm-white canvas (#fcf9f5) laye
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | 1px | `--text-caption` |
-| eyebrow | 12px | 1.15 | 0.6px | `--text-eyebrow` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.2 | -0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.1 | -0.36px | `--text-heading-sm` |
-| heading | 28px | 1.05 | -0.42px | `--text-heading` |
-| heading-lg | 52px | 1 | -1.04px | `--text-heading-lg` |
-| display | 72px | 0.98 | -2.16px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | 1px | `--text-caption` |
+| eyebrow | — | — | 12px | 1.15 | 0.6px | `--text-eyebrow` |
+| body-sm | — | — | 14px | 1.4 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | — | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.1 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.05 | -0.42px | `--text-heading` |
+| heading-lg | — | — | 52px | 1 | -1.04px | `--text-heading-lg` |
+| display | — | — | 72px | 0.98 | -2.16px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 PostHog presents as a desktop operating system for product development — a warm, tactile workspace where the page itself is a file manager. A sandy beige canvas (#e1d7c2) sets the desk surface; white application windows with 1px hairline borders float on top, pinned like paper. Radii are aggressively small (4px almost everywhere) and shadows are nearly absent, giving the system a flat, printed, almost editorial feel rather than a glassmorphic SaaS one. Typography pairs Open Runde (geometric warmth, tracking-tight at -0.025em) with IBM Plex Sans Variable (developer-tool precision) and ui-monospace for code. Color is rationed: Signal Blue for live links and active states, Amber for the single primary action, Flame Orange for tags, Moss Green for confirmation. Elevation is achieved through the surface stack (beige → cream → white) and hairline borders, not depth — the whole system reads as paper pinned to a corkboard, not cards floating in space.
 
 ## Tokens — Colors
@@ -61,15 +63,15 @@ PostHog presents as a desktop operating system for product development — a war
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 1.33 | — | `--text-micro` |
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 19px | 1.56 | -0.475px | `--text-subheading` |
-| heading | 21px | 1.4 | -0.525px | `--text-heading` |
-| heading-lg | 24px | 1.33 | -0.6px | `--text-heading-lg` |
-| display | 36px | 1.5 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 1.33 | 0px | `--text-micro` |
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 19px | 1.56 | -0.475px | `--text-subheading` |
+| heading | — | — | 21px | 1.4 | -0.525px | `--text-heading` |
+| heading-lg | — | — | 24px | 1.33 | -0.6px | `--text-heading-lg` |
+| display | — | — | 36px | 1.5 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -303,10 +305,13 @@ Motion is expressive but restrained. The system uses 0.15s ease for micro-intera
   /* Typography — Scale */
   --text-micro: 12px;
   --leading-micro: 1.33;
+  --tracking-micro: 0px;
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.56;
   --tracking-subheading: -0.475px;
@@ -318,6 +323,7 @@ Motion is expressive but restrained. The system uses 0.15s ease for micro-intera
   --tracking-heading-lg: -0.6px;
   --text-display: 36px;
   --leading-display: 1.5;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -408,10 +414,13 @@ Motion is expressive but restrained. The system uses 0.15s ease for micro-intera
   /* Typography — Scale */
   --text-micro: 12px;
   --leading-micro: 1.33;
+  --tracking-micro: 0px;
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.56;
   --tracking-subheading: -0.475px;
@@ -423,6 +432,7 @@ Motion is expressive but restrained. The system uses 0.15s ease for micro-intera
   --tracking-heading-lg: -0.6px;
   --text-display: 36px;
   --leading-display: 1.5;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

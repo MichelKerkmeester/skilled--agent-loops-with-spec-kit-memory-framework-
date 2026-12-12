@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 GitHub operates as a deep-space developer observatory: near-black canvas layered with translucent glass surfaces, bathed in violet radial atmosphere, and punctuated by a single warm-green CTA that reads like a terminal cursor brought into the UI. Mona Sans carries the voice — weight 425 at 64px with -0.035em tracking makes display copy feel engineered rather than marketed, while body text sits at 400/16px with generous 1.5 line-height for code-adjacent readability. Surfaces float through subtle rgba whites (0.06, 0.15, 0.2) rather than raised shadows; borders do the elevation work at #21262d. Pill-shaped navigation and tag elements at 60px radius contrast with the 6px sharp-rectangle buttons, creating a deliberate two-shape vocabulary. Color is used surgically: violet/blue/purple gradients generate ambient depth behind hero sections, bright green signals the one action that matters, and the rest of the page recedes into grayscale.
 
 ## Tokens — Colors
@@ -55,17 +57,17 @@ GitHub operates as a deep-space developer observatory: near-black canvas layered
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.18px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.5 | 0.18px | `--text-body-lg` |
-| subheading | 22px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.5 | — | `--text-heading-sm` |
-| heading | 40px | 1.2 | — | `--text-heading` |
-| heading-lg | 48px | 1 | — | `--text-heading-lg` |
-| display | 64px | 1.08 | -2.24px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.18px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | 0.18px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.5 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | — | `--text-heading-lg` |
+| display | — | — | 64px | 1.08 | -2.24px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

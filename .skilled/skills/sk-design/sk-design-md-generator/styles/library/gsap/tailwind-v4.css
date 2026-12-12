@@ -23,8 +23,10 @@
   --tracking-caption: -0.14px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.15;
+  --tracking-body-sm: 0px;
   --text-body: 19px;
   --leading-body: 1.15;
+  --tracking-body: 0px;
   --text-body-lg: 23px;
   --leading-body-lg: 1.38;
   --tracking-body-lg: -0.23px;

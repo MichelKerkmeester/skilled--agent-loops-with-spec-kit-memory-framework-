@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ease Health uses a clinical-botanical language: a warm cream canvas layered with soft sage, keylime, and slate-blue panels that feel like a greenhouse rendered on paper. Typography carries the entire personality — weight 300 serif headlines (Faire Octave) paired against a humanist sans (Suisse Intl) create a hushed, editorial authority unusual for healthtech. A single deep forest green (#0f3e17) anchors every action and heading, reading like ink on watercolor. Surfaces are flat and shadowless; depth comes from layered tinted panels and generous padding, not elevation. Components are rounded (~14px) and pill-shaped for tags, keeping the whole system soft and approachable without losing clinical seriousness.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@ Ease Health uses a clinical-botanical language: a warm cream canvas layered with
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.61 | — | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.3 | — | `--text-subheading` |
-| heading-sm | 23px | 1.5 | — | `--text-heading-sm` |
-| heading | 40px | 1.35 | -0.4px | `--text-heading` |
-| heading-lg | 56px | 1.2 | -1.68px | `--text-heading-lg` |
-| display | 74px | 1.05 | -2.22px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.61 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | 0px | `--text-subheading` |
+| heading-sm | — | — | 23px | 1.5 | 0px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.35 | -0.4px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.2 | -1.68px | `--text-heading-lg` |
+| display | — | — | 74px | 1.05 | -2.22px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -248,12 +250,16 @@ The serif/sans split is the system's defining typographic move. Faire Octave (or
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.61;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading-sm: 23px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 40px;
   --leading-heading: 1.35;
   --tracking-heading: -0.4px;
@@ -337,12 +343,16 @@ The serif/sans split is the system's defining typographic move. Faire Octave (or
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.61;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading-sm: 23px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 40px;
   --leading-heading: 1.35;
   --tracking-heading: -0.4px;

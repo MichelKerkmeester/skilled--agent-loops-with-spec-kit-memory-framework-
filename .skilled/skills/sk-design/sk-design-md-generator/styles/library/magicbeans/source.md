@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Notion whiteboard with confetti"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/56e81cc0-5b46-45b6-9357-17fa1a5a39c7.jpg)
 - **Style UUID:** `5af8ba79-c73f-4388-8ea8-b805e24599f8`
-- **Captured:** 2026-07-18T09:26:09.966Z
+- **Captured:** 2026-12-12T11:47:10.229Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `magicbeans-canonical.json`

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Gumroad is a warm-cream canvas stamped with a single hand-drawn pink coin motif and an inky geometric sans. The off-white #f4f4f0 background feels like a sketchbook page; black type and black filled buttons land on it with the weight of a marker stroke. Surfaces stay flat — white cards sit on the warm canvas with thin gray hairline borders rather than shadows. Saturated color appears in small, deliberate punctuation: a pink coin mascot, yellow and green accent swatches used as inline color markers, and the occasional red highlight. The tone is informal, creator-first, anti-corporate — typography is tight, tracking pulls negative on display sizes, and the type scale stretches from 14px body up to 192px hero type, all from one family. Components are utility-shaped (4px radii on inputs and buttons, 16–24px on larger cards) and never decorated with gradients or glow.
 
 ## Tokens — Colors
@@ -32,16 +34,16 @@ Gumroad is a warm-cream canvas stamped with a single hand-drawn pink coin motif 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | -0.028px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.064px | `--text-body-sm` |
-| body | 18px | 1.56 | -0.108px | `--text-body` |
-| subheading | 24px | 1.33 | -0.264px | `--text-subheading` |
-| heading-sm | 30px | 1.38 | -0.39px | `--text-heading-sm` |
-| heading | 36px | 1.4 | -0.612px | `--text-heading` |
-| heading-lg | 48px | 1.25 | -0.96px | `--text-heading-lg` |
-| display | 96px | 1 | -2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | -0.028px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.064px | `--text-body-sm` |
+| body | — | — | 18px | 1.56 | -0.108px | `--text-body` |
+| subheading | — | — | 24px | 1.33 | -0.264px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.38 | -0.39px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.4 | -0.612px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.25 | -0.96px | `--text-heading-lg` |
+| display | — | — | 96px | 1 | -2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

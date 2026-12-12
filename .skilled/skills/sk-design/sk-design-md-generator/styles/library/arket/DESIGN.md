@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ARKET is a Scandinavian fashion retailer whose digital presence reads as a curated white-gallery space: bone-white canvases, carbon-black type, hairline borders, and no color anywhere except inside the photography itself. Typography pairs a quiet humanist sans with a small-caps monospace that labels editorial cards like museum wall text, reinforcing the art-direction-over-advertising voice. Interactive elements are sharp (2px corners), flat, and rely on inversion rather than color for emphasis — a solid black button sits beside an outlined one at the same height. The system prizes restraint: generous whitespace, no gradients, minimal elevation, and a single nearly invisible blue accent reserved for links. Every screen should feel like a printed lookbook page — spacious, monochrome, and let the imagery do the chromatic work.
 
 ## Tokens — Colors
@@ -46,14 +48,14 @@ ARKET is a Scandinavian fashion retailer whose digital presence reads as a curat
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| body-md | 16px | 1.5 | — | `--text-body-md` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-sm | 22px | 1.21 | — | `--text-heading-sm` |
-| heading | 24px | 1.23 | — | `--text-heading` |
-| display | 28px | 1.21 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0px | `--text-caption` |
+| body-md | — | — | 16px | 1.5 | 0px | `--text-body-md` |
+| subheading | — | — | 18px | 1.5 | 0px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.21 | 0px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.23 | 0px | `--text-heading` |
+| display | — | — | 28px | 1.21 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -258,16 +260,22 @@ The Arket Sans / arketSansMono pairing is load-bearing for the brand voice. Arke
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-md: 16px;
   --leading-body-md: 1.5;
+  --tracking-body-md: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.21;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 1.23;
+  --tracking-heading: 0px;
   --text-display: 28px;
   --leading-display: 1.21;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -334,16 +342,22 @@ The Arket Sans / arketSansMono pairing is load-bearing for the brand voice. Arke
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-md: 16px;
   --leading-body-md: 1.5;
+  --tracking-body-md: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.21;
+  --tracking-heading-sm: 0px;
   --text-heading: 24px;
   --leading-heading: 1.23;
+  --tracking-heading: 0px;
   --text-display: 28px;
   --leading-display: 1.21;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

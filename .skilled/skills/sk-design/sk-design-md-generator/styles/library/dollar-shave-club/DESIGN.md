@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dollar Shave Club is a saturated dark-mode commerce system built on a deep royal-navy canvas with one loud orange action color and a deep burgundy secondary. Typography is heavy and condensed through the custom DSC Specter display family, always uppercase for navigation and product names, giving the surface a bold, masculine-utility feel. Decorative shapes — flower blobs, wavy gold borders, orange line-art icons — soften the hard navy structure and keep the brand playful rather than clinical. Content is organized in full-bleed horizontal bands: a split cream-and-photo hero, a dark product category grid, a burgundy promo band, and a dark-navy explainer with icon-led steps.
 
 ## Tokens — Colors
@@ -55,17 +57,17 @@ Dollar Shave Club is a saturated dark-mode commerce system built on a deep royal
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.04px | `--text-caption` |
-| body-sm | 14px | 1.4 | 0.025px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.015px | `--text-body` |
-| subheading | 18px | 1.3 | 0.012px | `--text-subheading` |
-| heading-sm | 20px | 1.29 | 0.025px | `--text-heading-sm` |
-| heading | 24px | 1.25 | 0.031px | `--text-heading` |
-| heading-lg | 32px | 1.19 | 0.038px | `--text-heading-lg` |
-| display | 40px | 1.2 | 0.043px | `--text-display` |
-| hero | 52px | 0.8 | 0.05px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.04px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0.025px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.015px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | 0.012px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.29 | 0.025px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.25 | 0.031px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.19 | 0.038px | `--text-heading-lg` |
+| display | — | — | 40px | 1.2 | 0.043px | `--text-display` |
+| hero | — | — | 52px | 0.8 | 0.05px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

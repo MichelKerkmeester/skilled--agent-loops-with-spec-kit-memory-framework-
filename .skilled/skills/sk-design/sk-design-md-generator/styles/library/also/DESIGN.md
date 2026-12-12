@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ALSO reads as a confident, editorial product showcase — a bicycle zine reimagined for the web rather than a conventional e-commerce interface. A warm cream canvas (#fcf7fa) carries every surface while a single electric violet (#ac74fc) does the work of an entire color system, appearing on links, borders, highlights, and the dominant CTA fill. Type is whisper-tight: ABCCameraPlainVariable pushes negative tracking harder as size grows and line-heights collapse to 0.93 at display, making even the 60px headline feel architectural rather than shouty. Uppercase mono labels (SerialC-Heavy) with positive tracking act as eyebrows, button text, and section markers — the only place the type system opens up. Pill buttons (9999px) sit on hard 2px violet offset shadows with zero blur, reading as stickers pressed onto paper rather than soft UI elevation. Full-bleed violet sections flip the canvas to accent mode without changing typography, spacing logic, or component rules — the same buttons, same shadows, same rhythm, just inverted.
 
 ## Tokens — Colors
@@ -49,15 +51,15 @@ ALSO reads as a confident, editorial product showcase — a bicycle zine reimagi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.6px | `--text-caption` |
-| body-sm | 16px | 1.2 | -0.75px | `--text-body-sm` |
-| subheading | 20px | 1.09 | -0.9px | `--text-subheading` |
-| heading-sm | 24px | 1.13 | -1px | `--text-heading-sm` |
-| heading | 32px | 1.17 | -0.8px | `--text-heading` |
-| heading-lg | 44px | 1 | -0.7px | `--text-heading-lg` |
-| display | 60px | 0.93 | 3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.6px | `--text-caption` |
+| body-sm | — | — | 16px | 1.2 | -0.75px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.09 | -0.9px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.13 | -1px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.17 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 44px | 1 | -0.7px | `--text-heading-lg` |
+| display | — | — | 60px | 0.93 | 3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

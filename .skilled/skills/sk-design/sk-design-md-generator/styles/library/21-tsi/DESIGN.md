@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 21 TSI operates in the grammar of luxury fashion editorial: the interface itself is austere monochrome — white type, black canvas, hairline rules — while full-bleed crimson photography carries the entire emotional register. UI chrome is deliberately reduced to a single thin top divider, small uppercase wordmarks, and pill-bordered controls; nothing competes with the image. Typography is the structural skeleton: Saans at 12px for nav, then jumping to 106–245px for display — a near-vertical scale that makes individual headlines feel like runway installations rather than page headers. The system prefers silence over information density; every interactive element is a ghost, every frame is a photograph, and the only color that matters is whatever the lens captures.
 
 ## Tokens — Colors
@@ -26,18 +28,18 @@
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | 0.6px | `--text-caption` |
-| body-sm | 14px | 1.38 | 0.7px | `--text-body-sm` |
-| body | 16px | 1.43 | 0.8px | `--text-body` |
-| subheading | 20px | 1.3 | 1px | `--text-subheading` |
-| heading-sm | 47px | 1.15 | -1.18px | `--text-heading-sm` |
-| heading | 79px | 1.14 | -1.98px | `--text-heading` |
-| heading-lg | 106px | 1.11 | -2.65px | `--text-heading-lg` |
-| display | 130px | 1.08 | -3.25px | `--text-display` |
-| display-lg | 136px | 1.05 | -3.4px | `--text-display-lg` |
-| display-xl | 245px | 1 | -6.13px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | 0.6px | `--text-caption` |
+| body-sm | — | — | 14px | 1.38 | 0.7px | `--text-body-sm` |
+| body | — | — | 16px | 1.43 | 0.8px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | 1px | `--text-subheading` |
+| heading-sm | — | — | 47px | 1.15 | -1.18px | `--text-heading-sm` |
+| heading | — | — | 79px | 1.14 | -1.98px | `--text-heading` |
+| heading-lg | — | — | 106px | 1.11 | -2.65px | `--text-heading-lg` |
+| display | — | — | 130px | 1.08 | -3.25px | `--text-display` |
+| display-lg | — | — | 136px | 1.05 | -3.4px | `--text-display-lg` |
+| display-xl | — | — | 245px | 1 | -6.13px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Framer operates in absolute darkness: a pure black canvas (#000000) where white typography and one electric blue (#0099ff) do all the talking. The design language is cinematic and confident — oversized condensed display type (GT Walsheim at 85–110px) anchors every section, while the rest of the interface dissolves into near-black surface layers. The signature rhythm is alternating maximalist hero typography against minimal, gridded screenshots of customer sites, all bordered by hairline dividers and powered by compact 10px spacing. The blue accent never fills buttons; it traces edges, outlines cards, and fires on micro-interactions like text selection and link hover — restrained, never decorative. Components are weightless: pill-shaped controls, thin borders, and barely-there elevation that lets the photography and editorial typography carry the weight.
 
 ## Tokens — Colors
@@ -78,15 +80,15 @@ Framer operates in absolute darkness: a pure black canvas (#000000) where white 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 14px | 1.3 | -0.14px | `--text-body` |
-| subheading | 18px | 1.4 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1 | -1.6px | `--text-heading` |
-| heading-lg | 62px | 0.95 | -3.1px | `--text-heading-lg` |
-| display | 85px | 0.95 | -4.25px | `--text-display` |
-| display-xl | 110px | 0.85 | -5.5px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 14px | 1.3 | -0.14px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1 | -1.6px | `--text-heading` |
+| heading-lg | — | — | 62px | 0.95 | -3.1px | `--text-heading-lg` |
+| display | — | — | 85px | 0.95 | -4.25px | `--text-display` |
+| display-xl | — | — | 110px | 0.85 | -5.5px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

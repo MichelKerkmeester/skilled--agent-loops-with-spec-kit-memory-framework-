@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Grain's design system is a quiet, near-monochrome productivity canvas where a single confident green does all the talking. The interface behaves like a high-end workspace app: spacious white surfaces, hairline borders, and soft drop shadows create depth without weight, while Inter handles nearly all UI text with measured, slightly tightened tracking. Color is rationed — the vivid green appears only on the primary download action and as subtle background washes, never as decoration. Component density is comfortable but information-rich: cards feel like documents rather than buttons, and product screenshots float in the page with generous radius and minimal frame. The distinctive choice is using Poppins weight 600 for section display titles against an Inter body, creating a typographic contrast where the heading style shifts register from the rest of the page. Overall the system feels like a well-organized analyst's desk: precise, restrained, and engineered for serious work.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Grain's design system is a quiet, near-monochrome productivity canvas where a si
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 15.6 | -0.36px | `--text-caption` |
-| body-sm | 14px | 20 | -0.42px | `--text-body-sm` |
-| body | 16px | 24 | -0.32px | `--text-body` |
-| subheading | 18px | 27 | -0.36px | `--text-subheading` |
-| heading-sm | 20px | 30 | -0.4px | `--text-heading-sm` |
-| heading | 32px | 41.6 | -0.96px | `--text-heading` |
-| heading-lg | 36px | 46.8 | -1.08px | `--text-heading-lg` |
-| display | 38px | 47.5 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 15.6 | -0.36px | `--text-caption` |
+| body-sm | — | — | 14px | 20 | -0.42px | `--text-body-sm` |
+| body | — | — | 16px | 24 | -0.32px | `--text-body` |
+| subheading | — | — | 18px | 27 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 20px | 30 | -0.4px | `--text-heading-sm` |
+| heading | — | — | 32px | 41.6 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 36px | 46.8 | -1.08px | `--text-heading-lg` |
+| display | — | — | 38px | 47.5 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

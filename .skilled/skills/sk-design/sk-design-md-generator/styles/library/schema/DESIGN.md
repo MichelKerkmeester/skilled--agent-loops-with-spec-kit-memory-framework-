@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Schema by Figma runs on a stark monochrome architecture punctured by bold flat-color geometric murals. The UI uses pure black, near-black, and white with hairline gray borders — no shadows, minimal radii, no chromatic accents in the interface itself. Color appears only as decorative art (circles, hexagons, rectangles in purple, teal, maroon, green, orange) and as solid-background speaker portraits. Typography is the loudest element: Figma's custom display face at 56–86px with extreme negative tracking (-0.02em) and tight 0.90 line-height makes headlines feel carved rather than typeset. The hero inverts convention with a black canvas and an oversized outlined Register button; content sections then alternate through full-bleed colored bands before resolving into a clean white speaker grid.
 
 ## Tokens — Colors
@@ -63,16 +65,16 @@ Schema by Figma runs on a stark monochrome architecture punctured by bold flat-c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | -0.26px | `--text-caption` |
-| body | 16px | 1.2 | — | `--text-body` |
-| body-md | 18px | 1.22 | 0.54px | `--text-body-md` |
-| subheading | 24px | 1.2 | -0.24px | `--text-subheading` |
-| heading-sm | 32px | 1.1 | -0.32px | `--text-heading-sm` |
-| heading | 56px | 1 | -1.12px | `--text-heading` |
-| heading-lg | 72px | 0.9 | -1.44px | `--text-heading-lg` |
-| display | 86px | 0.9 | -1.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | -0.26px | `--text-caption` |
+| body | — | — | 16px | 1.2 | 0px | `--text-body` |
+| body-md | — | — | 18px | 1.22 | 0.54px | `--text-body-md` |
+| subheading | — | — | 24px | 1.2 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.1 | -0.32px | `--text-heading-sm` |
+| heading | — | — | 56px | 1 | -1.12px | `--text-heading` |
+| heading-lg | — | — | 72px | 0.9 | -1.44px | `--text-heading-lg` |
+| display | — | — | 86px | 0.9 | -1.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -262,6 +264,7 @@ The page follows a top-to-bottom band model. It opens with a full-bleed black he
   --tracking-caption: -0.26px;
   --text-body: 16px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-body-md: 18px;
   --leading-body-md: 1.22;
   --tracking-body-md: 0.54px;
@@ -346,6 +349,7 @@ The page follows a top-to-bottom band model. It opens with a full-bleed black he
   --tracking-caption: -0.26px;
   --text-body: 16px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-body-md: 18px;
   --leading-body-md: 1.22;
   --tracking-body-md: 0.54px;

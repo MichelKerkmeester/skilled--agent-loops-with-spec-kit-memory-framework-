@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 REKKI is a midnight enterprise control room: a pitch-black canvas hosting dense product interfaces that glow from within. The visual system is nearly monochromatic — no semantic color clutter, no decorative gradients — letting one electric blue do all the emotional heavy lifting on CTAs, active states, and brand punctuation. Typography is custom and characterful: Diatype REKKI brings quiet authority with tight negative tracking on display sizes, while OCD-GARRI handles the utilitarian UI labels. Components sit on the canvas like instrument panels — dark, lightly elevated by near-invisible inset white borders rather than drop shadows, with pill-shaped interactive elements that feel like physical switches.
 
 ## Tokens — Colors
@@ -69,15 +71,15 @@ REKKI is a midnight enterprise control room: a pitch-black canvas hosting dense 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.005px | `--text-caption` |
-| body | 16px | 1.5 | -0.007px | `--text-body` |
-| subheading | 18px | 1.4 | -0.015px | `--text-subheading` |
-| heading-sm | 20px | 1.33 | -0.027px | `--text-heading-sm` |
-| heading | 24px | 1.33 | -0.027px | `--text-heading` |
-| heading-lg | 56px | 1.25 | -0.04px | `--text-heading-lg` |
-| display | 86px | 1 | -0.064px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.005px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.007px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.015px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.33 | -0.027px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.33 | -0.027px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.25 | -0.04px | `--text-heading-lg` |
+| display | — | — | 86px | 1 | -0.064px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

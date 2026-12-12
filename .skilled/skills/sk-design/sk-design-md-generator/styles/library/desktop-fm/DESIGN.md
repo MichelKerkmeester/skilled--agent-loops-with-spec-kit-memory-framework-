@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Desktop.fm is a near-monochrome product page that treats a single 3D-rendered object as the entire hero. The canvas is a cold light gray, the chrome disc floats centered, and the interface furniture is reduced to a single macOS-style window card with one black button. Typography is aggressive: system fonts pushed to weights 700-800 with tight tracking, never thin or light. The page is 1% chromatic by design — the only color comes from the rendered scene (neon green laser lines across a silver CD), and that color is not part of the UI token system, it is the product. Components are compact, radii are mostly sharp (1.5px), and the only soft radius belongs to the app-window card itself (25px) and the pill-lozenge button (20px). The result reads as an Apple product page filtered through a cyberpunk CD-ROM era — restrained chrome surfaces, one bold interactive element, and atmosphere carried entirely by a 3D asset rather than by gradient or illustration.
 
 ## Tokens — Colors
@@ -36,12 +38,12 @@ Desktop.fm is a near-monochrome product page that treats a single 3D-rendered ob
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.25 | — | `--text-caption` |
-| body-sm | 16px | 1.25 | -0.256px | `--text-body-sm` |
-| body | 18px | 1.25 | -0.288px | `--text-body` |
-| heading | 28px | 1.25 | -1.008px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.25 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.25 | -0.256px | `--text-body-sm` |
+| body | — | — | 18px | 1.25 | -0.288px | `--text-body` |
+| heading | — | — | 28px | 1.25 | -1.008px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -194,6 +196,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.25;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.25;
   --tracking-body-sm: -0.256px;
@@ -259,6 +262,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.25;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.25;
   --tracking-body-sm: -0.256px;

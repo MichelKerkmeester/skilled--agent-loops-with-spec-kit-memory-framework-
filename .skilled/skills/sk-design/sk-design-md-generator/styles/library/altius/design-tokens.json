@@ -74,7 +74,8 @@
         "fontFamily": "Matter",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.043em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -84,7 +85,8 @@
         "fontFamily": "Fabrikatmono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -94,7 +96,8 @@
         "fontFamily": "Matter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -104,7 +107,8 @@
         "fontFamily": "Matter",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -114,7 +118,8 @@
         "fontFamily": "Fabrikatmono",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -124,7 +129,8 @@
         "fontFamily": "Matter",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -134,7 +140,8 @@
         "fontFamily": "Fabrikatmono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -144,7 +151,8 @@
         "fontFamily": "Matter",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -154,7 +162,8 @@
         "fontFamily": "Fabrikatmono",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -164,7 +173,8 @@
         "fontFamily": "Matter",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -174,7 +184,8 @@
         "fontFamily": "Matter",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -184,7 +195,8 @@
         "fontFamily": "Matter",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "-0.033em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -194,7 +206,8 @@
         "fontFamily": "Matter",
         "fontSize": "60px",
         "fontWeight": 500,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 60px"

@@ -15,14 +15,19 @@
   /* Typography — Scale */
   --text-subheading: 18px;
   --leading-subheading: 1;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.09;
+  --tracking-heading-sm: 0px;
   --text-body: 29px;
   --leading-body: 1.26;
+  --tracking-body: 0px;
   --text-heading: 41px;
   --leading-heading: 0.9;
+  --tracking-heading: 0px;
   --text-display: 51px;
   --leading-display: 0.9;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;

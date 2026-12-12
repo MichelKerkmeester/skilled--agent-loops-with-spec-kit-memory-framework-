@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Figura operates in a stark monochrome register — a pitch-black canvas (#000000) with white typography that sits on the page like neon signage. The system is built on extreme contrast, not decoration: nothing competes with the words, the work, or the whitespace. White surfaces (the product mockup card) function as proscenium stages that interrupt the dark, creating a cinematic reveal between black sections. The visual attitude is confident and unapologetic — a design studio that bills itself as 'no design thinking theater' should look like one. Type does the heavy lifting: Inter Display in tight tracking for headlines, Geist Mono in wide tracking for small labels, creating a typographic duet between editorial prose and technical metadata.
 
 ## Tokens — Colors
@@ -44,14 +46,14 @@ Figura operates in a stark monochrome register — a pitch-black canvas (#000000
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.4px | `--text-caption` |
-| body | 15px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.43 | — | `--text-body-lg` |
-| subheading | 22px | 1.38 | -0.22px | `--text-subheading` |
-| heading | 32px | 1.36 | -0.64px | `--text-heading` |
-| display | 36px | 1.22 | -1.08px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.4px | `--text-caption` |
+| body | — | — | 15px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.43 | 0px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.38 | -0.22px | `--text-subheading` |
+| heading | — | — | 32px | 1.36 | -0.64px | `--text-heading` |
+| display | — | — | 36px | 1.22 | -1.08px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -235,8 +237,10 @@ Imagery is product-first, not lifestyle. The only large visuals are realistic iP
   --tracking-caption: 0.4px;
   --text-body: 15px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.43;
+  --tracking-body-lg: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.38;
   --tracking-subheading: -0.22px;
@@ -325,8 +329,10 @@ Imagery is product-first, not lifestyle. The only large visuals are realistic iP
   --tracking-caption: 0.4px;
   --text-body: 15px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.43;
+  --tracking-body-lg: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.38;
   --tracking-subheading: -0.22px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 HyperAktiv operates as a Swiss editorial poster: pure white canvas, oversized black display type, and one electric blue (#0000ff) that fires only on action and footer surfaces. Headlines dominate at 72–90px with line-heights tightened to 0.89–1.0, collapsing the page into a vertical column of massive typographic statements. Layouts alternate between full-bleed photography and asymmetric 50/50 splits, treating the interior photos as raw documentation rather than styled artwork. Everything is sharp-cornered except a single 20px button radius, and the only shadows are the ones baked into the photography — the interface itself stays flat, binary, and graphic.
 
 ## Tokens — Colors
@@ -34,15 +36,15 @@ HyperAktiv operates as a Swiss editorial poster: pure white canvas, oversized bl
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body | 16px | 1.43 | — | `--text-body` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| heading-sm | 25px | 1.22 | — | `--text-heading-sm` |
-| heading | 42px | 1.2 | — | `--text-heading` |
-| heading-lg | 72px | 1 | — | `--text-heading-lg` |
-| display | 90px | 0.89 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | — | `--text-caption` |
+| body | — | — | 16px | 1.43 | — | `--text-body` |
+| subheading | — | — | 20px | 1.25 | — | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.22 | — | `--text-heading-sm` |
+| heading | — | — | 42px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | — | `--text-heading-lg` |
+| display | — | — | 90px | 0.89 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

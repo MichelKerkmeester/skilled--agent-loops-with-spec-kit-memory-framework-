@@ -74,7 +74,8 @@
         "fontFamily": "AkkStdMn",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 8px"
@@ -84,7 +85,8 @@
         "fontFamily": "AkkStdRg",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1.28
+        "lineHeight": 1.28,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 8px"
@@ -94,7 +96,8 @@
         "fontFamily": "AkkStdRg",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 0.74
+        "lineHeight": 0.74,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -104,7 +107,8 @@
         "fontFamily": "Arial",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 10px"
@@ -114,7 +118,8 @@
         "fontFamily": "FRg",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 0.74
+        "lineHeight": 0.74,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 10px"
@@ -124,7 +129,8 @@
         "fontFamily": "AkkStdRg",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 11px"
@@ -134,7 +140,8 @@
         "fontFamily": "AkkStdRg",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 11px"
@@ -144,7 +151,8 @@
         "fontFamily": "AkkStdMn",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 11px"
@@ -154,7 +162,8 @@
         "fontFamily": "AkkStdMn",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 11px"
@@ -164,7 +173,8 @@
         "fontFamily": "AkkStdMn",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 11px"
@@ -174,7 +184,8 @@
         "fontFamily": "ui-sans-serif",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-11 at 11px"
@@ -184,7 +195,8 @@
         "fontFamily": "ui-sans-serif",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -194,7 +206,8 @@
         "fontFamily": "AkkStdRg",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -204,7 +217,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -214,7 +228,8 @@
         "fontFamily": "AkkStdRg",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 0.97
+        "lineHeight": 0.97,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -224,7 +239,8 @@
         "fontFamily": "AkkStdRg",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -234,7 +250,8 @@
         "fontFamily": "AkkStdRg",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 0.97
+        "lineHeight": 0.97,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -244,7 +261,8 @@
         "fontFamily": "AkkStdRg",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 0.97
+        "lineHeight": 0.97,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -254,7 +272,8 @@
         "fontFamily": "AkkStdRg",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 0.97
+        "lineHeight": 0.97,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 48px"

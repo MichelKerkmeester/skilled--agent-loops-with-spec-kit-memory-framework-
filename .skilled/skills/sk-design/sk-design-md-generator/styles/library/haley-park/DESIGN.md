@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A personal portfolio system built on a dark forest-green manuscript — the page reads like a hand-illuminated codex rather than a website. The entire interface lives inside a single chromatic mood: deep pine canvas (#143930), warm parchment text (#f8f2de), and a sage structural accent (#456859) for line work and iconography. Typography stays in the weight-200 whisper range across a curated family of editorial serifs, with one display cut (Wispy, 96px) used as a single monumental name treatment. Decorative gothic architecture — rose windows, arches, intersecting plus-signs at line junctions — bleeds through the layout as full-width structural pattern rather than ornament. No drop shadows, no gradients, no rounded cards; the system draws its depth from line weight, the cream-on-green contrast pair (11.3:1), and the disciplined rhythm of thin horizontal rules with terminal crosses.
 
 ## Tokens — Colors
@@ -74,15 +76,15 @@ A personal portfolio system built on a dark forest-green manuscript — the page
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | — | `--text-caption` |
-| body-sm | 15px | 1.6 | 0.06px | `--text-body-sm` |
-| subheading | 19px | 1.3 | 0.076px | `--text-subheading` |
-| heading-sm | 21px | 1.44 | 0.084px | `--text-heading-sm` |
-| heading | 27px | 1.1 | 0.135px | `--text-heading` |
-| heading-lg | 32px | 1.2 | 0.16px | `--text-heading-lg` |
-| display | 96px | 1 | -0.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 15px | 1.6 | 0.06px | `--text-body-sm` |
+| subheading | — | — | 19px | 1.3 | 0.076px | `--text-subheading` |
+| heading-sm | — | — | 21px | 1.44 | 0.084px | `--text-heading-sm` |
+| heading | — | — | 27px | 1.1 | 0.135px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.2 | 0.16px | `--text-heading-lg` |
+| display | — | — | 96px | 1 | -0.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -267,6 +269,7 @@ Full-bleed layout with no max-width container; content lives edge-to-edge with i
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.6;
   --tracking-body-sm: 0.06px;
@@ -351,6 +354,7 @@ Full-bleed layout with no max-width container; content lives edge-to-edge with i
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.6;
   --tracking-body-sm: 0.06px;

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Superlative uses an industrial-design monograph language: warm cream canvas, dramatic dark product photography, and large editorial display type that behaves more like a print catalog than a SaaS landing page. Almost all UI is monochrome — the visual interest comes from a single warm ember accent that echoes the LED indicators on the hardware itself, never from decorative gradients or illustration. Components are deliberately sparse and almost sharp — thin 1px borders, tight 3px button radii, 15px gaps — so the product and the typography do the talking. The condensed uppercase labels with wide tracking function as a typographic wiring diagram, identifying every element on screen in the manner of an engineering schematic.
 
 ## Tokens — Colors
@@ -44,12 +46,12 @@ Superlative uses an industrial-design monograph language: warm cream canvas, dra
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 15px | 1 | 1.2px | `--text-caption` |
-| heading | 23px | 1.33 | 1.84px | `--text-heading` |
-| subheading | 25px | 1.2 | — | `--text-subheading` |
-| display | 90px | 1 | 7.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 15px | 1 | 1.2px | `--text-caption` |
+| heading | — | — | 23px | 1.33 | 1.84px | `--text-heading` |
+| subheading | — | — | 25px | 1.2 | — | `--text-subheading` |
+| display | — | — | 90px | 1 | 7.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

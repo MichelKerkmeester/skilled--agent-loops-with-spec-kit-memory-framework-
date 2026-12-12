@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SuperHi reads like a creative-school art room translated to screen: a near-white pale-blue canvas strewn with oversized flat paper-cut shapes in candy-bright primaries, wrapped around quietly confident typography that never competes with the playfulness. The palette is almost monochrome in interface chrome — deep ink text, white surfaces, one electric violet that powers every action — while the decorative layer is intentionally loud: yellow pentagons, red half-circles, green triangles, pink stars and powder-blue blobs float behind content like cutouts on a studio wall. Components are pill-soft (24–48px radii), buttons are chunky capsules with arrow glyphs, and the tone is friendly, confident, and unmistakably creative.
 
 ## Tokens — Colors
@@ -51,18 +53,18 @@ SuperHi reads like a creative-school art room translated to screen: a near-white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption-mono | 12px | 1.35 | -0.156px | `--text-caption-mono` |
-| body-sm | 16px | 1.4 | -0.32px | `--text-body-sm` |
-| body | 20px | 1.4 | -0.2px | `--text-body` |
-| subheading | 22px | 1.35 | -0.176px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.168px | `--text-heading-sm` |
-| heading-lg | 42px | 1.1 | -0.378px | `--text-heading-lg` |
-| display | 52px | 1.1 | -0.468px | `--text-display` |
-| display-lg | 62px | 1.05 | -0.558px | `--text-display-lg` |
-| display-xl | 72px | 1 | -0.648px | `--text-display-xl` |
-| mega | 92px | 1 | -2.76px | `--text-mega` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption-mono | — | — | 12px | 1.35 | -0.156px | `--text-caption-mono` |
+| body-sm | — | — | 16px | 1.4 | -0.32px | `--text-body-sm` |
+| body | — | — | 20px | 1.4 | -0.2px | `--text-body` |
+| subheading | — | — | 22px | 1.35 | -0.176px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.168px | `--text-heading-sm` |
+| heading-lg | — | — | 42px | 1.1 | -0.378px | `--text-heading-lg` |
+| display | — | — | 52px | 1.1 | -0.468px | `--text-display` |
+| display-lg | — | — | 62px | 1.05 | -0.558px | `--text-display-lg` |
+| display-xl | — | — | 72px | 1 | -0.648px | `--text-display-xl` |
+| mega | — | — | 92px | 1 | -2.76px | `--text-mega` |
 
 ## Tokens — Spacing & Shapes
 

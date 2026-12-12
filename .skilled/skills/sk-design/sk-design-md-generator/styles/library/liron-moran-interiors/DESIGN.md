@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Liron Moran Interiors operates as an editorial gallery portal: a near-colorless canvas of warm off-whites and charcoal olives, punctuated by oversized serifs that consume the viewport and physically intersect photography. The interface recedes — hairline borders, ghost controls, zero elevation — while the typography carries every ounce of visual weight, with letterforms at 185–260px acting as both heading and compositional frame. Sections alternate between light linen surfaces and deep charcoal bands, but the overall rhythm stays sparse and curatorial, with generous edge padding (130–173px) and vast vertical breathing room. Color is deliberately absent; every hue in the system is a desaturated neutral, so contrast and scale do all the expressive work.
 
 ## Tokens — Colors
@@ -55,17 +57,17 @@ Liron Moran Interiors operates as an editorial gallery portal: a near-colorless 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 14px | 1.14 | — | `--text-body` |
-| subheading | 20px | 1 | — | `--text-subheading` |
-| heading-sm | 23px | 1 | — | `--text-heading-sm` |
-| heading | 30px | 1 | — | `--text-heading` |
-| heading-lg | 75px | 0.8 | — | `--text-heading-lg` |
-| display | 93px | 0.8 | — | `--text-display` |
-| display-xl | 185px | 0.8 | — | `--text-display-xl` |
-| mega | 260px | 1 | — | `--text-mega` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body | — | — | 14px | 1.14 | — | `--text-body` |
+| subheading | — | — | 20px | 1 | — | `--text-subheading` |
+| heading-sm | — | — | 23px | 1 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1 | — | `--text-heading` |
+| heading-lg | — | — | 75px | 0.8 | — | `--text-heading-lg` |
+| display | — | — | 93px | 0.8 | — | `--text-display` |
+| display-xl | — | — | 185px | 0.8 | — | `--text-display-xl` |
+| mega | — | — | 260px | 1 | — | `--text-mega` |
 
 ## Tokens — Spacing & Shapes
 

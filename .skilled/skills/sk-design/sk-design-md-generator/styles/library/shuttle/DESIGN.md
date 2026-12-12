@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Shuttle renders as a single floating pill bar adrift in near-total white space — the entire brand hinges on that one chrome-plated capsule at the top of every page, and a single electric blue that punctuates it. The interface below is deliberately sparse, relying on a tight monochrome spine of black text, gray hairlines, and white surfaces to create a laboratory-clean canvas. Components sit flat against the page with whisper-thin 1px shadows rather than elevation stacks; cards, buttons, and inputs all share an 8px radius, while decorative images and content cards use a softer 16px. Inter Variable carries the whole voice at a tightened -0.025em tracking, ranging from a 62px display whisper down to 10px micro-labels. The result reads like a tool that has been stripped to its chassis — every pixel earns its place, and the blue is the only sound in the room.
 
 ## Tokens — Colors
@@ -35,13 +37,13 @@ Shuttle renders as a single floating pill bar adrift in near-total white space �
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.4 | -0.25px | `--text-micro` |
-| caption | 12px | 1.5 | -0.3px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.35px | `--text-body-sm` |
-| body-lg | 16px | 1.5 | -0.4px | `--text-body-lg` |
-| display | 62px | 1.16 | -1.55px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.4 | -0.25px | `--text-micro` |
+| caption | — | — | 12px | 1.5 | -0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.35px | `--text-body-sm` |
+| body-lg | — | — | 16px | 1.5 | -0.4px | `--text-body-lg` |
+| display | — | — | 62px | 1.16 | -1.55px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

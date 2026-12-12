@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Danielle Levitt's portfolio operates as an oversized editorial broadsheet: white and acid-mint canvases carry massive condensed display type in #d15022 vermillion that functions as both content and architecture. The visual system is brutally limited — burnt orange, mint green, black, and white are the only colors, and the type weights are uniformly 800, creating a single gravitational pull across every page. Photography is arranged in deliberate asymmetric collages that sit on, over, or through the type — never in uniform grids or tidy cards. The aesthetic is punk-poster meets fashion editorial: type screams, layouts breathe, and the UI chrome is reduced to two words — 'D — L' and 'Menu' — with the display lettering itself acting as the page structure.
 
 ## Tokens — Colors
@@ -34,12 +36,12 @@ Danielle Levitt's portfolio operates as an oversized editorial broadsheet: white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.6 | -0.1px | `--text-caption` |
-| body | 18px | 1.6 | -0.18px | `--text-body` |
-| heading | 29px | 1 | -0.29px | `--text-heading` |
-| display | 72px | 0.95 | -0.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.6 | -0.1px | `--text-caption` |
+| body | — | — | 18px | 1.6 | -0.18px | `--text-body` |
+| heading | — | — | 29px | 1 | -0.29px | `--text-heading` |
+| display | — | — | 72px | 0.95 | -0.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

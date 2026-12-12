@@ -5,6 +5,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dezeen operates as a white-cube editorial gallery for architecture and design — the page reads like a curated biennale catalogue rather than a content portal. Photography occupies near-total visual weight: full-bleed image cards sit on a pure white canvas with almost no chrome between them, letting the work speak before the typography. A single muted blue-violet (#556e9b) carries every interactive signal — links, nav, heading accents — against a strict black-on-white text system, with a vivid orange (#ff7617) reserved as a rare chromatic punctuation for hover and emphasis. Headlines use StandardCT at weight 700 with tight line-heights that compress display copy into architectural bands, while Chronicle Text G1 A keeps body copy quiet and readable at 14–16px. Components are deliberately flat: no drop-shadows on cards, no decorative gradients, and a distinctive blue-violet colored shadow (rgba(101,122,183,0.6)) that bleeds horizontally from select headings as the only elevation gesture.
 
 ## Tokens — Colors
@@ -54,13 +56,13 @@ Dezeen operates as a white-cube editorial gallery for architecture and design �
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.29 | — | `--text-caption` |
-| body | 16px | 1.29 | — | `--text-body` |
-| subheading | 19px | 1.37 | — | `--text-subheading` |
-| heading | 27px | 1.2 | — | `--text-heading` |
-| display | 40px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.29 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.29 | 0px | `--text-body` |
+| subheading | — | — | 19px | 1.37 | 0px | `--text-subheading` |
+| heading | — | — | 27px | 1.2 | 0px | `--text-heading` |
+| display | — | — | 40px | 1.1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -274,14 +276,19 @@ Max-width ~1200px container centered on a white canvas. The page is a continuous
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.29;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.29;
+  --tracking-body: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.37;
+  --tracking-subheading: 0px;
   --text-heading: 27px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-display: 40px;
   --leading-display: 1.1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -354,14 +361,19 @@ Max-width ~1200px container centered on a white canvas. The page is a continuous
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.29;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.29;
+  --tracking-body: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.37;
+  --tracking-subheading: 0px;
   --text-heading: 27px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-display: 40px;
   --leading-display: 1.1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

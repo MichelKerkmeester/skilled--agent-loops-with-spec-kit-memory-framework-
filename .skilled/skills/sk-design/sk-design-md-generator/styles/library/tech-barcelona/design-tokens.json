@@ -49,7 +49,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -59,7 +60,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.09em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -69,7 +71,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.08em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -79,7 +82,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.09em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -89,7 +93,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.59
+        "lineHeight": 1.59,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -99,7 +104,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -109,7 +115,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.09em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -119,7 +126,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -129,7 +137,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.59
+        "lineHeight": 1.59,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -139,7 +148,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -149,7 +159,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -159,7 +170,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 22px"
@@ -169,7 +181,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 22px"
@@ -179,7 +192,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "50px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.045em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 50px"
@@ -189,7 +203,8 @@
         "fontFamily": "FavoritPro-Light",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 80px"

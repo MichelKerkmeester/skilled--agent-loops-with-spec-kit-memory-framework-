@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sprout Social operates on a stark, high-contrast visual system: near-black ink on white canvas, with a single vivid green that punctuates every call to action. The typeface is Proxima Nova at bold weights (700–800), delivering confident, geometric headlines that feel like signage rather than prose. Surfaces are flat and borderless in feel — rounded corners (16px on cards, 6px on controls) do the structural work that shadows do elsewhere. Color is rationed: 99% of the page is achromatic; the green accent is reserved for primary actions and the brand leaf, never decoration. Product showcases break the monochrome with soft purple-to-white and green-to-blue gradient washes that frame UI screenshots without competing with them.
 
 ## Tokens — Colors
@@ -28,17 +30,17 @@ Sprout Social operates on a stark, high-contrast visual system: near-black ink o
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.48 | — | `--text-caption` |
-| body-sm | 16px | 1.64 | — | `--text-body-sm` |
-| body | 18px | 1.48 | — | `--text-body` |
-| subheading | 21px | 1.33 | — | `--text-subheading` |
-| subheading-lg | 24px | 1.25 | — | `--text-subheading-lg` |
-| heading-sm | 32px | 1.18 | — | `--text-heading-sm` |
-| heading | 43px | 1.12 | — | `--text-heading` |
-| heading-lg | 57px | 1.05 | — | `--text-heading-lg` |
-| display | 76px | 1.05 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.48 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.64 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.48 | — | `--text-body` |
+| subheading | — | — | 21px | 1.33 | — | `--text-subheading` |
+| subheading-lg | — | — | 24px | 1.25 | — | `--text-subheading-lg` |
+| heading-sm | — | — | 32px | 1.18 | — | `--text-heading-sm` |
+| heading | — | — | 43px | 1.12 | — | `--text-heading` |
+| heading-lg | — | — | 57px | 1.05 | — | `--text-heading-lg` |
+| display | — | — | 76px | 1.05 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

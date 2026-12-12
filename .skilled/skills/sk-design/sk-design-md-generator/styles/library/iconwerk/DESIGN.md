@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Iconwerk is a gallery wall for a custom icon studio — a near-monochrome light canvas where rounded-square tiles showcase work at a deliberate, generous rhythm. The interface recedes: black-and-white chrome, Arial system text for body copy, Graphik for display headings, and a single 28px card radius that becomes the system's signature shape. Real color lives only inside the portfolio tiles themselves — red product shots, orange illustrated figures, blue tech icons, green aerial photography — so the UI never competes with the work. The overall feel is a curated museum: quiet surroundings, loud objects, zero decorative noise.
 
 ## Tokens — Colors
@@ -35,12 +37,12 @@ Iconwerk is a gallery wall for a custom icon studio — a near-monochrome light 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 1.21 | — | `--text-body-sm` |
-| body | 16px | 1.21 | — | `--text-body` |
-| subheading | 21px | 1.19 | — | `--text-subheading` |
-| heading-lg | 24px | 1.18 | — | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 1.21 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.21 | — | `--text-body` |
+| subheading | — | — | 21px | 1.19 | — | `--text-subheading` |
+| heading-lg | — | — | 24px | 1.18 | — | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ToDesktop operates as a dual-environment system: a deep space-grade dark hero with gradient atmosphere that transitions into a bright, document-like feature surface. The dark zone uses a sweeping white-to-near-black gradient to position the product against a cosmic backdrop, while the light zone feels like a clean product spec sheet. The single saturated #0036ff blue/violet is the only chromatic moment — used exclusively on primary action buttons — making every CTA feel like switching on a spotlight. Components are flat and confident: pill navigation, hairline 1px borders, generous 14-24px card radii, and almost no elevation shadow. The type system pairs Aeonik Pro's geometric character at display sizes with Inter's neutrality for UI, while Geist Mono marks developer-facing elements. The overall attitude is premium developer tool — the visual language of a tool that respects your attention.
 
 ## Tokens — Colors
@@ -52,18 +54,18 @@ ToDesktop operates as a dual-environment system: a deep space-grade dark hero wi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.45 | — | `--text-micro` |
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.57 | -0.07px | `--text-body-sm` |
-| body | 16px | 1.63 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.78 | — | `--text-body-lg` |
-| subheading | 24px | 1.33 | -0.24px | `--text-subheading` |
-| heading-sm | 36px | 1.22 | -0.36px | `--text-heading-sm` |
-| heading | 48px | 1.14 | -0.48px | `--text-heading` |
-| heading-lg | 64px | 1.13 | -0.64px | `--text-heading-lg` |
-| display | 74px | 1.08 | -1.11px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.45 | — | `--text-micro` |
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | -0.07px | `--text-body-sm` |
+| body | — | — | 16px | 1.63 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.78 | — | `--text-body-lg` |
+| subheading | — | — | 24px | 1.33 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.22 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.14 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.13 | -0.64px | `--text-heading-lg` |
+| display | — | — | 74px | 1.08 | -1.11px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Letterboxd reads as a darkened cinema lobby: a near-black canvas tinted blue, content stacked in quiet horizontal bands, and one unmistakable acid-green accent that fires only at moments of action or rating. The dual-typeface system pairs a utilitarian neo-grotesque (Graphik) for chrome with a literary serif (Tiempos) for editorial moments, creating a tension between product UI and magazine. Density is comfortable, never crowded — the grid breathes around film posters and review cards, with 3px micro-radii keeping the geometry sharp and the green CTA as the only curve that matters.
 
 ## Tokens — Colors
@@ -65,15 +67,15 @@ Letterboxd reads as a darkened cinema lobby: a near-black canvas tinted blue, co
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.83px | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| body-md | 16px | 1.5 | — | `--text-body-md` |
-| subheading | 18px | 1.38 | 1.49px | `--text-subheading` |
-| heading-sm | 22px | 1.25 | — | `--text-heading-sm` |
-| heading | 26px | 1.23 | — | `--text-heading` |
-| display | 36px | 1.33 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.83px | `--text-caption` |
+| body | — | — | 14px | 1.5 | — | `--text-body` |
+| body-md | — | — | 16px | 1.5 | — | `--text-body-md` |
+| subheading | — | — | 18px | 1.38 | 1.49px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 26px | 1.23 | — | `--text-heading` |
+| display | — | — | 36px | 1.33 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

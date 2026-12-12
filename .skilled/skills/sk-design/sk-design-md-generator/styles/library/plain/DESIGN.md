@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Plain uses a botanical productivity-canvas language: warm parchment-cream surfaces, a single vivid green accent, and ABC Favorit set with tight negative tracking to create a calm but alive workspace feel. The interface stays quiet and mostly monochromatic — deep forest-black ink on warm off-white — letting the green act as small functional punctuation for primary actions, active states, and notification dots. Components feel like editorial product UI: 6px-rounded buttons, 9px-rounded cards, generous 24-40px breathing room, and product screenshots treated as the hero rather than decorative imagery. Type carries the energy — display headlines at 80px whisper with -0.02em tracking, emoji-embedded headings break the grid playfully, and Geist Mono tags provide quiet metadata rhythm alongside the warm Favorit voice.
 
 ## Tokens — Colors
@@ -48,14 +50,14 @@ Plain uses a botanical productivity-canvas language: warm parchment-cream surfac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 15px | 1.33 | -0.15px | `--text-body` |
-| subheading | 18px | 1.17 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.04 | -0.24px | `--text-heading-sm` |
-| heading | 48px | 1 | -0.96px | `--text-heading` |
-| display | 80px | 0.95 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 15px | 1.33 | -0.15px | `--text-body` |
+| subheading | — | — | 18px | 1.17 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.04 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 48px | 1 | -0.96px | `--text-heading` |
+| display | — | — | 80px | 0.95 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -259,6 +261,7 @@ The design uses hairline borders in Forest Ink (#0a2414) at very low opacity (6-
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.33;
   --tracking-body: -0.15px;
@@ -341,6 +344,7 @@ The design uses hairline borders in Forest Ink (#0a2414) at very low opacity (6-
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.33;
   --tracking-body: -0.15px;

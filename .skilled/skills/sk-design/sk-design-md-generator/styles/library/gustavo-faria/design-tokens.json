@@ -49,7 +49,8 @@
         "fontFamily": "custom_21879",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -59,7 +60,8 @@
         "fontFamily": "custom_21879",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -69,7 +71,8 @@
         "fontFamily": "custom_21879",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -79,7 +82,8 @@
         "fontFamily": "custom_21879",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -89,7 +93,8 @@
         "fontFamily": "custom_21879",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -99,7 +104,8 @@
         "fontFamily": "-apple-system",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -109,7 +115,8 @@
         "fontFamily": "custom_49610",
         "fontSize": "125px",
         "fontWeight": 400,
-        "lineHeight": 1.02
+        "lineHeight": 1.02,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 125px"
@@ -119,7 +126,8 @@
         "fontFamily": "custom_21879",
         "fontSize": "142px",
         "fontWeight": 400,
-        "lineHeight": 0.81
+        "lineHeight": 0.81,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 142px"
@@ -129,7 +137,8 @@
         "fontFamily": "custom_21879",
         "fontSize": "142px",
         "fontWeight": 400,
-        "lineHeight": 0.81
+        "lineHeight": 0.81,
+        "letterSpacing": "-0.047em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 142px"

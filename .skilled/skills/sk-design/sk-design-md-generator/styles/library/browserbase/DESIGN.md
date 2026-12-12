@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Browserbase reads as a data-forward developer tool dressed in editorial broadsheet clothing: a near-monochrome canvas anchored by a single hot orange used purely for typographic emphasis, never for buttons. The interface stays quiet with black, white, and off-white surfaces, while cards and feature blocks introduce soft pastel tints — lavender-gray, sky blue, cream — to group content without resorting to shadows. Display headlines in GT Planar at large sizes sit alongside compact GT Standard Mono labels, creating the rhythm of a technical magazine: large confident statements punctuated by precise metadata. Filled black pill buttons carry the weight of every primary action; the orange is reserved for highlight boxes inside headlines and the footer band, making the brand color a punctuation mark rather than a navigational cue.
 
 ## Tokens — Colors
@@ -48,14 +50,14 @@ Browserbase reads as a data-forward developer tool dressed in editorial broadshe
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | 0.6px | `--text-caption` |
-| body | 16px | 1.5 | 0.11px | `--text-body` |
-| subheading | 24px | 1.3 | -0.12px | `--text-subheading` |
-| heading | 34px | 1.15 | -0.68px | `--text-heading` |
-| heading-lg | 45px | 1.1 | -0.9px | `--text-heading-lg` |
-| display | 189px | 1 | -9.45px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | 0.6px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.11px | `--text-body` |
+| subheading | — | — | 24px | 1.3 | -0.12px | `--text-subheading` |
+| heading | — | — | 34px | 1.15 | -0.68px | `--text-heading` |
+| heading-lg | — | — | 45px | 1.1 | -0.9px | `--text-heading-lg` |
+| display | — | — | 189px | 1 | -9.45px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

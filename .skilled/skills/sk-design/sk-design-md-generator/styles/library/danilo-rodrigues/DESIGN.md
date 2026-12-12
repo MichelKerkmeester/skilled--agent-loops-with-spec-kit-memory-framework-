@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Danilo Rodrigues runs on an almost monastic black-and-white system interrupted by two high-voltage color punches: a giant neon-lime disc in the hero and a saturated cobalt header band. Every other choice is editorial restraint — single-weight Neue Haas Grotesk at full volume, pure #000 canvas, and no shadows, no gradients, no borders, no buttons. The visual personality comes from what is removed, not added: there is no chrome, no card system, no component grid. Content sits directly on the void, left-aligned with generous indent, sized in two registers — a 71px display voice and an 18–19px working voice. Treat every screen as a printed editorial spread: monochrome page, one oversized geometric form, and copy that breathes.
 
 ## Tokens — Colors
@@ -36,14 +38,14 @@ Danilo Rodrigues runs on an almost monastic black-and-white system interrupted b
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | — | `--text-caption` |
-| body-sm | 18px | 1.3 | — | `--text-body-sm` |
-| heading-sm | 23px | 1.2 | — | `--text-heading-sm` |
-| heading | 26px | 1.2 | — | `--text-heading` |
-| heading-lg | 31px | 1.1 | — | `--text-heading-lg` |
-| display | 71px | 1 | -0.71px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 18px | 1.3 | — | `--text-body-sm` |
+| heading-sm | — | — | 23px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 26px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 31px | 1.1 | — | `--text-heading-lg` |
+| display | — | — | 71px | 1 | -0.71px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

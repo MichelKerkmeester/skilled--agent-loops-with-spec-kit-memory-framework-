@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Family speaks in a warm parchment-and-marker language: a cream canvas (#fbfaf9) carries hand-drawn characters and scattered confetti shapes in primary-bright fills, while typography stays calm and utilitarian in Inter. The interface itself is deliberately restrained — inset hairline borders define surfaces rather than shadows — so the cartoon illustrations carry all the emotional weight and the chrome stays quiet. Color functions as semantic markers: near-black for the one serious action, blue and orange for status, gold and green for positive signals, red and pink for destructive/attention. Every screen should feel like a children's storybook spread: generous whitespace, big confident headings, and a few vivid characters punctuating an otherwise monochrome layout.
 
 ## Tokens — Colors
@@ -65,15 +67,15 @@ Family speaks in a warm parchment-and-marker language: a cream canvas (#fbfaf9) 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 19 | -0.01px | `--text-micro` |
-| caption | 15px | 22 | -0.14px | `--text-caption` |
-| body | 17px | 26 | -0.22px | `--text-body` |
-| subheading | 19px | 27 | -0.3px | `--text-subheading` |
-| heading | 23px | 25 | -0.44px | `--text-heading` |
-| heading-lg | 44px | 53 | -0.88px | `--text-heading-lg` |
-| display | 68px | 75 | -2.1px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 19 | -0.01px | `--text-micro` |
+| caption | — | — | 15px | 22 | -0.14px | `--text-caption` |
+| body | — | — | 17px | 26 | -0.22px | `--text-body` |
+| subheading | — | — | 19px | 27 | -0.3px | `--text-subheading` |
+| heading | — | — | 23px | 25 | -0.44px | `--text-heading` |
+| heading-lg | — | — | 44px | 53 | -0.88px | `--text-heading-lg` |
+| display | — | — | 68px | 75 | -2.1px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

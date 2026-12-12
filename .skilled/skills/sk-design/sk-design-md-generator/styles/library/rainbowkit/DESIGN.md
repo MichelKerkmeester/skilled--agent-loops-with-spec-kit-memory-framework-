@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 RainbowKit uses a midnight crypto-native language: a black canvas with floating dark cards, confident rounded sans-serif typography, and a single vivid blue-to-violet gradient as the brand's emotional core. The design lives in the gap between developer-tool severity and consumer-app approachability — heavy shadows create depth on a flat dark surface, inset white border highlights define button edges, and 9999px radii make every interactive feel like a friendly pill. Color is used surgically: a primary signal blue for action, the aurora gradient for the hero CTA, and pure white text against layered grays for hierarchy. Component modals float with dramatic 24px shadow stacks, previewing the toolkit's own product surfaces. The six-column partner grid below signals community trust at scale without resorting to testimonials.
 
 ## Tokens — Colors
@@ -61,16 +63,16 @@ RainbowKit uses a midnight crypto-native language: a black canvas with floating 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.31 | 0.35px | `--text-caption` |
-| body-sm | 14px | 1.29 | 0.35px | `--text-body-sm` |
-| body | 16px | 1.25 | 0.27px | `--text-body` |
-| subheading | 18px | 1.33 | 0.31px | `--text-subheading` |
-| heading-sm | 20px | 1.2 | 0.3px | `--text-heading-sm` |
-| heading | 24px | 1.17 | 0.43px | `--text-heading` |
-| heading-lg | 40px | 1.05 | 0.88px | `--text-heading-lg` |
-| display | 52px | 1 | 1.3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.31 | 0.35px | `--text-caption` |
+| body-sm | — | — | 14px | 1.29 | 0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.25 | 0.27px | `--text-body` |
+| subheading | — | — | 18px | 1.33 | 0.31px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.2 | 0.3px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.17 | 0.43px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.05 | 0.88px | `--text-heading-lg` |
+| display | — | — | 52px | 1 | 1.3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

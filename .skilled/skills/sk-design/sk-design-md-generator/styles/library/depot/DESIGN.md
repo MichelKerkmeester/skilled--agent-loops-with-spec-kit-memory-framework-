@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Depot uses a developer-console language: a near-black canvas, hairline green-tinted borders, and a single vivid green accent that lights up the only button on the page. The interface feels like a terminal that grew up into a marketing site — compact, monospace-adjacent, and confident in its restraint. Typography splits into three Red Hat families: Display for tight tracked-out headlines, Text for slightly letter-spaced body copy, and Mono for code and terminal-style labels, creating a tri-tonal typographic system. Surfaces stack in barely-perceptible lifts of near-black, separated by thin 1px hairline borders with subtle green ambient glows — no drop shadows, just inset top highlights. Color appears sparingly: green for actions and status, blue for inline links, and a soft violet for secondary decorative accents. The whole system reads as 'infrastructure you can trust' rather than 'consumer app you enjoy'.
 
 ## Tokens — Colors
@@ -60,16 +62,16 @@ Depot uses a developer-console language: a near-black canvas, hairline green-tin
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.025px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.025px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.025px | `--text-body` |
-| subheading | 18px | 1.56 | 0.025px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | 0.025px | `--text-heading-sm` |
-| heading | 36px | 1.11 | -0.9px | `--text-heading` |
-| heading-lg | 48px | 1.11 | -1.2px | `--text-heading-lg` |
-| display | 60px | 1 | -1.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.025px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.025px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.025px | `--text-body` |
+| subheading | — | — | 18px | 1.56 | 0.025px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | 0.025px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.11 | -0.9px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.11 | -1.2px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -1.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

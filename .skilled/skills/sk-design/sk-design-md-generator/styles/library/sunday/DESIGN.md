@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sunday is a white-canvas payment brand for hospitality with a single neon pink accent that acts as electric punctuation against an otherwise achromatic system. The visual logic is almost editorial: type does the heavy lifting, photography provides warmth, and color appears only where attention must land. Black is the structural default — text, borders, cards, primary buttons, even the feature section's background — while #ff17e9 is reserved for brand signals (logo, active nav, highlighted headings, badge borders). The type system is unified under one family (Helvetica Neue) but spans an extreme range from 12px captions to 200px stat numerals, with aggressive negative tracking at large sizes and positive tracking on small uppercase labels. Surfaces are flat — almost no shadows, reliance on hairline borders and contrast instead. Components lean rounded: 16px for cards and inputs, 64px pill for primary buttons, 100px for tags. The overall feel is confident minimalism warmed by real restaurant photography and one unmistakable neon pulse.
 
 ## Tokens — Colors
@@ -30,17 +32,17 @@ Sunday is a white-canvas payment brand for hospitality with a single neon pink a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.78 | 0.96px | `--text-caption` |
-| body-sm | 14px | 1.78 | 1.12px | `--text-body-sm` |
-| body | 16px | 1.33 | -0.16px | `--text-body` |
-| subheading | 18px | 1.33 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.24px | `--text-heading-sm` |
-| heading | 32px | 1.13 | -0.96px | `--text-heading` |
-| heading-lg | 48px | 1.13 | -1.44px | `--text-heading-lg` |
-| display | 64px | 0.95 | -3.2px | `--text-display` |
-| display-xl | 200px | 0.8 | -10px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.78 | 0.96px | `--text-caption` |
+| body-sm | — | — | 14px | 1.78 | 1.12px | `--text-body-sm` |
+| body | — | — | 16px | 1.33 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.33 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.13 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.13 | -1.44px | `--text-heading-lg` |
+| display | — | — | 64px | 0.95 | -3.2px | `--text-display` |
+| display-xl | — | — | 200px | 0.8 | -10px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

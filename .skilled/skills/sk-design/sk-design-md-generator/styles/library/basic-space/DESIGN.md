@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Basic.Space is a curated gallery-commerce platform built on near-total achromatic restraint. White gallery walls, 2px-sharp product frames, and one electric blue (#0700ff) that appears only on the top announcement strip — a single chromatic interruption in an otherwise monochrome world. Typography is a custom geometric humanist (FTBasicSpace) used in three restrained weights, with tight negative letter-spacing that gives headlines a quietly confident voice. Components are gallery-light: pill-shaped controls, hairline #ebebeb dividers, no shadows, no rounded card corners. Layout is full-bleed horizontally-scrolling rails of product cards, evoking the experience of walking through a design museum where the objects are the heroes and the interface disappears.
 
 ## Tokens — Colors
@@ -29,14 +31,14 @@ Basic.Space is a curated gallery-commerce platform built on near-total achromati
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.38 | -0.14px | `--text-caption` |
-| body-sm | 16px | 1.43 | -0.16px | `--text-body-sm` |
-| body | 18px | 1.22 | -0.18px | `--text-body` |
-| subheading | 20px | 1.2 | -0.2px | `--text-subheading` |
-| heading-sm | 38px | 1.13 | -0.836px | `--text-heading-sm` |
-| display | 40px | 1.12 | -0.88px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.38 | -0.14px | `--text-caption` |
+| body-sm | — | — | 16px | 1.43 | -0.16px | `--text-body-sm` |
+| body | — | — | 18px | 1.22 | -0.18px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 38px | 1.13 | -0.836px | `--text-heading-sm` |
+| display | — | — | 40px | 1.12 | -0.88px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Bareis + Nicolaus operates as a monochrome editorial grid: pitch-black canvas, bone-white outlines, and a single typeface carrying the entire voice. The interface is a split workspace — a typographic control column on the left filters and indexes, a full-bleed visual index on the right showcases the work. Every interactive element is a pill: 120px radius, 1px white stroke, no fill, no shadow, no hover fill — the geometry does the work. Typography is the protagonist: 72px display at weight 400 with a 1.0 line-height gives headlines architectural presence without weight, while 24px body text reads as quiet annotation. The system refuses decoration — no gradients, no brand color, no elevation, no rounded cards — and that absence is the identity. Every element earns its pixel by being typographic, structural, or navigational.
 
 ## Tokens — Colors
@@ -39,10 +41,10 @@ Bareis + Nicolaus operates as a monochrome editorial grid: pitch-black canvas, b
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 24px | 1.2 | — | `--text-body` |
-| display | 72px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 24px | 1.2 | 0px | `--text-body` |
+| display | — | — | 72px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -216,8 +218,10 @@ Lausanne carries 99% of the system at weight 400. The contrast between 72px disp
   /* Typography — Scale */
   --text-body: 24px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-display: 72px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -270,8 +274,10 @@ Lausanne carries 99% of the system at weight 400. The contrast between 72px disp
   /* Typography — Scale */
   --text-body: 24px;
   --leading-body: 1.2;
+  --tracking-body: 0px;
   --text-display: 72px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-7: 7px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 New Form reads like a printed financial broadsheet reimagined for the web: monumental serif and grotesque headlines dominate the page, small-caps micro-labels run the navigation, and a single saturated neon green acts as a highlighter pen over an otherwise monochrome canvas. The page is overwhelmingly typographic — photographs are treated as grayscale, duotone-tinted rectangular inserts that interrupt the text flow rather than float above it. The layout is spacious and almost editorial-magazine in its rhythm: oversized display type, generous breathing room, and a footer that flips to near-black with green band accents. Buttons are pill-soft with green-tinted shadows; the rest of the UI stays stripped back to type and hairline structure.
 
 ## Tokens — Colors
@@ -54,16 +56,16 @@ New Form reads like a printed financial broadsheet reimagined for the web: monum
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.1 | 0.11px | `--text-caption` |
-| body-sm | 14px | 1.1 | 0.14px | `--text-body-sm` |
-| body | 18px | 1 | -0.36px | `--text-body` |
-| subheading | 60px | 0.9 | -1.2px | `--text-subheading` |
-| heading-sm | 72px | 1 | -1.44px | `--text-heading-sm` |
-| heading | 96px | 1 | -1.92px | `--text-heading` |
-| heading-lg | 155px | 1 | -6.2px | `--text-heading-lg` |
-| display | 295px | 0.9 | -11.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.1 | 0.11px | `--text-caption` |
+| body-sm | — | — | 14px | 1.1 | 0.14px | `--text-body-sm` |
+| body | — | — | 18px | 1 | -0.36px | `--text-body` |
+| subheading | — | — | 60px | 0.9 | -1.2px | `--text-subheading` |
+| heading-sm | — | — | 72px | 1 | -1.44px | `--text-heading-sm` |
+| heading | — | — | 96px | 1 | -1.92px | `--text-heading` |
+| heading-lg | — | — | 155px | 1 | -6.2px | `--text-heading-lg` |
+| display | — | — | 295px | 0.9 | -11.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

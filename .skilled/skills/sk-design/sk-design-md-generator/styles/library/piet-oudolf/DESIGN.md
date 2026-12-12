@@ -4,6 +4,8 @@ A field guide to gardens, set in light type with the restraint of a museum wall 
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Piet Oudolf's site is a typographic herbarium pressed flat on white paper: a single column of oversized, whisper-weight place names punctuated by tiny two-letter country codes, all rendered in pure grayscale. The system refuses every conventional interface signal — no fills, no shadows, no accent hues, no rounded corners, no gradients — letting scale contrast and a single hairline rule carry the entire hierarchy. Whitespace is the dominant material; elements sit on an infinite white field with surgical, near-calligraphic gaps between them. The mood is botanical index meets art-book colophon: the design disappears so the named gardens can breathe.
 
 ## Tokens — Colors
@@ -35,11 +37,11 @@ Piet Oudolf's site is a typographic herbarium pressed flat on white paper: a sin
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | — | `--text-caption` |
-| body | 15px | 1.87 | — | `--text-body` |
-| display | 60px | 1.25 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | — | `--text-caption` |
+| body | — | — | 15px | 1.87 | — | `--text-body` |
+| display | — | — | 60px | 1.25 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -198,6 +200,7 @@ Full-bleed, single-column typographic index. The hero is the list itself — a c
   --leading-body: 1.87;
   --text-display: 60px;
   --leading-display: 1.25;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;
@@ -248,6 +251,7 @@ Full-bleed, single-column typographic index. The hero is the list itself — a c
   --leading-body: 1.87;
   --text-display: 60px;
   --leading-display: 1.25;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-6: 6px;

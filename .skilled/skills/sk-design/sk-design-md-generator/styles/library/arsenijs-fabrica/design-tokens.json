@@ -64,7 +64,8 @@
         "fontFamily": "Onest",
         "fontSize": "9px",
         "fontWeight": 500,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "-0.056em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 9px"
@@ -74,7 +75,8 @@
         "fontFamily": "Onest",
         "fontSize": "10px",
         "fontWeight": 600,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -84,7 +86,8 @@
         "fontFamily": "Onest",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -94,7 +97,8 @@
         "fontFamily": "Onest",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "-0.091em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 11px"
@@ -104,7 +108,8 @@
         "fontFamily": "Onest",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 11px"
@@ -114,7 +119,8 @@
         "fontFamily": "Onest",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "-0.045em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 11px"
@@ -124,7 +130,8 @@
         "fontFamily": "Onest",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "-0.045em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 11px"
@@ -134,7 +141,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -144,7 +152,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -154,7 +163,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 12px"
@@ -164,7 +174,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.58
+        "lineHeight": 1.58,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-11 at 12px"
@@ -174,7 +185,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-12 at 12px"
@@ -184,7 +196,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-13 at 12px"
@@ -194,7 +207,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.42
+        "lineHeight": 1.42,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-14 at 12px"
@@ -204,7 +218,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-15 at 12px"
@@ -214,7 +229,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 200,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-16 at 12px"
@@ -224,7 +240,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-17 at 12px"
@@ -234,7 +251,8 @@
         "fontFamily": "Onest",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-18 at 12px"
@@ -244,7 +262,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -254,7 +273,8 @@
         "fontFamily": "Onest",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -264,7 +284,8 @@
         "fontFamily": "Onest",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -274,7 +295,8 @@
         "fontFamily": "Onest",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -284,7 +306,8 @@
         "fontFamily": "Onest",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -294,7 +317,8 @@
         "fontFamily": "Onest",
         "fontSize": "14px",
         "fontWeight": 300,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -304,7 +328,8 @@
         "fontFamily": "Onest",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -314,7 +339,8 @@
         "fontFamily": "Onest",
         "fontSize": "15px",
         "fontWeight": 300,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -324,7 +350,8 @@
         "fontFamily": "Onest",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -334,7 +361,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -344,7 +372,8 @@
         "fontFamily": "Onest",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -354,7 +383,8 @@
         "fontFamily": "Onest",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -364,7 +394,8 @@
         "fontFamily": "Onest",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -374,7 +405,8 @@
         "fontFamily": "Onest",
         "fontSize": "20px",
         "fontWeight": 800,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -384,7 +416,8 @@
         "fontFamily": "Onest",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -394,7 +427,8 @@
         "fontFamily": "Onest",
         "fontSize": "21px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 21px"
@@ -404,7 +438,8 @@
         "fontFamily": "Onest",
         "fontSize": "23px",
         "fontWeight": 500,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 23px"
@@ -414,7 +449,8 @@
         "fontFamily": "Onest",
         "fontSize": "23px",
         "fontWeight": 200,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 23px"
@@ -424,7 +460,8 @@
         "fontFamily": "Onest",
         "fontSize": "23px",
         "fontWeight": 500,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "-0.052em"
       },
       "$type": "typography",
       "$description": "Typography step xl-6 at 23px"
@@ -434,7 +471,8 @@
         "fontFamily": "Onest",
         "fontSize": "23px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step xl-7 at 23px"
@@ -444,7 +482,8 @@
         "fontFamily": "Onest",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "-0.037em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -454,7 +493,8 @@
         "fontFamily": "Onest",
         "fontSize": "32px",
         "fontWeight": 200,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "-0.037em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -464,7 +504,8 @@
         "fontFamily": "Onest",
         "fontSize": "36px",
         "fontWeight": 300,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.028em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -474,7 +515,8 @@
         "fontFamily": "Onest",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 36px"
@@ -484,7 +526,8 @@
         "fontFamily": "Onest",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 0.96
+        "lineHeight": 0.96,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -494,7 +537,8 @@
         "fontFamily": "Onest",
         "fontSize": "48px",
         "fontWeight": 200,
-        "lineHeight": 1.04
+        "lineHeight": 1.04,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 48px"
@@ -504,7 +548,8 @@
         "fontFamily": "Onest",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1.04
+        "lineHeight": 1.04,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 48px"
@@ -514,7 +559,8 @@
         "fontFamily": "Onest",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 48px"
@@ -524,7 +570,8 @@
         "fontFamily": "Onest",
         "fontSize": "48px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 48px"
@@ -534,7 +581,8 @@
         "fontFamily": "Onest",
         "fontSize": "52px",
         "fontWeight": 500,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "-0.019em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 52px"
@@ -544,7 +592,8 @@
         "fontFamily": "Onest",
         "fontSize": "52px",
         "fontWeight": 200,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "-0.019em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 52px"
@@ -554,7 +603,8 @@
         "fontFamily": "Onest",
         "fontSize": "152px",
         "fontWeight": 800,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 152px"

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sequel is a private screening after dark — a pitch-black canvas hosting cinematic, warm-toned portraiture and a single warm off-white accent that acts like lamplight in an otherwise unlit room. The system is strictly achromatic (0% colorfulness): pure black, warm cream, and three neutral grays carry the entire visual language, and the absence of chromatic color is itself the brand position — money this old doesn't need to shout. Typography is editorial and restrained, pairing a custom geometric sans (VisueltPro) with a display serif (Bradford) reserved for the aspirational word "legacy" set in italic. Weight 300 headlines whisper instead of declare; uppercase tracked labels (0.05–0.08em) do the typographic work most sites assign to color. Components are glassy and precise — pill controls, frosted chips with an inner top highlight, flat #202020 cards that sit one step above the void — and the only shadows in the system are functional: a soft drop under the cream button and a rim-lit glass effect on badges.
 
 ## Tokens — Colors
@@ -37,15 +39,15 @@ Sequel is a private screening after dark — a pitch-black canvas hosting cinema
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| label-sm | 11px | 1.5 | 0.55px | `--text-label-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 20px | 1.5 | — | `--text-body-lg` |
-| subheading | 30px | 1.2 | -0.75px | `--text-subheading` |
-| heading | 54px | 1.2 | — | `--text-heading` |
-| heading-lg | 57px | 1 | -2.85px | `--text-heading-lg` |
-| display | 128px | 1 | -3.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| label-sm | — | — | 11px | 1.5 | 0.55px | `--text-label-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 20px | 1.5 | 0px | `--text-body-lg` |
+| subheading | — | — | 30px | 1.2 | -0.75px | `--text-subheading` |
+| heading | — | — | 54px | 1.2 | 0px | `--text-heading` |
+| heading-lg | — | — | 57px | 1 | -2.85px | `--text-heading-lg` |
+| display | — | — | 128px | 1 | -3.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -254,13 +256,16 @@ The system uses expressive but restrained motion. Standard transitions are 0.2�
   --tracking-label-sm: 0.55px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 20px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 30px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.75px;
   --text-heading: 54px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 57px;
   --leading-heading-lg: 1;
   --tracking-heading-lg: -2.85px;
@@ -339,13 +344,16 @@ The system uses expressive but restrained motion. Standard transitions are 0.2�
   --tracking-label-sm: 0.55px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 20px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 30px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.75px;
   --text-heading: 54px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 57px;
   --leading-heading-lg: 1;
   --tracking-heading-lg: -2.85px;

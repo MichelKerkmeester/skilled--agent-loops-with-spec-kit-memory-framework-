@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Postevand operates as an editorial gallery on bone paper — a completely achromatic environment where the product IS the color. Every interface element reduces to black, white, and a single warm off-white (#f0f1ef), creating a Scandinavian exhibition aesthetic where photography and oversized typography carry all the visual weight. The system is aggressively minimal: hairline black rules divide the canvas into grid cells, buttons are black rectangles that feel like printed labels, and there are zero decorative gradients or chromatic accents. Typography is the only expressive tool — a single sans-serif (Nimbus Sans) speaks in whisper-weight headlines and tight tracking, with the brand wordmark scaled to fill the viewport. Components are skeletal: ghost inputs, black filled buttons that double as text, and cards that are just rectangles on the bone-colored surface.
 
 ## Tokens — Colors
@@ -35,13 +37,13 @@ Postevand operates as an editorial gallery on bone paper — a completely achrom
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.1px | `--text-caption` |
-| body | 16px | 1.4 | -0.16px | `--text-body` |
-| subheading | 32px | 1 | -0.32px | `--text-subheading` |
-| heading | 56px | 1 | -0.56px | `--text-heading` |
-| display | 80px | 1 | -0.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.1px | `--text-caption` |
+| body | — | — | 16px | 1.4 | -0.16px | `--text-body` |
+| subheading | — | — | 32px | 1 | -0.32px | `--text-subheading` |
+| heading | — | — | 56px | 1 | -0.56px | `--text-heading` |
+| display | — | — | 80px | 1 | -0.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Metaview is a dark-mode AI product surface — a near-black canvas tinted with the faintest green, typed in a geometric neo-grotesque at whisper-light weight, and punctuated by a single vivid mint that acts as a live signal for action and selection. The interface reads like an instrument panel for a recruiting agent: deep, controlled, and precise, with green used sparingly as a switch-on indicator for the primary CTA, active tabs, and a few brand glyphs. Components stay flat and low-elevation; the page gains its depth from a soft radial green bloom behind product mockups, not from drop shadows. Typography is airy and tight-tracked, and the only non-monochrome voice is that electric mint — it is the brand's heartbeat.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Metaview is a dark-mode AI product surface — a near-black canvas tinted with t
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.48 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.42 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.34 | -0.4px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | -0.56px | `--text-heading-sm` |
-| heading | 36px | 1.16 | -1.08px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -1.92px | `--text-heading-lg` |
-| display | 68px | 1.04 | -4.08px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.48 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.42 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.34 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.16 | -1.08px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -1.92px | `--text-heading-lg` |
+| display | — | — | 68px | 1.04 | -4.08px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

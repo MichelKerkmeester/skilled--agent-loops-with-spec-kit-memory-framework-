@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Black cathedral with a single neon heartbeat. The wordmark fills the nave; everything else is a whispered caption beneath it."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/711ed332-a6fc-4ba0-ae51-807069c208a0.jpg)
 - **Style UUID:** `a7530405-e523-4268-bba5-ef13549fd61c`
-- **Captured:** 2026-07-18T08:08:15.457Z
+- **Captured:** 2026-12-12T08:41:23.945Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `datalands-canonical.json`

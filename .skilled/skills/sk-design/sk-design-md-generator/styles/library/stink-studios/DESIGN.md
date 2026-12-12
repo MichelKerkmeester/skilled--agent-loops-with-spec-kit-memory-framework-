@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Stink Studios operates as a cinematic canvas: a near-monochrome world where black absorbs everything except the work, and typography carries every structural decision. The visual language is deliberately austere — no UI chrome, no decorative gradients on controls, no colored buttons pulling attention from the reels. Instead, a film-studio hero (blue-lit, full-bleed) establishes the world, large confident headlines in negative-tracked Helvetica and Times New Roman do the talking, and warmth arrives only through the work itself. The system is built for an AI agent to produce gallery-like pages where large type and full-bleed media do the heavy lifting, and every interactive element recedes into a flat black plane.
 
 ## Tokens — Colors
@@ -43,14 +45,14 @@ Stink Studios operates as a cinematic canvas: a near-monochrome world where blac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | 1.4px | `--text-caption` |
-| body | 16px | 1.3 | — | `--text-body` |
-| subheading | 19px | 1.15 | -0.38px | `--text-subheading` |
-| heading-sm | 23px | 1 | -0.69px | `--text-heading-sm` |
-| heading | 52px | 0.9 | -2.08px | `--text-heading` |
-| display | 60px | 1 | -3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 1.4px | `--text-caption` |
+| body | — | — | 16px | 1.3 | 0px | `--text-body` |
+| subheading | — | — | 19px | 1.15 | -0.38px | `--text-subheading` |
+| heading-sm | — | — | 23px | 1 | -0.69px | `--text-heading-sm` |
+| heading | — | — | 52px | 0.9 | -2.08px | `--text-heading` |
+| display | — | — | 60px | 1 | -3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -229,6 +231,7 @@ The UI is strictly black-and-white. The #e1695e coral and #573332 burnt sienna a
   --tracking-caption: 1.4px;
   --text-body: 16px;
   --leading-body: 1.3;
+  --tracking-body: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.15;
   --tracking-subheading: -0.38px;
@@ -296,6 +299,7 @@ The UI is strictly black-and-white. The #e1695e coral and #573332 burnt sienna a
   --tracking-caption: 1.4px;
   --text-body: 16px;
   --leading-body: 1.3;
+  --tracking-body: 0px;
   --text-subheading: 19px;
   --leading-subheading: 1.15;
   --tracking-subheading: -0.38px;

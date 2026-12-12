@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Vetric uses an iridescent-prism visual language: a bright white canvas, near-black ink for text and actions, and a four-color rainbow accent set (blue, pink, yellow, green) that refracts across soft pastel washes like light through a glass diamond. The system pairs a humanist serif (Noto Serif) for headlines with a geometric sans (Manrope) for UI, creating a deliberate tension between editorial calm and technical confidence. Components stay light and flat — thin borders, gentle radii, no drop shadows — so the prismatic gradients and colored accents carry all the visual energy. The result reads as 'data made luminous': the chrome recedes, the color talks.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ Vetric uses an iridescent-prism visual language: a bright white canvas, near-bla
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | 0.66px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.28px | `--text-body-sm` |
-| body | 18px | 1.5 | -0.36px | `--text-body` |
-| subheading | 26px | 1.33 | -1.04px | `--text-subheading` |
-| heading-sm | 35px | 1.2 | -1.75px | `--text-heading-sm` |
-| heading | 49px | 1.1 | -1.96px | `--text-heading` |
-| heading-lg | 63px | 1.06 | -3.15px | `--text-heading-lg` |
-| display | 77px | 1.06 | -3.85px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 0.66px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.28px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.36px | `--text-body` |
+| subheading | — | — | 26px | 1.33 | -1.04px | `--text-subheading` |
+| heading-sm | — | — | 35px | 1.2 | -1.75px | `--text-heading-sm` |
+| heading | — | — | 49px | 1.1 | -1.96px | `--text-heading` |
+| heading-lg | — | — | 63px | 1.06 | -3.15px | `--text-heading-lg` |
+| display | — | — | 77px | 1.06 | -3.85px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

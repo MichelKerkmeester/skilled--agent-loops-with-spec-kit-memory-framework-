@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Column uses a deep-navy institutional language on a near-white canvas: the page reads as a trustworthy banking product surface first, a developer playground second. Brand color is not a single hue but a coordinated pair — indigo navy #111a4a for serious structure, seafoam green #44b48b for data and code — with one warm orange (#ec652b) reserved for high-signal accent surfaces like the Brex card. Typography is dominated by SuisseIntl, a geometric grotesque used across the full weight range from 300 (links) through 600 (display), which gives the system a refined, editorial register most fintechs lack. Cards float on generous white surfaces with subtle multi-layer shadows; most UI chrome is flat, with depth appearing only where a card needs to feel like a physical object (transaction widgets, product mockups). Code and financial data live in monospace, tinted seafoam — a visual signal that this is a bank built by engineers, for engineers.
 
 ## Tokens — Colors
@@ -69,18 +71,18 @@ Column uses a deep-navy institutional language on a near-white canvas: the page 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.5 | — | `--text-micro` |
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.33 | — | `--text-body-lg` |
-| subheading-sm | 20px | 1.1 | -0.2px | `--text-subheading-sm` |
-| subheading-lg | 28px | 1.1 | -0.28px | `--text-subheading-lg` |
-| heading-sm | 40px | 1.1 | -0.8px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -0.96px | `--text-heading` |
-| heading-lg | 52px | 1.1 | -1.56px | `--text-heading-lg` |
-| display | 60px | 1 | -0.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.5 | 0px | `--text-micro` |
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.33 | 0px | `--text-body-lg` |
+| subheading-sm | — | — | 20px | 1.1 | -0.2px | `--text-subheading-sm` |
+| subheading-lg | — | — | 28px | 1.1 | -0.28px | `--text-subheading-lg` |
+| heading-sm | — | — | 40px | 1.1 | -0.8px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 52px | 1.1 | -1.56px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -0.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -338,12 +340,16 @@ SuisseIntl's character variants ('salt' 2) subtly modify the typeface's default 
   /* Typography — Scale */
   --text-micro: 10px;
   --leading-micro: 1.5;
+  --tracking-micro: 0px;
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.33;
+  --tracking-body-lg: 0px;
   --text-subheading-sm: 20px;
   --leading-subheading-sm: 1.1;
   --tracking-subheading-sm: -0.2px;
@@ -469,12 +475,16 @@ SuisseIntl's character variants ('salt' 2) subtly modify the typeface's default 
   /* Typography — Scale */
   --text-micro: 10px;
   --leading-micro: 1.5;
+  --tracking-micro: 0px;
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.33;
+  --tracking-body-lg: 0px;
   --text-subheading-sm: 20px;
   --leading-subheading-sm: 1.1;
   --tracking-subheading-sm: -0.2px;

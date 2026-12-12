@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 LogoArchive uses a midnight-gallery language: a near-black canvas, hairline white borders, and Swiss-precision typography (Suisse International) that alternates upright and italic weights to mark emphasis. The entire interface is monochromatic — black, three shades of charcoal, and white — with a single vivid yellow (#fde533) used as functional punctuation for primary actions, badges, and the logo book mark. Surfaces are flat with no shadows; depth comes from tonal layering between #18181b, #27272a, and #343538. Components are pill-shaped or generously rounded, compactly spaced, and always low-weight. The aesthetic reads as a curated archive or design museum after hours — quiet, authoritative, slightly editorial.
 
 ## Tokens — Colors
@@ -38,16 +40,16 @@ LogoArchive uses a midnight-gallery language: a near-black canvas, hairline whit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.75 | — | `--text-body-sm` |
-| body | 16px | 1.75 | — | `--text-body` |
-| subheading | 19px | 1.2 | — | `--text-subheading` |
-| heading-sm | 24px | 1.2 | — | `--text-heading-sm` |
-| heading | 28px | 1 | — | `--text-heading` |
-| display | 65px | 1 | — | `--text-display` |
-| display-lg | 96px | 0.9 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.75 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.75 | — | `--text-body` |
+| subheading | — | — | 19px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1 | — | `--text-heading` |
+| display | — | — | 65px | 1 | — | `--text-display` |
+| display-lg | — | — | 96px | 0.9 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

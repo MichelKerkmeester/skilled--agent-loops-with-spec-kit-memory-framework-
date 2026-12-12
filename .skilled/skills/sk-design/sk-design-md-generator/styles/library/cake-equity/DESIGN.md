@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cake Equity uses a founder-financial command-center language: warm bone-white canvas (#fafaf8) with confident dark near-black type (#18161a), one electric deep-violet primary (#4823ff) that drives every conversion surface, and a single chartreuse accent (#e7ff6e) used sparingly as a highlight receipt on the top bar. The system is quiet and orderly — a single color does the loud work, while lighter tints of violet (#ede9ff, #d9d2ff) build soft structure around content. Typography is split-purpose: Plus Jakarta Sans 700 slams display headlines with negative tracking, while Inter handles all UI and body at measured weights (400/500). Cards and containers round generously at 20px, buttons become fully pill-shaped (100px), and the grid is spacious rather than dense — a financial tool that breathes instead of cramming data.
 
 ## Tokens — Colors
@@ -72,14 +74,14 @@ Cake Equity uses a founder-financial command-center language: warm bone-white ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | 0.05px | `--text-caption` |
-| body | 16px | 1.5 | -0.001px | `--text-body` |
-| subheading | 20px | 1.4 | -0.01px | `--text-subheading` |
-| heading-sm | 22px | 1.3 | -0.02px | `--text-heading-sm` |
-| heading | 31px | 1.2 | -0.032px | `--text-heading` |
-| display | 77px | 1 | -0.04px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | 0.05px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.001px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.3 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 31px | 1.2 | -0.032px | `--text-heading` |
+| display | — | — | 77px | 1 | -0.04px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

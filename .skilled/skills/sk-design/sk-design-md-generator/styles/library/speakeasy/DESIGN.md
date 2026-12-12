@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Speakeasy is a near-monochromatic editorial system built on a vast white canvas, with one extraordinary move: a custom serif (Tobias) rendered at weight 100, stretched to 140px headlines that whisper rather than announce. The interface feels like a high-end print magazine that accidentally became a product page — generous breathing room, hairline dividers, flat surfaces, and a single vibrant gradient hairline at the page's top edge that acts as a signature ribbon. Color is rationed like ink: black and a warm gray scale do nearly all the work, while small chromatic accents (green, orange, yellow, violet, red) appear as functional punctuation inside icons, badges, and feature illustrations. Components are deliberately flat — borders over shadows, small radii, compact spacing — letting the type and the top rainbow gradient do the brand-building.
 
 ## Tokens — Colors
@@ -68,16 +70,16 @@ Speakeasy is a near-monochromatic editorial system built on a vast white canvas,
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.43 | 0.05px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.03px | `--text-body-sm` |
-| body | 16px | 1.75 | 0.03px | `--text-body` |
-| subheading | 18px | 1.6 | 0.02px | `--text-subheading` |
-| heading-sm | 23px | 1.38 | 0.02px | `--text-heading-sm` |
-| heading | 38px | 1.3 | -0.76px | `--text-heading` |
-| heading-lg | 51px | 1.2 | -2.04px | `--text-heading-lg` |
-| display | 67px | 1.1 | -2.68px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.43 | 0.05px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.03px | `--text-body-sm` |
+| body | — | — | 16px | 1.75 | 0.03px | `--text-body` |
+| subheading | — | — | 18px | 1.6 | 0.02px | `--text-subheading` |
+| heading-sm | — | — | 23px | 1.38 | 0.02px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.3 | -0.76px | `--text-heading` |
+| heading-lg | — | — | 51px | 1.2 | -2.04px | `--text-heading-lg` |
+| display | — | — | 67px | 1.1 | -2.68px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

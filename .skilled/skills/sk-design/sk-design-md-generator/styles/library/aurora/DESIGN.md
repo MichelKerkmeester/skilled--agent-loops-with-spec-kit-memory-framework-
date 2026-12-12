@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aurora's interface is an open highway: a white canvas stretching wide, deep navy type that reads like road markings, and a single electric blue accent that signals action like a turn signal. The hero is a full-bleed dashcam perspective with a 90px white headline overlaid — the photography carries the emotional weight, the UI stays out of the way. Below the fold, surfaces shift to cool pale-gray cards, paragraphs reveal themselves word-by-word as the user scrolls, and the signature cyan-to-cobalt gradient is reserved for the moments that should feel like the brand's namesake — rare, vivid, always purposeful. Everything is rectilinear with 8px corners, no shadows, no decorative flourishes; depth comes from layering color and scale, never from elevation.
 
 ## Tokens — Colors
@@ -39,18 +41,18 @@ Aurora's interface is an open highway: a white canvas stretching wide, deep navy
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.2 | -0.6px | `--text-subheading` |
-| subheading-lg | 24px | 1.2 | -0.72px | `--text-subheading-lg` |
-| heading-sm | 36px | 1.1 | -1.368px | `--text-heading-sm` |
-| heading | 44px | 1 | -1.672px | `--text-heading` |
-| heading-lg | 52px | 0.97 | -2.08px | `--text-heading-lg` |
-| display | 64px | 0.96 | -2.56px | `--text-display` |
-| hero | 90px | 0.96 | -3.6px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.6px | `--text-subheading` |
+| subheading-lg | — | — | 24px | 1.2 | -0.72px | `--text-subheading-lg` |
+| heading-sm | — | — | 36px | 1.1 | -1.368px | `--text-heading-sm` |
+| heading | — | — | 44px | 1 | -1.672px | `--text-heading` |
+| heading-lg | — | — | 52px | 0.97 | -2.08px | `--text-heading-lg` |
+| display | — | — | 64px | 0.96 | -2.56px | `--text-display` |
+| hero | — | — | 90px | 0.96 | -3.6px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -245,10 +247,13 @@ Create a Primary Action Button: #006aed background, #ffffff text, 9999px radius,
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.3;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.6px;
@@ -343,10 +348,13 @@ Create a Primary Action Button: #006aed background, #ffffff text, 9999px radius,
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.3;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.6px;

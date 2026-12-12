@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sauce Labs operates as a neon-lit engineering console: deep obsidian canvas (#132322) with white precision typography and a single vivid green (#3ddc91) that activates every interactive surface. The system alternates between dark structural bands and light content cards (#edf7f5), creating rhythm through luminance contrast rather than ornament or elevation. Components are confident and generously rounded — 56px pill buttons, 20px card radii, minimal shadow — reading as high-end developer tooling where the product's intelligence is the visual subject. The green accent is rationed: it appears on primary actions, active tab states, announcement bars, and stat highlights, never as decoration, which gives it real semantic weight.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ Sauce Labs operates as a neon-lit engineering console: deep obsidian canvas (#13
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 1.45 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.08px | `--text-body` |
-| body-lg | 18px | 1.45 | — | `--text-body-lg` |
-| subheading | 24px | 1.4 | 0.96px | `--text-subheading` |
-| heading-sm | 32px | 1.22 | — | `--text-heading-sm` |
-| heading | 40px | 1.2 | — | `--text-heading` |
-| heading-lg | 48px | 1.12 | — | `--text-heading-lg` |
-| display | 64px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 1.45 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.08px | `--text-body` |
+| body-lg | — | — | 18px | 1.45 | — | `--text-body-lg` |
+| subheading | — | — | 24px | 1.4 | 0.96px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.22 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.12 | — | `--text-heading-lg` |
+| display | — | — | 64px | 1.1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

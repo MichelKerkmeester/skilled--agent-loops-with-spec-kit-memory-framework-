@@ -5,6 +5,8 @@ A Scandinavian weather report where massive editorial type sits over raincoat ph
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Rains operates in a near-monochromatic Scandinavian editorial register: a warm off-white canvas (not clinical white), a single charcoal accent for interactive surfaces, and photography that does all the emotional work. The defining signature is typographic scale — headlines reach 200+ pixels and sit directly over full-bleed product photography, with line-heights compressed to ~0.9 so massive type locks into tight visual bands. UI chrome is deliberately spare: pill buttons, hairline borders, no shadows, no gradients, no color. The single chromatic moment is a pale butter-cream hero text (#fffb85) that breaks the grayscale without breaking the quiet. Every screen should feel like a printed fashion catalog: generous breathing room, product-first imagery, and type that whispers and shouts in the same family.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ Rains operates in a near-monochromatic Scandinavian editorial register: a warm o
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| body | 16px | 1.2 | — | `--text-body` |
-| subheading | 20px | 1.02 | — | `--text-subheading` |
-| heading-sm | 32px | 1.02 | — | `--text-heading-sm` |
-| heading | 40px | 1 | — | `--text-heading` |
-| heading-lg | 48px | 1 | — | `--text-heading-lg` |
-| display | 245px | 0.9 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.2 | — | `--text-body` |
+| subheading | — | — | 20px | 1.02 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.02 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | — | `--text-heading-lg` |
+| display | — | — | 245px | 0.9 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

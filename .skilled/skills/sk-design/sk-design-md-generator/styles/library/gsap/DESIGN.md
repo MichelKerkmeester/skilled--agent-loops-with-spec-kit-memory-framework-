@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 GSAP is a dark-canvas design language built for a motion library: a near-black stage where massive cream type, thin outlined pill buttons, and individually color-coded category labels create a typographic showcase rather than a traditional marketing site. The system runs on a single warm cream surface color (#fffce1) against an almost-black background, with category words each wearing their own vivid hue (green for the brand mark, orange for SVG, pink for Scroll, violet for Text, blue for UI) — color functions as taxonomy, not decoration. Typography is the hero: a single sans-serif (Mori) at six weights, pushing to 224px for the main headline with aggressive negative tracking and near-1.0 line-height, so words feel carved rather than laid out. Buttons are almost exclusively ghost-pills with 100px radius and hairline cream borders; there are no filled CTAs, which lets the gradient hero flourish and keeps every interactive element weightless.
 
 ## Tokens — Colors
@@ -35,17 +37,17 @@ GSAP is a dark-canvas design language built for a motion library: a near-black s
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.4 | -0.14px | `--text-caption` |
-| body-sm | 16px | 1.15 | — | `--text-body-sm` |
-| body | 19px | 1.15 | — | `--text-body` |
-| body-lg | 23px | 1.38 | -0.23px | `--text-body-lg` |
-| subheading | 34px | 1.2 | -0.34px | `--text-subheading` |
-| heading-sm | 44px | 1.2 | -0.44px | `--text-heading-sm` |
-| heading | 66px | 1.2 | -0.66px | `--text-heading` |
-| heading-lg | 101px | 1 | -1.11px | `--text-heading-lg` |
-| display | 224px | 0.9 | -4.48px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.4 | -0.14px | `--text-caption` |
+| body-sm | — | — | 16px | 1.15 | 0px | `--text-body-sm` |
+| body | — | — | 19px | 1.15 | 0px | `--text-body` |
+| body-lg | — | — | 23px | 1.38 | -0.23px | `--text-body-lg` |
+| subheading | — | — | 34px | 1.2 | -0.34px | `--text-subheading` |
+| heading-sm | — | — | 44px | 1.2 | -0.44px | `--text-heading-sm` |
+| heading | — | — | 66px | 1.2 | -0.66px | `--text-heading` |
+| heading-lg | — | — | 101px | 1 | -1.11px | `--text-heading-lg` |
+| display | — | — | 224px | 0.9 | -4.48px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -246,8 +248,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: -0.14px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.15;
+  --tracking-body-sm: 0px;
   --text-body: 19px;
   --leading-body: 1.15;
+  --tracking-body: 0px;
   --text-body-lg: 23px;
   --leading-body-lg: 1.38;
   --tracking-body-lg: -0.23px;
@@ -336,8 +340,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: -0.14px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.15;
+  --tracking-body-sm: 0px;
   --text-body: 19px;
   --leading-body: 1.15;
+  --tracking-body: 0px;
   --text-body-lg: 23px;
   --leading-body-lg: 1.38;
   --tracking-body-lg: -0.23px;

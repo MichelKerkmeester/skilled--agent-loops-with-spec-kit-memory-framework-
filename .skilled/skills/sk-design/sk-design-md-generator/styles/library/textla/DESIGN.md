@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Textla wraps an SMS marketing product in a sunlit retro botanical almanac: a warm cream-yellow canvas (#f2ee98) carries every page, with deep forest green (#10380b) doing the work of ink, border, shadow, and brand mark. Typography is the loudest voice — a condensed display face (National 2 Condensed) drives oversized italicized headlines up to 180px while a heavy sans (RethinkSans, 600-800) handles all UI at 16-20px, giving the system a printed-poster confidence. Components lean neobrutalist: hard 8px offset shadows in the brand green, 1440px pill controls, 40px-rounded cards, and star ratings in vivid marigold yellow. Hand-drawn line illustrations of cacti, clouds, and desert figures fill the negative space, making the product feel like a vintage field guide rather than a dashboard.
 
 ## Tokens — Colors
@@ -36,16 +38,16 @@ Textla wraps an SMS marketing product in a sunlit retro botanical almanac: a war
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 24 | — | `--text-caption` |
-| body | 18px | 28 | — | `--text-body` |
-| subheading | 20px | 32 | — | `--text-subheading` |
-| heading-sm | 24px | 30 | -0.72px | `--text-heading-sm` |
-| heading | 32px | 38 | -0.96px | `--text-heading` |
-| heading-lg | 56px | 62 | -1.68px | `--text-heading-lg` |
-| display | 86px | 70 | -2.58px | `--text-display` |
-| display-xl | 180px | 144 | -5.4px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 24 | 0px | `--text-caption` |
+| body | — | — | 18px | 28 | 0px | `--text-body` |
+| subheading | — | — | 20px | 32 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 30 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 32px | 38 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 56px | 62 | -1.68px | `--text-heading-lg` |
+| display | — | — | 86px | 70 | -2.58px | `--text-display` |
+| display-xl | — | — | 180px | 144 | -5.4px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -265,10 +267,13 @@ The system uses one shadow only: a hard 8px offset in Forest Ink (#10380b), no b
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 24;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 28;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 32;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 30;
   --tracking-heading-sm: -0.72px;
@@ -355,10 +360,13 @@ The system uses one shadow only: a hard 8px offset in Forest Ink (#10380b), no b
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 24;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 28;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 32;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 30;
   --tracking-heading-sm: -0.72px;

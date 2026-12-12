@@ -119,7 +119,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.075em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -129,7 +130,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 4
+        "lineHeight": 4,
+        "letterSpacing": "0.075em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -139,7 +141,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -149,7 +152,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -159,7 +163,8 @@
         "fontFamily": "NaN Holo",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -169,7 +174,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -179,7 +185,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -189,7 +196,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -199,7 +207,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -209,7 +218,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 13px"
@@ -219,7 +229,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "14px",
         "fontWeight": 800,
-        "lineHeight": 2.25
+        "lineHeight": 2.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -229,7 +240,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -239,7 +251,8 @@
         "fontFamily": "NaN Holo",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -249,7 +262,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -259,7 +273,8 @@
         "fontFamily": "NaN Holo",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -269,7 +284,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -279,7 +295,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 3
+        "lineHeight": 3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -289,7 +306,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "24px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -299,7 +317,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "26px",
         "fontWeight": 900,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -309,7 +328,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "32px",
         "fontWeight": 900,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -319,7 +339,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -329,7 +350,8 @@
         "fontFamily": "NaN Holo Mono",
         "fontSize": "45px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 45px"
@@ -339,7 +361,8 @@
         "fontFamily": "NaN Holo",
         "fontSize": "45px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 45px"
@@ -349,7 +372,8 @@
         "fontFamily": "NaN Holo",
         "fontSize": "86px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 86px"
@@ -359,7 +383,8 @@
         "fontFamily": "NaNRageZippNarrowThin",
         "fontSize": "86px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 86px"
@@ -369,7 +394,8 @@
         "fontFamily": "NaNRageSoftXCondensedRegular",
         "fontSize": "86px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 86px"
@@ -379,7 +405,8 @@
         "fontFamily": "NaNRageBeauStandardSemibold",
         "fontSize": "86px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 86px"
@@ -389,7 +416,8 @@
         "fontFamily": "NaNRageSansNarrowMedium",
         "fontSize": "86px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 86px"
@@ -399,7 +427,8 @@
         "fontFamily": "NaNSerfATextLightItalic",
         "fontSize": "86px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 86px"
@@ -409,7 +438,8 @@
         "fontFamily": "NaNSerfSansLightItalic",
         "fontSize": "86px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 86px"
@@ -419,7 +449,8 @@
         "fontFamily": "NaNSuperXSerifTextThinItalicPREVIEW",
         "fontSize": "216px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 216px"
@@ -429,7 +460,8 @@
         "fontFamily": "NaNSuperXSansDisplayBlackPREVIEW",
         "fontSize": "216px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 216px"
@@ -439,7 +471,8 @@
         "fontFamily": "NaNArchyONExtraBlack_PREVIEW",
         "fontSize": "228px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-10 at 228px"
@@ -449,7 +482,8 @@
         "fontFamily": "NaNHoloGigawideUltra1",
         "fontSize": "336px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-11 at 336px"

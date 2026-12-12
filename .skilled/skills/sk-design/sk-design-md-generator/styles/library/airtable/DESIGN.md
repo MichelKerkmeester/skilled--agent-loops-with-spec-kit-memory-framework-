@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Airtable presents as a warm, editorial workspace rather than a cold SaaS dashboard. The canvas is a soft cream parchment (#faf5e8) — never stark white — which gives the whole site a paper-like, almost printed feel. Typography is bold and unapologetic: a custom display face at near-900 weight for hero headlines pairs with a workhorse sans for body and UI. Buttons are pure black, not the expected brand-blue, giving the page an architectural, almost print-publication confidence. The signature move is color-coded feature cards — each use case gets its own saturated hue (terracotta, deep blue, forest green, peach, pink) functioning as chapter dividers in a visual catalog. The overall effect is a creative studio notebook: warm, organized, opinionated, and human.
 
 ## Tokens — Colors
@@ -49,16 +51,16 @@ Airtable presents as a warm, editorial workspace rather than a cold SaaS dashboa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.35 | 0.07px | `--text-caption` |
-| body-sm | 16px | 1.3 | 0.096px | `--text-body-sm` |
-| body | 18px | 1.35 | 0.126px | `--text-body` |
-| subheading | 20px | 1.3 | 0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | 0.264px | `--text-heading-sm` |
-| heading | 32px | 1.2 | 0.64px | `--text-heading` |
-| heading-lg | 40px | 1.15 | 0.8px | `--text-heading-lg` |
-| display | 48px | 1.5 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.35 | 0.07px | `--text-caption` |
+| body-sm | — | — | 16px | 1.3 | 0.096px | `--text-body-sm` |
+| body | — | — | 18px | 1.35 | 0.126px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | 0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | 0.264px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | 0.64px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.15 | 0.8px | `--text-heading-lg` |
+| display | — | — | 48px | 1.5 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -284,6 +286,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-heading-lg: 0.8px;
   --text-display: 48px;
   --leading-display: 1.5;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -387,6 +390,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-heading-lg: 0.8px;
   --text-display: 48px;
   --leading-display: 1.5;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

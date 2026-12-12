@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Neuralink operates as a near-pure monochrome system: a near-black canvas, a white surface, and one off-white band, with no chromatic brand color at all. A single spectrum gradient — pink to violet — appears only as the announcement bar and as photo-card overlays, acting as the system's sole injection of warmth and life. Typography carries almost all of the brand voice: a geometric sans at weight 300 for display sizes with aggressively tight tracking (-0.165em at 48px) that gives headlines a compressed, engineered density. Pill-shaped controls (80px radius) sit against full-bleed black and white blocks, creating a cinematic, almost editorial rhythm where the only color signal is a faint synaptic glow.
 
 ## Tokens — Colors
@@ -27,16 +29,16 @@ Neuralink operates as a near-pure monochrome system: a near-black canvas, a whit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.18px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.21px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.67px | `--text-body-lg` |
-| subheading | 24px | 1.2 | -1.2px | `--text-subheading` |
-| heading-sm | 32px | 1.15 | -1.92px | `--text-heading-sm` |
-| heading | 44px | 1.15 | -2.64px | `--text-heading` |
-| display | 48px | 1 | -7.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.18px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.21px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.67px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | -1.2px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.15 | -1.92px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.15 | -2.64px | `--text-heading` |
+| display | — | — | 48px | 1 | -7.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

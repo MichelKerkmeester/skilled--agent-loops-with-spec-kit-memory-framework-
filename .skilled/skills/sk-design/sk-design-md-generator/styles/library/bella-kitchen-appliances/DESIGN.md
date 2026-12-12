@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 bella is a warm, domestic kitchen-counter aesthetic built on a cream-and-coral palette that feels sunlit rather than clinical. The entire interface rests on a warm off-white canvas (#ebeadf) with slightly warmer beige cards (#d5cec0) and white surfaces floating above — layers are defined by hue temperature, not stark contrast. A single saturated coral accent (#f04923) provides all the energy: bestseller tags, promotional cards, price highlights, and active states. Typography uses a geometric sans (Supreme LL TT) with uniformly tight -0.05em tracking at every size, giving headings a compact, modern posture. The design avoids shadows in favor of color-temperature layering and 12px rounded corners; buttons and badges are full pills (999px). The overall feel is approachable, appetite-driven, and product-forward — photography does the heavy atmospheric lifting while the UI stays minimal and warm.
 
 ## Tokens — Colors
@@ -35,14 +37,14 @@ bella is a warm, domestic kitchen-counter aesthetic built on a cream-and-coral p
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | -0.65px | `--text-caption` |
-| body | 16px | 1.5 | -0.8px | `--text-body` |
-| subheading | 18px | 1.4 | -0.9px | `--text-subheading` |
-| heading-sm | 22px | 1.4 | -1.1px | `--text-heading-sm` |
-| heading | 24px | 1.4 | -1.2px | `--text-heading` |
-| display | 40px | 1.1 | -2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | -0.65px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.8px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.9px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.4 | -1.1px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.4 | -1.2px | `--text-heading` |
+| display | — | — | 40px | 1.1 | -2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

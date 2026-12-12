@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Akash Tyagi is a dark editorial portfolio rendered as a midnight canvas with warm parchment text and a single vivid pink accent that acts as functional punctuation rather than decoration. The layout breathes — 200px section gaps, generous asymmetric two-column compositions, and display labels set in Geist Pixel Triangle create a gallery-wall rhythm where each project is given the silence it needs. Every neutral carries a warm sepia undertone, deliberately steering away from the cool blue-grays of typical tech portfolios. Components are minimal and flat: pill CTAs, hairline dividers, status dots, and large unfettered project imagery — there is no elevation, no gradients, no ornamentation beyond typography and a single chromatic accent.
 
 ## Tokens — Colors
@@ -54,11 +56,11 @@ Akash Tyagi is a dark editorial portfolio rendered as a midnight canvas with war
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-lg | 15px | 1.4 | -0.2px | `--text-body-lg` |
-| display | 30px | 1.33 | -1px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body-lg | — | — | 15px | 1.4 | -0.2px | `--text-body-lg` |
+| display | — | — | 30px | 1.33 | -1px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -226,6 +228,7 @@ Example Component Prompts:
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-lg: 15px;
   --leading-body-lg: 1.4;
   --tracking-body-lg: -0.2px;
@@ -290,6 +293,7 @@ Example Component Prompts:
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-lg: 15px;
   --leading-body-lg: 1.4;
   --tracking-body-lg: -0.2px;

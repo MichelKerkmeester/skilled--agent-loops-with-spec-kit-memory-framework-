@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Surfshark's design language is a confident light-mode consumer SaaS anchored by a vivid teal brand mark and a warm coral primary action. Dark charcoal hero cards and feature panels provide high-contrast resting places between airy white sections, creating a rhythm of dark→light→dark that frames the product as both trustworthy and modern. Typography is exclusively Inter with a wide size range (12–60px) and a slight negative tracking at display sizes that tightens headlines without feeling clinical. Components lean rounded and pill-like — 48px card radii, 12px button radii — giving the interface a friendly, approachable feel. The three-color accent system (teal for brand identity, coral for conversion, yellow for promotional urgency) keeps the chromatic footprint tiny but high-impact, while a deep neutral scale handles 95% of the UI.
 
 ## Tokens — Colors
@@ -36,16 +38,16 @@ Surfshark's design language is a confident light-mode consumer SaaS anchored by 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.17px | `--text-caption` |
-| body-sm | 14px | 1.71 | 0.24px | `--text-body-sm` |
-| body | 16px | 1.75 | — | `--text-body` |
-| subheading | 18px | 1.67 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 32px | 1.3 | — | `--text-heading` |
-| heading-lg | 40px | 1.21 | — | `--text-heading-lg` |
-| display | 60px | 1.07 | -1.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.17px | `--text-caption` |
+| body-sm | — | — | 14px | 1.71 | 0.24px | `--text-body-sm` |
+| body | — | — | 16px | 1.75 | — | `--text-body` |
+| subheading | — | — | 18px | 1.67 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.3 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.21 | — | `--text-heading-lg` |
+| display | — | — | 60px | 1.07 | -1.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

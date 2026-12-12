@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Uniswap's interface is a bright, mostly flat white canvas interrupted by one saturated hot-pink accent and scattered colorful decorative orbs that give the experience a playful, confetti-like atmosphere. The system deliberately rejects the dark-mode crypto convention in favor of an airy, almost editorial feel where the swap widget sits front-and-center as a quiet white card and the pink (#ff37c7) does all the expressive work — marking the primary action, the brand mark, and the only chromatic decision an interface designer needs to make. Typography is handled by a single custom face (Basel) at unusual mid-weights (485, 535) with tight tracking across all sizes, producing a geometric, slightly clinical tone that keeps the product feeling like a serious financial tool despite the candy-colored hero. Surfaces are nearly shadowless — the only elevation in the system is a barely-visible 10% black blur — and everything is separated by hairline borders and generous whitespace rather than stacked panels. The rainbow of secondary hues (#ff4d00, #2abdff, #00c3a0, #8251fb, etc.) functions as a token/asset taxonomy rather than a UI accent system, meaning most new screens should stay achromatic with pink as the sole chromatic verb.
 
 ## Tokens — Colors
@@ -38,14 +40,14 @@ Uniswap's interface is a bright, mostly flat white canvas interrupted by one sat
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.33 | -0.22px | `--text-caption` |
-| subheading | 18px | 1.2 | -0.36px | `--text-subheading` |
-| heading-sm | 24px | 1.15 | -0.48px | `--text-heading-sm` |
-| heading | 36px | 1.11 | -0.72px | `--text-heading` |
-| heading-lg | 52px | 0.96 | -1.04px | `--text-heading-lg` |
-| display | 64px | 0.75 | -1.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.33 | -0.22px | `--text-caption` |
+| subheading | — | — | 18px | 1.2 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.15 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.11 | -0.72px | `--text-heading` |
+| heading-lg | — | — | 52px | 0.96 | -1.04px | `--text-heading-lg` |
+| display | — | — | 64px | 0.75 | -1.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

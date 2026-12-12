@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Stark operates as a confident accessibility-infrastructure brand sitting on a dual-surface canvas: a deep midnight-navy hero that crashes into a warm cream secondary field, linked by a vivid violet primary action and a mustard-yellow highlighter that reads like a teacher's marking pen. The type system is anchored by ArminGrotesk at its heaviest possible weight (900) for hero display — the 110px headline is not a statement, it is a wall — then steps down through 56/48/28/24/20/16/14 with tight negative tracking (-0.02em) that pulls large letters into a single sculpted block. Yellow is not decoration; it marks emphasis inside running copy (the diagonal-split gradient) and signals one specific action. Violet is the chromatic engine: CTA fills, card borders, icon accents, active states. Everything else stays in a narrow achromatic corridor of #000, #fff, and #e5e7eb hairlines, so the two chromatic colors always read with maximum signal.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ Stark operates as a confident accessibility-infrastructure brand sitting on a du
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | -0.28px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.16px | `--text-body-sm` |
-| body | 20px | 1.7 | 0.4px | `--text-body` |
-| subheading | 24px | 1.5 | — | `--text-subheading` |
-| heading-sm | 28px | 1.5 | — | `--text-heading-sm` |
-| heading | 48px | 1.1 | -0.48px | `--text-heading` |
-| heading-lg | 56px | 1.1 | -0.56px | `--text-heading-lg` |
-| display | 110px | 1.1 | -2.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | -0.28px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.16px | `--text-body-sm` |
+| body | — | — | 20px | 1.7 | 0.4px | `--text-body` |
+| subheading | — | — | 24px | 1.5 | 0px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.5 | 0px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.1 | -0.56px | `--text-heading-lg` |
+| display | — | — | 110px | 1.1 | -2.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -261,8 +263,10 @@ The palette enforces a strict 3-tier hierarchy. Tier 1 (Midnight Navy #10284b) i
   --tracking-body: 0.4px;
   --text-subheading: 24px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 28px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 48px;
   --leading-heading: 1.1;
   --tracking-heading: -0.48px;
@@ -352,8 +356,10 @@ The palette enforces a strict 3-tier hierarchy. Tier 1 (Midnight Navy #10284b) i
   --tracking-body: 0.4px;
   --text-subheading: 24px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 28px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 48px;
   --leading-heading: 1.1;
   --tracking-heading: -0.48px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Contra operates as a curated creative-marketplace gallery: a bright white editorial canvas where almost every element is either deep ink or hairline gray, and chromatic color only erupts inside challenge/category cards and the hero gradient wash. The system reads like a print portfolio — flat, photo-forward, grid-disciplined — with one near-black action color (Charcoal #222834) carrying all primary interactivity. Typography is a custom GT Standard family whose large display sizes (up to 58px) with tight -0.01em tracking give the hero a magazine-cover gravity, while compact 14–16px body text keeps the dense directory rows legible. Components favor pill shapes (24px buttons, 16–40px tags) and razor-thin 4px card corners, with elevation achieved through a soft two-layer charcoal shadow rather than heavy borders.
 
 ## Tokens — Colors
@@ -47,14 +49,14 @@ Contra operates as a curated creative-marketplace gallery: a bright white editor
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.14px | `--text-body-sm` |
-| body-lg | 16px | 1.6 | -0.16px | `--text-body-lg` |
-| subheading | 19px | 1.33 | -0.19px | `--text-subheading` |
-| heading-sm | 23px | 1.39 | -0.23px | `--text-heading-sm` |
-| display | 58px | 1.05 | -0.58px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.14px | `--text-body-sm` |
+| body-lg | — | — | 16px | 1.6 | -0.16px | `--text-body-lg` |
+| subheading | — | — | 19px | 1.33 | -0.19px | `--text-subheading` |
+| heading-sm | — | — | 23px | 1.39 | -0.23px | `--text-heading-sm` |
+| display | — | — | 58px | 1.05 | -0.58px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -283,6 +285,7 @@ The five vivid colors (Iris, Orchid, Wine, Coral, Lime) plus deep Ink operate as
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
   --tracking-body-sm: -0.14px;
@@ -388,6 +391,7 @@ The five vivid colors (Iris, Orchid, Wine, Coral, Lime) plus deep Ink operate as
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
   --tracking-body-sm: -0.14px;

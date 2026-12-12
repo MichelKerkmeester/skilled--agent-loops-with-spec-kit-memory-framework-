@@ -124,7 +124,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -134,7 +135,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -144,7 +146,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -154,7 +157,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -164,7 +168,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -174,7 +179,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -184,7 +190,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "14px",
         "fontWeight": 530,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -194,7 +201,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -204,7 +212,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -214,7 +223,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -224,7 +234,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -234,7 +245,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -244,7 +256,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -254,7 +267,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -264,7 +278,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "48px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -274,7 +289,8 @@
         "fontFamily": "neue-montreal-semibold",
         "fontSize": "103px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 103px"
@@ -284,7 +300,8 @@
         "fontFamily": "neue-york-normal-bold",
         "fontSize": "103px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 103px"
@@ -294,7 +311,8 @@
         "fontFamily": "frama-semibold",
         "fontSize": "103px",
         "fontWeight": 580,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 103px"
@@ -304,7 +322,8 @@
         "fontFamily": "kyoto-semibold",
         "fontSize": "103px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 103px"
@@ -314,7 +333,8 @@
         "fontFamily": "neue-gstaad-normal-bold",
         "fontSize": "103px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 103px"
@@ -324,7 +344,8 @@
         "fontFamily": "palma-fizzy-heavy",
         "fontSize": "103px",
         "fontWeight": 800,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 103px"
@@ -334,7 +355,8 @@
         "fontFamily": "mori-bold",
         "fontSize": "103px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 103px"
@@ -344,7 +366,8 @@
         "fontFamily": "museum-light",
         "fontSize": "103px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 103px"
@@ -354,7 +377,8 @@
         "fontFamily": "neue-corp-normal-semibold",
         "fontSize": "103px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-10 at 103px"
@@ -364,7 +388,8 @@
         "fontFamily": "watch-medium",
         "fontSize": "103px",
         "fontWeight": 485,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-11 at 103px"
@@ -374,7 +399,8 @@
         "fontFamily": "monument-narrow-medium",
         "fontSize": "103px",
         "fontWeight": 525,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-12 at 103px"
@@ -384,7 +410,8 @@
         "fontFamily": "model-plastic-regular",
         "fontSize": "103px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-13 at 103px"
@@ -394,7 +421,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "121px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-14 at 121px"
@@ -404,7 +432,8 @@
         "fontFamily": "neue-montreal-semibold",
         "fontSize": "121px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-15 at 121px"
@@ -414,7 +443,8 @@
         "fontFamily": "neue-york-normal-normal-bold",
         "fontSize": "121px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-16 at 121px"
@@ -424,7 +454,8 @@
         "fontFamily": "Neue Montreal",
         "fontSize": "145px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-17 at 145px"

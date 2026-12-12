@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 MAKR is an editorial e-commerce gallery for crafted leather objects, built on an almost completely achromatic palette where photography is the protagonist. A single near-gray banner tone (with a barely-there sage cast) punctuates the top announcement strip, while everything else — surfaces, text, dividers, links — lives in deep warm-black ink on paper-white. Typography is the Sohne neo-grotesque at its most restrained: small sizes, generous line-height, and positive tracking on uppercase labels read as gallery-wall text, not web UI copy. The layout is image-dominant, asymmetric, and museum-sparse: product objects are photographed on hands, in landscapes, in natural light, with tiny caption links beneath. Components are nearly invisible — underlined text links, ghost inputs, no shadows, no rounded buttons — letting the leather and the photography carry the brand weight.
 
 ## Tokens — Colors
@@ -34,13 +36,13 @@ MAKR is an editorial e-commerce gallery for crafted leather objects, built on an
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.35 | 0.33px | `--text-caption` |
-| body-lg | 14px | 1.45 | 0.21px | `--text-body-lg` |
-| heading-sm | 18px | 1.45 | 0.27px | `--text-heading-sm` |
-| heading | 20px | 1.15 | 0.3px | `--text-heading` |
-| display | 32px | 1.15 | 0.48px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.35 | 0.33px | `--text-caption` |
+| body-lg | — | — | 14px | 1.45 | 0.21px | `--text-body-lg` |
+| heading-sm | — | — | 18px | 1.45 | 0.27px | `--text-heading-sm` |
+| heading | — | — | 20px | 1.15 | 0.3px | `--text-heading` |
+| display | — | — | 32px | 1.15 | 0.48px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

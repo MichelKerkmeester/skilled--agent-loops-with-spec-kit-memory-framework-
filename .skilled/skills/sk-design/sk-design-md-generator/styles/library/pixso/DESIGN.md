@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pixso's marketing surface is a near-monochrome gallery: a warm-white canvas, hairline borders, and black headline type let the colorful product work and design kit thumbnails do the visual talking. Figtree carries the entire voice in a wide weight range — whispers at 400, confident at 600, and a wall of presence at 700 for the hero statement. The only chromatic punctuation is a single pale-blue wash and a purple-to-blue logo gradient; everything else earns its color by showing real product, not decoration. Components sit flat with very soft shadows and modest radii, so the page feels like a designer's tool laid out on a marble desk — the tools are quiet, the work is loud.
 
 ## Tokens — Colors
@@ -38,17 +40,17 @@ Pixso's marketing surface is a near-monochrome gallery: a warm-white canvas, hai
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body | 14px | 1.6 | — | `--text-body` |
-| body-lg | 16px | 1.55 | — | `--text-body-lg` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.3 | — | `--text-heading-sm` |
-| heading | 30px | 1.21 | — | `--text-heading` |
-| heading-lg | 34px | 1.21 | — | `--text-heading-lg` |
-| display | 48px | 1.17 | — | `--text-display` |
-| display-lg | 60px | 1.1 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body | — | — | 14px | 1.6 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.55 | — | `--text-body-lg` |
+| subheading | — | — | 18px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.21 | — | `--text-heading` |
+| heading-lg | — | — | 34px | 1.21 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.17 | — | `--text-display` |
+| display-lg | — | — | 60px | 1.1 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

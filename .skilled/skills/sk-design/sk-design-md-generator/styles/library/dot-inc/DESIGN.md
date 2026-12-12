@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dot Inc. operates a precise, near-monochrome visual system anchored by pure white surfaces and a single high-saturation orange accent that acts as functional punctuation. The interface is spacious, typographically confident, and relies on Plus Jakarta Sans at varying weights to create hierarchy without color noise. Every container, image, and card carries a generous 20-30px radius — the softness is the brand's tactile signature, echoing the braille dot product itself. Components are flat, borders are hairline, and the single shadow token is reserved for the primary action button. Color appears only when the system needs you to do something.
 
 ## Tokens — Colors
@@ -36,16 +38,16 @@ Dot Inc. operates a precise, near-monochrome visual system anchored by pure whit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.64 | — | `--text-body` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.45 | — | `--text-heading-sm` |
-| heading | 32px | 1.4 | — | `--text-heading` |
-| heading-lg | 50px | 1.34 | — | `--text-heading-lg` |
-| display | 80px | 1.34 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.64 | — | `--text-body` |
+| subheading | — | — | 20px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.45 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.4 | — | `--text-heading` |
+| heading-lg | — | — | 50px | 1.34 | — | `--text-heading-lg` |
+| display | — | — | 80px | 1.34 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

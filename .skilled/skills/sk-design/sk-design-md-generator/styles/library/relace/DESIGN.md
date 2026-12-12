@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Relace operates as a warm-paper devtool: a cream canvas (#fffef2) rather than cold white, with a single rationed amber accent (#fcaa2d) that punctuates CTAs and inline highlights. Typography carries the entire personality — a distinctive geometric sans (Parabole Trial) with aggressively tight tracking at display sizes produces editorial-weight, left-aligned headlines, while a monospace (Decima Mono Pro) handles all UI chrome, version labels, and code. The system is radically sharp: 2px radii dominate, hairlines replace shadows, and structural black borders (#000000) define separation rather than elevation. Landscape photography with code overlays breaks the monochrome rhythm, and the single warm accent is reserved for moments that must land — never decorative.
 
 ## Tokens — Colors
@@ -63,17 +65,17 @@ Relace operates as a warm-paper devtool: a cream canvas (#fffef2) rather than co
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| mono-xs | 10px | 1.2 | 0.4px | `--text-mono-xs` |
-| mono-sm | 12px | 1.2 | 0.36px | `--text-mono-sm` |
-| caption | 14px | 1.5 | -0.42px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.64px | `--text-body-sm` |
-| body | 18px | 1.5 | -0.72px | `--text-body` |
-| subheading | 20px | 1.06 | -0.6px | `--text-subheading` |
-| heading | 36px | 1.1 | -1.8px | `--text-heading` |
-| heading-lg | 40px | 1.1 | -1.6px | `--text-heading-lg` |
-| display | 64px | 1.1 | -3.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| mono-xs | — | — | 10px | 1.2 | 0.4px | `--text-mono-xs` |
+| mono-sm | — | — | 12px | 1.2 | 0.36px | `--text-mono-sm` |
+| caption | — | — | 14px | 1.5 | -0.42px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.64px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.72px | `--text-body` |
+| subheading | — | — | 20px | 1.06 | -0.6px | `--text-subheading` |
+| heading | — | — | 36px | 1.1 | -1.8px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | -1.6px | `--text-heading-lg` |
+| display | — | — | 64px | 1.1 | -3.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A dark editorial portfolio language built on a near-black canvas where the only color that matters is a single vivid violet. The entire interface collapses to two tones — #1c1d20 for the world, #ffffff for everything written — with a custom sans-serif at a fixed medium weight doing all the talking. Typography is the protagonist: a 216px display name bleeds off the page edge, while 12–15px body copy floats beside full-bleed photography. Violet appears as rare punctuation on cards and link fills, never as decoration. Components are flat, borderless, and large — rounded pills replace buttons, and a single 1px inset white ring is the only shadow language in the system.
 
 ## Tokens — Colors
@@ -28,14 +30,14 @@ A dark editorial portfolio language built on a near-black canvas where the only 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.45 | 0.5px | `--text-caption` |
-| body-lg | 15px | 1.66 | 0.75px | `--text-body-lg` |
-| heading-sm | 33px | 1.2 | 1.65px | `--text-heading-sm` |
-| heading | 60px | 1.07 | 3px | `--text-heading` |
-| heading-lg | 88px | 1.06 | 4.4px | `--text-heading-lg` |
-| display | 216px | 1 | 10.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.45 | 0.5px | `--text-caption` |
+| body-lg | — | — | 15px | 1.66 | 0.75px | `--text-body-lg` |
+| heading-sm | — | — | 33px | 1.2 | 1.65px | `--text-heading-sm` |
+| heading | — | — | 60px | 1.07 | 3px | `--text-heading` |
+| heading-lg | — | — | 88px | 1.06 | 4.4px | `--text-heading-lg` |
+| display | — | — | 216px | 1 | 10.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

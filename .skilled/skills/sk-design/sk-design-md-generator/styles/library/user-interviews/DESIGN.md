@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 User Interviews is a sunlit research-platform language built on a warm off-white canvas with pale mint and blush accent surfaces. Typography pairs a literary serif (P22 Mackinac Pro) for editorial headlines with a geometric sans (Sofia Pro) for confident UI, while IBM Plex Mono labels in spaced uppercase act as section eyebrows — the overall rhythm feels like a well-edited research journal translated into a SaaS product. A single deep teal (#1c5d5f) drives all primary action, with dusty rose, sage, and navy secondary buttons that never compete for the same attention. Hand-drawn line illustrations of people inside browser frames make the interface feel human and process-oriented rather than dashboard-heavy; the product stays flat, low-elevation, and pill-buttoned throughout.
 
 ## Tokens — Colors
@@ -68,16 +70,16 @@ User Interviews is a sunlit research-platform language built on a warm off-white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.52px | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.38 | -0.24px | `--text-heading-sm` |
-| heading | 44px | 1.2 | — | `--text-heading` |
-| heading-lg | 50px | 1.16 | — | `--text-heading-lg` |
-| display | 64px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.52px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.38 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.2 | 0px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.16 | 0px | `--text-heading-lg` |
+| display | — | — | 64px | 1.2 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -301,8 +303,10 @@ All human figures are drawn in loose, confident line work at ~2px stroke weight 
   --tracking-caption: 0.52px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.2px;
@@ -311,10 +315,13 @@ All human figures are drawn in loose, confident line work at ~2px stroke weight 
   --tracking-heading-sm: -0.24px;
   --text-heading: 44px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 50px;
   --leading-heading-lg: 1.16;
+  --tracking-heading-lg: 0px;
   --text-display: 64px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -397,8 +404,10 @@ All human figures are drawn in loose, confident line work at ~2px stroke weight 
   --tracking-caption: 0.52px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.2px;
@@ -407,10 +416,13 @@ All human figures are drawn in loose, confident line work at ~2px stroke weight 
   --tracking-heading-sm: -0.24px;
   --text-heading: 44px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 50px;
   --leading-heading-lg: 1.16;
+  --tracking-heading-lg: 0px;
   --text-display: 64px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

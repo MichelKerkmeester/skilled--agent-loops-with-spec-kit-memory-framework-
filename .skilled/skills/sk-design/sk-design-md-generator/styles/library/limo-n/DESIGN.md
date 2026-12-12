@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Limón runs on the visual grammar of an evening brasserie: deep olive-black canvases under warm overhead light, food photographed as editorial still-life, and a single flash of saturated lemon yellow that reads as accent illumination rather than decoration. Typography carries unusually wide positive tracking — almost hand-stenciled — which makes the brand name and display lines feel pressed onto glass or neon. The palette is deliberately minimal: one near-black, one forest-deep green, one electric yellow, and one warm cream for the breathing sections. Cards and images are heavy; chrome (buttons, borders, dividers) is feather-light with essentially zero corner radius, giving the whole site a confident, unsoftened edge.
 
 ## Tokens — Colors
@@ -61,17 +63,17 @@ Limón runs on the visual grammar of an evening brasserie: deep olive-black canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.45 | 0.84px | `--text-caption` |
-| body-sm | 16px | 1.37 | 0.64px | `--text-body-sm` |
-| body-lg | 20px | 1.25 | 0.4px | `--text-body-lg` |
-| subheading | 26px | 1.2 | 0.52px | `--text-subheading` |
-| heading-sm | 30px | 1.15 | 0.9px | `--text-heading-sm` |
-| heading | 36px | 1.15 | 1.08px | `--text-heading` |
-| heading-lg | 46px | 1.1 | 1.84px | `--text-heading-lg` |
-| display | 68px | 1.01 | 4.08px | `--text-display` |
-| display-xl | 75px | 1 | 4.5px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.45 | 0.84px | `--text-caption` |
+| body-sm | — | — | 16px | 1.37 | 0.64px | `--text-body-sm` |
+| body-lg | — | — | 20px | 1.25 | 0.4px | `--text-body-lg` |
+| subheading | — | — | 26px | 1.2 | 0.52px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.15 | 0.9px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.15 | 1.08px | `--text-heading` |
+| heading-lg | — | — | 46px | 1.1 | 1.84px | `--text-heading-lg` |
+| display | — | — | 68px | 1.01 | 4.08px | `--text-display` |
+| display-xl | — | — | 75px | 1 | 4.5px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

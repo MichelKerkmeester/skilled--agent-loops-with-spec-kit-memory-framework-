@@ -59,7 +59,8 @@
         "fontFamily": "Yellix",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -69,7 +70,8 @@
         "fontFamily": "Yellix",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -79,7 +81,8 @@
         "fontFamily": "Yellix",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -89,7 +92,8 @@
         "fontFamily": "Yellix",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -99,7 +103,8 @@
         "fontFamily": "Yellix",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -109,7 +114,8 @@
         "fontFamily": "Yellix",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -119,7 +125,8 @@
         "fontFamily": "Yellix",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -129,7 +136,8 @@
         "fontFamily": "Yellix",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -139,7 +147,8 @@
         "fontFamily": "Yellix",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 0.96
+        "lineHeight": 0.96,
+        "letterSpacing": "-0.214em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -149,7 +158,8 @@
         "fontFamily": "Yellix",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -159,7 +169,8 @@
         "fontFamily": "Yellix",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -169,7 +180,8 @@
         "fontFamily": "Yellix",
         "fontSize": "15px",
         "fontWeight": 600,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -179,7 +191,8 @@
         "fontFamily": "Yellix",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -189,7 +202,8 @@
         "fontFamily": "Yellix",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -199,7 +213,8 @@
         "fontFamily": "Yellix",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -209,7 +224,8 @@
         "fontFamily": "Yellix",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -219,7 +235,8 @@
         "fontFamily": "Yellix",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -229,7 +246,8 @@
         "fontFamily": "Yellix",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -239,7 +257,8 @@
         "fontFamily": "Yellix",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -249,7 +268,8 @@
         "fontFamily": "Yellix",
         "fontSize": "32px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -259,7 +279,8 @@
         "fontFamily": "Yellix",
         "fontSize": "38px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -269,7 +290,8 @@
         "fontFamily": "Yellix",
         "fontSize": "38px",
         "fontWeight": 600,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 38px"
@@ -279,7 +301,8 @@
         "fontFamily": "Yellix",
         "fontSize": "41px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 41px"
@@ -289,7 +312,8 @@
         "fontFamily": "Yellix",
         "fontSize": "52px",
         "fontWeight": 600,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 52px"
@@ -299,7 +323,8 @@
         "fontFamily": "Yellix",
         "fontSize": "52px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 52px"
@@ -309,7 +334,8 @@
         "fontFamily": "Yellix",
         "fontSize": "72px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 72px"
@@ -319,7 +345,8 @@
         "fontFamily": "Yellix",
         "fontSize": "100px",
         "fontWeight": 600,
-        "lineHeight": 0.96
+        "lineHeight": 0.96,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 100px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A-WARE speaks in the quiet language of an editorial apothecary: vast off-white parchment surfaces, black ink typography, and a single warm bronze accent that only appears as functional punctuation. The interface is almost entirely achromatic — cream canvas, near-black text, hairline rules — letting the product photography (dark matte canisters against bright void) carry the visual weight. A condensed display face whispers authority rather than shouting it; body text uses a clean grotesk with generous tracking on labels (0.10em uppercase) to evoke pharmaceutical precision. Components are spare and geometric: ghost pill buttons, thin black dividers, product cards that float as if pinned to the page, and almost no elevation. Every screen should feel like a page torn from a premium sports-science magazine.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ A-WARE speaks in the quiet language of an editorial apothecary: vast off-white p
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | 0.4px | `--text-body-sm` |
-| body | 16px | 1.45 | -0.32px | `--text-body` |
-| subheading | 23px | 1.2 | -0.46px | `--text-subheading` |
-| heading-sm | 25px | 1.19 | -0.5px | `--text-heading-sm` |
-| heading | 38px | 1.05 | -16.34px | `--text-heading` |
-| display | 88px | 1 | -37.84px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0.4px | `--text-body-sm` |
+| body | — | — | 16px | 1.45 | -0.32px | `--text-body` |
+| subheading | — | — | 23px | 1.2 | -0.46px | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.19 | -0.5px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.05 | -16.34px | `--text-heading` |
+| display | — | — | 88px | 1 | -37.84px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -241,6 +243,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: 0.4px;
@@ -332,6 +335,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: 0.4px;

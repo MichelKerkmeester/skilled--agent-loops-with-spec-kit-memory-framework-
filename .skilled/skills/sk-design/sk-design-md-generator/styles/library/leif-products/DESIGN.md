@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Leif is an editorial apothecary: warm cream canvas, botanical product photography, and whisper-thin display type that treats body care like a fashion magazine spread. The palette is almost entirely warm neutrals — stone, bone, ink, a dusty rose blush, and a pale chartreuse for accent — so the only color in the interface comes from the products and botanicals themselves. Layout breathes through generous product photography, split editorial compositions, and minimal chrome. Type does the heavy lifting: PP Right Grotesk at weight 200 for headlines creates a calligraphic lightness uncommon in commerce, while Söhne Mono small caps label scent families like museum tags. Components stay quiet — hairline borders, near-zero radii, no shadows — letting the imagery and typography carry the brand.
 
 ## Tokens — Colors
@@ -46,15 +48,15 @@ Leif is an editorial apothecary: warm cream canvas, botanical product photograph
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.35 | 0.2px | `--text-caption` |
-| body | 15px | 1.38 | — | `--text-body` |
-| body-lg | 18px | 1.33 | — | `--text-body-lg` |
-| subheading | 22px | 1.27 | — | `--text-subheading` |
-| heading-sm | 26px | 1.22 | -0.26px | `--text-heading-sm` |
-| display | 52px | 1 | -0.78px | `--text-display` |
-| display-lg | 75px | 1 | -0.75px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.35 | 0.2px | `--text-caption` |
+| body | — | — | 15px | 1.38 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.33 | — | `--text-body-lg` |
+| subheading | — | — | 22px | 1.27 | — | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.22 | -0.26px | `--text-heading-sm` |
+| display | — | — | 52px | 1 | -0.78px | `--text-display` |
+| display-lg | — | — | 75px | 1 | -0.75px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

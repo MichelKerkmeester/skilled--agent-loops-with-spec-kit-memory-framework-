@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pally's marketing site is a near-monochrome dark canvas where the product is the only source of color. The page reads as a quiet, editorial space: a deep navy void, white display type set in a custom grotesque with aggressive negative tracking, and a single white pill CTA that functions as the lone bright object on screen. Color is entirely deferred to the in-app screenshot — violet glass panels, indigo chat bubbles, pink-to-purple gradient halos behind floating platform icons — which makes the product UI itself feel like the brand's chromatic moment. The layout favors centered compositions, generous negative space, and minimal section count: one hero, one animated platform constellation, one social proof strip. Every component is reduced to its essential silhouette — pill nav, pill button, flat cards, organic glowing blobs — and the absence of shadows, borders, or decorative chrome is the point.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Pally's marketing site is a near-monochrome dark canvas where the product is the
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.4 | -0.32px | `--text-body` |
-| subheading | 19px | 1.1 | -0.38px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.48px | `--text-heading-sm` |
-| heading | 28px | 1.1 | -1.12px | `--text-heading` |
-| heading-lg | 48px | 1 | -1.92px | `--text-heading-lg` |
-| display | 64px | 0.9 | -3.84px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | -0.32px | `--text-body` |
+| subheading | — | — | 19px | 1.1 | -0.38px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.1 | -1.12px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | -1.92px | `--text-heading-lg` |
+| display | — | — | 64px | 0.9 | -3.84px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -253,6 +255,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: -0.28px;
@@ -354,6 +357,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: -0.28px;

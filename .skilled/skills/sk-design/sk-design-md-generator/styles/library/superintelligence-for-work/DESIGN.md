@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sana operates on near-total chromatic restraint: a monochromatic canvas of warm off-white, white, and a near-black ink, with one electric blue and one ember orange appearing only as functional punctuation on the single most important action per surface. The typography is the personality — Sana Sans set aggressively tight (-2.5% at display sizes) so headlines read as carved stone rather than rendered text, with weight staying between 400 and 500 to avoid shouting. Buttons are pill-shaped with large radii, cards are softly rounded, and the entire UI is flat — no shadows, no gradients, no decorative elevation. Sections alternate between white and #efefed bands to create rhythm without color, and the only depth comes from photographic content (editorial product still-lifes, full-bleed testimonial portraits) that floats on the otherwise silent canvas. The system behaves like an architectural monograph: one idea, one typeface, one material.
 
 ## Tokens — Colors
@@ -30,14 +32,14 @@ Sana operates on near-total chromatic restraint: a monochromatic canvas of warm 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 20 | -0.06px | `--text-caption` |
-| body | 16px | 24 | -0.06px | `--text-body` |
-| subheading | 32px | 39 | -0.32px | `--text-subheading` |
-| heading-sm | 40px | 44 | -0.44px | `--text-heading-sm` |
-| heading | 48px | 48 | -0.96px | `--text-heading` |
-| display | 83px | 79 | -2.49px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 20 | -0.06px | `--text-caption` |
+| body | — | — | 16px | 24 | -0.06px | `--text-body` |
+| subheading | — | — | 32px | 39 | -0.32px | `--text-subheading` |
+| heading-sm | — | — | 40px | 44 | -0.44px | `--text-heading-sm` |
+| heading | — | — | 48px | 48 | -0.96px | `--text-heading` |
+| display | — | — | 83px | 79 | -2.49px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

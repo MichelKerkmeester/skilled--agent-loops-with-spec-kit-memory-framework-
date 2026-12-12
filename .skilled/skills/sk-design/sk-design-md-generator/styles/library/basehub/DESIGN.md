@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 BaseHub speaks a near-monochrome dialect: a near-black canvas, a grayscale text scale, and one molten orange accent that does the work of a full color system. The product is the hero — large borderless screenshots of the editor float in the dark rather than floating illustrations, and a thin vertical orange rule on the far left anchors every section like a margin note. Typography stays compressed and quiet: Geist at semibold for headlines, regular for body, with tight negative tracking at every size to make words feel machined rather than typeset. Surfaces are flat and hairline-bordered rather than shadowed, and a 12px card radius plus 4px button radius keep the geometry sharp and developer-tool familiar. The only warm note is the orange — used for CTAs, section tags, the glowing product frame, and hand-drawn annotations — and a cool blue (#55c2ff) reserved strictly for informational badges.
 
 ## Tokens — Colors
@@ -44,15 +46,15 @@ BaseHub speaks a near-monochrome dialect: a near-black canvas, a grayscale text 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | — | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| heading-sm | 18px | 1.4 | -0.54px | `--text-heading-sm` |
-| heading | 24px | 1.23 | -0.72px | `--text-heading` |
-| heading-lg | 32px | 1.2 | -0.96px | `--text-heading-lg` |
-| display | 48px | 1.14 | -1.92px | `--text-display` |
-| display-xl | 60px | 1.1 | -3px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0px | `--text-body` |
+| heading-sm | — | — | 18px | 1.4 | -0.54px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.23 | -0.72px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.2 | -0.96px | `--text-heading-lg` |
+| display | — | — | 48px | 1.14 | -1.92px | `--text-display` |
+| display-xl | — | — | 60px | 1.1 | -3px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -268,8 +270,10 @@ Max-width 1200px centered container, full-viewport dark canvas behind it. Hero i
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.4;
   --tracking-heading-sm: -0.54px;
@@ -367,8 +371,10 @@ Max-width 1200px centered container, full-viewport dark canvas behind it. Hero i
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.4;
   --tracking-heading-sm: -0.54px;

@@ -49,7 +49,8 @@
         "fontFamily": "Nunito Sans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -59,7 +60,8 @@
         "fontFamily": "Clarkson",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -69,7 +71,8 @@
         "fontFamily": "Clarkson",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.7
+        "lineHeight": 1.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -79,7 +82,8 @@
         "fontFamily": "Nunito Sans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -89,7 +93,8 @@
         "fontFamily": "Nunito Sans",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 18px"
@@ -99,7 +104,8 @@
         "fontFamily": "Nunito Sans",
         "fontSize": "25px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 25px"
@@ -109,7 +115,8 @@
         "fontFamily": "Sansita",
         "fontSize": "28px",
         "fontWeight": 700,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -119,7 +126,8 @@
         "fontFamily": "Sansita",
         "fontSize": "39px",
         "fontWeight": 700,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 39px"
@@ -129,7 +137,8 @@
         "fontFamily": "Sansita",
         "fontSize": "49px",
         "fontWeight": 700,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 49px"
@@ -139,7 +148,8 @@
         "fontFamily": "Sansita",
         "fontSize": "70px",
         "fontWeight": 700,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 70px"
@@ -149,7 +159,8 @@
         "fontFamily": "Sansita",
         "fontSize": "70px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 70px"
@@ -159,7 +170,8 @@
         "fontFamily": "Nunito Sans",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 0.38
+        "lineHeight": 0.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 72px"

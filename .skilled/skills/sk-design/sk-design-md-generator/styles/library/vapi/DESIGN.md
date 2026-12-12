@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Vapi operates as a developer-facing voice AI platform rendered in deep midnight with a single warm cream text color and two oppositional accent fills — burnt orange and mint green. The visual language is sparse and dark: headlines whisper at weight 300 in a custom neo-grotesque, corners stay unusually tight at ~5.6px (closer to a hard rectangle than a card), and color discipline is strict except in one signature moment — a horizontal audio-waveform graphic that explodes into six vivid hues (blue, pink, yellow, violet, green, orange) to evoke a voice spectrogram. Interfaces feel like a developer console: monospaced nav labels with wide tracking, thin hairline borders, no shadows, and pill-shaped action buttons that sit on the canvas without elevation.
 
 ## Tokens — Colors
@@ -47,18 +49,18 @@ Vapi operates as a developer-facing voice AI platform rendered in deep midnight 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| label | 12px | 1.5 | — | `--text-label` |
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.43 | — | `--text-body` |
-| body-lg | 24px | 1.32 | — | `--text-body-lg` |
-| heading-sm | 40px | 1.2 | -0.64px | `--text-heading-sm` |
-| heading | 56px | 1.1 | -1.12px | `--text-heading` |
-| heading-lg | 68px | 1.09 | -1.5px | `--text-heading-lg` |
-| display-sm | 96px | 1 | -2.4px | `--text-display-sm` |
-| display | 120px | 1 | -3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| label | — | — | 12px | 1.5 | — | `--text-label` |
+| caption | — | — | 14px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.43 | — | `--text-body` |
+| body-lg | — | — | 24px | 1.32 | — | `--text-body-lg` |
+| heading-sm | — | — | 40px | 1.2 | -0.64px | `--text-heading-sm` |
+| heading | — | — | 56px | 1.1 | -1.12px | `--text-heading` |
+| heading-lg | — | — | 68px | 1.09 | -1.5px | `--text-heading-lg` |
+| display-sm | — | — | 96px | 1 | -2.4px | `--text-display-sm` |
+| display | — | — | 120px | 1 | -3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -5,6 +5,8 @@ Warm off-white paper, ink-black type, and a single neon-yellow accent that marks
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 robot.com speaks in a near-monochrome voice — warm off-white canvas, ink-black text, and a single screaming-yellow accent that operates like a highlighter on a printed page. The system feels editorial and confident: aggressive type (custom Yellix at up to 100px with negative tracking), pill-shaped controls (24-30px radii dominate), and section-level color blocks that flip between off-white, near-black, and yellow rather than subtle gradient washes. Product photography is treated as full-bleed cinematic evidence — no crops, no UI chrome around it — while text blocks sit in narrow left-aligned columns that leave generous right-side breathing room. The visual rhythm alternates quiet monochrome bands with bold accent blocks, making the yellow feel earned rather than decorative.
 
 ## Tokens — Colors
@@ -34,17 +36,17 @@ robot.com speaks in a near-monochrome voice — warm off-white canvas, ink-black
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.22 | — | `--text-caption` |
-| body-sm | 14px | 1.22 | — | `--text-body-sm` |
-| body | 16px | 1.25 | — | `--text-body` |
-| subheading | 18px | 1.22 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.16 | -0.48px | `--text-heading-sm` |
-| heading | 38px | 1.1 | -0.95px | `--text-heading` |
-| heading-lg | 52px | 1.06 | -1.56px | `--text-heading-lg` |
-| display | 72px | 1 | -2.16px | `--text-display` |
-| display-xl | 100px | 0.96 | -21.4px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.22 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.22 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.25 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.22 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.16 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.1 | -0.95px | `--text-heading` |
+| heading-lg | — | — | 52px | 1.06 | -1.56px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -2.16px | `--text-display` |
+| display-xl | — | — | 100px | 0.96 | -21.4px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -242,10 +244,13 @@ Page model is full-bleed with no fixed container width — sections span the ent
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.22;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.22;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.25;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.22;
   --tracking-subheading: -0.18px;
@@ -335,10 +340,13 @@ Page model is full-bleed with no fixed container width — sections span the ent
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.22;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.22;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.25;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.22;
   --tracking-subheading: -0.18px;

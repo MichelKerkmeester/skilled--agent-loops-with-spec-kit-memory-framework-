@@ -26,6 +26,7 @@
   --tracking-body-sm: -0.08px;
   --text-body: 20px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.05px;
@@ -34,6 +35,7 @@
   --tracking-heading: -0.12px;
   --text-display: 68px;
   --leading-display: 1.1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;

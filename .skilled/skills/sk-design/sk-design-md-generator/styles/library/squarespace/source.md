@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Cinematic monochrome gallery"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/aeb9d9e7-c203-4865-b784-10f8af5a33fc.jpg)
 - **Style UUID:** `8618f649-6d1c-45ca-aff8-e7f04928d8dd`
-- **Captured:** 2026-07-18T08:11:12.729Z
+- **Captured:** 2026-12-12T08:43:58.511Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `squarespace-canonical.json`

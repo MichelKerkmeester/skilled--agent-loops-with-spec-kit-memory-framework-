@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 NEON operates as a cinematic poster wall in browser form: near-total achromatic restraint broken by a single deep crimson that only appears at brand-significant moments — the wordmark bar, release-date tags, and micro-accents. The interface is essentially a frame; the films are the content. A custom grotesque (Flatspot) handles every piece of UI at compact sizes with tight negative tracking, while a dramatic display face (Girott) is reserved exclusively for titanic section titles that bleed past 100px and anchor entire pages. Components are minimal: cards are raw image frames with thin borders, buttons are flat pills or sharp rectangles, and there is no shadow language to speak of — depth comes from film photography itself, not from chrome.
 
 ## Tokens — Colors
@@ -44,11 +46,11 @@ NEON operates as a cinematic poster wall in browser form: near-total achromatic 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| heading | 36px | 0.9 | -1.08px | `--text-heading` |
-| heading-lg | 42px | 0.9 | -1.26px | `--text-heading-lg` |
-| display | 160px | 0.8 | -4.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| heading | — | — | 36px | 0.9 | -1.08px | `--text-heading` |
+| heading-lg | — | — | 42px | 0.9 | -1.26px | `--text-heading-lg` |
+| display | — | — | 160px | 0.8 | -4.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

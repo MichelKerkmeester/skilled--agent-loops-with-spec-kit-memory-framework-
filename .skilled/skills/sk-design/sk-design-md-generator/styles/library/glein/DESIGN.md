@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Glein operates as a monochromatic editorial canvas: oversized product and lifestyle photography fills nearly every viewport, with white sans-serif category labels floating directly on top of the imagery. The palette is a tight warm-achromatic system — Bone White, Midnight Black, a signature Warm Sand beige, and Concrete Gray — with zero chromatic accent, which forces the photography's natural tones (denim, linen, leather) to become the color story. Typography stays at weight 400 across both the grotesque and monospace companion; no bold weights exist, so hierarchy is built through size alone, culminating in a 111px display. Components are razor-thin: hairline black borders, zero radius, micro-padding, and no shadows. The result reads like an art-school lookbook — restrained, tactile, and quiet, where the absence of decoration is the signature.
 
 ## Tokens — Colors
@@ -33,13 +35,13 @@ Glein operates as a monochromatic editorial canvas: oversized product and lifest
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | — | `--text-caption` |
-| body-sm | 15px | 1.19 | — | `--text-body-sm` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading | 30px | 1 | — | `--text-heading` |
-| display | 111px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 15px | 1.19 | — | `--text-body-sm` |
+| subheading | — | — | 20px | 1.3 | — | `--text-subheading` |
+| heading | — | — | 30px | 1 | — | `--text-heading` |
+| display | — | — | 111px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

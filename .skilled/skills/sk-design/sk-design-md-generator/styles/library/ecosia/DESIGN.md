@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ecosia positions itself as a verdant search engine: a clean white-canvas interface where one vivid lime-green accent (#d7eb80) acts as the brand's single chromatic punctuation against an otherwise monochrome system. The hero is a full-bleed nature photograph — a leaf-canopied backdrop that reframes the search bar as a clearing — while every other section returns to white space, warm off-white cards, and Founders Grotesk headlines. Components lean soft and rounded: 20px card radii, pill-shaped buttons at 9999px, generous 40-48px section gaps, and a single translucent dark stat overlay floating above the hero photo. The overall rhythm is one confident page, one quiet page, one page with a colorful donut chart — the system uses color sparingly so the lime accent and the nature photography carry the emotional weight.
 
 ## Tokens — Colors
@@ -38,17 +40,17 @@ Ecosia positions itself as a verdant search engine: a clean white-canvas interfa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.084px | `--text-caption` |
-| body-sm | 14px | 1.4 | 0.098px | `--text-body-sm` |
-| body | 16px | 1.4 | 0.112px | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 20px | 1.3 | — | `--text-heading-sm` |
-| heading | 24px | 1.3 | — | `--text-heading` |
-| heading-lg | 36px | 1.15 | — | `--text-heading-lg` |
-| display | 48px | 1.1 | — | `--text-display` |
-| display-lg | 54px | 1.1 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.084px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0.098px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | 0.112px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.3 | — | `--text-heading` |
+| heading-lg | — | — | 36px | 1.15 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.1 | — | `--text-display` |
+| display-lg | — | — | 54px | 1.1 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

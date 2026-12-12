@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aboard reads as an editorial dossier drafted inside a working warehouse: Tobias serif headlines at weight 300 float over Atkinson Hyperlegible Mono body copy, a pairing that treats the page as a technical specification rather than a marketing surface. The system alternates full-bleed dark documentary bands with warm off-white reading sections, the rhythm controlled by a single vivid ember-orange that punctuates CTAs, icons, and active states against an otherwise achromatic palette. Components are deliberately thin: pill-shaped CTAs, translucent floating nav, hairline borders at 1px, almost no shadow or elevation — the interface recedes so the photography and the prose can carry the page. The warmth of the neutrals (bone white, linen, warm graphite) keeps the dark sections from feeling cold, while the orange never decorates — it always signals an action or a live status.
 
 ## Tokens — Colors
@@ -55,15 +57,15 @@ Aboard reads as an editorial dossier drafted inside a working warehouse: Tobias 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.6 | 0.5px | `--text-micro` |
-| caption | 12px | 1.63 | 0.6px | `--text-caption` |
-| body-sm | 14px | 1.63 | 0.7px | `--text-body-sm` |
-| body | 16px | 1.57 | -0.32px | `--text-body` |
-| heading | 24px | 1.3 | -0.48px | `--text-heading` |
-| heading-lg | 32px | 1.3 | -0.64px | `--text-heading-lg` |
-| display | 72px | 1.1 | -1.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.6 | 0.5px | `--text-micro` |
+| caption | — | — | 12px | 1.63 | 0.6px | `--text-caption` |
+| body-sm | — | — | 14px | 1.63 | 0.7px | `--text-body-sm` |
+| body | — | — | 16px | 1.57 | -0.32px | `--text-body` |
+| heading | — | — | 24px | 1.3 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.3 | -0.64px | `--text-heading-lg` |
+| display | — | — | 72px | 1.1 | -1.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

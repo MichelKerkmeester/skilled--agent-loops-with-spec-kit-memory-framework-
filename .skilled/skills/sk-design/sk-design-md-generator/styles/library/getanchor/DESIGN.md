@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Anchor's visual system reads as a warm editorial workspace: a sun-bleached cream canvas, one quiet terracotta accent, and type that feels set rather than styled. The dominant page surface is never pure white — it sits in the #f0e9e5 to #e3d7cd warm-cream range, which makes white product cards look lifted off the page like paper on paper. Color is rationed: roughly 99% of every screen is neutral, and the single warm orange (#ee884f) only fires on the primary action, earning attention by scarcity. Components stay flat and light — pill buttons, 4px-radius cards, hairline borders, and shadows so thin they read as paper grain rather than elevation. The tone is confident and unhurried, closer to a printed quarterly than a dashboard.
 
 ## Tokens — Colors
@@ -32,15 +34,15 @@ Anchor's visual system reads as a warm editorial workspace: a sun-bleached cream
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | 0.66px | `--text-caption` |
-| body | 15px | 1.5 | -0.15px | `--text-body` |
-| subheading | 18px | 1.4 | -0.18px | `--text-subheading` |
-| heading-sm | 36px | 1.2 | -1.08px | `--text-heading-sm` |
-| heading | 44px | 1.1 | -1.32px | `--text-heading` |
-| heading-lg | 52px | 1 | -1.56px | `--text-heading-lg` |
-| display | 68px | 0.9 | -2.04px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | 0.66px | `--text-caption` |
+| body | — | — | 15px | 1.5 | -0.15px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.2 | -1.08px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.1 | -1.32px | `--text-heading` |
+| heading-lg | — | — | 52px | 1 | -1.56px | `--text-heading-lg` |
+| display | — | — | 68px | 0.9 | -2.04px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

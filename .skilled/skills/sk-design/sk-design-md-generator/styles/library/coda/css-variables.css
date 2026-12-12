@@ -21,8 +21,10 @@
   --tracking-caption: 0.1px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.55;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.43;
   --tracking-subheading: -0.2px;

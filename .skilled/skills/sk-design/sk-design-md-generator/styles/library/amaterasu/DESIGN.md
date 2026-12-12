@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Amaterasu lives inside a cinematic dark photograph: a full-bleed teal-lit profile portrait washes the viewport in deep cyan atmosphere, and a single deep cosmic violet (#1b2978) is the only structural ink in the system. Typography splits into two contrasting registers — a whisper-weight display face (TWKLausanne-200) locks headlines tight against the dark at 50–80px with aggressive negative tracking (-0.040em to -0.025em), while a wide-tracked all-caps label face (NeoSansPro-Medium) floats small nav and scroll cues at 10–12px with extreme +0.16em to +0.32em letter-spacing. Components stay deliberately thin: 20px-radius pill controls with violet hairline outlines instead of heavy filled blocks, white text floating in 40–60px negative space, and zero box-shadow elevation. The palette is a disciplined two-ink system (Polar White + Cosmic Violet) with teal appearing only as atmospheric photographic light and gradient washes — never as a UI surface, button, or text color.
 
 ## Tokens — Colors
@@ -53,16 +55,16 @@ Amaterasu lives inside a cinematic dark photograph: a full-bleed teal-lit profil
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 2 | 3.2px | `--text-caption` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.5 | 3.2px | `--text-subheading` |
-| heading-sm | 26px | 1.2 | — | `--text-heading-sm` |
-| heading | 40px | 1.13 | -1px | `--text-heading` |
-| display-sm | 50px | 1 | -1.25px | `--text-display-sm` |
-| display | 60px | 1 | -2px | `--text-display` |
-| display-lg | 80px | 1 | -3.2px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 2 | 3.2px | `--text-caption` |
+| body | — | — | 16px | 1.4 | — | `--text-body` |
+| subheading | — | — | 20px | 1.5 | 3.2px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1.13 | -1px | `--text-heading` |
+| display-sm | — | — | 50px | 1 | -1.25px | `--text-display-sm` |
+| display | — | — | 60px | 1 | -2px | `--text-display` |
+| display-lg | — | — | 80px | 1 | -3.2px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

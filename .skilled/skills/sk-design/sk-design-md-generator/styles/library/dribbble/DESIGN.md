@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dribbble reads as a curated gallery wall for creative work: white canvas, near-black typography, and one unmistakable magenta accent that marks every brand moment. The system is compact and image-first — large rounded thumbnails fill a 4-column grid while chrome stays minimal and quiet. Dark solid buttons with 8px radii carry primary actions, while the pink appears as small functional punctuation for search, PRO badges, and highlights rather than flooding large surfaces. Typography uses Mona Sans at relatively tight line heights, producing a dense scannable rhythm that lets the submitted work carry the visual weight.
 
 ## Tokens — Colors
@@ -33,13 +35,13 @@ Dribbble reads as a curated gallery wall for creative work: white canvas, near-b
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.38 | — | `--text-caption` |
-| body-sm | 13px | 1.38 | — | `--text-body-sm` |
-| body | 14px | 1.38 | — | `--text-body` |
-| body-lg | 16px | 1.38 | — | `--text-body-lg` |
-| heading-sm | 48px | 1.3 | — | `--text-heading-sm` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.38 | — | `--text-caption` |
+| body-sm | — | — | 13px | 1.38 | — | `--text-body-sm` |
+| body | — | — | 14px | 1.38 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.38 | — | `--text-body-lg` |
+| heading-sm | — | — | 48px | 1.3 | — | `--text-heading-sm` |
 
 ## Tokens — Spacing & Shapes
 

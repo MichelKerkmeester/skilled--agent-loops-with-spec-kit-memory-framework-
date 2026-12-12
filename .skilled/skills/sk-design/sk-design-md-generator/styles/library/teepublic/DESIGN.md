@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 TeePublic's design system is a creator-commerce platform that feels like a community marketplace with editorial polish. The interface rests on a bright white canvas with deep midnight (#151523) text, one saturated violet-blue accent (#4e64df) that activates links, buttons, and rating systems, and a scale of cool grays for hairline borders and quiet surfaces. Typography pairs a geometric grotesque (Roobert) for UI and body with a sharper display face (SharpGrotesk) for headings, creating a hierarchy where product content stays readable and bold. Components are compact, border-driven rather than shadow-heavy, and rounded at 12px to feel friendly without being childish. The visual rhythm is dense and grid-based — product cards, tag chips, and style selectors repeat at a fast cadence, with generous use of pill shapes (100px radius) for navigation and a subtle rainbow gradient reserved for celebratory or premium moments.
 
 ## Tokens — Colors
@@ -55,17 +57,17 @@ TeePublic's design system is a creator-commerce platform that feels like a commu
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | — | `--text-caption` |
-| body | 14px | 1.43 | — | `--text-body` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| subheading | 18px | 1.56 | — | `--text-subheading` |
-| heading-sm | 20px | 1.2 | — | `--text-heading-sm` |
-| heading | 24px | 1.15 | — | `--text-heading` |
-| heading-lg | 28px | 1.14 | — | `--text-heading-lg` |
-| display | 32px | 1.13 | — | `--text-display` |
-| display-lg | 40px | 1.15 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | — | `--text-caption` |
+| body | — | — | 14px | 1.43 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 18px | 1.56 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.15 | — | `--text-heading` |
+| heading-lg | — | — | 28px | 1.14 | — | `--text-heading-lg` |
+| display | — | — | 32px | 1.13 | — | `--text-display` |
+| display-lg | — | — | 40px | 1.15 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

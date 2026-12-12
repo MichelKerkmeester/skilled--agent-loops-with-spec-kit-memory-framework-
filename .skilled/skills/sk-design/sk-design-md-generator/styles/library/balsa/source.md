@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"engineering notebook on white drafting paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/8607bbea-2ed3-4f8c-9d16-75361cba2097.jpg)
 - **Style UUID:** `ebbfbc6a-988b-4f33-b261-d431b2327545`
-- **Captured:** 2026-07-18T08:49:49.991Z
+- **Captured:** 2026-12-12T09:17:37.314Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `balsa-canonical.json`

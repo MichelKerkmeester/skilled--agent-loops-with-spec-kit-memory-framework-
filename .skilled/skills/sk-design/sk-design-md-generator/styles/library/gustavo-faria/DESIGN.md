@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Gustavo Faria's portfolio operates as a printed monograph on white paper: an editorial spread where one massive serif date range dominates the right column while a compact bio and portrait anchor the left. The system is almost aggressively monochrome — four grays/black on white, no decorative color, no shadows, no rounded corners. Typography does all the heavy lifting: a custom display serif at 125-142px creates scale contrast against 16px system body text, and negative letter-spacing tightens the display letters into a single confident statement. Content is organized as a work selection table — project name, category, year — separated by hairline rules. The atmosphere is that of an art director's contact sheet: restrained, intentional, every element earning its space.
 
 ## Tokens — Colors
@@ -43,12 +45,12 @@ Gustavo Faria's portfolio operates as a printed monograph on white paper: an edi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.67 | -0.56px | `--text-caption` |
-| body | 16px | 1.17 | — | `--text-body` |
-| display-lg | 125px | 1.02 | — | `--text-display-lg` |
-| display | 142px | 0.81 | -6.67px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.67 | -0.56px | `--text-caption` |
+| body | — | — | 16px | 1.17 | — | `--text-body` |
+| display-lg | — | — | 125px | 1.02 | — | `--text-display-lg` |
+| display | — | — | 142px | 0.81 | -6.67px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

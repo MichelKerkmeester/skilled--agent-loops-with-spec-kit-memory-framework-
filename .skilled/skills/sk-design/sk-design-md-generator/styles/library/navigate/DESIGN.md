@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Navigate runs on a max-volume, anti-corporate visual language: ultra-bold grotesque display type at 80–165px slams against pitch-black canvases, warm cream, and full-bleed orange section walls. The interface is deliberately sparse — one floating pill nav at the top, one lime-green accent repeated as the only CTA color, and a set of five chunky colored icon tiles acting as the brand's visual anchor across every section. Body type stays compact and neutral (Aeonik 400–700) so the chunky display face can dominate without competition; spacing is generous but tightly ruled by 1000px pill radii that govern every interactive surface. Sections alternate as full-bleed color bands rather than cards on a canvas, making the page feel like printed posters stacked vertically.
 
 ## Tokens — Colors
@@ -41,15 +43,15 @@ Navigate runs on a max-volume, anti-corporate visual language: ultra-bold grotes
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | 0.15px | `--text-caption` |
-| body-lg | 18px | 1 | -0.36px | `--text-body-lg` |
-| heading-sm | 36px | 0.9 | -0.72px | `--text-heading-sm` |
-| heading | 54px | 0.9 | -1.08px | `--text-heading` |
-| heading-lg | 83px | 0.9 | -2.49px | `--text-heading-lg` |
-| display | 135px | 0.85 | -4.05px | `--text-display` |
-| display-xl | 165px | 0.8 | -6.6px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | 0.15px | `--text-caption` |
+| body-lg | — | — | 18px | 1 | -0.36px | `--text-body-lg` |
+| heading-sm | — | — | 36px | 0.9 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 54px | 0.9 | -1.08px | `--text-heading` |
+| heading-lg | — | — | 83px | 0.9 | -2.49px | `--text-heading-lg` |
+| display | — | — | 135px | 0.85 | -4.05px | `--text-display` |
+| display-xl | — | — | 165px | 0.8 | -6.6px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

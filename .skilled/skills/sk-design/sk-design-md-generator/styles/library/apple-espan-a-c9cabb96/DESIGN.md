@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apple's product page language is a study in typographic generosity: oversized SF Pro Display headlines floating on near-white canvas, surrounded by enormous negative space that makes every word feel deliberate. The palette is almost monochrome — text at #1d1d1f, canvas alternating between #ffffff and #f5f5f7 — with a single blue accent (#0071e3) reserved exclusively for interactive moments. Color appears in the product imagery itself (the pastel finishes), never as UI decoration. Components are borderless: rounded cards with 28px radii, pill-shaped buttons that nearly touch the page edges with no visible containers, and zero shadow. Rhythm comes from alternating white/gray bands rather than dividers or borders.
 
 ## Tokens — Colors
@@ -61,18 +63,18 @@ Apple's product page language is a study in typographic generosity: oversized SF
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 16 | -0.12px | `--text-micro` |
-| caption | 14px | 18 | -0.224px | `--text-caption` |
-| body-sm | 17px | 25 | -0.374px | `--text-body-sm` |
-| body | 21px | 29 | 0.231px | `--text-body` |
-| body-lg | 28px | 32 | 0.196px | `--text-body-lg` |
-| subheading | 32px | 36 | 0.128px | `--text-subheading` |
-| heading-sm | 40px | 48 | — | `--text-heading-sm` |
-| heading | 56px | 60 | -0.28px | `--text-heading` |
-| heading-lg | 80px | 84 | -1.2px | `--text-heading-lg` |
-| display | 96px | 100 | -1.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 16 | -0.12px | `--text-micro` |
+| caption | — | — | 14px | 18 | -0.224px | `--text-caption` |
+| body-sm | — | — | 17px | 25 | -0.374px | `--text-body-sm` |
+| body | — | — | 21px | 29 | 0.231px | `--text-body` |
+| body-lg | — | — | 28px | 32 | 0.196px | `--text-body-lg` |
+| subheading | — | — | 32px | 36 | 0.128px | `--text-subheading` |
+| heading-sm | — | — | 40px | 48 | — | `--text-heading-sm` |
+| heading | — | — | 56px | 60 | -0.28px | `--text-heading` |
+| heading-lg | — | — | 80px | 84 | -1.2px | `--text-heading-lg` |
+| display | — | — | 96px | 100 | -1.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

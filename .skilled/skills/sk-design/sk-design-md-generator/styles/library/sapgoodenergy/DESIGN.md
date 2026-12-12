@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SAP Good Energy operates on a brutalist split personality: a full-bleed race-day video hero crashes into a clinical white product stage where a single silver packet floats alone in negative space. The palette is essentially monochrome — warm white canvas, near-black ink, and one vivid orange that appears only as functional punctuation (a vertical side tab, isolated CTA fills). Typography pairs a compressed neo-grotesque display face with aggressive negative tracking for headlines against a precise utility sans for body and navigation copy, both set tight and never shouting. Components are almost invisible — the product IS the hero on white screens, the race atmosphere IS the hero above the fold, and almost everything in between is empty air with hairline rules.
 
 ## Tokens — Colors
@@ -43,14 +45,14 @@ SAP Good Energy operates on a brutalist split personality: a full-bleed race-day
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.6 | — | `--text-caption` |
-| heading-sm | 18px | 1.11 | -0.72px | `--text-heading-sm` |
-| heading | 24px | 1.14 | — | `--text-heading` |
-| heading-lg | 30px | 1 | -1.2px | `--text-heading-lg` |
-| display | 53px | 1 | -2.65px | `--text-display` |
-| display-xl | 56px | 1 | -2.8px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.6 | — | `--text-caption` |
+| heading-sm | — | — | 18px | 1.11 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.14 | — | `--text-heading` |
+| heading-lg | — | — | 30px | 1 | -1.2px | `--text-heading-lg` |
+| display | — | — | 53px | 1 | -2.65px | `--text-display` |
+| display-xl | — | — | 56px | 1 | -2.8px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

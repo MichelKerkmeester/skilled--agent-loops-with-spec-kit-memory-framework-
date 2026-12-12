@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Bear's marketing site is a hushed, paper-white canvas where a single warm red acts as the only voice that matters. Almost everything is achromatic — graphite text on cool off-white, with hairline borders, no filled buttons, and decoration appearing as faint pencil sketches (laurels, stars, a sketched bear mascot) rather than as polished illustrations. Headlines use a custom display face at weight 400 only, which strips the usual marketing-shout cadence and makes the wordmark feel handwritten rather than sold. The product itself — Bear's actual app window — is the dominant visual asset, rendered at near-1:1 scale so visitors study the real interface, not a marketing render. Pricing is a flat two-column compare with a small red PRO pill as the only chromatic punctuation.
 
 ## Tokens — Colors
@@ -43,14 +45,14 @@ Bear's marketing site is a hushed, paper-white canvas where a single warm red ac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.6 | 0.4px | `--text-caption` |
-| body | 16px | 1.7 | 0.5px | `--text-body` |
-| subheading | 19px | 1.45 | 0.6px | `--text-subheading` |
-| heading-sm | 22px | 1.42 | 0.7px | `--text-heading-sm` |
-| heading | 29px | 1.36 | 0.9px | `--text-heading` |
-| display | 51px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.6 | 0.4px | `--text-caption` |
+| body | — | — | 16px | 1.7 | 0.5px | `--text-body` |
+| subheading | — | — | 19px | 1.45 | 0.6px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.42 | 0.7px | `--text-heading-sm` |
+| heading | — | — | 29px | 1.36 | 0.9px | `--text-heading` |
+| display | — | — | 51px | 1.1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Yuga operates as a void-gallery: pure black canvases, pure white typography, and a single chartreuse flare that reads like neon in a darkroom. The system is brutally reductive — two tones carry the entire interface, with a third acid-lime color reserved for accent strips and decorative punctuation rather than action. Typography is monumental: ultra-tight tracking, crushed line-heights below 0.9 even at 100px+, and a custom geometric grotesque pushed to display sizes that fill viewports. Components are rounded generously (30–90px radii), creating a softness that contrasts with the otherwise severe monochromatic space. The halftone dot field and pixelated logo dissolve act as the only ornamentation, reinforcing a digital-art-meets-exhibition-hall atmosphere where content is the artifact and the chrome stays out of the way.
 
 ## Tokens — Colors
@@ -27,16 +29,16 @@ Yuga operates as a void-gallery: pure black canvases, pure white typography, and
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.1 | -0.02px | `--text-caption` |
-| body-sm | 16px | 1 | -0.02px | `--text-body-sm` |
-| body | 24px | 0.9 | -0.02px | `--text-body` |
-| subheading | 26px | 0.94 | -0.02px | `--text-subheading` |
-| heading-sm | 32px | 0.83 | -0.03px | `--text-heading-sm` |
-| heading | 52px | 0.82 | -0.03px | `--text-heading` |
-| heading-lg | 102px | 0.78 | -0.03px | `--text-heading-lg` |
-| display | 160px | 0.78 | -0.03px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.1 | -0.02px | `--text-caption` |
+| body-sm | — | — | 16px | 1 | -0.02px | `--text-body-sm` |
+| body | — | — | 24px | 0.9 | -0.02px | `--text-body` |
+| subheading | — | — | 26px | 0.94 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 32px | 0.83 | -0.03px | `--text-heading-sm` |
+| heading | — | — | 52px | 0.82 | -0.03px | `--text-heading` |
+| heading-lg | — | — | 102px | 0.78 | -0.03px | `--text-heading-lg` |
+| display | — | — | 160px | 0.78 | -0.03px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

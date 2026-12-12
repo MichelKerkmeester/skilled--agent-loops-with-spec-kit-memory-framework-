@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Zams runs a dual-language visual system: a rigorously minimal, serif-headed enterprise aesthetic married to a cast of chubby, candy-colored claymation characters that embody the AI workers themselves. The white canvas is intentional stage-craft — it lets the violet CTA (#7451f2), the subtle dotted-grid patterns, and the pastel mascots carry all the visual personality while the surrounding chrome (tabs, integration logos, compliance badges) stays quietly functional. Headlines use a warm serif (Lustria) with tight negative tracking, body and UI run on DM Sans, and labels like "COMING SOON", "EVAN", and "YOUR NEXT HIRE" shift into Martian Mono to give sections a technical, almost build-log voice. Components are square-jawed: 4px corners, hairline borders, one subtle button shadow, and no decorative gradients. The overall tone is enterprise-credible but never sterile — the mascots break the tension, and the monospace meta-labels signal "this product is engineered, not assembled."
 
 ## Tokens — Colors
@@ -52,16 +54,16 @@ Zams runs a dual-language visual system: a rigorously minimal, serif-headed ente
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| mono-sm | 11px | 1.2 | 0.22px | `--text-mono-sm` |
-| caption | 14px | 1.4 | — | `--text-caption` |
-| body | 16px | 1.6 | 0.32px | `--text-body` |
-| subheading | 20px | 1.2 | — | `--text-subheading` |
-| heading-sm | 32px | 1.2 | — | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.68px | `--text-heading` |
-| heading-lg | 42px | 1.1 | -2.02px | `--text-heading-lg` |
-| display | 52px | 1.1 | -2.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| mono-sm | — | — | 11px | 1.2 | 0.22px | `--text-mono-sm` |
+| caption | — | — | 14px | 1.4 | — | `--text-caption` |
+| body | — | — | 16px | 1.6 | 0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.68px | `--text-heading` |
+| heading-lg | — | — | 42px | 1.1 | -2.02px | `--text-heading-lg` |
+| display | — | — | 52px | 1.1 | -2.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

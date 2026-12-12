@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 It's Nice That operates as a quiet editorial newsroom: a near-white canvas with a single violet pulse. Almost every surface is achromatic — warm off-white, pure white, near-black text — and color is rationed like ink, appearing only as functional punctuation on the search button, on hover, or in full-bleed editorial photography. Typography does the heavy lifting: a wide-tracked display face (LabilVariable) floats generous air around every headline and label, creating a magazine-like cadence, while Bradford sets compact body and UI text tight to the grid. Components are deliberately flat and compact — no shadows, pill-shaped controls at 75px radius, tight 10–20px padding — so the colorful illustration and photography content always reads as the hero. The result feels like flipping through a printed art-school broadsheet: restrained chrome, loud art.
 
 ## Tokens — Colors
@@ -49,12 +51,12 @@ It's Nice That operates as a quiet editorial newsroom: a near-white canvas with 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.47 | 0.09px | `--text-caption` |
-| body | 15px | 1.53 | 0.08px | `--text-body` |
-| heading | 25px | 1.2 | 1.93px | `--text-heading` |
-| display | 40px | 1.2 | 3.64px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.47 | 0.09px | `--text-caption` |
+| body | — | — | 15px | 1.53 | 0.08px | `--text-body` |
+| heading | — | — | 25px | 1.2 | 1.93px | `--text-heading` |
+| display | — | — | 40px | 1.2 | 3.64px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

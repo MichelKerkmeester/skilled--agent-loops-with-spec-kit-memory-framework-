@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Integrated Biosciences operates in a darkroom-laboratory visual language: a near-black canvas with cool green undertones, restrained white typography, and a single bioluminescent lime accent that activates only on small interactive elements like arrow buttons, tag dots, and progress indicators. The entire type system runs on a single weight of Aspekta — hierarchy is sculpted purely through size and aggressive negative letter-spacing, which makes 111px and 158px display lines feel architectural rather than decorative. Roboto Mono is reserved for technical labels, nav items, and metadata, reinforcing the instrumentation-bench character of the brand. Surfaces stay mostly flat — no shadows, no gradients — with thin hairline borders in #c9cbbe or #4d5757 doing all the delineation. Light sections flip to a warm off-white canvas (#f7f7f5) with white cards, but the green accent persists as a constant biological signal.
 
 ## Tokens — Colors
@@ -39,18 +41,18 @@ Integrated Biosciences operates in a darkroom-laboratory visual language: a near
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.23 | -0.26px | `--text-caption` |
-| body | 18px | 1.3 | -0.018px | `--text-body` |
-| body-lg | 22px | 1.3 | -0.13px | `--text-body-lg` |
-| subheading | 24px | 1.2 | -0.14px | `--text-subheading` |
-| heading-sm | 36px | 1.2 | -0.22px | `--text-heading-sm` |
-| heading-lg | 58px | 1.1 | -0.7px | `--text-heading-lg` |
-| display | 75px | 1.1 | -1.5px | `--text-display` |
-| display-lg | 89px | 1.1 | -1.78px | `--text-display-lg` |
-| display-xl | 111px | 1 | -2.22px | `--text-display-xl` |
-| hero | 158px | 1 | -4.74px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.23 | -0.26px | `--text-caption` |
+| body | — | — | 18px | 1.3 | -0.018px | `--text-body` |
+| body-lg | — | — | 22px | 1.3 | -0.13px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | -0.14px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.2 | -0.22px | `--text-heading-sm` |
+| heading-lg | — | — | 58px | 1.1 | -0.7px | `--text-heading-lg` |
+| display | — | — | 75px | 1.1 | -1.5px | `--text-display` |
+| display-lg | — | — | 89px | 1.1 | -1.78px | `--text-display-lg` |
+| display-xl | — | — | 111px | 1 | -2.22px | `--text-display-xl` |
+| hero | — | — | 158px | 1 | -4.74px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

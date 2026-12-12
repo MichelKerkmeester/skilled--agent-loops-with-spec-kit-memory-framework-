@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Swap's design is a pale-mint editorial canvas anchored by a high-fashion display serif and pill-shaped vivid green CTAs. The brand reads like a luxury fashion magazine spread digitized — generous whitespace, a barely-there sage wash, and lime-green accents that feel like fresh foliage against a near-white backdrop. Everything sits lightly: thin charcoal-black borders, soft 28px blur shadows, 24px card radii, and a custom display serif that shifts between ultra-thin (100) and light (300) to whisper rather than shout. The green-to-yellow gradient display text is the only moment of visual spectacle — the rest of the system stays restrained, monochrome, and editorial, with color appearing as small functional punctuation for primary actions, tags, and active states.
 
 ## Tokens — Colors
@@ -57,15 +59,15 @@ Swap's design is a pale-mint editorial canvas anchored by a high-fashion display
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.12px | `--text-caption` |
-| body-sm | 15px | 1.4 | -0.15px | `--text-body-sm` |
-| subheading | 18px | 1.4 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.24px | `--text-heading-sm` |
-| heading | 30px | 1.2 | -0.3px | `--text-heading` |
-| display | 72px | 0.95 | -1.22px | `--text-display` |
-| display-lg | 120px | 0.95 | -2.04px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.12px | `--text-caption` |
+| body-sm | — | — | 15px | 1.4 | -0.15px | `--text-body-sm` |
+| subheading | — | — | 18px | 1.4 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | -0.3px | `--text-heading` |
+| display | — | — | 72px | 0.95 | -1.22px | `--text-display` |
+| display-lg | — | — | 120px | 0.95 | -2.04px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

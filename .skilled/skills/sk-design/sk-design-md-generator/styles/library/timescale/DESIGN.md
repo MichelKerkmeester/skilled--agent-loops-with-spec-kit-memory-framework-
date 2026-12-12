@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Timescale speaks the language of infrastructure diagrams: a warm off-white canvas with subtle grid texture, bold orange statement type that functions as a visual highlighter, and monospace numerals that feel like terminal readouts. The palette is almost entirely achromatic with exactly two chromatic punctuation marks — vivid orange for voice and chartreuse for spotlight — so color always carries intent rather than decoration. Typography is structural and dual: Geist handles interface voice while Geist Mono handles numbers, codes, and emphasis, creating a constant productive tension between the conversational and the computational. The neo-brutalist hard offset shadow (5px 5px 0px solid black) on cards and the pill-shaped CTAs give the system a tactile, blueprint-on-graph-paper quality — engineered, not decorated.
 
 ## Tokens — Colors
@@ -43,15 +45,15 @@ Timescale speaks the language of infrastructure diagrams: a warm off-white canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 20 | — | `--text-caption` |
-| body | 16px | 24 | — | `--text-body` |
-| subheading | 18px | 25 | -0.02px | `--text-subheading` |
-| heading-sm | 20px | 28 | -0.02px | `--text-heading-sm` |
-| heading | 24px | 33 | -0.02px | `--text-heading` |
-| heading-lg | 52px | 57 | -0.03px | `--text-heading-lg` |
-| display | 80px | 88 | -0.03px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 20 | — | `--text-caption` |
+| body | — | — | 16px | 24 | — | `--text-body` |
+| subheading | — | — | 18px | 25 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 20px | 28 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 24px | 33 | -0.02px | `--text-heading` |
+| heading-lg | — | — | 52px | 57 | -0.03px | `--text-heading-lg` |
+| display | — | — | 80px | 88 | -0.03px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

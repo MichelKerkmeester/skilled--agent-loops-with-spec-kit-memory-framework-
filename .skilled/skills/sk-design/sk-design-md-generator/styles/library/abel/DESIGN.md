@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Abel operates as an editorial fragrance house: one warm cream note against a near-total monochrome canvas, with photography doing the chromatic work. The interface is deliberately quiet — near-black ink on white paper, whisper-light sans-serif headlines (weight 300), and a monospaced voice for all functional microcopy that gives every label, button, and link the cadence of a typeset colophon. Spacing is generous and sectional, letting full-bleed photographic plates alternate with white product cards; the result reads like a printed lookbook rather than a retail UI. The single non-neutral (#f6eada, a warm parchment cream) appears as a subtle surface tint and accent border — never as fill or decoration — so the visual system stays austere while the imagery carries all the color temperature.
 
 ## Tokens — Colors
@@ -36,14 +38,14 @@ Abel operates as an editorial fragrance house: one warm cream note against a nea
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.15 | 0.36px | `--text-caption` |
-| body | 15px | 1.45 | 0.15px | `--text-body` |
-| body-lg | 18px | 1.35 | — | `--text-body-lg` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| display | 28px | 0.92 | -0.56px | `--text-display` |
-| heading | 32px | 1.2 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.15 | 0.36px | `--text-caption` |
+| body | — | — | 15px | 1.45 | 0.15px | `--text-body` |
+| body-lg | — | — | 18px | 1.35 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.25 | — | `--text-subheading` |
+| display | — | — | 28px | 0.92 | -0.56px | `--text-display` |
+| heading | — | — | 32px | 1.2 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

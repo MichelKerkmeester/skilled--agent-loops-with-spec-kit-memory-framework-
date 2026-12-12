@@ -34,7 +34,8 @@
         "fontFamily": "telegraf",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0.033em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -44,7 +45,8 @@
         "fontFamily": "telegraf",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -54,7 +56,8 @@
         "fontFamily": "telegraf",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -64,7 +67,8 @@
         "fontFamily": "telegraf",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -74,7 +78,8 @@
         "fontFamily": "telegraf",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -84,7 +89,8 @@
         "fontFamily": "telegraf",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -94,7 +100,8 @@
         "fontFamily": "telegraf",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 0.75
+        "lineHeight": 0.75,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 20px"
@@ -104,7 +111,8 @@
         "fontFamily": "telegraf",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -114,7 +122,8 @@
         "fontFamily": "ogg",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -124,7 +133,8 @@
         "fontFamily": "telegraf",
         "fontSize": "25px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 25px"
@@ -134,7 +144,8 @@
         "fontFamily": "telegraf",
         "fontSize": "25px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 25px"
@@ -144,7 +155,8 @@
         "fontFamily": "ogg",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-5 at 26px"
@@ -154,7 +166,8 @@
         "fontFamily": "telegraf",
         "fontSize": "55px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.002em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 55px"
@@ -164,7 +177,8 @@
         "fontFamily": "ogg",
         "fontSize": "55px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 55px"

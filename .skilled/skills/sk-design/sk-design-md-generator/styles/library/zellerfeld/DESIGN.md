@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Zellerfeld reads as a digital sculptor's gallery on white marble — a 3D-printing footwear marketplace where monochrome surfaces, generous whitespace, and oversized lowercase typography let each product behave like a museum object. The interface commits to extreme restraint: 99% achromatic canvas with a single electric cobalt (#000aff) reserved for urgency — badges, the active 'Shop' nav, the current-slide state. Cards float on a warm pearl gray rather than pure white, giving the grid a tactile, plaster-cast quality. Type stays in a single custom grotesque (Roobert) at tight -0.04em tracking, with Space Mono dropped in only for prices, ranks, and technical metadata. The result is a product page that feels closer to a design press site than a retail checkout — objects are photographed, not sold.
 
 ## Tokens — Colors
@@ -45,15 +47,15 @@ Zellerfeld reads as a digital sculptor's gallery on white marble — a 3D-printi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.4 | -0.52px | `--text-caption` |
-| body-lg | 16px | 1.4 | -0.64px | `--text-body-lg` |
-| subheading | 20px | 1.35 | -0.8px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -1.28px | `--text-heading-sm` |
-| heading | 40px | 1.15 | -1.6px | `--text-heading` |
-| heading-lg | 64px | 1 | -2.56px | `--text-heading-lg` |
-| display | 128px | 1 | -5.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.4 | -0.52px | `--text-caption` |
+| body-lg | — | — | 16px | 1.4 | -0.64px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.35 | -0.8px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -1.28px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.15 | -1.6px | `--text-heading` |
+| heading-lg | — | — | 64px | 1 | -2.56px | `--text-heading-lg` |
+| display | — | — | 128px | 1 | -5.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

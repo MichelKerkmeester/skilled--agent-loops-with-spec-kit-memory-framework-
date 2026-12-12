@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Emma Lewisham is a porcelain apothecary rendered in editorial photography: warm stone-linen canvases, full-bleed pastel product vignettes, and a single deep iris-violet accent that whispers through thin outlines and links rather than shouting from filled buttons. The system feels calm, considered, and almost analog — serif wordmarks float over sans-serif UI text, products are presented as still-life objects on color-drenched stages, and surfaces stay nearly weightless with hairline borders instead of shadows. Color is used as atmosphere (peach, blush, mauve washes) and as restraint (violet for emphasis only); density is sparse, whitespace is generous, and the only interactive surface style is a thin outlined border in the brand violet.
 
 ## Tokens — Colors
@@ -37,13 +39,13 @@ Emma Lewisham is a porcelain apothecary rendered in editorial photography: warm 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | — | `--text-caption` |
-| body-lg | 16px | 1.69 | — | `--text-body-lg` |
-| subheading | 20px | 1.38 | — | `--text-subheading` |
-| heading-sm | 30px | 1.25 | — | `--text-heading-sm` |
-| display | 80px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | — | `--text-caption` |
+| body-lg | — | — | 16px | 1.69 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.38 | — | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.25 | — | `--text-heading-sm` |
+| display | — | — | 80px | 1.2 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

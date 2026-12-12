@@ -44,7 +44,8 @@
         "fontFamily": "Supreme LL TT",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -54,7 +55,8 @@
         "fontFamily": "Supreme LL TT",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -64,7 +66,8 @@
         "fontFamily": "Supreme LL TT",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -74,7 +77,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -84,7 +88,8 @@
         "fontFamily": "Supreme LL TT",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -94,7 +99,8 @@
         "fontFamily": "Supreme LL TT",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -104,7 +110,8 @@
         "fontFamily": "Supreme LL TT",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 0.89
+        "lineHeight": 0.89,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -114,7 +121,8 @@
         "fontFamily": "Supreme LL TT",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -124,7 +132,8 @@
         "fontFamily": "Supreme LL TT",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -134,7 +143,8 @@
         "fontFamily": "Supreme LL TT",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.83
+        "lineHeight": 1.83,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -144,7 +154,8 @@
         "fontFamily": "Times",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 0.5
+        "lineHeight": 0.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -154,7 +165,8 @@
         "fontFamily": "Supreme LL TT",
         "fontSize": "40px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"

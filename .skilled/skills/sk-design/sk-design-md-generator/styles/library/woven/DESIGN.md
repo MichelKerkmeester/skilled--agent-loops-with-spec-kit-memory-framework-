@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Woven is an editorial whisky label with a parchment-on-press feel: warm cream canvases, a single dark ink color for every text and hairline border, and generous tracking that lets type breathe like a luxury magazine masthead. The entire interface is monochrome — zero chromatic accent — so product photography (amber bottles, foil caps, liquid) becomes the only color the eye ever sees. Layouts are spacious and centered, with uppercase navigational micro-copy stacked in narrow columns and section headings set far apart from their content. Components stay flat and quiet: white product cards with hairline borders, underlined text links, ghost controls, and no shadows or gradients — the cream surface is the elevation.
 
 ## Tokens — Colors
@@ -50,14 +52,14 @@ Woven is an editorial whisky label with a parchment-on-press feel: warm cream ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.63 | 1px | `--text-caption` |
-| body-sm | 14px | 1.71 | 1.17px | `--text-body-sm` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| subheading | 20px | 1.2 | 1.26px | `--text-subheading` |
-| heading-sm | 24px | 1.13 | — | `--text-heading-sm` |
-| heading | 32px | 1 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.63 | 1px | `--text-caption` |
+| body-sm | — | — | 14px | 1.71 | 1.17px | `--text-body-sm` |
+| body-lg | — | — | 16px | 1.5 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.2 | 1.26px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.13 | 0px | `--text-heading-sm` |
+| heading | — | — | 32px | 1 | 0px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -254,13 +256,16 @@ Layouts are max-width contained (centered, ~1200–1280px) and overwhelmingly ce
   --tracking-body-sm: 1.17px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: 1.26px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.13;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -331,13 +336,16 @@ Layouts are max-width contained (centered, ~1200–1280px) and overwhelmingly ce
   --tracking-body-sm: 1.17px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: 1.26px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.13;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

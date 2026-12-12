@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cassette is a music curation agency site that reads like a single-color risograph print: near-black canvas, one electric yellow doing all the work, and a mono/sans typography pair that feels like liner notes and stage signage. The visual system is deliberately austere — no gradients, no shadows, no decorative secondary hues — so the yellow wordmark, pill buttons, and equalizer bars hit with amplifier-level intensity against the dark ground. Layout is editorial and collage-driven: oversized type, asymmetric image stacks, and bordered logo grids. Components are flat, fully rounded (900px pills), and bordered rather than elevated, with a pervasive grain/noise texture that gives even flat color a tactile, photocopied quality.
 
 ## Tokens — Colors
@@ -34,12 +36,12 @@ Cassette is a music curation agency site that reads like a single-color risograp
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.16 | — | `--text-caption` |
-| body | 15px | 1.2 | — | `--text-body` |
-| heading | 37px | 1.08 | — | `--text-heading` |
-| display | 56px | 1.08 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.16 | — | `--text-caption` |
+| body | — | — | 15px | 1.2 | — | `--text-body` |
+| heading | — | — | 37px | 1.08 | — | `--text-heading` |
+| display | — | — | 56px | 1.08 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

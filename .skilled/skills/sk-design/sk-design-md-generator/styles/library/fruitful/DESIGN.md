@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fruitful operates as a sunlit kitchen-table financial practice: warm cream surfaces replace the cold grays of typical fintech, and a single deep forest green acts as the only chromatic voice. Type carries the weight — large, tight-tracked display sizes (up to 91px) that feel hand-set rather than engineered, grounding an otherwise gentle interface. Components are rounded and soft (12px on most containers, 80px on pills), with photographic portraits of real Guides in large rounded frames replacing the abstract product shots common in the category. Elevation is nearly invisible — a single multi-layer shadow reserved for the deepest cards — and borders are thin and quiet. The overall rhythm is: generous whitespace, centered headline bands, 2–3 column card grids, and a warm-but-bright palette that keeps the experience feeling like advice from a friend, not a dashboard.
 
 ## Tokens — Colors
@@ -36,16 +38,16 @@ Fruitful operates as a sunlit kitchen-table financial practice: warm cream surfa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | -0.004px | `--text-caption` |
-| body | 16px | 1.5 | -0.004px | `--text-body` |
-| subheading | 20px | 1.33 | -0.004px | `--text-subheading` |
-| heading-sm | 24px | 1.32 | -0.01px | `--text-heading-sm` |
-| heading | 38px | 1.25 | -0.01px | `--text-heading` |
-| heading-lg | 48px | 1.2 | -0.01px | `--text-heading-lg` |
-| display | 60px | 1.1 | -0.019px | `--text-display` |
-| display-lg | 91px | 0.9 | -0.019px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | -0.004px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.004px | `--text-body` |
+| subheading | — | — | 20px | 1.33 | -0.004px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.32 | -0.01px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.25 | -0.01px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -0.01px | `--text-heading-lg` |
+| display | — | — | 60px | 1.1 | -0.019px | `--text-display` |
+| display-lg | — | — | 91px | 0.9 | -0.019px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

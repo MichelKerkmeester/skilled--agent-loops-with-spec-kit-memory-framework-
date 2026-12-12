@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"violet column beside white broadsheet"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/50ced67d-e19f-43ce-9968-1a6a70987913.jpg)
 - **Style UUID:** `e57d9536-22a7-49db-8bd4-4306d8927ec3`
-- **Captured:** 2026-07-18T08:54:14.896Z
+- **Captured:** 2026-12-12T09:22:04.683Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `superhi-basic-income-canonical.json`

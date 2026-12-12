@@ -79,7 +79,8 @@
         "fontFamily": "roboto",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -89,7 +90,8 @@
         "fontFamily": "roboto",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -99,7 +101,8 @@
         "fontFamily": "Arial",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -109,7 +112,8 @@
         "fontFamily": "Georgia",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -119,7 +123,8 @@
         "fontFamily": "roboto",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -129,7 +134,8 @@
         "fontFamily": "roboto",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.31
+        "lineHeight": 1.31,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -139,7 +145,8 @@
         "fontFamily": "roboto",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.31
+        "lineHeight": 1.31,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -149,7 +156,8 @@
         "fontFamily": "roboto",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -159,7 +167,8 @@
         "fontFamily": "proxima",
         "fontSize": "17px",
         "fontWeight": 800,
-        "lineHeight": 1.41
+        "lineHeight": 1.41,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -169,7 +178,8 @@
         "fontFamily": "proxima",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.41
+        "lineHeight": 1.41,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"
@@ -179,7 +189,8 @@
         "fontFamily": "Arial",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -189,7 +200,8 @@
         "fontFamily": "Arial",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -199,7 +211,8 @@
         "fontFamily": "roboto",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 18px"
@@ -209,7 +222,8 @@
         "fontFamily": "roboto",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-6 at 18px"
@@ -219,7 +233,8 @@
         "fontFamily": "sourcesanspro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-7 at 18px"
@@ -229,7 +244,8 @@
         "fontFamily": "proxima",
         "fontSize": "20px",
         "fontWeight": 800,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -239,7 +255,8 @@
         "fontFamily": "proxima",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -249,7 +266,8 @@
         "fontFamily": "proxima",
         "fontSize": "21px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 21px"
@@ -259,7 +277,8 @@
         "fontFamily": "proxima",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 22px"
@@ -269,7 +288,8 @@
         "fontFamily": "proxima",
         "fontSize": "22px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 22px"
@@ -279,7 +299,8 @@
         "fontFamily": "proxima",
         "fontSize": "22px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-6 at 22px"
@@ -289,7 +310,8 @@
         "fontFamily": "proxima",
         "fontSize": "31px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 31px"
@@ -299,7 +321,8 @@
         "fontFamily": "proxima",
         "fontSize": "31px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 31px"
@@ -309,7 +332,8 @@
         "fontFamily": "proxima",
         "fontSize": "33px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 33px"
@@ -319,7 +343,8 @@
         "fontFamily": "proximacapsbold",
         "fontSize": "46px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 46px"

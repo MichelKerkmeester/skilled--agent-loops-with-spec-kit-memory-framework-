@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Poly is editorial software: a warm off-white canvas (#f4f4f4), near-black ink for text and UI, and a single ember-orange-to-red gradient reserved for the brand mark. Photography does the heavy atmospheric lifting — full-bleed desk scenes with natural materials and warm directional light replace illustration and decoration. Display type is a humanist serif (Haffer at 450, with liga and ss04 features) pulled tight at -0.02em, paired with Inter for UI. The system feels restrained the way a magazine spread feels restrained: one chromatic moment, hairline borders instead of shadows, 8px radii everywhere, and a column grid that lets the photography breathe.
 
 ## Tokens — Colors
@@ -52,14 +54,14 @@ Poly is editorial software: a warm off-white canvas (#f4f4f4), near-black ink fo
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.24px | `--text-caption` |
-| body-sm | 15px | 1.5 | -0.3px | `--text-body-sm` |
-| subheading | 24px | 1.2 | -0.48px | `--text-subheading` |
-| heading-sm | 30px | 1.1 | -0.6px | `--text-heading-sm` |
-| heading-lg | 45px | 1.1 | -0.9px | `--text-heading-lg` |
-| display | 53px | 1.1 | -1.06px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.24px | `--text-caption` |
+| body-sm | — | — | 15px | 1.5 | -0.3px | `--text-body-sm` |
+| subheading | — | — | 24px | 1.2 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.1 | -0.6px | `--text-heading-sm` |
+| heading-lg | — | — | 45px | 1.1 | -0.9px | `--text-heading-lg` |
+| display | — | — | 53px | 1.1 | -1.06px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

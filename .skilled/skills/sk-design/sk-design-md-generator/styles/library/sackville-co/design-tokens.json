@@ -89,7 +89,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -99,7 +100,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 2.19
+        "lineHeight": 2.19,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -109,7 +111,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -119,7 +122,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -129,7 +133,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -139,7 +144,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 23px"
@@ -149,7 +155,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "25px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 25px"
@@ -159,7 +166,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "25px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 25px"
@@ -169,7 +177,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 26px"
@@ -179,7 +188,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 29px"
@@ -189,7 +199,8 @@
         "fontFamily": "TimesNow SemiLight",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-5 at 29px"
@@ -199,7 +210,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-6 at 29px"
@@ -209,7 +221,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -219,7 +232,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -229,7 +243,8 @@
         "fontFamily": "TimesNow SemiLight",
         "fontSize": "34px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 34px"
@@ -239,7 +254,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "34px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-4 at 34px"
@@ -249,7 +265,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -259,7 +276,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 38px"
@@ -269,7 +287,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 38px"
@@ -279,7 +298,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 38px"
@@ -289,7 +309,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "47px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-5 at 47px"
@@ -299,7 +320,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "50px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 50px"
@@ -309,7 +331,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 60px"
@@ -319,7 +342,8 @@
         "fontFamily": "TimesNow SemiLight",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 60px"
@@ -329,7 +353,8 @@
         "fontFamily": "TimesNow SemiLight",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 60px"
@@ -339,7 +364,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 72px"
@@ -349,7 +375,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "85px",
         "fontWeight": 400,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 85px"
@@ -359,7 +386,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "99px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 99px"
@@ -369,7 +397,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "122px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 122px"
@@ -379,7 +408,8 @@
         "fontFamily": "TimesNow SemiLight",
         "fontSize": "122px",
         "fontWeight": 400,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 122px"
@@ -389,7 +419,8 @@
         "fontFamily": "FoundersGrotesk",
         "fontSize": "130px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-10 at 130px"
@@ -399,7 +430,8 @@
         "fontFamily": "TimesNow SemiLight",
         "fontSize": "130px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-11 at 130px"

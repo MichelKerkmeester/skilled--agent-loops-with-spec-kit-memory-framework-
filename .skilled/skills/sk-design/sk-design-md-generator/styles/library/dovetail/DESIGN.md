@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dovetail reads like a printed editorial spread digitized — warm cream canvases, near-black ink, and a single buttery yellow accent that functions as a mood rather than a brand color. Typography is confidently oversized (72px display headlines) yet tightly tracked, giving the site a literary weight without heaviness. The signature visual device is the pill-shaped capability tag (91px radius), used as a stacking motif on the right rail. Components are flat: filled near-black buttons, ghost text links, and 16px-radius photo cards. Imagery alternates between detailed monochrome editorial illustration and full-color photography, with no shadows, gradients, or decorative effects — separation happens through whitespace and hairline borders.
 
 ## Tokens — Colors
@@ -27,14 +29,14 @@ Dovetail reads like a printed editorial spread digitized — warm cream canvases
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 20px | 28 | 0.14px | `--text-body-sm` |
-| body | 22px | 30 | 0.11px | `--text-body` |
-| subheading | 28px | 36 | — | `--text-subheading` |
-| heading | 32px | 40 | — | `--text-heading` |
-| heading-lg | 48px | 56 | -0.24px | `--text-heading-lg` |
-| display | 72px | 72 | -0.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 20px | 28 | 0.14px | `--text-body-sm` |
+| body | — | — | 22px | 30 | 0.11px | `--text-body` |
+| subheading | — | — | 28px | 36 | — | `--text-subheading` |
+| heading | — | — | 32px | 40 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 56 | -0.24px | `--text-heading-lg` |
+| display | — | — | 72px | 72 | -0.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

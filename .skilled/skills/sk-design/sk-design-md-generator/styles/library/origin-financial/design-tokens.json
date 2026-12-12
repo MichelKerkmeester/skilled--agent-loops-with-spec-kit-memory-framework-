@@ -119,7 +119,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -129,7 +130,8 @@
         "fontFamily": "Suisseintltrial",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 2.18
+        "lineHeight": 2.18,
+        "letterSpacing": "0.182em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 11px"
@@ -139,7 +141,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.182em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 11px"
@@ -149,7 +152,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.021em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -159,7 +163,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.021em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -169,7 +174,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -179,7 +185,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0.021em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -189,7 +196,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -199,7 +207,8 @@
         "fontFamily": "Suisseintl",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.41
+        "lineHeight": 1.41,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -209,7 +218,8 @@
         "fontFamily": "Suisseintl",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 12px"
@@ -219,7 +229,8 @@
         "fontFamily": "Suisseintltrial",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -229,7 +240,8 @@
         "fontFamily": "Suisseintl",
         "fontSize": "14px",
         "fontWeight": 300,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -239,7 +251,8 @@
         "fontFamily": "Suisseintltrial",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -249,7 +262,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.016em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -259,7 +273,8 @@
         "fontFamily": "Suisseintl",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -269,7 +284,8 @@
         "fontFamily": "Suisseintl",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -279,7 +295,8 @@
         "fontFamily": "Suisseintl",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -289,7 +306,8 @@
         "fontFamily": "Suisseintltrial",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -299,7 +317,8 @@
         "fontFamily": "Suisseintl",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -309,7 +328,8 @@
         "fontFamily": "Lyondisplay App",
         "fontSize": "38px",
         "fontWeight": 300,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -319,7 +339,8 @@
         "fontFamily": "Lyondisplay App",
         "fontSize": "80px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 80px"
@@ -329,7 +350,8 @@
         "fontFamily": "Lyondisplay App",
         "fontSize": "80px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 80px"
@@ -339,7 +361,8 @@
         "fontFamily": "Lyondisplay App",
         "fontSize": "96px",
         "fontWeight": 300,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 96px"

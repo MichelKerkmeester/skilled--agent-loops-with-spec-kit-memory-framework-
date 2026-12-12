@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Turso operates in a deep-space developer console aesthetic: near-black canvas with subtle teal undertones, a single vivid mint accent that acts as the system's 'powered on' signal, and a secondary electric magenta for beta/experimental framing. The interface stays quiet and typographic — white text on dark surfaces carries the content — while color appears only as functional punctuation for headings, badges, primary actions, and the thin colored borders that define product cards. Components feel light and terminal-like: pill buttons, thin outlined cards with a one-pixel gradient edge, monospace-flecked code snippets, and flat surfaces without drop-shadow elevation. The result reads as an infrastructure product designed by people who think in terminals — restrained, confident, and unmistakably dark.
 
 ## Tokens — Colors
@@ -35,17 +37,17 @@ Turso operates in a deep-space developer console aesthetic: near-black canvas wi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.3px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.35px | `--text-body-sm` |
-| body | 16px | 1.6 | -0.4px | `--text-body` |
-| body-lg | 18px | 1.78 | -0.45px | `--text-body-lg` |
-| subheading | 24px | 1.33 | -0.6px | `--text-subheading` |
-| heading-sm | 30px | 1.2 | -0.75px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.9px | `--text-heading` |
-| heading-lg | 48px | 1.11 | -1.2px | `--text-heading-lg` |
-| display | 72px | 1 | -1.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | -0.4px | `--text-body` |
+| body-lg | — | — | 18px | 1.78 | -0.45px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.33 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | -0.75px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.9px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.11 | -1.2px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -1.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

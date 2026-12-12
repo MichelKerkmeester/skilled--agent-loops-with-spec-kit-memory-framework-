@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Spacelab is a Swiss-editorial architecture studio site built on near-total monochrome restraint: one typeface, one chromatic accent, and almost no surface decoration. The page behaves like a printed monograph — white canvas, oversized architectural photography, and a left-rail index navigation that recalls a museum catalogue sidebar. Type carries the entire voice: HelveticaNeue at weight 400 with line-heights compressed to 1.0–1.2 sits closer to the baseline than typical web type, making every paragraph feel set rather than typed. The single muted violet-slate (#495472) appears only on filled buttons and a rare card surface, functioning as a quiet navigational signal rather than a brand statement. Components are reduced to their skeleton: hairline borders, 4px corners, no shadows, no gradients — every element earns its weight by occupying negative space rather than filling it.
 
 ## Tokens — Colors
@@ -35,14 +37,14 @@ Spacelab is a Swiss-editorial architecture studio site built on near-total monoc
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 15px | 1.2 | 0.165px | `--text-caption` |
-| body | 17px | 1.2 | 0.187px | `--text-body` |
-| subheading | 19px | 1.15 | 0.209px | `--text-subheading` |
-| heading-sm | 21px | 1.15 | 0.231px | `--text-heading-sm` |
-| heading | 30px | 1.1 | 0.33px | `--text-heading` |
-| display | 62px | 1 | 0.682px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 15px | 1.2 | 0.165px | `--text-caption` |
+| body | — | — | 17px | 1.2 | 0.187px | `--text-body` |
+| subheading | — | — | 19px | 1.15 | 0.209px | `--text-subheading` |
+| heading-sm | — | — | 21px | 1.15 | 0.231px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.1 | 0.33px | `--text-heading` |
+| display | — | — | 62px | 1 | 0.682px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

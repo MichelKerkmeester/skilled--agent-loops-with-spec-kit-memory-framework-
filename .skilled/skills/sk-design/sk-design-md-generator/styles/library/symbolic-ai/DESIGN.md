@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Symbolic.ai reads like a printed broadsheet reimagined as software: a warm cream canvas (#fdfcf5) with pure black ink type, soft tan shadows instead of cool gray, and a mix of editorial serif headlines (Suisse Works) with a humanist sans (Open Runde) for body and UI. The interface never feels clinical — cards float gently on the cream paper, shadows carry a warm khaki tint (#d5d0b8) that makes even simple elevations feel printed rather than digital. Color is rationed: black handles all primary actions and borders, a deep teal signals verified/correct product states, and a single vivid violet marks AI thinking in progress. Red appears only as a stamp accent. The system trusts whitespace and typography weight to create hierarchy more than color or heavy elevation.
 
 ## Tokens — Colors
@@ -74,15 +76,15 @@ Symbolic.ai reads like a printed broadsheet reimagined as software: a warm cream
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.71 | — | `--text-body-sm` |
-| body | 16px | 1.63 | — | `--text-body` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading-sm | 28px | 1.31 | — | `--text-heading-sm` |
-| heading | 36px | 1.31 | — | `--text-heading` |
-| display | 58px | 1.5 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.71 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.63 | — | `--text-body` |
+| subheading | — | — | 20px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.31 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.31 | — | `--text-heading` |
+| display | — | — | 58px | 1.5 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -321,6 +323,7 @@ Every elevation in the interface uses a warm khaki base (rgba(213, 208, 184, ...
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.71;
   --text-body: 16px;
@@ -432,6 +435,7 @@ Every elevation in the interface uses a warm khaki base (rgba(213, 208, 184, ...
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.71;
   --text-body: 16px;

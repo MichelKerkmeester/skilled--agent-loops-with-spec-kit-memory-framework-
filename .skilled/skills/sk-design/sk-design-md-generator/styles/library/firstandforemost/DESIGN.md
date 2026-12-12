@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 First+Foremost is a monochrome canvas charged by a single vivid orange — a design system that treats one color as a loudhailer rather than a decoration. The aesthetic is editorial and protest-poster: vast white paper, giant thin sans-serif type that bleeds past the viewport, botanical line-art illustrations in the same orange, and pill-shaped controls with 80px radii. Layout is centered and breathing; content sections are either full-white statements or full-orange broadcasts with no middle ground. Photography is limited to circular black-and-white portrait crops on the orange field. The rhythm alternates between silence (white space, thin weight) and shouting (200px display, solid orange band).
 
 ## Tokens — Colors
@@ -27,15 +29,15 @@ First+Foremost is a monochrome canvas charged by a single vivid orange — a des
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.45 | — | `--text-body` |
-| body-lg | 22px | 1.4 | — | `--text-body-lg` |
-| subheading | 26px | 1.36 | — | `--text-subheading` |
-| heading-sm | 36px | 1.2 | — | `--text-heading-sm` |
-| heading | 58px | 1.2 | — | `--text-heading` |
-| heading-lg | 80px | 1 | — | `--text-heading-lg` |
-| display | 200px | 0.8 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.45 | — | `--text-body` |
+| body-lg | — | — | 22px | 1.4 | — | `--text-body-lg` |
+| subheading | — | — | 26px | 1.36 | — | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 58px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 80px | 1 | — | `--text-heading-lg` |
+| display | — | — | 200px | 0.8 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

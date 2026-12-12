@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"noir gallery at midnight"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/3df81f9a-63f9-4f37-be6d-c111770c5e66.jpg)
 - **Style UUID:** `50833119-cb36-4b75-b0cc-be48afea050a`
-- **Captured:** 2026-07-18T08:36:28.400Z
+- **Captured:** 2026-12-12T09:05:55.373Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `krea-canonical.json`

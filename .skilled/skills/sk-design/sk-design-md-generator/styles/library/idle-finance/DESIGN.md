@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Idle Finance uses a deep-ocean DeFi terminal language: near-black navy canvas with a single electric cyan accent that glows against the dark like a depth signal. The page behaves like a trading interface — dense, data-forward, atmospheric — with radial blue gradients creating a sense of horizon light emanating from behind content. Typography is the workhorse: Open Sans at heavy weights, with the hero statement split by a cyan highlight to break the headline into a branded mantra. Cards are nearly flat with hairline borders (no shadows, no elevation tricks), and the only chrome is a 1px border. Components are compact and utilitarian: pill-shaped action buttons, chip-style chain badges with extreme 80px radii, tab navigation that looks like an exchange filter bar.
 
 ## Tokens — Colors
@@ -44,17 +46,17 @@ Idle Finance uses a deep-ocean DeFi terminal language: near-black navy canvas wi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.43px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.5px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.58px | `--text-body` |
-| body-lg | 18px | 1.57 | -0.65px | `--text-body-lg` |
-| subheading | 22px | 1.36 | -0.79px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | -1.01px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -1.3px | `--text-heading` |
-| heading-lg | 56px | 1.2 | -2.02px | `--text-heading-lg` |
-| display | 100px | 1 | -3.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.43px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.5px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.58px | `--text-body` |
+| body-lg | — | — | 18px | 1.57 | -0.65px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.36 | -0.79px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | -1.01px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -1.3px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.2 | -2.02px | `--text-heading-lg` |
+| display | — | — | 100px | 1 | -3.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

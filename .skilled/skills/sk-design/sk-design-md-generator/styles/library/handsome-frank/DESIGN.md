@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Handsome Frank operates as a curator's atelier for contemporary illustration: full-bleed illustrated hero scenes give way to warm paper-toned canvases where artist work is presented with museum-label restraint. The system is defined by a single dominant deep indigo (#160572) that anchors navigation, headlines, and the closing footer bar, surrounded by hairline black borders that act like gallery frame edges. Typography is a two-voice conversation — a tight-tracked editorial serif (Millik) for hero/display headlines and a quiet grotesque (Klarheit) for everything structural. Color is deployed as curated punctuation: the hero illustration carries the chromatic spectrum, while the rest of the page stays achromatic with isolated bursts of vivid red, teal, orange, and yellow acting as spotlight accents on links, tags, and project cards.
 
 ## Tokens — Colors
@@ -54,15 +56,15 @@ Handsome Frank operates as a curator's atelier for contemporary illustration: fu
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.36 | — | `--text-body-sm` |
-| body | 16px | 1.36 | — | `--text-body` |
-| subheading | 22px | 1.28 | — | `--text-subheading` |
-| heading | 32px | 1.1 | — | `--text-heading` |
-| heading-lg | 54px | 1 | — | `--text-heading-lg` |
-| display | 88px | 0.95 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.36 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.36 | — | `--text-body` |
+| subheading | — | — | 22px | 1.28 | — | `--text-subheading` |
+| heading | — | — | 32px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 54px | 1 | — | `--text-heading-lg` |
+| display | — | — | 88px | 0.95 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Slack's design language balances a near-white canvas with concentrated pools of aubergine purple — the brand color appears sparingly as CTA fills, dark hero sections, and gradient text highlights while the majority of the page stays airy and monochrome. Type is split into two voices: a geometric display face (Avant-Garde) for oversized headlines at 64-96px, and a humanist sans (Sans) for everything else, keeping body copy at a comfortable 16px. Sections alternate between flat white, faintly lilac washes (#f9f0ff), and fully inverted purple bands, with 16px-radius cards floating over a very subtle 32px ambient shadow. The interface stays quiet so product UI screenshots — rendered in authentic Slack brand chrome — can carry the visual weight.
 
 ## Tokens — Colors
@@ -50,17 +52,17 @@ Slack's design language balances a near-white canvas with concentrated pools of 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 12px | 1.5 | 0.68px | `--text-eyebrow` |
-| caption | 14px | 1.56 | -0.03px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.16px | `--text-body-sm` |
-| body | 18px | 1.56 | -0.22px | `--text-body` |
-| subheading | 32px | 1.25 | -0.26px | `--text-subheading` |
-| heading-sm | 50px | 1 | -0.6px | `--text-heading-sm` |
-| heading | 64px | 1.12 | -0.77px | `--text-heading` |
-| heading-lg | 76px | 1.2 | -0.91px | `--text-heading-lg` |
-| display | 96px | 1.08 | -1.15px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 12px | 1.5 | 0.68px | `--text-eyebrow` |
+| caption | — | — | 14px | 1.56 | -0.03px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.16px | `--text-body-sm` |
+| body | — | — | 18px | 1.56 | -0.22px | `--text-body` |
+| subheading | — | — | 32px | 1.25 | -0.26px | `--text-subheading` |
+| heading-sm | — | — | 50px | 1 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 64px | 1.12 | -0.77px | `--text-heading` |
+| heading-lg | — | — | 76px | 1.2 | -0.91px | `--text-heading-lg` |
+| display | — | — | 96px | 1.08 | -1.15px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

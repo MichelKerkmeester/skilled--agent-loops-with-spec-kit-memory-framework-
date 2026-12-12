@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sandclock is a DeFi yield terminal dressed in matte black: near-zero chrome, one vivid mint-green signal color, and typography that does all the work. The interface reads like a Bloomberg terminal reimagined for DeFi — dark canvas (#0a0a0a), hairline graphite borders (#222222), flat surfaces with no decorative elevation, and Inter for utility text paired with a custom Aeonik display face for the rare 72px headline. Green (#3fe280) appears as functional punctuation only: active nav underline, primary CTAs, and accent borders on live stat cards. Every other surface stays achromatic so the green reads as a live signal, not decoration. Components feel like a trading dashboard — compact, information-dense in numbers, but breathing with generous section gaps. No gradients, no drop shadows beyond a single subtle button lift, no colorful illustration chrome. Trust is communicated through restraint: the design says 'your money is here' by staying quiet.
 
 ## Tokens — Colors
@@ -43,14 +45,14 @@ Sandclock is a DeFi yield terminal dressed in matte black: near-zero chrome, one
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | 0.7px | `--text-caption` |
-| body | 16px | 1.5 | 0.8px | `--text-body` |
-| subheading | 20px | 1.4 | 1px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | 1.2px | `--text-heading-sm` |
-| heading | 36px | 1.11 | 1.8px | `--text-heading` |
-| display | 72px | 1 | -1.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0.7px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.8px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 1px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | 1.2px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.11 | 1.8px | `--text-heading` |
+| display | — | — | 72px | 1 | -1.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

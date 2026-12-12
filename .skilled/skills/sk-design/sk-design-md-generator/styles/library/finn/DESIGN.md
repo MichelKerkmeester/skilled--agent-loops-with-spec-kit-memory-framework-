@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Finn is a warm, approachable pet wellness brand that feels like a friendly neighborhood vet clinic: cozy without being clinical. The interface rests on a white canvas with generous breathing room, anchored by a deep warm-brown #321004 used for nearly all type — unusual for modern e-commerce, where near-black dominates — and one decisive navy-violet #161345 that powers every button, dark section, and brand mark. Sections alternate between white card surfaces and full-bleed color washes (blush pink, sky blue, teal) that match the product flavor, giving each product line its own atmospheric room without diluting the brand voice. Typography pairs a humanist geometric (Larsseit) for body and UI with an extra-condensed display face (Athletics) for big headlines, the latter carrying wide tracking that gives the page editorial confidence. Components feel light and friendly: pill-shaped buttons at 60px radius, 20px-rounded cards with no visible borders, thin 1px gray hairlines, and almost no shadow — the system trusts color blocks and whitespace to separate layers rather than elevation.
 
 ## Tokens — Colors
@@ -48,18 +50,18 @@ Finn is a warm, approachable pet wellness brand that feels like a friendly neigh
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.4 | 3.9px | `--text-caption` |
-| body | 15px | 1.67 | 0.38px | `--text-body` |
-| body-lg | 18px | 1.6 | 0.63px | `--text-body-lg` |
-| heading-sm | 24px | 1.25 | 1.54px | `--text-heading-sm` |
-| heading | 26px | 1.25 | 1.65px | `--text-heading` |
-| heading-lg | 30px | 1.1 | 2.13px | `--text-heading-lg` |
-| display | 36px | 1.17 | 2.57px | `--text-display` |
-| display-lg | 64px | 1.04 | 3.2px | `--text-display-lg` |
-| display-xl | 96px | 0.72 | 9.6px | `--text-display-xl` |
-| display-2xl | 133px | 0.72 | 13.3px | `--text-display-2xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.4 | 3.9px | `--text-caption` |
+| body | — | — | 15px | 1.67 | 0.38px | `--text-body` |
+| body-lg | — | — | 18px | 1.6 | 0.63px | `--text-body-lg` |
+| heading-sm | — | — | 24px | 1.25 | 1.54px | `--text-heading-sm` |
+| heading | — | — | 26px | 1.25 | 1.65px | `--text-heading` |
+| heading-lg | — | — | 30px | 1.1 | 2.13px | `--text-heading-lg` |
+| display | — | — | 36px | 1.17 | 2.57px | `--text-display` |
+| display-lg | — | — | 64px | 1.04 | 3.2px | `--text-display-lg` |
+| display-xl | — | — | 96px | 0.72 | 9.6px | `--text-display-xl` |
+| display-2xl | — | — | 133px | 0.72 | 13.3px | `--text-display-2xl` |
 
 ## Tokens — Spacing & Shapes
 

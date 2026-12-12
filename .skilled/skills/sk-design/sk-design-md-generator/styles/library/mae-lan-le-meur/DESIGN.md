@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Maëlan Le Meur is an editorial portfolio rendered in the voice of a printed art book: a warm parchment canvas (#eee9cc) carrying the entire interface, with deep tobacco and near-black blocks used as chapter dividers rather than chrome. Typography is a single weight — PP Neue Montreal 400 — stretched across an extreme scale that goes from 15px captions to 317px display words, creating hierarchy through size and whitespace alone rather than weight shifts or color emphasis. There are no buttons, no cards with shadows, no rounded containers in the conventional sense; the only radius that exists in the system is 40px, applied to link affordances. Every surface is a full-bleed band, every section is a typographic statement, and the whole composition reads like a gallery wall — confident, quiet, and unhurried.
 
 ## Tokens — Colors
@@ -26,15 +28,15 @@ Maëlan Le Meur is an editorial portfolio rendered in the voice of a printed art
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 15px | 1.5 | — | `--text-caption` |
-| body | 26px | 1.2 | — | `--text-body` |
-| subheading | 30px | 1.2 | — | `--text-subheading` |
-| heading-sm | 58px | 0.95 | — | `--text-heading-sm` |
-| heading | 115px | 0.95 | — | `--text-heading` |
-| heading-lg | 225px | 0.95 | — | `--text-heading-lg` |
-| display | 317px | 0.95 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 15px | 1.5 | — | `--text-caption` |
+| body | — | — | 26px | 1.2 | — | `--text-body` |
+| subheading | — | — | 30px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 58px | 0.95 | — | `--text-heading-sm` |
+| heading | — | — | 115px | 0.95 | — | `--text-heading` |
+| heading-lg | — | — | 225px | 0.95 | — | `--text-heading-lg` |
+| display | — | — | 317px | 0.95 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

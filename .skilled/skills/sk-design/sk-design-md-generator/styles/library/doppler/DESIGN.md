@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Doppler operates as a dark-mode security console: a near-black violet-tinted canvas (#1c1624) with whisper-thin light borders, one vivid green that signals 'go', and one lavender violet that carries brand voice in headlines and highlights. The interface feels like a vault UI — dense product surfaces, glass-blur header, 20px rounded cards floating on a midnight field. Typography is a single custom geometric sans (Doppler Repro) that tightens aggressively at large sizes (-0.02em) for a compressed, engineered feel. Color is rationed: green appears only where action is requested, violet only where brand voice is needed, everything else is monochrome. The hero headline uses a multi-stop violet gradient to create a single moment of chromatic warmth before the page settles back into its dark security posture.
 
 ## Tokens — Colors
@@ -34,17 +36,17 @@ Doppler operates as a dark-mode security console: a near-black violet-tinted can
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.36px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.4 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.24px | `--text-heading-sm` |
-| heading | 32px | 1.15 | -0.32px | `--text-heading` |
-| heading-lg | 48px | 1.05 | -0.96px | `--text-heading-lg` |
-| display | 64px | 1.05 | -1.28px | `--text-display` |
-| display-xl | 96px | 1 | -1.92px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.36px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.15 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.05 | -0.96px | `--text-heading-lg` |
+| display | — | — | 64px | 1.05 | -1.28px | `--text-display` |
+| display-xl | — | — | 96px | 1 | -1.92px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -247,8 +249,10 @@ The system uses exactly two chromatic colors with strict role separation: #b997f
   --tracking-caption: 0.36px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.18px;
@@ -340,8 +344,10 @@ The system uses exactly two chromatic colors with strict role separation: #b997f
   --tracking-caption: 0.36px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.18px;

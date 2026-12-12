@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Foundry is a type foundry presented as a dark workbench where the products are also the interface. A near-black canvas (#121212) hosts sharp-cornered UI chrome built almost entirely from monospaced text and hairline borders, giving the whole site the feel of a developer's terminal crossed with a gallery wall. The only chromatic voice is a vivid orange (#ff4d00) used as a structural accent on the logo, outlined action borders, and selective highlights — never as a filled button background, which keeps the accent feeling like a warning lamp or marker stroke rather than a brand paint job. Every screen is a specimen: massive custom display faces (90–234px) dominate the viewport, the UI recedes around them, and even sidebar items are styled as labeled tags. Compact spacing, near-zero radii (2.8px), and uppercase monospace metadata reinforce a precise, industrial, no-decoration sensibility — decoration lives entirely inside the typefaces themselves.
 
 ## Tokens — Colors
@@ -120,13 +122,13 @@ Foundry is a type foundry presented as a dark workbench where the products are a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.04px | `--text-caption` |
-| body-sm | 14px | 1.29 | -0.02px | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.32 | — | `--text-subheading` |
-| display | 120px | 0.95 | 0.01px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.04px | `--text-caption` |
+| body-sm | — | — | 14px | 1.29 | -0.02px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.32 | 0px | `--text-subheading` |
+| display | — | — | 120px | 0.95 | 0.01px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -323,8 +325,10 @@ Every display face in the catalog (Basement Grotesque, Bunker, Curia, Adhesion, 
   --tracking-body-sm: -0.02px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.32;
+  --tracking-subheading: 0px;
   --text-display: 120px;
   --leading-display: 0.95;
   --tracking-display: 0.01px;
@@ -401,8 +405,10 @@ Every display face in the catalog (Basement Grotesque, Bunker, Curia, Adhesion, 
   --tracking-body-sm: -0.02px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.32;
+  --tracking-subheading: 0px;
   --text-display: 120px;
   --leading-display: 0.95;
   --tracking-display: 0.01px;

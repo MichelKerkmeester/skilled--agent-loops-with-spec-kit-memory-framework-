@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 DrawHistory presents a muted editorial language: warm parchment canvas framed by charcoal display panels, like an exhibition catalog spread open on a gallery table. The system is overwhelmingly achromatic — near-black, warm off-white, and a dusty olive-charcoal — with a single saffron dot used as the only chromatic punctuation. Typography carries the entire personality: Eloquia Text at weight 300 in uppercase, aggressively tracked negative, creates the hushed, architectural tone of a museum wall label. Components are flat, borderless except for hairline outlines on ghost controls, and rely on surface-tone shifts rather than shadows to establish hierarchy. Density is spacious; whitespace does the structural work that borders and elevation do in more conventional systems.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@ DrawHistory presents a muted editorial language: warm parchment canvas framed by
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | -0.13px | `--text-caption` |
-| body | 16px | 1.5 | -0.29px | `--text-body` |
-| subheading | 20px | 1.4 | -0.5px | `--text-subheading` |
-| heading-sm | 22px | 1.4 | -0.55px | `--text-heading-sm` |
-| heading | 36px | 1.13 | -1.08px | `--text-heading` |
-| heading-lg | 44px | 1.1 | -1.32px | `--text-heading-lg` |
-| display | 100px | 0.95 | -5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | -0.13px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.29px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.5px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.4 | -0.55px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.13 | -1.08px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.1 | -1.32px | `--text-heading-lg` |
+| display | — | — | 100px | 0.95 | -5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

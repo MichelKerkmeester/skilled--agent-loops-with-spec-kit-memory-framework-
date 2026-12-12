@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Podcorn Creator Lab uses a warm editorial-creative language: a peach-cream canvas (#fff4f2) beneath pure white card surfaces, deep indigo (#090335) ink for nearly all typography, and a single coral (#fc736c) accent reserved exclusively for the primary call-to-action. The signature contrast is serif Georgia headings against geometric Gilroy body text — an editorial pairing that says 'crafted content platform' rather than 'SaaS dashboard'. Illustrations are hand-drawn, one-stroke linework with flat coral and navy fills, placed inside thin rectangular frames on the cream canvas. Everything sits generous and airy; borders are hairline-thin, corners are gently rounded but not pill-shaped, and elevation is achieved through whitespace and surface shifts rather than drop shadows.
 
 ## Tokens — Colors
@@ -39,16 +41,16 @@ Podcorn Creator Lab uses a warm editorial-creative language: a peach-cream canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.57 | -0.187px | `--text-caption` |
-| body | 16px | 1.7 | -0.187px | `--text-body` |
-| subheading | 18px | 1.88 | -0.187px | `--text-subheading` |
-| body-lg | 20px | 1.67 | -0.187px | `--text-body-lg` |
-| nav-label | 22px | 1.13 | -0.187px | `--text-nav-label` |
-| heading-sm | 25px | 1.2 | -0.187px | `--text-heading-sm` |
-| heading | 27px | 1.44 | — | `--text-heading` |
-| display | 40px | 1.44 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.57 | -0.187px | `--text-caption` |
+| body | — | — | 16px | 1.7 | -0.187px | `--text-body` |
+| subheading | — | — | 18px | 1.88 | -0.187px | `--text-subheading` |
+| body-lg | — | — | 20px | 1.67 | -0.187px | `--text-body-lg` |
+| nav-label | — | — | 22px | 1.13 | -0.187px | `--text-nav-label` |
+| heading-sm | — | — | 25px | 1.2 | -0.187px | `--text-heading-sm` |
+| heading | — | — | 27px | 1.44 | 0px | `--text-heading` |
+| display | — | — | 40px | 1.44 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -251,8 +253,10 @@ Max-width 1200px centered, generous outer padding of ~80px on desktop. Page is a
   --tracking-heading-sm: -0.187px;
   --text-heading: 27px;
   --leading-heading: 1.44;
+  --tracking-heading: 0px;
   --text-display: 40px;
   --leading-display: 1.44;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -334,8 +338,10 @@ Max-width 1200px centered, generous outer padding of ~80px on desktop. Page is a
   --tracking-heading-sm: -0.187px;
   --text-heading: 27px;
   --leading-heading: 1.44;
+  --tracking-heading: 0px;
   --text-display: 40px;
   --leading-display: 1.44;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

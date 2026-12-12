@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fourmula is an editorial product-photography studio rendered in code: vast white pages, near-black display type at extreme sizes, and a single disciplined orange accent that reads like editorial highlight pen rather than brand chrome. The system is almost monochromatic — three near-grays carry the entire interface, and color appears only as semantic punctuation inside headlines and gradients. Surfaces are flat and borderless, relying on hairline gray dividers and generous whitespace to separate regions instead of shadow or elevation. Typography is the dominant design move: SF Pro Display at weights 400–500, tracked tight at large sizes, producing headlines that feel like magazine cover titles rather than SaaS hero copy. Components are quiet and minimal — a thin outlined button, a small tag badge, flat cards with generous padding, and a single rounded image corner. The result is a site that treats its product imagery as the spectacle while the chrome recedes.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ Fourmula is an editorial product-photography studio rendered in code: vast white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.25 | — | `--text-caption` |
-| body | 15px | 1.5 | -0.135px | `--text-body` |
-| body-lg | 17px | 1.5 | -0.153px | `--text-body-lg` |
-| subheading | 20px | 1.2 | -0.2px | `--text-subheading` |
-| heading-sm | 27px | 1.15 | -0.351px | `--text-heading-sm` |
-| heading | 43px | 1.05 | -0.645px | `--text-heading` |
-| heading-lg | 53px | 1 | -1.06px | `--text-heading-lg` |
-| display | 100px | 0.94 | -3.1px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.25 | 0px | `--text-caption` |
+| body | — | — | 15px | 1.5 | -0.135px | `--text-body` |
+| body-lg | — | — | 17px | 1.5 | -0.153px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.2 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 27px | 1.15 | -0.351px | `--text-heading-sm` |
+| heading | — | — | 43px | 1.05 | -0.645px | `--text-heading` |
+| heading-lg | — | — | 53px | 1 | -1.06px | `--text-heading-lg` |
+| display | — | — | 100px | 0.94 | -3.1px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -257,6 +259,7 @@ Gradients are reserved for accent strokes and small decorative elements, never f
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.25;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.5;
   --tracking-body: -0.135px;
@@ -346,6 +349,7 @@ Gradients are reserved for accent strokes and small decorative elements, never f
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.25;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.5;
   --tracking-body: -0.135px;

@@ -39,7 +39,8 @@
         "fontFamily": "TWK Lausanne",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -49,7 +50,8 @@
         "fontFamily": "TWK Lausanne",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -59,7 +61,8 @@
         "fontFamily": "TWK Lausanne",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -69,7 +72,8 @@
         "fontFamily": "TWK Lausanne",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -79,7 +83,8 @@
         "fontFamily": "TWK Lausanne",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -89,7 +94,8 @@
         "fontFamily": "TWK Lausanne",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -99,7 +105,8 @@
         "fontFamily": "TWK Lausanne",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -109,7 +116,8 @@
         "fontFamily": "TWK Lausanne",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -119,7 +127,8 @@
         "fontFamily": "TWK Lausanne",
         "fontSize": "120px",
         "fontWeight": 300,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 120px"

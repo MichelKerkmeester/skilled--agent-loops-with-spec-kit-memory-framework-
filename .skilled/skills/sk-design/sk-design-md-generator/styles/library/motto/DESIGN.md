@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Motto® speaks in pure typographic voice: a light gray canvas, no chromatic accents, no shadows, and no decorative graphics — only two typefaces, generous whitespace, and the confidence to let a 154px headline carry an entire screen. Weight 500 is used everywhere; nothing is bold, nothing is light, so hierarchy comes from size, tracking, and whitespace rather than visual weight. Interaction is reduced to underlined text and pill-shaped controls (9999px radius), and the ® mark and asterisk-burst function as the only brand motifs. The result is a site that reads like an editorial spread rather than a product page — monochrome, declarative, and structurally disciplined.
 
 ## Tokens — Colors
@@ -40,17 +42,17 @@ Motto® speaks in pure typographic voice: a light gray canvas, no chromatic acce
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.4 | — | `--text-caption` |
-| body-lg | 18px | 1.6 | — | `--text-body-lg` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading-sm | 25px | 1.3 | — | `--text-heading-sm` |
-| heading | 34px | 1.26 | — | `--text-heading` |
-| heading-lg | 48px | 1.14 | — | `--text-heading-lg` |
-| display-sm | 61px | 1.1 | — | `--text-display-sm` |
-| display | 99px | 1 | — | `--text-display` |
-| display-lg | 154px | 1 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.4 | — | `--text-caption` |
+| body-lg | — | — | 18px | 1.6 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 34px | 1.26 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.14 | — | `--text-heading-lg` |
+| display-sm | — | — | 61px | 1.1 | — | `--text-display-sm` |
+| display | — | — | 99px | 1 | — | `--text-display` |
+| display-lg | — | — | 154px | 1 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

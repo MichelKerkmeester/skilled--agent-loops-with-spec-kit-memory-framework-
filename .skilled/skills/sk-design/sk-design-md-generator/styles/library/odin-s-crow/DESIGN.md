@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Odin's Crow operates as a typographic broadsheet — a Swiss editorial design language where type, rules, and negative space do all the work. The palette is almost entirely warm bone-and-ink: a single near-black text color sits on warm parchment surfaces, separated not by cards or shadows but by full-bleed horizontal rules in stone gray. Scale is weaponized: a 10px wordmark in the top corner exists in the same composition as 190px display headlines that deliberately bleed off the right edge. Section organization uses a numbered system (1.1, 1.2…) paired with short labels, mimicking manuscript chapters. There are no buttons, no gradients, no shadows, no imagery — the design system is purely typographic and structural, trusting the geometry of the page to carry the entire visual identity.
 
 ## Tokens — Colors
@@ -30,17 +32,17 @@ Odin's Crow operates as a typographic broadsheet — a Swiss editorial design la
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 2 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 20px | 1.5 | -0.5px | `--text-body-lg` |
-| subheading | 27px | 1.4 | -0.675px | `--text-subheading` |
-| heading-sm | 34px | 1.25 | -1.36px | `--text-heading-sm` |
-| heading | 36px | 1.25 | -1.44px | `--text-heading` |
-| heading-lg | 42px | 1.11 | -1.68px | `--text-heading-lg` |
-| display | 60px | 1.08 | -2.82px | `--text-display` |
-| display-mega | 190px | 1 | -9.5px | `--text-display-mega` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 2 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 20px | 1.5 | -0.5px | `--text-body-lg` |
+| subheading | — | — | 27px | 1.4 | -0.675px | `--text-subheading` |
+| heading-sm | — | — | 34px | 1.25 | -1.36px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.25 | -1.44px | `--text-heading` |
+| heading-lg | — | — | 42px | 1.11 | -1.68px | `--text-heading-lg` |
+| display | — | — | 60px | 1.08 | -2.82px | `--text-display` |
+| display-mega | — | — | 190px | 1 | -9.5px | `--text-display-mega` |
 
 ## Tokens — Spacing & Shapes
 
@@ -229,8 +231,10 @@ Full-bleed edge-to-edge layout with no max-width container and no centered colum
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 20px;
   --leading-body-lg: 1.5;
   --tracking-body-lg: -0.5px;
@@ -310,8 +314,10 @@ Full-bleed edge-to-edge layout with no max-width container and no centered colum
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 20px;
   --leading-body-lg: 1.5;
   --tracking-body-lg: -0.5px;

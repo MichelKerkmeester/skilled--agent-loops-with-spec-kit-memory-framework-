@@ -3,7 +3,7 @@
   "uuid": "f1a2100a-7cda-4787-b8af-5c5edcfcdff0",
   "name": "Somos incansáveis pra você não precisar ser | Nubank",
   "northStar": "Violet signal on white marble — one vivid accent on luminous off-white, all surfaces curved into soft pills.",
-  "capturedAt": "2026-07-18T07:59:56.642Z",
+  "capturedAt": "2026-12-12T08:34:04.691Z",
   "meta": {
     "url": "https://nubank.com.br",
     "siteName": "Somos incansáveis pra você não precisar ser | Nubank",
@@ -283,7 +283,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$2a"
+        "content": "$30"
       },
       {
         "title": "Type System Philosophy",
@@ -1170,5 +1170,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/b6699c3c-14ff-40dd-9978-800ed0921812.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/9ab5f5f5-6779-49eb-92ca-68f433188aab.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/f1a2100a-7cda-4787-b8af-5c5edcfcdff0#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Somos incansáveis pra você não precisar ser | Nubank design system\",\"item\":\"https://styles.refero.design/style/f1a2100a-7cda-4787-b8af-5c5edcfcdff0\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/f1a2100a-7cda-4787-b8af-5c5edcfcdff0#style-reference\",\"name\":\"Somos incansáveis pra você não precisar ser | Nubank design system reference\",\"headline\":\"Somos incansáveis pra você não design system | Refero Styles\",\"description\":\"Explore Somos incansáveis pra você não precisar ser | Nubank's mixed Fintech design system: Nubank Violet #820ad1, Deep Iris #290b4d colors, Graphik...\",\"url\":\"https://styles.refero.design/style/f1a2100a-7cda-4787-b8af-5c5edcfcdff0\",\"mainEntityOfPage\":\"https://styles.refero.design/style/f1a2100a-7cda-4787-b8af-5c5edcfcdff0\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Somos incansáveis pra você não precisar ser | Nubank\",\"url\":\"https://nubank.com.br\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/f1a2100a-7cda-4787-b8af-5c5edcfcdff0#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/9ab5f5f5-6779-49eb-92ca-68f433188aab.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/9ab5f5f5-6779-49eb-92ca-68f433188aab.jpg\",\"caption\":\"Screenshot of Somos incansáveis pra você não precisar ser | Nubank\"},\"image\":\"https://images.refero.design/styles/refero.design/image/9ab5f5f5-6779-49eb-92ca-68f433188aab.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Somos incansáveis pra você não precisar ser | Nubank design system\",\"Somos incansáveis pra você não precisar ser | Nubank website design\",\"Somos incansáveis pra você não precisar ser | Nubank colors\",\"Somos incansáveis pra você não precisar ser | Nubank typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Fintech design system\",\"Nubank Violet\",\"Deep Iris\",\"Dusty Violet\",\"Ink\",\"Graphik\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Somos incansáveis pra você não precisar ser | Nubank design system\"},{\"@type\":\"Thing\",\"name\":\"Somos incansáveis pra você não precisar ser | Nubank website design\"},{\"@type\":\"Thing\",\"name\":\"Somos incansáveis pra você não precisar ser | Nubank colors\"},{\"@type\":\"Thing\",\"name\":\"Somos incansáveis pra você não precisar ser | Nubank typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Fintech design system\"}],\"datePublished\":\"2026-03-26T14:38:22.000Z\",\"dateModified\":\"2026-03-26T14:38:22.000Z\"}]}"
+  "agentPromptGuide": null
 }

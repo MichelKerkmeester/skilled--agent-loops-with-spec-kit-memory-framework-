@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Aboard is a light, airy people-ops workspace that lives on a near-white canvas with a single vivid blue doing the work of a brand color and a palette of five pastel card surfaces doing the work of warmth. Typography leans on system-ui at compressed tracking: very large, very tight headlines (64px at -0.64px) sit above a neutral gray body, so the page reads confident and editorial rather than marketing-loud. Components are soft and rounded — 24px card radius, 99px pill buttons, 10px on small elements — and elevation is replaced by pastel color washes instead of shadows, which keeps the interface feeling like paper stationery rather than glass. Decorative emoji inlined into copy and pastel product-mockup cards give the brand a playful, almost notebook-like personality.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Aboard is a light, airy people-ops workspace that lives on a near-white canvas w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 15px | 1.5 | -0.08px | `--text-body-sm` |
-| subheading | 18px | 1.5 | -0.09px | `--text-subheading` |
-| subheading-lg | 20px | 1.4 | -0.1px | `--text-subheading-lg` |
-| heading | 24px | 1.3 | -0.14px | `--text-heading` |
-| heading-lg | 44px | 1.1 | -0.26px | `--text-heading-lg` |
-| display | 56px | 1.05 | -0.5px | `--text-display` |
-| display-xl | 64px | 1 | -0.64px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 15px | 1.5 | -0.08px | `--text-body-sm` |
+| subheading | — | — | 18px | 1.5 | -0.09px | `--text-subheading` |
+| subheading-lg | — | — | 20px | 1.4 | -0.1px | `--text-subheading-lg` |
+| heading | — | — | 24px | 1.3 | -0.14px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.1 | -0.26px | `--text-heading-lg` |
+| display | — | — | 56px | 1.05 | -0.5px | `--text-display` |
+| display-xl | — | — | 64px | 1 | -0.64px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -267,6 +269,7 @@ Centered, max-width 1200px page model with generous vertical breathing room. The
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.5;
   --tracking-body-sm: -0.08px;
@@ -369,6 +372,7 @@ Centered, max-width 1200px page model with generous vertical breathing room. The
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 15px;
   --leading-body-sm: 1.5;
   --tracking-body-sm: -0.08px;

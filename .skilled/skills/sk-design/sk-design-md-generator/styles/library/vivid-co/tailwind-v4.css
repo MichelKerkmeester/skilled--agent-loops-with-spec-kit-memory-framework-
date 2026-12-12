@@ -19,6 +19,7 @@
   --tracking-caption: 0.15px;
   --text-body-sm: 18px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 20px;
   --leading-body: 1.2;
   --tracking-body: -0.2px;
@@ -30,6 +31,7 @@
   --tracking-heading-sm: -0.33px;
   --text-heading: 36px;
   --leading-heading: 1.5;
+  --tracking-heading: 0px;
   --text-heading-lg: 56px;
   --leading-heading-lg: 1.13;
   --tracking-heading-lg: -0.56px;

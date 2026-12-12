@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Maciej Zadykowicz's portfolio operates as a midnight design studio: a near-black canvas of deep slate (#25262d) that lets a single spectacular piece of typographic art — the multicolored 'I build things' mural — command the entire first impression. Below the hero, the system retreats into quiet restraint: light bone-white text (#f2f2f3) over flat dark cards, tight Replica typography, pill-shaped controls, and a single muted indigo (#384270) reserved for the live 'Open' status indicator. The page reads like a gallery wall — the work IS the decoration, so chrome stays compact, metadata is mono-typed, and the only chromatic accent carries semantic meaning (availability, live state). Information density is high but breathing — project entries stack as year/title/description/tags with generous 24px internal padding, and the 16px card radius softens the otherwise severe dark surface.
 
 ## Tokens — Colors
@@ -42,15 +44,15 @@ Maciej Zadykowicz's portfolio operates as a midnight design studio: a near-black
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | -0.014px | `--text-caption` |
-| body-sm | 16px | 1.2 | -0.014px | `--text-body-sm` |
-| body | 20px | 1.2 | -0.014px | `--text-body` |
-| subheading | 24px | 1.2 | -0.014px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | -0.014px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.014px | `--text-heading` |
-| display | 120px | 1 | -0.014px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | -0.014px | `--text-caption` |
+| body-sm | — | — | 16px | 1.2 | -0.014px | `--text-body-sm` |
+| body | — | — | 20px | 1.2 | -0.014px | `--text-body` |
+| subheading | — | — | 24px | 1.2 | -0.014px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | -0.014px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.014px | `--text-heading` |
+| display | — | — | 120px | 1 | -0.014px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

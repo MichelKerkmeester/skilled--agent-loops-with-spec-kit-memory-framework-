@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Google's Holiday 100 is a dark-mode seasonal shopping showcase that reads like a midnight editorial spread rather than a product catalog. The defining move is pairing a dramatic display serif (Crimson Pro, used at up to 220px with -0.04em tracking) against Google Sans for UI, creating a magazine-cover gravity on what could otherwise be a utilitarian product grid. Saturated color blocks — crimson, royal blue, forest green, butter yellow, mint — serve as backgrounds for category tiles, each framing a single product photograph like a gallery spotlight against the near-black canvas (#333438). Surfaces stay flat and dark; the warmth comes from photography and accent color, not from elevation or gradients.
 
 ## Tokens — Colors
@@ -52,15 +54,15 @@ Google's Holiday 100 is a dark-mode seasonal shopping showcase that reads like a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | -0.28px | `--text-caption` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 24px | 1.25 | -0.48px | `--text-subheading` |
-| heading-sm | 30px | 1.2 | -0.6px | `--text-heading-sm` |
-| heading | 48px | 1 | -1.92px | `--text-heading` |
-| heading-lg | 80px | 0.91 | -3.2px | `--text-heading-lg` |
-| display | 220px | 0.91 | -8.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | -0.28px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 24px | 1.25 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 48px | 1 | -1.92px | `--text-heading` |
+| heading-lg | — | — | 80px | 0.91 | -3.2px | `--text-heading-lg` |
+| display | — | — | 220px | 0.91 | -8.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

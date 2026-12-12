@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hyperliquid reads as a dark editorial cryptofinance environment: a deep forest-green canvas breathing with organic, softly glowing teal shapes that create depth without literal imagery. A single luminous mint accent provides all action, iconography, and typographic emphasis against the dark surface, producing a near-monochromatic palette where brightness is rationed as punctuation. Display headlines use a custom serif (Teodor) at 90px with tight 0.75 leading — an editorial, magazine-like gesture that contrasts with the lightweight Inter body text, which keeps a quiet conversational register. Pill-shaped controls at 60px radius are the primary interaction language, paired with generous negative space and a single signature mint-glow shadow that makes elevated surfaces feel like light sources rather than floating panels.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ Hyperliquid reads as a dark editorial cryptofinance environment: a deep forest-g
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 20px | 1.3 | — | `--text-body` |
-| subheading | 24px | 1.5 | — | `--text-subheading` |
-| heading-sm | 28px | 1.3 | — | `--text-heading-sm` |
-| heading | 35px | 1 | — | `--text-heading` |
-| heading-lg | 55px | 1 | — | `--text-heading-lg` |
-| display | 90px | 0.75 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 20px | 1.3 | — | `--text-body` |
+| subheading | — | — | 24px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 35px | 1 | — | `--text-heading` |
+| heading-lg | — | — | 55px | 1 | — | `--text-heading-lg` |
+| display | — | — | 90px | 0.75 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Coda reads as a warm editorial workspace printed on cream paper: a nearly monochrome system anchored by heavy black sans-serif headlines that sit on a buttery #fff6ec canvas, with one vivid orange accent used as high-signal punctuation. The product itself is shown the way a magazine would show a well-designed tool — inside browser-chrome mockups with hard offset shadows, not soft Material-style elevation. Surfaces are mostly white; warm cream appears as the emotional entry band and as a footer anchor. Typography does almost all of the brand work: a custom 700-weight display face (Calibre-R) screams in tight tracking while Inter handles everything else at near-default weight. The result is confident and blunt — black buttons, hard shadows, and zero chromatic noise outside the single orange.
 
 ## Tokens — Colors
@@ -47,16 +49,16 @@ Coda reads as a warm editorial workspace printed on cream paper: a nearly monoch
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.1px | `--text-caption` |
-| body-sm | 14px | 1.55 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.43 | -0.2px | `--text-subheading` |
-| heading-sm | 22px | 1.38 | -0.22px | `--text-heading-sm` |
-| heading | 38px | 1.1 | -0.95px | `--text-heading` |
-| heading-lg | 52px | 1.1 | -1.82px | `--text-heading-lg` |
-| display | 72px | 1 | -3.24px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.1px | `--text-caption` |
+| body-sm | — | — | 14px | 1.55 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.43 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.38 | -0.22px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.1 | -0.95px | `--text-heading` |
+| heading-lg | — | — | 52px | 1.1 | -1.82px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -3.24px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -283,8 +285,10 @@ Coda uses a max-width ~1200px centered column on white, with the hero breaking o
   --tracking-caption: 0.1px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.55;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.43;
   --tracking-subheading: -0.2px;
@@ -385,8 +389,10 @@ Coda uses a max-width ~1200px centered column on white, with the hero breaking o
   --tracking-caption: 0.1px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.55;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.43;
   --tracking-subheading: -0.2px;

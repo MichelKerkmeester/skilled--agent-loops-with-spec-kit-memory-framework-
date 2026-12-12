@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Porto Rocha is an editorial design system dressed in a gallery wall aesthetic: near-total monochrome, surgical use of one Apple-blue accent for links, and typography that behaves like a printed monograph. The interface is structurally two-column — a fixed left rail of agency metadata and project index, and a wide content field of image-led cards arranged in a three-column grid. Surfaces are flat white with hairline gray borders; elevation is communicated through stacking and whitespace, never shadows. The single blue accent (#007aff) is reserved for interactive text and active states, creating a restrained system where color only appears when something is actionable or linked. The design reads as anti-decorative: no gradients, no rounded buttons, no illustrations — content and photography carry every screen.
 
 ## Tokens — Colors
@@ -33,12 +35,12 @@ Porto Rocha is an editorial design system dressed in a gallery wall aesthetic: n
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 1.25 | — | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| heading-sm | 18px | 1.35 | — | `--text-heading-sm` |
-| heading | 23px | 1.17 | 0.46px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 1.25 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | — | `--text-body` |
+| heading-sm | — | — | 18px | 1.35 | — | `--text-heading-sm` |
+| heading | — | — | 23px | 1.17 | 0.46px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

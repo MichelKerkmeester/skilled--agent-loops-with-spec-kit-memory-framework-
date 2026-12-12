@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Paragraph reads like a literary journal that learned to type: a vast white parchment where serif headlines do the heavy lifting and a single periwinkle blue is the only chromatic voice. The warm taupe borders (#dbd5d2) replace cold grays everywhere, making every container feel like a page edge rather than a UI panel. Typography carries meaning — IvyOra serif at 64px with -0.03em tracking whispers editorial authority while Google Sans Flex at 14-16px keeps utility invisible. Layout breathes: centered compositions, generous vertical gaps, and pill-shaped controls at 24-28px radius that feel handwritten rather than engineered. Color is rationed — one blue for action, warm neutrals for everything else, no gradients, no decorative chrome.
 
 ## Tokens — Colors
@@ -38,13 +40,13 @@ Paragraph reads like a literary journal that learned to type: a vast white parch
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.56 | — | `--text-subheading` |
-| heading | 24px | 1.33 | -0.528px | `--text-heading` |
-| display | 64px | 1 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.56 | 0px | `--text-subheading` |
+| heading | — | — | 24px | 1.33 | -0.528px | `--text-heading` |
+| display | — | — | 64px | 1 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -253,10 +255,13 @@ Paragraph's identity lives in what's absent. No shadows on cards (borders do ele
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.56;
+  --tracking-subheading: 0px;
   --text-heading: 24px;
   --leading-heading: 1.33;
   --tracking-heading: -0.528px;
@@ -337,10 +342,13 @@ Paragraph's identity lives in what's absent. No shadows on cards (borders do ele
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.56;
+  --tracking-subheading: 0px;
   --text-heading: 24px;
   --leading-heading: 1.33;
   --tracking-heading: -0.528px;

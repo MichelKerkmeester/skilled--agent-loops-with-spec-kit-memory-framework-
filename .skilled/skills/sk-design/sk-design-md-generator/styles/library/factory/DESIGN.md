@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Factory operates as a terminal war room: deep black canvas, weight-400 Geist type pressed tight with negative tracking, and generous negative space that lets two functional accents — signal orange and metric green — speak above the noise. The signature move is the light card floating on near-black ground (#eeeeee panels on #101010 canvas), creating stark figure/ground contrast rather than soft elevation. Almost all interaction is carried by monochrome surfaces; chromatic color is reserved for live data states and status pulses, never decoration. Components sit flat with minimal radii, thin 1px borders, and zero shadow dependency — the design earns its depth through contrast and spacing rhythm, not blur or glow.
 
 ## Tokens — Colors
@@ -40,14 +42,14 @@ Factory operates as a terminal war room: deep black canvas, weight-400 Geist typ
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| heading | 36px | 1.1 | -1.12px | `--text-heading` |
-| heading-lg | 44px | 1.12 | -1.1px | `--text-heading-lg` |
-| display | 72px | 1 | -2.88px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| heading | — | — | 36px | 1.1 | -1.12px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.12 | -1.1px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -2.88px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mono X7 operates as a Brutalist editorial canvas: pure white surface, dark ink type, hard 2px rules dividing the page into modular cells. NH and S-Condensed do all the talking — weight 100/300 at large sizes with negative tracking creates breathy headlines that sit beside S-Condensed uppercase labels tracking wide at +0.1em. No shadows, no gradients, no color accent; the system is deliberately monastic, treating typography and grid as the entire visual language. Every component is rectilinear, zero radius, and bound by visible borders rather than elevation.
 
 ## Tokens — Colors
@@ -49,16 +51,16 @@ Mono X7 operates as a Brutalist editorial canvas: pure white surface, dark ink t
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.34 | 0.12px | `--text-caption` |
-| body-sm | 14px | 0.9 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.34 | -0.32px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.36px | `--text-body-lg` |
-| subheading | 25px | 1.27 | -0.5px | `--text-subheading` |
-| heading-sm | 32px | 1.25 | -0.64px | `--text-heading-sm` |
-| heading | 40px | 1.34 | -0.8px | `--text-heading` |
-| display | 43px | 1.34 | -0.86px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.34 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 0.9 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.34 | -0.32px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.36px | `--text-body-lg` |
+| subheading | — | — | 25px | 1.27 | -0.5px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.25 | -0.64px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.34 | -0.8px | `--text-heading` |
+| display | — | — | 43px | 1.34 | -0.86px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

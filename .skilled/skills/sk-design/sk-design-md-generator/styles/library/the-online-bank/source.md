@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Digital vault in deep ocean teal — a bank that earns calm through quiet white space and a single confident color."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/67a899b8-e029-4e86-8ad3-0e9dd9fe8d67.jpg)
 - **Style UUID:** `e9f07a27-bdd4-4f6a-8132-329d014aa5f4`
-- **Captured:** 2026-07-18T08:02:23.784Z
+- **Captured:** 2026-12-12T08:36:16.112Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `the-online-bank-canonical.json`

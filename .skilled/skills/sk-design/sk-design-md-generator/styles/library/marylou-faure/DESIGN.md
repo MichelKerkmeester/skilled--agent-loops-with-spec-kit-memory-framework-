@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Marylou Faure is a gallery wall, not a website. The interface strips itself to a bare white canvas with hairline borders and near-microscopic UI chrome, so the illustrations — vivid reds, bubblegum pinks, electric blues, acid greens — can detonate against it. Typography is a quiet geometric sans (Helvetica Now) that never competes with the artwork; body text lives at 12-16px in near-black, nav links sit in a thin uppercase row, and the only typographic shout is the project title. The system follows one rule: the UI must be the quietest element on every page, so the art is the only thing with a voice.
 
 ## Tokens — Colors
@@ -39,13 +41,13 @@ Marylou Faure is a gallery wall, not a website. The interface strips itself to a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.5px | `--text-caption` |
-| body | 16px | 1.35 | — | `--text-body` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| heading | 22px | 1.2 | — | `--text-heading` |
-| display | 40px | 0.8 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.5px | `--text-caption` |
+| body | — | — | 16px | 1.35 | — | `--text-body` |
+| subheading | — | — | 20px | 1.25 | — | `--text-subheading` |
+| heading | — | — | 22px | 1.2 | — | `--text-heading` |
+| display | — | — | 40px | 0.8 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

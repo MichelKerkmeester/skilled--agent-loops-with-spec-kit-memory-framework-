@@ -94,7 +94,8 @@
         "fontFamily": "Sterling",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -104,7 +105,8 @@
         "fontFamily": "Sterling",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 2.17
+        "lineHeight": 2.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -114,7 +116,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -124,7 +127,8 @@
         "fontFamily": "Sterling",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -134,7 +138,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -144,7 +149,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -154,7 +160,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -164,7 +171,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -174,7 +182,8 @@
         "fontFamily": "Sterling",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -184,7 +193,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 12px"
@@ -194,7 +204,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.75
+        "lineHeight": 1.75,
+        "letterSpacing": "0.017em"
       },
       "$type": "typography",
       "$description": "Typography step xs-11 at 12px"
@@ -204,7 +215,8 @@
         "fontFamily": "Sterling",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -214,7 +226,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.86
+        "lineHeight": 1.86,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -224,7 +237,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.86
+        "lineHeight": 1.86,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -234,7 +248,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -244,7 +259,8 @@
         "fontFamily": "Sterling",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -254,7 +270,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -264,7 +281,8 @@
         "fontFamily": "Formative",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -274,7 +292,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.014em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -284,7 +303,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -294,7 +314,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "14px",
         "fontWeight": 300,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-10 at 14px"
@@ -304,7 +325,8 @@
         "fontFamily": "Voyager",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-11 at 14px"
@@ -314,7 +336,8 @@
         "fontFamily": "AnthroVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-12 at 14px"
@@ -324,7 +347,8 @@
         "fontFamily": "BlokVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-13 at 14px"
@@ -334,7 +358,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0.014em"
       },
       "$type": "typography",
       "$description": "Typography step sm-14 at 14px"
@@ -344,7 +369,8 @@
         "fontFamily": "ArbeitProContrastVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-15 at 14px"
@@ -354,7 +380,8 @@
         "fontFamily": "Arbeittechnikvf",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-16 at 14px"
@@ -364,7 +391,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-17 at 14px"
@@ -374,7 +402,8 @@
         "fontFamily": "ApexVF",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-18 at 14px"
@@ -384,7 +413,8 @@
         "fontFamily": "Sterling",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -394,7 +424,8 @@
         "fontFamily": "Work Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -404,7 +435,8 @@
         "fontFamily": "BlokVF",
         "fontSize": "115px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 115px"
@@ -414,7 +446,8 @@
         "fontFamily": "Formative",
         "fontSize": "158px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 158px"
@@ -424,7 +457,8 @@
         "fontFamily": "Voyager",
         "fontSize": "158px",
         "fontWeight": 400,
-        "lineHeight": 0.7
+        "lineHeight": 0.7,
+        "letterSpacing": "-0.1em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 158px"
@@ -434,7 +468,8 @@
         "fontFamily": "AnthroVF",
         "fontSize": "158px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 158px"
@@ -444,7 +479,8 @@
         "fontFamily": "ArbeitProContrastVF",
         "fontSize": "158px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 158px"
@@ -454,7 +490,8 @@
         "fontFamily": "Arbeittechnikvf",
         "fontSize": "158px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 158px"
@@ -464,7 +501,8 @@
         "fontFamily": "SterlingVF",
         "fontSize": "158px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 158px"
@@ -474,7 +512,8 @@
         "fontFamily": "ApexVF",
         "fontSize": "158px",
         "fontWeight": 400,
-        "lineHeight": 0.65
+        "lineHeight": 0.65,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 158px"

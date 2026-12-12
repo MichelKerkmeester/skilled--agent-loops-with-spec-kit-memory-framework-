@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Subframe is a monochrome designer's workbench: warm off-white canvas, graphite-black ink, and zero chromatic accent. The entire interface reads as a single material — paper, pencil, and shadow — with one bold typographic gesture: a refined serif display (Instrument Serif) against a systematic sans (Inter) to give editorial gravity to the headlines. Surfaces are flat and bordered, not elevated; depth comes from hairline dividers in #e5e7eb and inset highlights on dark controls rather than drop shadows. Density is generous: wide vertical rhythm (48–64px section gaps), centered max-width layouts, and large breathing room around type. The only color is the contrast between near-white and near-black — making the dark filled button the single loudest element on every page, and the logo strip of grayscale partner brands the only decorative visual rhythm.
 
 ## Tokens — Colors
@@ -54,15 +56,15 @@ Subframe is a monochrome designer's workbench: warm off-white canvas, graphite-b
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1 | -0.06px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.07px | `--text-body-sm` |
-| body | 18px | 1.33 | -0.45px | `--text-body` |
-| subheading | 24px | 1.17 | -0.6px | `--text-subheading` |
-| heading-sm | 28px | 1.14 | -0.7px | `--text-heading-sm` |
-| heading | 48px | 1.13 | -1.2px | `--text-heading` |
-| display | 128px | 1 | -6.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1 | -0.06px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.07px | `--text-body-sm` |
+| body | — | — | 18px | 1.33 | -0.45px | `--text-body` |
+| subheading | — | — | 24px | 1.17 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.14 | -0.7px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.13 | -1.2px | `--text-heading` |
+| display | — | — | 128px | 1 | -6.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

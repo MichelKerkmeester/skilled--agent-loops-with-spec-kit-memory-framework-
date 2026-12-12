@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Harness's Gitness surface reads as a nocturnal command deck: near-black canvas (#070707) with stacked card surfaces in marginally lighter shades, oversized display headlines in a condensed Calsans face with positive tracking, and a teal/mint accent (#70dcd3) that surfaces on highlight cards like a phosphor monitor glow. The page stays quiet and high-contrast — white text at AAA contrast on deep neutrals, hairline borders in light gray (not dark) to define edges against the dark canvas, and pill-shaped controls (800px radius) that feel like physical hardware buttons. Color is rationed: one bright blue (#0092e4) for active link borders and one mint (#70dcd3) for accent cards, nothing else. Spacing breathes — generous card padding, comfortable section gaps, and large display sizes that let the type carry the hierarchy rather than color or weight.
 
 ## Tokens — Colors
@@ -58,16 +60,16 @@ Harness's Gitness surface reads as a nocturnal command deck: near-black canvas (
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.22 | 0.5px | `--text-caption` |
-| body-sm | 14px | 1.44 | 0.25px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.27px | `--text-body` |
-| subheading | 20px | 1.5 | -0.34px | `--text-subheading` |
-| heading-sm | 32px | 1.1 | 1.8px | `--text-heading-sm` |
-| heading | 56px | 1.1 | 3.1px | `--text-heading` |
-| heading-lg | 72px | 1 | 4px | `--text-heading-lg` |
-| display | 88px | 0.96 | 4.9px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.22 | 0.5px | `--text-caption` |
+| body-sm | — | — | 14px | 1.44 | 0.25px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.27px | `--text-body` |
+| subheading | — | — | 20px | 1.5 | -0.34px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.1 | 1.8px | `--text-heading-sm` |
+| heading | — | — | 56px | 1.1 | 3.1px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | 4px | `--text-heading-lg` |
+| display | — | — | 88px | 0.96 | 4.9px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

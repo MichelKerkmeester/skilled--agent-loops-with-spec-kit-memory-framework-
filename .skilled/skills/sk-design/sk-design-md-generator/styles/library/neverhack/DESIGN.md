@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 NEVERHACK operates in a stark, high-trust sovereign-cybersecurity register: near-white canvas, near-black navy type (#0a0f1f), and a single electric violet (#6b2bea) that activates only for AI surface. Hierarchy is carved through weight and scale, not decoration — the 72px display headlines paired with a quiet 11–17px body voice create a clinical, operator-grade tension. Components feel like equipment, not marketing: pill-shaped controls, hairline borders on cool gray (#e5e7eb), and a distinctive purple-tinted shadow system (rgba(40,30,93,*)) that makes every elevated surface feel on-brand rather than generic. A muted signal red (#dc2626) is reserved exclusively for critical/emergency semantics — CERT, crisis, hazard — so it never gets confused with the violet brand voice.
 
 ## Tokens — Colors
@@ -35,18 +37,18 @@ NEVERHACK operates in a stark, high-trust sovereign-cybersecurity register: near
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.55 | 0.88px | `--text-caption` |
-| body-sm | 14px | 1.55 | — | `--text-body-sm` |
-| body | 16px | 1.6 | — | `--text-body` |
-| body-lg | 18px | 1.63 | -0.09px | `--text-body-lg` |
-| subheading | 22px | 1.45 | -0.11px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.24px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.48px | `--text-heading` |
-| heading-lg | 40px | 1.12 | -0.8px | `--text-heading-lg` |
-| display | 52px | 1.08 | -1.3px | `--text-display` |
-| display-xl | 72px | 1 | -2.16px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.55 | 0.88px | `--text-caption` |
+| body-sm | — | — | 14px | 1.55 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.63 | -0.09px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.45 | -0.11px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.12 | -0.8px | `--text-heading-lg` |
+| display | — | — | 52px | 1.08 | -1.3px | `--text-display` |
+| display-xl | — | — | 72px | 1 | -2.16px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -289,8 +291,10 @@ The 5% colorfulness target is a hard contract. 95% of the rendered page should b
   --tracking-caption: 0.88px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.55;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.63;
   --tracking-body-lg: -0.09px;
@@ -406,8 +410,10 @@ The 5% colorfulness target is a hard contract. 95% of the rendered page should b
   --tracking-caption: 0.88px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.55;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.63;
   --tracking-body-lg: -0.09px;

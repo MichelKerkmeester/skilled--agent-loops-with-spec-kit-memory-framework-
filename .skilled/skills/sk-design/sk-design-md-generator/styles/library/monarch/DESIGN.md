@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Monarch Money uses a warm editorial-fintech language: soft cream canvas, white product surfaces, and a single vivid orange that acts as functional punctuation against an otherwise monochrome warm-gray system. Typography is the signature — a high-contrast pairing of a light-weight modern sans for UI with a distinctive editorial display face at large sizes, both carrying aggressive negative tracking that tightens the layout into a confident, magazine-like rhythm. The interface feels handcrafted rather than corporate: pill-shaped controls, hairline warm borders, whisper-light shadows, and generous breathing room that lets product screenshots carry the visual weight.
 
 ## Tokens — Colors
@@ -37,15 +39,15 @@ Monarch Money uses a warm editorial-fintech language: soft cream canvas, white p
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | -0.17px | `--text-caption` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.56 | -0.18px | `--text-body-lg` |
-| subheading | 20px | 1.33 | -0.2px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -1.6px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -2.4px | `--text-heading` |
-| display | 48px | 1.2 | -3.22px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | -0.17px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.56 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.33 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -1.6px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -2.4px | `--text-heading` |
+| display | — | — | 48px | 1.2 | -3.22px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

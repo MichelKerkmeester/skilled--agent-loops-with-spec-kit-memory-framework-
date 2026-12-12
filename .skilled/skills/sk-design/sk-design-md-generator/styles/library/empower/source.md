@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Chartreuse zine on midnight paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/c59112fe-2886-45aa-b1fd-3cee8e0501d6.jpg)
 - **Style UUID:** `8d3dc65e-4443-4bb3-b1a9-b0fc98381db9`
-- **Captured:** 2026-07-18T07:51:23.769Z
+- **Captured:** 2026-12-12T08:26:41.934Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `empower-canonical.json`

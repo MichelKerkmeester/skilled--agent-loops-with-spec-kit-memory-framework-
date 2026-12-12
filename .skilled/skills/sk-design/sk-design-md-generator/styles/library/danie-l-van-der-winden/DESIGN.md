@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 This is an editorial personal folio rendered like a printed monograph on warm paper. A single warm-gray canvas (#e5e7eb) holds everything, with content floating on it without visible card containers or heavy dividers. The type system is the design: a humanist sans (Degular) handles UI, body, and navigation while a bookish serif (Blanco) carries all editorial weight — headlines, introductions, and section titles. Color is almost entirely absent; the only chromatic event is the near-black fill of the sole action button against the light field. Layout is a fixed left rail of nav links and a generous reading-width column of text, with photographs overlapping the text column as collaged inserts. Everything else — borders, hairlines, separators — is hairline and quiet.
 
 ## Tokens — Colors
@@ -40,16 +42,16 @@ This is an editorial personal folio rendered like a printed monograph on warm pa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | 0.1px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| body-lg | 18px | 1.5 | — | `--text-body-lg` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 22px | 1.4 | — | `--text-heading-sm` |
-| heading | 28px | 1.4 | — | `--text-heading` |
-| heading-lg | 32px | 1.25 | 0.025px | `--text-heading-lg` |
-| display | 40px | 1.25 | 0.025px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 0.1px | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.4 | — | `--text-heading-sm` |
+| heading | — | — | 28px | 1.4 | — | `--text-heading` |
+| heading-lg | — | — | 32px | 1.25 | 0.025px | `--text-heading-lg` |
+| display | — | — | 40px | 1.25 | 0.025px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

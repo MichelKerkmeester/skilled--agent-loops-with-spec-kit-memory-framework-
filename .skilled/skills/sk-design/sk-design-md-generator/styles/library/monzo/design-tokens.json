@@ -74,7 +74,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -84,7 +85,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -94,7 +96,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -104,7 +107,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -114,7 +118,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -124,7 +129,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -134,7 +140,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -144,7 +151,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -154,7 +162,8 @@
         "fontFamily": "MonzoSansDisplay",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -164,7 +173,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -174,7 +184,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-10 at 16px"
@@ -184,7 +195,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-11 at 16px"
@@ -194,7 +206,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -204,7 +217,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -214,7 +228,8 @@
         "fontFamily": "MonzoSansDisplay",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -224,7 +239,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -234,7 +250,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -244,7 +261,8 @@
         "fontFamily": "MonzoSansDisplay",
         "fontSize": "25px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 25px"
@@ -254,7 +272,8 @@
         "fontFamily": "MonzoSansDisplay",
         "fontSize": "31px",
         "fontWeight": 800,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 31px"
@@ -264,7 +283,8 @@
         "fontFamily": "MonzoSansDisplay",
         "fontSize": "31px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 31px"
@@ -274,7 +294,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "32px",
         "fontWeight": 700,
-        "lineHeight": 0.81
+        "lineHeight": 0.81,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 32px"
@@ -284,7 +305,8 @@
         "fontFamily": "MonzoSansText",
         "fontSize": "36px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -294,7 +316,8 @@
         "fontFamily": "MonzoSansDisplay",
         "fontSize": "39px",
         "fontWeight": 800,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 39px"
@@ -304,7 +327,8 @@
         "fontFamily": "MonzoSansDisplay",
         "fontSize": "44px",
         "fontWeight": 800,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 44px"
@@ -314,7 +338,8 @@
         "fontFamily": "MonzoSansDisplay",
         "fontSize": "49px",
         "fontWeight": 800,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 49px"
@@ -324,7 +349,8 @@
         "fontFamily": "MonzoSansDisplay",
         "fontSize": "49px",
         "fontWeight": 800,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 49px"
@@ -334,7 +360,8 @@
         "fontFamily": "MonzoSansDisplay",
         "fontSize": "61px",
         "fontWeight": 800,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 61px"

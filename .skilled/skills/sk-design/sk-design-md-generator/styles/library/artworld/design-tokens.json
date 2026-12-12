@@ -39,7 +39,8 @@
         "fontFamily": "Graphik Light",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 6.23
+        "lineHeight": 6.23,
+        "letterSpacing": "-0.065em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -49,7 +50,8 @@
         "fontFamily": "Graphik Light",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -59,7 +61,8 @@
         "fontFamily": "Graphik Light",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -69,7 +72,8 @@
         "fontFamily": "Graphik Light",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.58
+        "lineHeight": 1.58,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -79,7 +83,8 @@
         "fontFamily": "Graphik Light",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -89,7 +94,8 @@
         "fontFamily": "Cardinal Fruit Italic",
         "fontSize": "16px",
         "fontWeight": 300,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -99,7 +105,8 @@
         "fontFamily": "Cardinal Fruit",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -109,7 +116,8 @@
         "fontFamily": "Cardinal Classic Italic",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -119,7 +127,8 @@
         "fontFamily": "Graphik Light",
         "fontSize": "20px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -129,7 +138,8 @@
         "fontFamily": "Cardinal Fruit",
         "fontSize": "65px",
         "fontWeight": 300,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 65px"
@@ -139,7 +149,8 @@
         "fontFamily": "Cardinal Fruit Italic",
         "fontSize": "65px",
         "fontWeight": 300,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 65px"
@@ -149,7 +160,8 @@
         "fontFamily": "Cardinal Fruit",
         "fontSize": "75px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 75px"
@@ -159,7 +171,8 @@
         "fontFamily": "Cardinal Fruit Italic",
         "fontSize": "75px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 75px"

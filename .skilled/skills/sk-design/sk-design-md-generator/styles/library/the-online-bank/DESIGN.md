@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 N26 presents a calm, confident digital banking sanctuary anchored by a single deep teal hero that commands the viewport while the rest of the interface recedes into warm off-white space. The visual hierarchy is built on contrast: dense dark ink (#1b1b1b) on near-white canvas (#faf8f5), with teal appearing as purposeful punctuation for primary actions and brand moments rather than decoration. Typography carries a distinctive tension between the compact, slightly tracked N26 sans-serif used for navigation and body content, and the wider N26-Extended display face that gives headlines room to breathe at 58–80px. Components feel architectural and minimal — thin borders, generous padding, small radii on controls, large radii on imagery — reflecting a European design-banking sensibility where trust is conveyed through restraint rather than ornament.
 
 ## Tokens — Colors
@@ -38,16 +40,16 @@ N26 presents a calm, confident digital banking sanctuary anchored by a single de
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.38 | 0.21px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.22px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.16px | `--text-body` |
-| subheading | 20px | 1.43 | 0.16px | `--text-subheading` |
-| heading-sm | 24px | 1.38 | 0.19px | `--text-heading-sm` |
-| heading | 32px | 1.25 | — | `--text-heading` |
-| heading-lg | 44px | 1.2 | — | `--text-heading-lg` |
-| display | 80px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.38 | 0.21px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.22px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.43 | 0.16px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.38 | 0.19px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | 0px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.2 | 0px | `--text-heading-lg` |
+| display | — | — | 80px | 1.1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -250,10 +252,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-heading-sm: 0.19px;
   --text-heading: 32px;
   --leading-heading: 1.25;
+  --tracking-heading: 0px;
   --text-heading-lg: 44px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 80px;
   --leading-display: 1.1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -338,10 +343,13 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-heading-sm: 0.19px;
   --text-heading: 32px;
   --leading-heading: 1.25;
+  --tracking-heading: 0px;
   --text-heading-lg: 44px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 80px;
   --leading-display: 1.1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

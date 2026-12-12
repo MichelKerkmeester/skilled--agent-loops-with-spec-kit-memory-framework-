@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ragged Edge operates as a confident brand consultancy site built on near-total monochrome discipline: near-black ink on white, with a single saturated violet used sparingly as an outlined accent and a singular full-bleed gradient hero that acts as the only chromatic event on the homepage. Typography is the entire personality — an extremely expanded uppercase display face (ABCDiatypeExpanded) does the shouting while a refined serif (Grit) does the talking, creating a tension between editorial magazine typography and brutalist display letterforms. Layouts are maximalist in scale (full-bleed hero, 180px section gaps) but minimal in palette, and all interactive surfaces are pill-shaped with radii in the 40–64px range, giving every button and nav item a soft capsule form that contrasts against the angular expanded type.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ Ragged Edge operates as a confident brand consultancy site built on near-total m
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| heading | 30px | 1.2 | — | `--text-heading` |
-| heading-lg | 40px | 1.15 | -0.4px | `--text-heading-lg` |
-| display | 56px | 1.25 | -0.56px | `--text-display` |
-| hero | 80px | 1.1 | -1.6px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | 0px | `--text-subheading` |
+| heading | — | — | 30px | 1.2 | 0px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.15 | -0.4px | `--text-heading-lg` |
+| display | — | — | 56px | 1.25 | -0.56px | `--text-display` |
+| hero | — | — | 80px | 1.1 | -1.6px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -232,14 +234,19 @@ The site runs on a strict two-font system and the contrast is the identity: ABCD
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.25;
+  --tracking-subheading: 0px;
   --text-heading: 30px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.15;
   --tracking-heading-lg: -0.4px;
@@ -315,14 +322,19 @@ The site runs on a strict two-font system and the contrast is the identity: ABCD
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.25;
+  --tracking-subheading: 0px;
   --text-heading: 30px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 40px;
   --leading-heading-lg: 1.15;
   --tracking-heading-lg: -0.4px;

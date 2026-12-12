@@ -19,10 +19,13 @@
   /* Typography — Scale */
   --text-fine-print: 10px;
   --leading-fine-print: 1.2;
+  --tracking-fine-print: 0px;
   --text-micro: 12px;
   --leading-micro: 1.2;
+  --tracking-micro: 0px;
   --text-caption: 14px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.4;
   --tracking-body-sm: -0.13px;

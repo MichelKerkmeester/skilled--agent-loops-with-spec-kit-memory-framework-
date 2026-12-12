@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Chester's Garden is a personal digital garden rendered as a quiet, editorial broadsheet on soft gray paper. The visual language is deliberately unfussy: a near-white canvas layered onto a cool gray substrate, serif display type at whisper-weight 300 that feels typeset rather than designed, and a masonry grid where cards of varying heights lock together like magazine columns. Body text is compact Inter with selectively bolded words inside flowing sentences, echoing how a reader underlines a phrase in a book. Pastel tag pills (mint, butter yellow, sage) and one rust-orange link color provide the only chromatic moments — accents behave like highlighter marks, not like a brand identity. Everything else is restrained: hairline borders, tiny radii, no gradients, no decorative elevation, and images sit in their own muted card frames.
 
 ## Tokens — Colors
@@ -49,13 +51,13 @@ Chester's Garden is a personal digital garden rendered as a quiet, editorial bro
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | -0.35px | `--text-caption` |
-| body | 16px | 1.5 | -0.4px | `--text-body` |
-| heading-sm | 30px | 1.2 | -0.9px | `--text-heading-sm` |
-| heading | 36px | 1.11 | -1.08px | `--text-heading` |
-| display | 60px | 1 | -1.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | -0.35px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.4px | `--text-body` |
+| heading-sm | — | — | 30px | 1.2 | -0.9px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.11 | -1.08px | `--text-heading` |
+| display | — | — | 60px | 1 | -1.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

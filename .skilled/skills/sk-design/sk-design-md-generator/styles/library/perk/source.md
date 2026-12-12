@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"electric lime on warm parchment paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/5cf31cb4-e6af-4e40-832f-3636fb8fcedd.jpg)
 - **Style UUID:** `75c06591-34d2-493a-bd49-70551b5e4a53`
-- **Captured:** 2026-07-18T06:28:49.163Z
+- **Captured:** 2026-12-12T07:42:18.657Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `perk-canonical.json`

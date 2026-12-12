@@ -29,7 +29,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "12px",
         "fontWeight": 800,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -39,7 +40,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -49,7 +51,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -59,7 +62,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -69,7 +73,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "14px",
         "fontWeight": 800,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -79,7 +84,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "16px",
         "fontWeight": 800,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -89,7 +95,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 4.25
+        "lineHeight": 4.25,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -99,7 +106,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -109,7 +117,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -119,7 +128,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "18px",
         "fontWeight": 800,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -129,7 +139,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 3.22
+        "lineHeight": 3.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -139,7 +150,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -149,7 +161,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 0.92
+        "lineHeight": 0.92,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"
@@ -159,7 +172,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "60px",
         "fontWeight": 600,
-        "lineHeight": 0.92
+        "lineHeight": 0.92,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 60px"
@@ -169,7 +183,8 @@
         "fontFamily": "Sofia Pro",
         "fontSize": "120px",
         "fontWeight": 400,
-        "lineHeight": 0.83
+        "lineHeight": 0.83,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 120px"

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 xAI runs a restrained near-monochrome editorial system on a warm-white canvas. Type leads the visual hierarchy: oversized display headlines at near-100% line-height with tight negative tracking sit above generous breathing room, while GeistMono punctuates the interface with terminal/code fragments. The single defining interaction is a pill-shaped, pure-black filled button — everything else is ghost, outlined, or surface-toned. Cards are flat, borderless, and warm-cream (#f9f8f6); depth comes from a single hairline ring rather than shadow stacks. Color is rationed: a warm off-white page, cream cards, near-black ink, and the occasional vivid accent (Beta pill, traffic-light terminal dots, gradient orbs) that earns attention precisely because the rest of the page refuses it.
 
 ## Tokens — Colors
@@ -51,16 +53,16 @@ xAI runs a restrained near-monochrome editorial system on a warm-white canvas. T
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 20 | -0.12px | `--text-caption` |
-| body-sm | 14px | 20 | — | `--text-body-sm` |
-| body | 16px | 24 | — | `--text-body` |
-| heading-sm | 24px | 32 | -0.6px | `--text-heading-sm` |
-| subheading | 30px | 36 | -0.75px | `--text-subheading` |
-| heading | 48px | 48 | -1.2px | `--text-heading` |
-| heading-lg | 60px | 60 | -1.5px | `--text-heading-lg` |
-| display | 72px | 72 | -1.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 20 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 20 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 24 | — | `--text-body` |
+| heading-sm | — | — | 24px | 32 | -0.6px | `--text-heading-sm` |
+| subheading | — | — | 30px | 36 | -0.75px | `--text-subheading` |
+| heading | — | — | 48px | 48 | -1.2px | `--text-heading` |
+| heading-lg | — | — | 60px | 60 | -1.5px | `--text-heading-lg` |
+| display | — | — | 72px | 72 | -1.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -283,6 +285,7 @@ Decorative warmth comes from two specific gradient patterns, used sparingly: (1)
   --tracking-caption: -0.12px;
   --text-body-sm: 14px;
   --leading-body-sm: 20;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 24;
   --text-heading-sm: 24px;
@@ -384,6 +387,7 @@ Decorative warmth comes from two specific gradient patterns, used sparingly: (1)
   --tracking-caption: -0.12px;
   --text-body-sm: 14px;
   --leading-body-sm: 20;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 24;
   --text-heading-sm: 24px;

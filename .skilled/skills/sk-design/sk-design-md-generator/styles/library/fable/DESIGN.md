@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fable reads like an editorial book club brought to life: generous cream surfaces, large warm serif headlines, and alternating full-bleed colored bands (forest green and sky blue) that frame colorful flat-illustration scenes. Typography is the loudest voice — Heldane Display at near-black weight with tight 0.86–0.94 line-heights produces a literary, slightly compressed headline look, while Inter handles every utility and body line at modest sizes with strong negative tracking. Buttons are stadium-pill shapes (60px radius) in two tones — dark on cream, white on color — and book covers themselves become the primary decorative motif, treated as editorial artwork rather than thumbnails. The overall rhythm is section-band driven: each full-bleed color block introduces a single concept with a headline, supporting copy, a single pill CTA, and an illustration or product preview on the right.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Fable reads like an editorial book club brought to life: generous cream surfaces
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.2px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.25px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 20px | 1.33 | -0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.42 | -0.48px | `--text-heading-sm` |
-| heading | 30px | 1.25 | -0.66px | `--text-heading` |
-| heading-lg | 48px | 0.94 | — | `--text-heading-lg` |
-| display | 72px | 0.88 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.25px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.33 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.42 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.25 | -0.66px | `--text-heading` |
+| heading-lg | — | — | 48px | 0.94 | 0px | `--text-heading-lg` |
+| display | — | — | 72px | 0.88 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -294,8 +296,10 @@ Never put two bands of the same color adjacent. Never introduce a third chromati
   --tracking-heading: -0.66px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 0.94;
+  --tracking-heading-lg: 0px;
   --text-display: 72px;
   --leading-display: 0.88;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -393,8 +397,10 @@ Never put two bands of the same color adjacent. Never introduce a third chromati
   --tracking-heading: -0.66px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 0.94;
+  --tracking-heading-lg: 0px;
   --text-display: 72px;
   --leading-display: 0.88;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

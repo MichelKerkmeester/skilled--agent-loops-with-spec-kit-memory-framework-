@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Isla is a warm editorial apothecary: a cream-paper canvas, a single vivid red that does the work of an alarm clock, and a typographic mix of geometric sans (Soehne/Nimbus) paired with Garamond italic for emotional moments. The palette stays close to skin and paper — off-white, warm sand, blush, deep ink — with red appearing only as a small functional burst: CTAs, section eyebrows, add-to-cart fills, inline accents. Components are flat and quiet: 3px corners, hairline borders, no shadows, no gradients. Layout breathes; product photography carries the visual weight while type remains a composed voice — uppercase tracked labels over serif italics over sans body.
 
 ## Tokens — Colors
@@ -75,17 +77,17 @@ Isla is a warm editorial apothecary: a cream-paper canvas, a single vivid red th
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| overline | 10px | 1 | 1.8px | `--text-overline` |
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 15px | 1.4 | — | `--text-body` |
-| body-lg | 17px | 1.55 | — | `--text-body-lg` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading-sm | 26px | 1.25 | — | `--text-heading-sm` |
-| heading | 36px | 1.1 | — | `--text-heading` |
-| heading-lg | 54px | 1.05 | — | `--text-heading-lg` |
-| display | 68px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| overline | — | — | 10px | 1 | 1.8px | `--text-overline` |
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body | — | — | 15px | 1.4 | — | `--text-body` |
+| body-lg | — | — | 17px | 1.55 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 36px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 54px | 1.05 | — | `--text-heading-lg` |
+| display | — | — | 68px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

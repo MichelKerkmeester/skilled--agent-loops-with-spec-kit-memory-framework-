@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 AuthKit renders a midnight product-launch aesthetic: a near-black canvas with frosted-glass surfaces, a grid of faint blueprint lines, and luminous text that appears lit from behind a glass layer. Type is almost entirely white-on-dark with one vivid violet as the single functional accent — every interactive surface wears a soft inset hairline of cool blue-white rather than a hard border. Components sit on translucent layers stacked above ambient glows, with cards that look like glass plates lit from below rather than paper panels. Spacing is generous and rhythmic; the hero is a single full-bleed illuminated wordmark surrounded by floating glass cards rather than a conventional split layout.
 
 ## Tokens — Colors
@@ -54,16 +56,16 @@ AuthKit renders a midnight product-launch aesthetic: a near-black canvas with fr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | — | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 18px | 1.33 | — | `--text-subheading` |
-| heading-sm | 24px | 1.17 | -0.24px | `--text-heading-sm` |
-| heading | 28px | 1.14 | — | `--text-heading` |
-| heading-lg | 44px | 1.16 | — | `--text-heading-lg` |
-| display | 48px | 1.17 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.33 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.17 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.14 | 0px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.16 | 0px | `--text-heading-lg` |
+| display | — | — | 48px | 1.17 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -312,22 +314,28 @@ The system uses three gradient layers stacked vertically: (1) Skywash linear gra
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;
   --text-subheading: 18px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.17;
   --tracking-heading-sm: -0.24px;
   --text-heading: 28px;
   --leading-heading: 1.14;
+  --tracking-heading: 0px;
   --text-heading-lg: 44px;
   --leading-heading-lg: 1.16;
+  --tracking-heading-lg: 0px;
   --text-display: 48px;
   --leading-display: 1.17;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -428,22 +436,28 @@ The system uses three gradient layers stacked vertically: (1) Skywash linear gra
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.33;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;
   --text-subheading: 18px;
   --leading-subheading: 1.33;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.17;
   --tracking-heading-sm: -0.24px;
   --text-heading: 28px;
   --leading-heading: 1.14;
+  --tracking-heading: 0px;
   --text-heading-lg: 44px;
   --leading-heading-lg: 1.16;
+  --tracking-heading-lg: 0px;
   --text-display: 48px;
   --leading-display: 1.17;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

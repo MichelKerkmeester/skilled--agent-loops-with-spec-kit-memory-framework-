@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Riptype is a specimen-book for a type foundry: a dark matte canvas the type sits on like ink on black paper. Monochrome structure is absolute — the only chromatic element is a single acid yellow-green (#d9ff00) that functions as a signal flare, marking interactive moments and decorative accents without ever becoming decorative. Typography is the product, so the layout is dense and editorial, with characters rendered at spec-sheet size and minimal chrome between them. Components are flat, border-driven, and near-invisible — the system gets out of the way so the typeforms can speak. The mood is workshop-dark: process-oriented, print-referenced, confident in restraint.
 
 ## Tokens — Colors
@@ -28,11 +30,11 @@ Riptype is a specimen-book for a type foundry: a dark matte canvas the type sits
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.19 | 0.083px | `--text-caption` |
-| body | 16px | 1.58 | 0.016px | `--text-body` |
-| display | 43px | 1 | 0.083px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.19 | 0.083px | `--text-caption` |
+| body | — | — | 16px | 1.58 | 0.016px | `--text-body` |
+| display | — | — | 43px | 1 | 0.083px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

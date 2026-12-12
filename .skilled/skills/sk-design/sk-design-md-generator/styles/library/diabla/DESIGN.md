@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Diabla speaks in a sun-bleached Mediterranean vernacular: a whisper-pink canvas, editorial Helvetica, and one searing vermillion that punctuates like lipstick. Typography does the heavy lifting — the display face is set absurdly large (80–110px) and pulled almost impossibly tight (line-height 0.88–0.91), turning product names into cropped fashion headlines. Interfaces are quiet and gallery-like: generous whitespace, hairline-red outlined buttons, and almost no shadow. Color is rationed: red appears as outlines, link text, and the wordmark, never as a flat fill — the brand gestures rather than shouts. The result reads like a Vogue spread for outdoor furniture rather than an e-commerce catalog.
 
 ## Tokens — Colors
@@ -41,16 +43,16 @@ Diabla speaks in a sun-bleached Mediterranean vernacular: a whisper-pink canvas,
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| subheading | 18px | 1.3 | — | `--text-subheading` |
-| subhead-lg | 22px | 1.29 | — | `--text-subhead-lg` |
-| heading | 33px | 1.13 | — | `--text-heading` |
-| display | 80px | 0.91 | — | `--text-display` |
-| display-xl | 110px | 0.88 | — | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | — | `--text-caption` |
+| body | — | — | 14px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 18px | 1.3 | — | `--text-subheading` |
+| subhead-lg | — | — | 22px | 1.29 | — | `--text-subhead-lg` |
+| heading | — | — | 33px | 1.13 | — | `--text-heading` |
+| display | — | — | 80px | 0.91 | — | `--text-display` |
+| display-xl | — | — | 110px | 0.88 | — | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

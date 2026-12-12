@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Lamanna's is a maximalist Italian-bakery visual system built on screaming color confidence: a saturated orange-red canvas, sunshine-yellow display type, and a blush-pink secondary surface that act as a three-band color rhythm across the page. Type is the loudest voice — an ultra-wide, squished-black display face (Right Grotesk Spatial) set at near-zero line-height, so headlines read as massive solid blocks rather than airy typographic statements. Layout is full-bleed, edge-to-edge, with no max-width containment; sections are separated by hard color changes rather than whitespace. Decorative energy (zigzags, pointing hands, starburst badges) is integral to the brand — the system expects graphical accents everywhere rather than clean minimalism.
 
 ## Tokens — Colors
@@ -59,13 +61,13 @@ Lamanna's is a maximalist Italian-bakery visual system built on screaming color 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 18px | 1 | -0.36px | `--text-body-sm` |
-| subheading | 24px | 1 | -0.26px | `--text-subheading` |
-| heading-sm | 30px | 1 | -0.27px | `--text-heading-sm` |
-| heading-lg | 36px | 0.89 | -0.32px | `--text-heading-lg` |
-| display | 54px | 0.89 | -0.49px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 18px | 1 | -0.36px | `--text-body-sm` |
+| subheading | — | — | 24px | 1 | -0.26px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1 | -0.27px | `--text-heading-sm` |
+| heading-lg | — | — | 36px | 0.89 | -0.32px | `--text-heading-lg` |
+| display | — | — | 54px | 0.89 | -0.49px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

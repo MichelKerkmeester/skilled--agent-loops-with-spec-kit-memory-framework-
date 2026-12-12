@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A monochrome atelier notebook: a near-pure black-on-white canvas where the only visual event is typography against a generous grid of project tiles. Every surface is paper-white; every element either ink-black or a single shade of graphite for secondary information — there is no accent color, no gradient, no fill that isn't neutral. Components are stripped to their function: a pill-shaped label names the work, a circular arrow button invites the next view, thin 1px borders quietly separate sections. The product is the showcase, so the system recedes — the phone mockups carry all the visual weight while the framework stays silent.
 
 ## Tokens — Colors
@@ -47,10 +49,10 @@ A monochrome atelier notebook: a near-pure black-on-white canvas where the only 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| subheading | 24px | 1.23 | -0.4px | `--text-subheading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| subheading | — | — | 24px | 1.23 | -0.4px | `--text-subheading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -204,6 +206,7 @@ Example Component Prompts
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.23;
   --tracking-subheading: -0.4px;
@@ -263,6 +266,7 @@ Example Component Prompts
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-subheading: 24px;
   --leading-subheading: 1.23;
   --tracking-subheading: -0.4px;

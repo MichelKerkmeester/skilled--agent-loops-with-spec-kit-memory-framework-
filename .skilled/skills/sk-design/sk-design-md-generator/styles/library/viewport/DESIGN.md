@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Viewport uses a bright, airy workspace language: pure white canvas, generous breathing room, and a signature mint-teal surface that softens sections without darkening them. The entire chromatic story is a tight two-color duo — vivid indigo for actions and mint-teal for surfaces — connected by a cyan-to-violet gradient that lives only on the primary CTA. Typography is calm and geometric: HK Sentiments Bold for headlines at a whisper-heavy 700 weight, Silka for everything functional at 14–18px, tracking pulled tight across the scale. Components feel like smooth tiles: large 16px radii on cards, 12px on buttons, 100px pills for tags, and shadows that are either barely-there gray or a branded cyan glow — never neutral mid-tones. Layouts center a single headline per section, then let wide product screenshots do the work, often floating over the mint surface like sticky notes on a glass desk.
 
 ## Tokens — Colors
@@ -77,15 +79,15 @@ Viewport uses a bright, airy workspace language: pure white canvas, generous bre
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | -0.144px | `--text-body-sm` |
-| body | 16px | 1.3 | -0.176px | `--text-body` |
-| subheading | 18px | 1.2 | -0.198px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.144px | `--text-heading-sm` |
-| heading | 28px | 1.2 | -0.476px | `--text-heading` |
-| display | 32px | 1.1 | -0.576px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | -0.144px | `--text-body-sm` |
+| body | — | — | 16px | 1.3 | -0.176px | `--text-body` |
+| subheading | — | — | 18px | 1.2 | -0.198px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.144px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.2 | -0.476px | `--text-heading` |
+| display | — | — | 32px | 1.1 | -0.576px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -295,6 +297,7 @@ Gradients are rationed — there are exactly two in the entire system. The CTA g
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.2;
   --tracking-body-sm: -0.144px;
@@ -397,6 +400,7 @@ Gradients are rationed — there are exactly two in the entire system. The CTA g
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.2;
   --tracking-body-sm: -0.144px;

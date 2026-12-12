@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Endlesstools uses a black-box gallery aesthetic: a near-black canvas recedes so chromatic artwork can dominate. The palette is almost entirely achromatic—whites and a narrow gray scale handle every structural role—punctuated by one Twitter-blue link accent and a single tri-color gradient (lime→amber→magenta) reserved for brand moments. Inter at compact sizes with consistent negative letter-spacing reads as a precision instrument rather than a marketing surface. Elevation is drawn, not dropped: every container edge is a 1px hairline border, never a shadow, giving the whole interface a wireframe-precise, blueprint-on-obsidian quality.
 
 ## Tokens — Colors
@@ -31,14 +33,14 @@ Endlesstools uses a black-box gallery aesthetic: a near-black canvas recedes so 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.17 | -0.033px | `--text-caption` |
-| body-sm | 14px | 1.25 | -0.03px | `--text-body-sm` |
-| body | 16px | 1.29 | -0.03px | `--text-body` |
-| subheading | 18px | 1.5 | -0.03px | `--text-subheading` |
-| heading-sm | 24px | 1.08 | -0.025px | `--text-heading-sm` |
-| display | 42px | 1.1 | -0.025px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.17 | -0.033px | `--text-caption` |
+| body-sm | — | — | 14px | 1.25 | -0.03px | `--text-body-sm` |
+| body | — | — | 16px | 1.29 | -0.03px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | -0.03px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.08 | -0.025px | `--text-heading-sm` |
+| display | — | — | 42px | 1.1 | -0.025px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 EPIC is a nocturnal creative agency language: a deep violet canvas plays the role of night sky while a pale lavender acts as the primary signal color for type, links, and iconography, with brushed gold as a second accent. The display face (Sang Bleu, a Garamond-class didone) arrives at colossal sizes (80–120px) to carry editorial weight, while Inter handles every working surface at compact sizes (9–18px) with generous tracking on uppercase labels. Layout is dense and magazine-like: a centered 3D hero illustration sits beside a vertical journal column, followed by a full-bleed black showreel block, with whitespace used as a controlled luxury rather than a cushion. Surfaces are flat — no shadows, no gradients — depth comes from color contrast (violet on black, lavender on violet) and from the typographic weight ratio between the display serif and the utilitarian sans.
 
 ## Tokens — Colors
@@ -38,14 +40,14 @@ EPIC is a nocturnal creative agency language: a deep violet canvas plays the rol
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 14px | 1.65 | — | `--text-body` |
-| body-lg | 16px | 1.7 | — | `--text-body-lg` |
-| subheading | 18px | 1.7 | — | `--text-subheading` |
-| heading | 42px | 1.2 | — | `--text-heading` |
-| display | 80px | 1 | — | `--text-display` |
-| hero | 120px | 1 | — | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 14px | 1.65 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.7 | — | `--text-body-lg` |
+| subheading | — | — | 18px | 1.7 | — | `--text-subheading` |
+| heading | — | — | 42px | 1.2 | — | `--text-heading` |
+| display | — | — | 80px | 1 | — | `--text-display` |
+| hero | — | — | 120px | 1 | — | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

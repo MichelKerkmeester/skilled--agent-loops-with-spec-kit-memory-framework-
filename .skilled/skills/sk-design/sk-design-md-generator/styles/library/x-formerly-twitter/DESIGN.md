@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 X is a newswire on white paper: a content-first real-time conversation surface where the UI dissolves into the background so text and media carry the experience. The design is ruthlessly minimal — a three-column grid (left nav, center feed, right rail), hairline borders instead of shadows, and one chromatic accent (X Blue) that appears only on things you can tap. Typography is the product: TwitterChirp's custom letterforms with the ss01 stylistic set create a distinctive voice across every weight. Buttons are infinite-radius pills, surfaces are flat whites, and density stays compact to maximize feed real estate. Every visual choice reinforces the idea that X is a public square, not a software product — the chrome is scaffolding, the content is the building.
 
 ## Tokens — Colors
@@ -38,12 +40,12 @@ X is a newswire on white paper: a content-first real-time conversation surface w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.22 | — | `--text-caption` |
-| body | 15px | 1.33 | — | `--text-body` |
-| subheading | 20px | 1.2 | — | `--text-subheading` |
-| heading | 23px | 1.09 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.22 | — | `--text-caption` |
+| body | — | — | 15px | 1.33 | — | `--text-body` |
+| subheading | — | — | 20px | 1.2 | — | `--text-subheading` |
+| heading | — | — | 23px | 1.09 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

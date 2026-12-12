@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Bolt's design language pairs a quiet lavender-tinted canvas with an electric blue accent, creating a fintech super-app that feels calm yet charged. A custom display face (agrandir-bolt) carries the brand voice with bold geometric character forms — note the lightning-bolt cutouts in the B — while Inter handles all functional UI text at tight tracking. Sections alternate between airy light surfaces and deep midnight-navy blocks, with the brand blue reserved exclusively for action surfaces, active states, and key word emphasis within headlines. Components are minimal: pill-shaped buttons, hairline borders, no shadows, and generous whitespace that lets photography and oversized brand typography breathe.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ Bolt's design language pairs a quiet lavender-tinted canvas with an electric blu
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.89 | -0.029px | `--text-caption` |
-| body | 14px | 1.5 | -0.01px | `--text-body` |
-| subheading | 18px | 1.3 | -0.02px | `--text-subheading` |
-| heading-sm | 20px | 1.3 | -0.02px | `--text-heading-sm` |
-| heading | 32px | 1.1 | -0.02px | `--text-heading` |
-| heading-lg | 64px | 1 | -0.02px | `--text-heading-lg` |
-| display | 70px | 1 | -0.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.89 | -0.029px | `--text-caption` |
+| body | — | — | 14px | 1.5 | -0.01px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.3 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -0.02px | `--text-heading` |
+| heading-lg | — | — | 64px | 1 | -0.02px | `--text-heading-lg` |
+| display | — | — | 70px | 1 | -0.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

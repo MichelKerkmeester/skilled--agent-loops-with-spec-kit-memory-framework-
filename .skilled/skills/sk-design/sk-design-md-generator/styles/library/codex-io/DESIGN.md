@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Codex.io speaks in a single dramatic gesture: a luminous citrine cube floating in deep carbon void, surrounded by orbiting blockchain nodes. The interface is almost entirely dark with one electric lime accent (#e5ff5d) that does all the chromatic work — primary actions, icon strokes, decorative cubes, brand marks. Typography is a single humanist sans (Neue Haas Grotesk) set with confident, slightly tight tracking, where 80px display headlines occupy entire rows and small labels earn positive tracking. The page oscillates between dense dark sections packed with constellation diagrams and one cream reversal where giant translucent cubes frame a centered message. Every screen should feel like looking into a server room through a viewport — dark, quiet, punctuated by one bright signal.
 
 ## Tokens — Colors
@@ -34,16 +36,16 @@ Codex.io speaks in a single dramatic gesture: a luminous citrine cube floating i
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| utility-label | 10px | 1.5 | 0.32px | `--text-utility-label` |
-| caption | 12px | 1.5 | 0.24px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subhead | 20px | 1.3 | — | `--text-subhead` |
-| heading-sm | 24px | 1.2 | -0.24px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -0.48px | `--text-heading` |
-| display | 80px | 0.9 | -0.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| utility-label | — | — | 10px | 1.5 | 0.32px | `--text-utility-label` |
+| caption | — | — | 12px | 1.5 | 0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subhead | — | — | 20px | 1.3 | 0px | `--text-subhead` |
+| heading-sm | — | — | 24px | 1.2 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -0.48px | `--text-heading` |
+| display | — | — | 80px | 0.9 | -0.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -262,10 +264,13 @@ The 3D translucent lime cube is the only dimensional element in the system. It i
   --tracking-caption: 0.24px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subhead: 20px;
   --leading-subhead: 1.3;
+  --tracking-subhead: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.2;
   --tracking-heading-sm: -0.24px;
@@ -352,10 +357,13 @@ The 3D translucent lime cube is the only dimensional element in the system. It i
   --tracking-caption: 0.24px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subhead: 20px;
   --leading-subhead: 1.3;
+  --tracking-subhead: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.2;
   --tracking-heading-sm: -0.24px;

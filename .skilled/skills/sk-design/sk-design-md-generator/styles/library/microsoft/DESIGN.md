@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Microsoft.com is a corporate store-and-marketing surface: a near-white canvas punctuated by a single vivid corporate blue, with product cards floating on subtle elevation and one-color hero banners. Segoe UI carries the entire system — a humanist grotesque that reads utilitarian and confident rather than editorial. The visual rhythm is grid-disciplined: 4-column product rows, centered max-width bands, and hero sections that alternate between blue-tinted lifestyle photography and pure white card overlays. Components feel light, flat, and functional — minimal radii, thin borders, one shadow stack, no decorative gradients — letting product photography do the visual heavy lifting while the blue accent marks every action.
 
 ## Tokens — Colors
@@ -28,11 +30,11 @@ Microsoft.com is a corporate store-and-marketing surface: a near-white canvas pu
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1 | — | `--text-caption` |
-| heading-sm | 29px | 1.2 | — | `--text-heading-sm` |
-| heading | 37px | 1.2 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1 | — | `--text-caption` |
+| heading-sm | — | — | 29px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 37px | 1.2 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

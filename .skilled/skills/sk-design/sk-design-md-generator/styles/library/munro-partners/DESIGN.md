@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Munro Partners operates in a quiet, editorial register: a warm cream canvas (#fff9ee) holds generous whitespace, with every interface element trimmed in a single warm dark brown (#3f322a) that reads as ink rather than black. The Neue Haas Grotesk typography is set tight and small, with a 68px display headline at weight 400 that whispers against full-bleed mountain photography rather than shouting. A single deep teal (#004e4e) is reserved for the most important interactive moments, while muted violets, aubergine, and ice blue appear as thin accent borders on cards and data treatments. The system feels less like a financial product and more like a printed annual report — calm, spacious, and confident enough to let landscape imagery carry the emotional weight.
 
 ## Tokens — Colors
@@ -54,14 +56,14 @@ Munro Partners operates in a quiet, editorial register: a warm cream canvas (#ff
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.8 | 0.18px | `--text-caption` |
-| body | 14px | 1.43 | 0.24px | `--text-body` |
-| heading-sm | 22px | 1.2 | 0.33px | `--text-heading-sm` |
-| heading | 30px | 1.13 | 0.39px | `--text-heading` |
-| heading-lg | 43px | 1.09 | 0.39px | `--text-heading-lg` |
-| display | 68px | 1.05 | 0.54px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.8 | 0.18px | `--text-caption` |
+| body | — | — | 14px | 1.43 | 0.24px | `--text-body` |
+| heading-sm | — | — | 22px | 1.2 | 0.33px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.13 | 0.39px | `--text-heading` |
+| heading-lg | — | — | 43px | 1.09 | 0.39px | `--text-heading-lg` |
+| display | — | — | 68px | 1.05 | 0.54px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

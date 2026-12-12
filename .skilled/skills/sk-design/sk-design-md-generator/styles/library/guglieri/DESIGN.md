@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Guglieri is a monochrome typographic gallery: pure obsidian canvas, one voice of custom variable display type at its heaviest weight, and zero chromatic noise. The entire system is achromatic — every interface element, border, and label lives on a grayscale between true black and pure white, with the only color in the experience coming from editorial imagery and artwork. Hierarchy is built through weight, size, and negative letter-spacing rather than color, with the custom Raveo Variable font pushing to weight 1000 to create visual mass without warmth. Components are stripped to their skeletons: pill buttons with hairline borders, generous section spacing, and text-driven navigation. The mood is a designer-critic's reading room — confident, editorial, anti-decorative.
 
 ## Tokens — Colors
@@ -50,13 +52,13 @@ Guglieri is a monochrome typographic gallery: pure obsidian canvas, one voice of
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| body | 22px | 1.18 | -0.44px | `--text-body` |
-| heading-sm | 32px | 1.06 | — | `--text-heading-sm` |
-| display | 64px | 1 | -2.56px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | — | `--text-body-sm` |
+| body | — | — | 22px | 1.18 | -0.44px | `--text-body` |
+| heading-sm | — | — | 32px | 1.06 | — | `--text-heading-sm` |
+| display | — | — | 64px | 1 | -2.56px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -239,6 +241,7 @@ Full-bleed dark page with max-width 1200px content container. Hero is a single d
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.2;
   --text-body: 22px;
@@ -314,6 +317,7 @@ Full-bleed dark page with max-width 1200px content container. Hero is a single d
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.2;
   --text-body: 22px;

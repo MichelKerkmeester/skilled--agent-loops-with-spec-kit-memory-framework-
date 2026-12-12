@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Caldera runs on a warm limestone canvas flooded with molten orange. The interface is flat and unshadowed, letting ultrabold compressed type at near-architectural scale (up to 189px) carry all structural weight. A single vivid orange (#fc5000) acts as the only aggressive chromatic accent against monochrome warm grays, with a violet plasma reserved for the hero halftone and a sulfur yellow for tags. The visual language is volcanic: condensed heavy letterforms, halftone dot patterns, 40px radii on cards and buttons, and 800px pill controls — heat contained within a soft, paper-like surface.
 
 ## Tokens — Colors
@@ -43,18 +45,18 @@ Caldera runs on a warm limestone canvas flooded with molten orange. The interfac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| body | 16px | 1.55 | — | `--text-body` |
-| subheading | 26px | 1.2 | — | `--text-subheading` |
-| heading-sm | 30px | 1.5 | — | `--text-heading-sm` |
-| heading | 32px | 1 | 0.64px | `--text-heading` |
-| heading-lg | 48px | 1 | — | `--text-heading-lg` |
-| heading-2xl | 80px | 1.1 | — | `--text-heading-2xl` |
-| heading-3xl | 96px | 0.95 | — | `--text-heading-3xl` |
-| display | 189px | 0.94 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.55 | — | `--text-body` |
+| subheading | — | — | 26px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.5 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1 | 0.64px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | — | `--text-heading-lg` |
+| heading-2xl | — | — | 80px | 1.1 | — | `--text-heading-2xl` |
+| heading-3xl | — | — | 96px | 0.95 | — | `--text-heading-3xl` |
+| display | — | — | 189px | 0.94 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

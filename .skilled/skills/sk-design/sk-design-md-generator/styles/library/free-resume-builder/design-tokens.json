@@ -99,7 +99,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0.021em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -109,7 +110,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -119,7 +121,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -129,7 +132,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0.129em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -139,7 +143,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -149,7 +154,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -159,7 +165,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -169,7 +176,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.26
+        "lineHeight": 1.26,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 19px"
@@ -179,7 +187,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "19px",
         "fontWeight": 500,
-        "lineHeight": 1.26
+        "lineHeight": 1.26,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -189,7 +198,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 19px"
@@ -199,7 +209,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.26
+        "lineHeight": 1.26,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 19px"
@@ -209,7 +220,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "22px",
         "fontWeight": 600,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -219,7 +231,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -229,7 +242,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -239,7 +253,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -249,7 +264,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "31px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 31px"
@@ -259,7 +275,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -269,7 +286,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "52px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 52px"
@@ -279,7 +297,8 @@
         "fontFamily": "TT Commons",
         "fontSize": "67px",
         "fontWeight": 400,
-        "lineHeight": 0.96
+        "lineHeight": 0.96,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 67px"

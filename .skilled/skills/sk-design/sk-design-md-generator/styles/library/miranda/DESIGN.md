@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A vintage broadsheet portfolio rendered on warm parchment stock. Near-black ink dominates text, borders, and large editorial banners; the cream canvas stays quiet and matte, never clinical. Display type is the brand: enormous custom serifs (Canopee, Germgoth) with negative tracking and sub-1.0 line-heights so letters collide and bleed into one another, mimicking woodblock print and 19th-century poster lettering. One warm ember-orange accent appears sparingly — a stamp, a star icon — like a hand-stamped seal. Components stay flat and borderless; depth comes from contrast, not shadow. Layout reads like a zine or newspaper spread: oversized headline banners intercut with tight three-column project grids and full-bleed illustrations.
 
 ## Tokens — Colors
@@ -52,15 +54,15 @@ A vintage broadsheet portfolio rendered on warm parchment stock. Near-black ink 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.18 | -0.27px | `--text-caption` |
-| body-sm | 16px | 1.27 | -0.16px | `--text-body-sm` |
-| subheading | 22px | 1.18 | -0.55px | `--text-subheading` |
-| heading-sm | 32px | 1.11 | -0.96px | `--text-heading-sm` |
-| heading | 65px | 0.91 | -2.08px | `--text-heading` |
-| heading-lg | 122px | 0.79 | -4.88px | `--text-heading-lg` |
-| display | 446px | 0.73 | -22.3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.18 | -0.27px | `--text-caption` |
+| body-sm | — | — | 16px | 1.27 | -0.16px | `--text-body-sm` |
+| subheading | — | — | 22px | 1.18 | -0.55px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.11 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 65px | 0.91 | -2.08px | `--text-heading` |
+| heading-lg | — | — | 122px | 0.79 | -4.88px | `--text-heading-lg` |
+| display | — | — | 446px | 0.73 | -22.3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

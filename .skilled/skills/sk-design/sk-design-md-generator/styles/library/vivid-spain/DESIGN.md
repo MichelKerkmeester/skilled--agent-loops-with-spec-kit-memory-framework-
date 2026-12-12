@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Vivid is a lavender-lit fintech canvas: a white marble surface washed in soft violet gradients, where the only chromatic decision a designer makes is how much purple to pour on. The system is radically monochromatic — a single vivid violet (#7d33f6) carries every interactive moment, from logo to CTA to active toggle, while the rest of the interface stays in a disciplined gray-on-white scale. Components breathe through soft pastel card backgrounds (#f4edff, #e9d4fb) and pill-shaped controls (100px radius) that feel like rounded candy, never corporate. Typography is geometric Satoshi at every weight, with aggressive negative letter-spacing on display sizes pulling the headlines tight, and generous positive tracking on small uppercase labels. The visual signature is restraint: no shadows, no borders on hero surfaces, no decorative noise — just purple light, white space, and confident type.
 
 ## Tokens — Colors
@@ -36,15 +38,15 @@ Vivid is a lavender-lit fintech canvas: a white marble surface washed in soft vi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.3px | `--text-caption` |
-| body | 14px | 1.57 | — | `--text-body` |
-| subheading | 20px | 1.29 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.24px | `--text-heading-sm` |
-| heading | 36px | 1.17 | -0.4px | `--text-heading` |
-| heading-lg | 52px | 1.1 | -1.04px | `--text-heading-lg` |
-| display | 60px | 1 | -1.26px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.3px | `--text-caption` |
+| body | — | — | 14px | 1.57 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.29 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.17 | -0.4px | `--text-heading` |
+| heading-lg | — | — | 52px | 1.1 | -1.04px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -1.26px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -256,6 +258,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.3px;
   --text-body: 14px;
   --leading-body: 1.57;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.29;
   --tracking-subheading: -0.18px;
@@ -351,6 +354,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.3px;
   --text-body: 14px;
   --leading-body: 1.57;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.29;
   --tracking-subheading: -0.18px;

@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"warm film marquee in darkness"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/12ee12d4-e9c5-496a-a8b5-ec56fd4ede85.jpg)
 - **Style UUID:** `1cb31aee-608e-4dec-a44d-5745e4fd6bab`
-- **Captured:** 2026-07-18T07:59:44.776Z
+- **Captured:** 2026-12-12T08:33:54.419Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `601-inc-canonical.json`

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Stable Audio uses a warm-paper studio language: the canvas is cream (#f4f1ec) rather than clinical white, letting bold black headlines and a single amber CTA sit on a surface that feels analog and approachable, like a record sleeve. Full-bleed colored panels — lavender, mustard, sage, khaki — function as oversized section backgrounds behind product mockups, giving the page rhythm the way paint-chip swatches might behind a mixing console. Every interactive element is pill-shaped (9999px) and every card surface is a near-sharp 4px, creating a deliberate contrast between round controls and angular content blocks. A signature half-circle "sun" graphic recurs in every track artwork, and a vivid neon green (#a0f32f) marks every audio-active element, making sound visible across the interface. Product screenshots do the explanatory work; illustration and lifestyle photography are deliberately absent.
 
 ## Tokens — Colors
@@ -35,15 +37,15 @@ Stable Audio uses a warm-paper studio language: the canvas is cream (#f4f1ec) ra
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 18 | -0.07px | `--text-caption` |
-| body-sm | 14px | 20 | -0.09px | `--text-body-sm` |
-| body | 16px | 25 | -0.1px | `--text-body` |
-| subheading | 18px | 28 | -0.2px | `--text-subheading` |
-| heading-sm | 20px | 30 | -0.3px | `--text-heading-sm` |
-| heading | 30px | 40 | -0.51px | `--text-heading` |
-| heading-lg | 40px | 46 | -0.84px | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 18 | -0.07px | `--text-caption` |
+| body-sm | — | — | 14px | 20 | -0.09px | `--text-body-sm` |
+| body | — | — | 16px | 25 | -0.1px | `--text-body` |
+| subheading | — | — | 18px | 28 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 20px | 30 | -0.3px | `--text-heading-sm` |
+| heading | — | — | 30px | 40 | -0.51px | `--text-heading` |
+| heading-lg | — | — | 40px | 46 | -0.84px | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 

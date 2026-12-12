@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dash Digital Studio runs a strictly achromatic editorial system — warm off-white canvases, near-black type, and absolutely zero chromatic accent. The entire visual language is carried by two type weights of Founders Grotesk at extreme sizes: whisper-light 300 for monumental display headlines (70–101px) and regular 400 for body and navigation. Letter-spacing tightens aggressively at large sizes (-0.0600em at display) while line-heights compress to 0.80–0.88, making the giant headlines feel architectural and sculptural rather than promotional. Work is presented like a gallery: full-bleed product photography inside 2-up case study frames, minimal UI chrome, pill-shaped dark badges for actions, and hairline rules separating brand lists. The absence of color is the system — every signal (hierarchy, emphasis, interaction) must be built from type weight, scale, spacing, and the tonal shift between #fafafa, #f0f0f0, and #2a2a2a.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@ Dash Digital Studio runs a strictly achromatic editorial system — warm off-whi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.17 | -0.018px | `--text-caption` |
-| body-sm | 14px | 1.2 | -0.018px | `--text-body-sm` |
-| body-lg | 17px | 1.2 | -0.018px | `--text-body-lg` |
-| subheading | 22px | 1.17 | -0.02px | `--text-subheading` |
-| heading-sm | 40px | 0.9 | -0.023px | `--text-heading-sm` |
-| display | 70px | 0.88 | -0.03px | `--text-display` |
-| display-xl | 101px | 0.8 | -0.06px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.17 | -0.018px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | -0.018px | `--text-body-sm` |
+| body-lg | — | — | 17px | 1.2 | -0.018px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.17 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 40px | 0.9 | -0.023px | `--text-heading-sm` |
+| display | — | — | 70px | 0.88 | -0.03px | `--text-display` |
+| display-xl | — | — | 101px | 0.8 | -0.06px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

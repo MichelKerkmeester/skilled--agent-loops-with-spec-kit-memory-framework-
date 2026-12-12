@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fey operates in a nocturnal financial terminal aesthetic: deep matte-black canvas, a single typographic voice (calibre) doing all the heavy lifting, and chromatic color deployed as signal rather than decoration. The interface feels like a Bloomberg terminal redesigned by an Apple hardware team — data-dense product surfaces float on near-black, white type glows with AAA contrast, and orange/blue/green appear only where meaning demands attention (accented words, price direction, status pills). Components are built from generous 16px card radii and pill-shaped 99px controls, with soft black halos creating depth instead of hard elevation. The signature move is typographic: tight tracking on large display sizes (-0.08em) compresses confident statements into compact, premium-feeling headlines, while weight 400 does most of the work — there is no shouting, only calm authority. Every surface lives in the #0b0b0b→#191919 range, making any chromatic accent feel intentionally switched on.
 
 ## Tokens — Colors
@@ -38,15 +40,15 @@ Fey operates in a nocturnal financial terminal aesthetic: deep matte-black canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| heading-sm | 18px | 1.32 | — | `--text-heading-sm` |
-| heading | 24px | 1.25 | -1.27px | `--text-heading` |
-| heading-lg | 26px | 1.2 | -1.38px | `--text-heading-lg` |
-| display | 48px | 1.1 | -3.84px | `--text-display` |
-| display-lg | 54px | 1 | -4.32px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | — | `--text-caption` |
+| body | — | — | 14px | 1.5 | — | `--text-body` |
+| heading-sm | — | — | 18px | 1.32 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.25 | -1.27px | `--text-heading` |
+| heading-lg | — | — | 26px | 1.2 | -1.38px | `--text-heading-lg` |
+| display | — | — | 48px | 1.1 | -3.84px | `--text-display` |
+| display-lg | — | — | 54px | 1 | -4.32px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

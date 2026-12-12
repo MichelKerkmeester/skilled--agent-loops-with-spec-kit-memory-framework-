@@ -24,7 +24,8 @@
         "fontFamily": "NeueHaas-web",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 19px"
@@ -34,7 +35,8 @@
         "fontFamily": "NeueHaas-web",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.95
+        "lineHeight": 1.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 19px"
@@ -44,7 +46,8 @@
         "fontFamily": "NeueHaas-web",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.95
+        "lineHeight": 1.95,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -54,7 +57,8 @@
         "fontFamily": "NeueHaas-web",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 2.9
+        "lineHeight": 2.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 19px"
@@ -64,7 +68,8 @@
         "fontFamily": "NeueHaas-web",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-5 at 19px"
@@ -74,7 +79,8 @@
         "fontFamily": "NeueHaas-web",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 29px"
@@ -84,7 +90,8 @@
         "fontFamily": "NeueHaas-web",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -94,7 +101,8 @@
         "fontFamily": "NeueHaas-web",
         "fontSize": "95px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 95px"
@@ -104,7 +112,8 @@
         "fontFamily": "NeueHaas-web",
         "fontSize": "160px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 160px"

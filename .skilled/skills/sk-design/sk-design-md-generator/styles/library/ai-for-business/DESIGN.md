@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dayos runs on a brutalist-editorial logic: near-monochrome canvas (#e5e5e5 page, #ffffff cards, #000000 blocks), oversized uppercase display type squeezed into 0.9 line-height, and zero shadows or gradients. The single chromatic accent is a pale mint green (#d1ffca) used sparingly on tags and links, with yellow (#fff100) as a near-neon highlight on small elements. Components are heavy on border-radius (24-64px on cards, 48px on nav pills) and light on decoration — flat surfaces, thin or zero borders, no elevation effects. Typography does all the emotional work: compressed condensed headlines at 130px tower over 16px body text, creating a dramatic scale ratio. The hero pairs a massive black headline with a 3D physical object render (textured cubes with brand labels), establishing a tactile, material-product feel against the clinical canvas.
 
 ## Tokens — Colors
@@ -48,18 +50,18 @@ Dayos runs on a brutalist-editorial logic: near-monochrome canvas (#e5e5e5 page,
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | -0.36px | `--text-caption` |
-| body-sm | 14px | 1.3 | -0.154px | `--text-body-sm` |
-| body | 16px | 1.25 | — | `--text-body` |
-| subheading | 18px | 1.33 | — | `--text-subheading` |
-| subheading-lg | 20px | 1.2 | — | `--text-subheading-lg` |
-| heading-sm | 28px | 1.3 | -0.84px | `--text-heading-sm` |
-| heading | 40px | 1.1 | -0.8px | `--text-heading` |
-| heading-lg | 48px | 0.9 | -1.44px | `--text-heading-lg` |
-| display | 80px | 0.9 | -2.4px | `--text-display` |
-| display-xl | 130px | 0.9 | -3.9px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | -0.36px | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | -0.154px | `--text-body-sm` |
+| body | — | — | 16px | 1.25 | — | `--text-body` |
+| subheading | — | — | 18px | 1.33 | — | `--text-subheading` |
+| subheading-lg | — | — | 20px | 1.2 | — | `--text-subheading-lg` |
+| heading-sm | — | — | 28px | 1.3 | -0.84px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.1 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 48px | 0.9 | -1.44px | `--text-heading-lg` |
+| display | — | — | 80px | 0.9 | -2.4px | `--text-display` |
+| display-xl | — | — | 130px | 0.9 | -3.9px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

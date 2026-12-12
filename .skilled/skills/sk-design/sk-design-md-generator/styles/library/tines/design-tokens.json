@@ -119,7 +119,8 @@
         "fontFamily": "Roobert",
         "fontSize": "10px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -129,7 +130,8 @@
         "fontFamily": "Roobert",
         "fontSize": "10px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 10px"
@@ -139,7 +141,8 @@
         "fontFamily": "Roobert",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 10px"
@@ -149,7 +152,8 @@
         "fontFamily": "Roobert",
         "fontSize": "10px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 10px"
@@ -159,7 +163,8 @@
         "fontFamily": "Roobert",
         "fontSize": "11px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 11px"
@@ -169,7 +174,8 @@
         "fontFamily": "Roobert",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.011em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 11px"
@@ -179,7 +185,8 @@
         "fontFamily": "Roobert",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -189,7 +196,8 @@
         "fontFamily": "Roobert",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 12px"
@@ -199,7 +207,8 @@
         "fontFamily": "Roobert",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 12px"
@@ -209,7 +218,8 @@
         "fontFamily": "Roobert",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 12px"
@@ -219,7 +229,8 @@
         "fontFamily": "Roobert",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-11 at 12px"
@@ -229,7 +240,8 @@
         "fontFamily": "Roobert",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-12 at 12px"
@@ -239,7 +251,8 @@
         "fontFamily": "Roobert",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -249,7 +262,8 @@
         "fontFamily": "Roobert",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -259,7 +273,8 @@
         "fontFamily": "Roobert",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -269,7 +284,8 @@
         "fontFamily": "Roobert",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -279,7 +295,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -289,7 +306,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -299,7 +317,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -309,7 +328,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -319,7 +339,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -329,7 +350,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-10 at 14px"
@@ -339,7 +361,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-11 at 14px"
@@ -349,7 +372,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-12 at 14px"
@@ -359,7 +383,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 900,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-13 at 14px"
@@ -369,7 +394,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-14 at 14px"
@@ -379,7 +405,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-15 at 14px"
@@ -389,7 +416,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-16 at 14px"
@@ -399,7 +427,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-17 at 14px"
@@ -409,7 +438,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-18 at 14px"
@@ -419,7 +449,8 @@
         "fontFamily": "Roobert",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-19 at 14px"
@@ -429,7 +460,8 @@
         "fontFamily": "Roobert",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -439,7 +471,8 @@
         "fontFamily": "Roobert",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -449,7 +482,8 @@
         "fontFamily": "Roobert",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -459,7 +493,8 @@
         "fontFamily": "Roobert",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -469,7 +504,8 @@
         "fontFamily": "Roobert",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -479,7 +515,8 @@
         "fontFamily": "Roobert",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.007em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -489,7 +526,8 @@
         "fontFamily": "Reckless",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -499,7 +537,8 @@
         "fontFamily": "Reckless",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -509,7 +548,8 @@
         "fontFamily": "Reckless",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -519,7 +559,8 @@
         "fontFamily": "Reckless",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 20px"
@@ -529,7 +570,8 @@
         "fontFamily": "Reckless",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 20px"
@@ -539,7 +581,8 @@
         "fontFamily": "Reckless",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl-6 at 20px"
@@ -549,7 +592,8 @@
         "fontFamily": "Reckless",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step xl-7 at 22px"
@@ -559,7 +603,8 @@
         "fontFamily": "Reckless",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -569,7 +614,8 @@
         "fontFamily": "Reckless",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -579,7 +625,8 @@
         "fontFamily": "Reckless",
         "fontSize": "26px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 26px"
@@ -589,7 +636,8 @@
         "fontFamily": "Reckless",
         "fontSize": "26px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 26px"
@@ -599,7 +647,8 @@
         "fontFamily": "Reckless",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-5 at 26px"
@@ -609,7 +658,8 @@
         "fontFamily": "Reckless",
         "fontSize": "26px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-6 at 26px"
@@ -619,7 +669,8 @@
         "fontFamily": "Reckless",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-7 at 28px"
@@ -629,7 +680,8 @@
         "fontFamily": "Reckless",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-8 at 28px"
@@ -639,7 +691,8 @@
         "fontFamily": "Reckless",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-9 at 28px"
@@ -649,7 +702,8 @@
         "fontFamily": "Reckless",
         "fontSize": "46px",
         "fontWeight": 400,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 46px"
@@ -659,7 +713,8 @@
         "fontFamily": "Reckless",
         "fontSize": "52px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 52px"
@@ -669,7 +724,8 @@
         "fontFamily": "Reckless",
         "fontSize": "64px",
         "fontWeight": 300,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"
@@ -679,7 +735,8 @@
         "fontFamily": "Reckless",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 0.98
+        "lineHeight": 0.98,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 72px"
@@ -689,7 +746,8 @@
         "fontFamily": "Reckless",
         "fontSize": "72px",
         "fontWeight": 400,
-        "lineHeight": 0.98
+        "lineHeight": 0.98,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 72px"

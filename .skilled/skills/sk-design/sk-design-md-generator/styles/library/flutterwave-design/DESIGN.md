@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Flutterwave Design operates as a warm editorial canvas — cream paper (#fff9f1) instead of clinical white, with a single golden amber accent (#f5a623) acting like a highlighter stroke across otherwise monochrome content. Headings opt for deep midnight indigo (#12122c) rather than pure black, giving text a velvet weight against the warm ground. Typography is compact and confident: a bold display cut (Millik) at 60px carries the hero, while Moderat handles everything from 12px captions to 22px subheads with uniformly tight tracking. Layout breathes like a magazine spread — generous vertical section gaps, centered max-width container, illustration-driven cards in a horizontal carousel and 3-column grid. Components stay small and unfussy: 5px radius everywhere, no shadows, thin borders, color reserved for content art rather than chrome.
 
 ## Tokens — Colors
@@ -46,16 +48,16 @@ Flutterwave Design operates as a warm editorial canvas — cream paper (#fff9f1)
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.43px | `--text-caption` |
-| body-sm | 14px | 1.2 | -0.5px | `--text-body-sm` |
-| body | 16px | 1.2 | -0.58px | `--text-body` |
-| body-lg | 18px | 1.2 | -0.65px | `--text-body-lg` |
-| subheading | 20px | 1.2 | -0.72px | `--text-subheading` |
-| heading-sm | 22px | 1.18 | -0.79px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.42px | `--text-heading` |
-| display | 60px | 1.2 | -1.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.43px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | -0.5px | `--text-body-sm` |
+| body | — | — | 16px | 1.2 | -0.58px | `--text-body` |
+| body-lg | — | — | 18px | 1.2 | -0.65px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.2 | -0.72px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.18 | -0.79px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.42px | `--text-heading` |
+| display | — | — | 60px | 1.2 | -1.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

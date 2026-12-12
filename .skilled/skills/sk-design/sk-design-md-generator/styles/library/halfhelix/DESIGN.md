@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Domaine operates as a luxury editorial canvas: near-total achromatic palette, one neutral grotesque typeface at weight 400 only, and display-sized headlines that dominate the viewport. The interface recedes so that full-bleed lifestyle and product photography can carry the brand — every UI element is a quiet frame for the image, never a competing surface. Typography is the primary interface: massive stacked words ('Strategy / Creative / Technology / Marketing'), tight tracking, and line-heights approaching 1.0 create a magazine-spread density. Components are minimal and text-driven — ghost links, thin underline rules, 3px corners, no shadows, no filled color buttons. The single chromatic accent (#2749ff) appears so rarely it functions more as a hyperlink convention than a brand color.
 
 ## Tokens — Colors
@@ -39,16 +41,16 @@ Domaine operates as a luxury editorial canvas: near-total achromatic palette, on
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.12px | `--text-caption` |
-| body | 14px | 1.2 | -0.14px | `--text-body` |
-| body-md | 16px | 1.2 | -0.16px | `--text-body-md` |
-| subheading | 18px | 1.2 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.1 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.1 | -0.64px | `--text-heading` |
-| heading-lg | 40px | 1.1 | -0.8px | `--text-heading-lg` |
-| display | 48px | 1 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.12px | `--text-caption` |
+| body | — | — | 14px | 1.2 | -0.14px | `--text-body` |
+| body-md | — | — | 16px | 1.2 | -0.16px | `--text-body-md` |
+| subheading | — | — | 18px | 1.2 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.1 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | -0.8px | `--text-heading-lg` |
+| display | — | — | 48px | 1 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

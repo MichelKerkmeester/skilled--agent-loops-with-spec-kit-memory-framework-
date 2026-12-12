@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Swiss-Bauhaus print monograph. Think oversized Grotesk on warm putty paper, hairline rules, no shadows — architecture rendered as typography."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/4fb28655-cca1-4eee-9ad6-9507ab6003d6.jpg)
 - **Style UUID:** `9483a10e-e098-4f94-ae22-ab5a63702243`
-- **Captured:** 2026-07-18T09:40:23.073Z
+- **Captured:** 2026-12-12T12:06:23.196Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `yllw-canonical.json`

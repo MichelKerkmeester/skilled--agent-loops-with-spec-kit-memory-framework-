@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Little Troop is a design studio portfolio that behaves like a monochrome gallery: white walls, black frames, and the work itself provides all the color. The system is ruthlessly reduced to two colors and one signature radius (50px), letting project imagery carry the chromatic and visual weight. Type stays in two registers — Arial Narrow as the functional voice for navigation, labels, body, and metadata, and Times Now at weight 250 as a single display moment that whispers rather than announces. No shadows, no gradients, no decorative surface treatments — just border, whitespace, and the rounded rectangle as the sole repeating shape.
 
 ## Tokens — Colors
@@ -31,11 +33,11 @@ Little Troop is a design studio portfolio that behaves like a monochrome gallery
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.14 | — | `--text-caption` |
-| body | 16px | 1.14 | — | `--text-body` |
-| display | 76px | 0.79 | -5.016px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.14 | — | `--text-caption` |
+| body | — | — | 16px | 1.14 | — | `--text-body` |
+| display | — | — | 76px | 0.79 | -5.016px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

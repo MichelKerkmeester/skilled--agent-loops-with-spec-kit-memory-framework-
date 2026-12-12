@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Axelar's interface reads as infrastructure-grade crypto plumbing rendered in a dark command-center aesthetic. The canvas sits at near-black abyss (#04070a), with a deliberate surface hierarchy stepping up through progressively lighter grays for cards, nav, and elevated panels — depth without brightness. A single vivid orange (#ff6314) is the chromatic authority: every primary action, every product surface, every active state draws from it. Supporting accent hues (electric green, violet, magenta, cyan) appear only as tiny category dots and badges, functioning as node indicators in a network topology rather than decorative variety. Clashgrotesk carries the angular, geometric voice at 500/600 weights; Inter provides the readable body; DM Mono stamps technical labels and metadata. The hero's diamond-lattice pattern with scattered colored dots establishes a network/graph metaphor that recurs in the partner-section category indicators.
 
 ## Tokens — Colors
@@ -60,17 +62,17 @@ Axelar's interface reads as infrastructure-grade crypto plumbing rendered in a d
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 0.4px | `--text-caption` |
-| body-sm | 14px | 1.25 | 0.46px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.53px | `--text-body` |
-| body-lg | 19px | 1.5 | 0.63px | `--text-body-lg` |
-| subheading | 21px | 1.25 | 0.69px | `--text-subheading` |
-| heading-sm | 28px | 1.25 | 0.92px | `--text-heading-sm` |
-| heading | 37px | 1.25 | 1.22px | `--text-heading` |
-| heading-lg | 56px | 1.15 | 1.85px | `--text-heading-lg` |
-| display | 74px | 1 | 2.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0.4px | `--text-caption` |
+| body-sm | — | — | 14px | 1.25 | 0.46px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.53px | `--text-body` |
+| body-lg | — | — | 19px | 1.5 | 0.63px | `--text-body-lg` |
+| subheading | — | — | 21px | 1.25 | 0.69px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.25 | 0.92px | `--text-heading-sm` |
+| heading | — | — | 37px | 1.25 | 1.22px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.15 | 1.85px | `--text-heading-lg` |
+| display | — | — | 74px | 1 | 2.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

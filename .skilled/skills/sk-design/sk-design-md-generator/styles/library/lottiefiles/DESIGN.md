@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 LottieFiles operates as a playful motion marketplace: a near-white canvas with confident near-black headlines, soft warm-gray surfaces, and a single signature teal that marks every primary action. Typography pairs Inter for utility and DM Sans for display, with aggressive negative letter-spacing at large sizes that pulls characters into tight, poster-like compositions. The system is built on generous rounded corners (16px–24px dominate) with minimal elevation, letting animated content and illustrations carry visual weight rather than chrome or shadows. Color is used sparingly — teal for action, near-black for text, warm gray for surfaces, and a curated handful of pastel cards (yellow, mint, blush) as categorical accents. The result feels like a well-organized creative studio: quiet structural chrome that recedes so motion can lead.
 
 ## Tokens — Colors
@@ -44,17 +46,17 @@ LottieFiles operates as a playful motion marketplace: a near-white canvas with c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| body-lg | 20px | 1.4 | -0.2px | `--text-body-lg` |
-| subheading | 24px | 1.12 | -0.24px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -0.96px | `--text-heading-sm` |
-| heading | 48px | 1.15 | -1.92px | `--text-heading` |
-| heading-lg | 64px | 1.15 | -2.56px | `--text-heading-lg` |
-| display | 96px | 1.04 | -4.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| body-lg | — | — | 20px | 1.4 | -0.2px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.12 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.15 | -1.92px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.15 | -2.56px | `--text-heading-lg` |
+| display | — | — | 96px | 1.04 | -4.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

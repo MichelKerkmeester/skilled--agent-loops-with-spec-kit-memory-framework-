@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SwimClub runs a clinical-journal visual system: almost entirely achromatic (white, black, cool gray) with a single vivid orange (#ff9e00) used as full-bleed punctuation rather than button color. Typography does the heavy lifting — a geometric grotesque (Px Grotesk) for body and headlines, a monospace (Apercu Mono) for data labels and navigation micro-copy, and a custom pixelated display face (Swimclub) reserved for the logo and oversized statistic numbers that read like LCD readouts. Surfaces alternate between a cool off-white canvas, stark white product cards, deep navy-black hero blocks with photographic product shots, and saturated orange stat panels. The interface feels like a medical dossier viewed through a retro arcade screen: clinical, editorial, slightly playful, with sharp 0px corners and hairline dashed borders that keep everything reading as diagram rather than decoration.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ SwimClub runs a clinical-journal visual system: almost entirely achromatic (whit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.3 | — | `--text-caption` |
-| body-sm | 15px | 1.7 | — | `--text-body-sm` |
-| subheading | 21px | 1.3 | — | `--text-subheading` |
-| heading-sm | 31px | 1.1 | — | `--text-heading-sm` |
-| heading | 37px | 1.1 | — | `--text-heading` |
-| heading-lg | 52px | 1.05 | — | `--text-heading-lg` |
-| display | 74px | 1.05 | — | `--text-display` |
-| stat-numeral | 105px | 1 | — | `--text-stat-numeral` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.3 | — | `--text-caption` |
+| body-sm | — | — | 15px | 1.7 | — | `--text-body-sm` |
+| subheading | — | — | 21px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 31px | 1.1 | — | `--text-heading-sm` |
+| heading | — | — | 37px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 52px | 1.05 | — | `--text-heading-lg` |
+| display | — | — | 74px | 1.05 | — | `--text-display` |
+| stat-numeral | — | — | 105px | 1 | — | `--text-stat-numeral` |
 
 ## Tokens — Spacing & Shapes
 

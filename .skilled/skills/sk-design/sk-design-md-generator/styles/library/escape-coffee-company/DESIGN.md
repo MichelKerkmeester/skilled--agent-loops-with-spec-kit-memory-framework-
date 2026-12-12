@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Escape is a monochromatic, editorial system built around weather-worn photography and three custom typefaces that do the heavy lifting. The canvas is a warm off-white (#f5f4f2) rather than pure white, giving every page the feel of a sun-bleached magazine spread rather than a SaaS dashboard. Molitor at 250px carries the emotional weight — oversized, tightly leaded (0.85), and slightly negative-tracked so the type feels cut from stone — while TWK Lausanne at near-light weights (200–300) handles everything functional with the restraint of a printed caption. Color is deliberately absent: the entire palette is warm grays from #ffffff to #151515, and accents arrive only as the texture of the imagery itself (snow, stone, coffee grounds). Components are minimal and geometric: thin borders, no elevation, tiny radii (3–10px), and generous whitespace. The system never decorates — it curates.
 
 ## Tokens — Colors
@@ -58,16 +60,16 @@ Escape is a monochromatic, editorial system built around weather-worn photograph
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.81 | 0.83px | `--text-caption` |
-| body | 16px | 1.35 | -0.16px | `--text-body` |
-| subheading | 19px | 1.2 | — | `--text-subheading` |
-| heading-sm | 24px | 1.2 | 0.5px | `--text-heading-sm` |
-| heading | 28px | 1.2 | 0.5px | `--text-heading` |
-| heading-lg | 50px | 1.06 | 0.4px | `--text-heading-lg` |
-| display | 75px | 0.85 | -0.9px | `--text-display` |
-| display-xl | 250px | 0.85 | -0.5px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.81 | 0.83px | `--text-caption` |
+| body | — | — | 16px | 1.35 | -0.16px | `--text-body` |
+| subheading | — | — | 19px | 1.2 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | 0.5px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.2 | 0.5px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.06 | 0.4px | `--text-heading-lg` |
+| display | — | — | 75px | 0.85 | -0.9px | `--text-display` |
+| display-xl | — | — | 250px | 0.85 | -0.5px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -280,6 +282,7 @@ Escape uses no drop-shadows. Surfaces are distinguished exclusively by tone shif
   --tracking-body: -0.16px;
   --text-subheading: 19px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.2;
   --tracking-heading-sm: 0.5px;
@@ -378,6 +381,7 @@ Escape uses no drop-shadows. Surfaces are distinguished exclusively by tone shif
   --tracking-body: -0.16px;
   --text-subheading: 19px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.2;
   --tracking-heading-sm: 0.5px;

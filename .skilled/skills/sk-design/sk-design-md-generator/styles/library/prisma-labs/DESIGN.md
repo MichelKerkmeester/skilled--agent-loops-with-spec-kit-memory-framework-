@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Prisma Labs runs a ruthlessly restrained visual system: pure white canvas, near-black type, and one vivid yellow as the only chromatic signal. Display headlines carry enormous weight (700) at near-1.0 line-height with tight negative tracking, reading like editorial type rather than typical SaaS hero copy. Yellow appears as functional punctuation — filled CTAs, active in-app controls, and as organic blob shapes bleeding behind phone mockups — never as decoration. The layout is split and alternating: text one side, oversized product mockup the other, with generous vertical breathing room (80–120px) between bands. Surfaces are flat; elevation is achieved through color contrast and blob backings rather than shadows.
 
 ## Tokens — Colors
@@ -34,13 +36,13 @@ Prisma Labs runs a ruthlessly restrained visual system: pure white canvas, near-
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | -0.07px | `--text-caption` |
-| body | 14px | 1.43 | — | `--text-body` |
-| subheading | 18px | 1.11 | -0.126px | `--text-subheading` |
-| heading-sm | 22px | 1.1 | -0.154px | `--text-heading-sm` |
-| display | 72px | 1 | -0.504px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | -0.07px | `--text-caption` |
+| body | — | — | 14px | 1.43 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.11 | -0.126px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.1 | -0.154px | `--text-heading-sm` |
+| display | — | — | 72px | 1 | -0.504px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -221,6 +223,7 @@ Full-width white canvas with a 1200px max-width inner container (120px horizonta
   --tracking-caption: -0.07px;
   --text-body: 14px;
   --leading-body: 1.43;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.11;
   --tracking-subheading: -0.126px;
@@ -290,6 +293,7 @@ Full-width white canvas with a 1200px max-width inner container (120px horizonta
   --tracking-caption: -0.07px;
   --text-body: 14px;
   --leading-body: 1.43;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.11;
   --tracking-subheading: -0.126px;

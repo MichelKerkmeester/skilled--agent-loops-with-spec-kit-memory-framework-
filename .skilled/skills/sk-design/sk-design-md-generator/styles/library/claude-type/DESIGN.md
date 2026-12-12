@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Claude Type operates as a curated type foundry gallery rendered on warm linen parchment: an editorial cream canvas, pill-shaped UI chrome, and arched image portals that frame type specimens like museum vitrines. The interface is almost entirely achromatic — deep warm-black text on cream surfaces — with a single electric green badge as the only chromatic punctuation. Frosted-glass navigation floats over content, display serifs are treated as hero artwork not as UI text, and borders rather than shadows define every surface. The visual rhythm is gallery-slow: generous breathing room, tombstone-arched cards, and the type itself doing the heavy lifting.
 
 ## Tokens — Colors
@@ -31,11 +33,11 @@ Claude Type operates as a curated type foundry gallery rendered on warm linen pa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | -0.022px | `--text-caption` |
-| body-lg | 15px | 1.67 | 0.15px | `--text-body-lg` |
-| subheading | 18px | 2 | 0.36px | `--text-subheading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | -0.022px | `--text-caption` |
+| body-lg | — | — | 15px | 1.67 | 0.15px | `--text-body-lg` |
+| subheading | — | — | 18px | 2 | 0.36px | `--text-subheading` |
 
 ## Tokens — Spacing & Shapes
 

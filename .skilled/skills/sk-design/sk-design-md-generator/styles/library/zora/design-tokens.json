@@ -59,7 +59,8 @@
         "fontFamily": "MonumentGrotesk",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -69,7 +70,8 @@
         "fontFamily": "MonumentGrotesk",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.23
+        "lineHeight": 1.23,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -79,7 +81,8 @@
         "fontFamily": "MonumentGrotesk",
         "fontSize": "15px",
         "fontWeight": 410,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -89,7 +92,8 @@
         "fontFamily": "MonumentGrotesk",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -99,7 +103,8 @@
         "fontFamily": "MonumentGrotesk",
         "fontSize": "15px",
         "fontWeight": 450,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -109,7 +114,8 @@
         "fontFamily": "MonumentGrotesk",
         "fontSize": "15px",
         "fontWeight": 410,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 15px"
@@ -119,7 +125,8 @@
         "fontFamily": "MonumentGrotesk",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -129,7 +136,8 @@
         "fontFamily": "MonumentGrotesk",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.41
+        "lineHeight": 1.41,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -139,7 +147,8 @@
         "fontFamily": "MonumentGrotesk",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.41
+        "lineHeight": 1.41,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 17px"

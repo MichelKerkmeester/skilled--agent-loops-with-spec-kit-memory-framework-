@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Vectary operates on a near-monochromatic canvas: white surfaces, graphite-scale text from #252525 down to #949494, and zero chromatic noise until action is required. Visual hierarchy is built from weight and size, not color — Inter at weight 900 reserves itself for display moments, weight 700 for section headings, weight 400 for everything else. A single vivid violet (#6100ff) functions as the system's only color, appearing exclusively on the gradient CTA to signal the one thing the user can do. Components stay flat with hairline restraint, and the overall feeling is that of a precise drafting instrument rather than a decorated product.
 
 ## Tokens — Colors
@@ -30,14 +32,14 @@ Vectary operates on a near-monochromatic canvas: white surfaces, graphite-scale 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.69 | -0.17px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.3px | `--text-body-sm` |
-| body | 18px | 1.4 | -0.45px | `--text-body` |
-| subheading | 22px | 1.3 | -0.66px | `--text-subheading` |
-| heading | 26px | 1.09 | -0.88px | `--text-heading` |
-| display | 83px | 1 | -3.24px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.69 | -0.17px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.3px | `--text-body-sm` |
+| body | — | — | 18px | 1.4 | -0.45px | `--text-body` |
+| subheading | — | — | 22px | 1.3 | -0.66px | `--text-subheading` |
+| heading | — | — | 26px | 1.09 | -0.88px | `--text-heading` |
+| display | — | — | 83px | 1 | -3.24px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

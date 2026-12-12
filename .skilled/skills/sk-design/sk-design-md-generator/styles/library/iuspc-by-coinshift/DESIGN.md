@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 iUSPC is a midnight trading floor rendered in near-grayscale: a near-black canvas with a faint blue cast, flat surfaces separated by hairline borders rather than shadows, and a single ember accent that glows from the edges like a pilot light. The system communicates institutional weight through restraint — Inter at weight 300–400 dominates, with all-caps tracked labels providing the only typographic punctuation. Color is rationed: 97% of the surface stays cold and neutral, the remaining 3% is a warm red-orange used only for atmospheric glow, focus states, and the live signal dot. Ghost controls replace filled buttons; the page is full-bleed with centered max-width content blocks separated by generous vertical breathing room. The grid lines visible in the hero background signal a financial-instrument sensibility — precise, measured, and architectural.
 
 ## Tokens — Colors
@@ -39,16 +41,16 @@ iUSPC is a midnight trading floor rendered in near-grayscale: a near-black canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | 0.2px | `--text-caption` |
-| body | 16px | 1.63 | — | `--text-body` |
-| body-lg | 18px | 1.56 | — | `--text-body-lg` |
-| subheading | 20px | 1.43 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 36px | 1.2 | — | `--text-heading` |
-| heading-lg | 48px | 1.11 | -0.025px | `--text-heading-lg` |
-| display | 56px | 1.08 | -0.025px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 0.2px | `--text-caption` |
+| body | — | — | 16px | 1.63 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 1.56 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.43 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | 0px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | 0px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.11 | -0.025px | `--text-heading-lg` |
+| display | — | — | 56px | 1.08 | -0.025px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -249,14 +251,19 @@ Full-bleed dark sections stacked vertically with generous vertical breathing roo
   --tracking-caption: 0.2px;
   --text-body: 16px;
   --leading-body: 1.63;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.56;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.43;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.11;
   --tracking-heading-lg: -0.025px;
@@ -342,14 +349,19 @@ Full-bleed dark sections stacked vertically with generous vertical breathing roo
   --tracking-caption: 0.2px;
   --text-body: 16px;
   --leading-body: 1.63;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 1.56;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.43;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 36px;
   --leading-heading: 1.2;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.11;
   --tracking-heading-lg: -0.025px;

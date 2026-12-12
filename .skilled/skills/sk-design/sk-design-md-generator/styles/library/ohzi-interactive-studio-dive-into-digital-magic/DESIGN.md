@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 OHZI is a dark immersive void-gallery: a near-black expanse with a single luminous 3D object suspended in the center, reflected on a wet floor. The interface is deliberately skeletal — a logo, a hamburger, a headline, a ghost button — so the 3D render carries all the visual energy. Typography is exclusively Unbounded set with generous positive tracking, giving every line of text a wide, monumental, almost cinematic feel that whispers rather than shouts. Color is absent by design: the palette is pure grayscale so the 3D scene provides the only chromatic moment, making it feel like looking through a portal. Controls are thin-bordered, sharp-cornered, and translucent — they frame the experience rather than intrude on it.
 
 ## Tokens — Colors
@@ -27,15 +29,15 @@ OHZI is a dark immersive void-gallery: a near-black expanse with a single lumino
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | 2.63px | `--text-caption` |
-| body-sm | 16px | 1.2 | 3.01px | `--text-body-sm` |
-| body | 18px | 1.2 | 2.38px | `--text-body` |
-| subheading | 24px | 1.2 | 2.66px | `--text-subheading` |
-| heading-sm | 30px | 1.2 | 2.61px | `--text-heading-sm` |
-| heading | 32px | 1.2 | 2.27px | `--text-heading` |
-| display | 38px | 1.2 | 2.55px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | 2.63px | `--text-caption` |
+| body-sm | — | — | 16px | 1.2 | 3.01px | `--text-body-sm` |
+| body | — | — | 18px | 1.2 | 2.38px | `--text-body` |
+| subheading | — | — | 24px | 1.2 | 2.66px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | 2.61px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | 2.27px | `--text-heading` |
+| display | — | — | 38px | 1.2 | 2.55px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

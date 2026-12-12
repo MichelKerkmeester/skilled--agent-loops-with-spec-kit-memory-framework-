@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Daylit operates in a warm, candlelit fintech vernacular — a parchment-ivory canvas (#fbf9f6) replaces the cold white norm, and a single deep burgundy (#4d1520) does all the heavy lifting as text, borders, and the primary action fill. Pale lemon (#faffa7) acts as a secondary highlight accent that appears in decorative illustration blocks, testimonial card borders, and badge fills, keeping the palette to roughly two chromatic anchors. Type is large, confident, and tightly tracked — display sizes push to 76–85px with aggressive negative letter-spacing, giving headlines a sculptural, almost editorial quality. Components are flat and low-elevation: hairline warm borders, a 6px default radius, and a single brand-tinted shadow reserved for hero-scale elevation. The overall rhythm is spacious and unhurried, with generous section padding and a centered max-width reading column that feels like a well-typeset annual report rather than a dense SaaS dashboard.
 
 ## Tokens — Colors
@@ -53,15 +55,15 @@ Daylit operates in a warm, candlelit fintech vernacular — a parchment-ivory ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 14px | 1.5 | -0.012px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.012px | `--text-body` |
-| subheading | 22px | 1.33 | -0.015px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | -0.02px | `--text-heading-sm` |
-| heading | 44px | 1.15 | -0.021px | `--text-heading` |
-| heading-lg | 56px | 1 | -0.021px | `--text-heading-lg` |
-| display | 76px | 0.95 | -0.04px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 14px | 1.5 | -0.012px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.012px | `--text-body` |
+| subheading | — | — | 22px | 1.33 | -0.015px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.15 | -0.021px | `--text-heading` |
+| heading-lg | — | — | 56px | 1 | -0.021px | `--text-heading-lg` |
+| display | — | — | 76px | 0.95 | -0.04px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

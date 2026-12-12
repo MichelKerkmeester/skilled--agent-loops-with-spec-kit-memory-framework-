@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Splice operates as a midnight recording studio: deep charcoal canvases, near-borderless surfaces, and a single electric blue accent that cuts through the darkness like a signal light. Typography splits between SoehneBreit at whisper-weight for editorial headlines and Inter Variable as the dense workhorse, creating a deliberate contrast between performance and utility. Components stay flat and weightless — cards sit on near-identical surface tones, shadows are replaced by hairline inset strokes, and elevation comes from the photography itself. Color is rationed: one blue carries links and interactive elements, a saturated yellow-green appears as rare text punctuation, and everything else recedes into grayscale. The product — sound — is the only thing that ever gets loud.
 
 ## Tokens — Colors
@@ -49,16 +51,16 @@ Splice operates as a midnight recording studio: deep charcoal canvases, near-bor
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.18px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.21px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.24px | `--text-body` |
-| subheading | 20px | 1.25 | -0.3px | `--text-subheading` |
-| heading-sm | 28px | 1.25 | -0.42px | `--text-heading-sm` |
-| heading | 36px | 1.25 | -0.54px | `--text-heading` |
-| heading-lg | 48px | 1.25 | -0.72px | `--text-heading-lg` |
-| display | 54px | 1.25 | -0.81px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.18px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.21px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.24px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | -0.3px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.25 | -0.42px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.25 | -0.54px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.25 | -0.72px | `--text-heading-lg` |
+| display | — | — | 54px | 1.25 | -0.81px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

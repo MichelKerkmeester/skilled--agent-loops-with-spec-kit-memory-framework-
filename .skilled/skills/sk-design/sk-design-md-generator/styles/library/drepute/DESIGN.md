@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Drepute is a cinematic black-canvas teaser built around a single full-bleed photograph: a still alpine lake mirroring a starfield at midnight. The UI is deliberately invisible — no cards, no shadows, no panels. A single Playfair Display headline floats over the image while everything else is Source Sans Pro at 14–16px. The wordmark uses Montserrat 700 with extreme letter-spacing (0.154em), turning the brand name into a constellation of letters across the top. Color is almost entirely absent: pure black, white, and three grays form a five-step achromatic scale, with one deep teal (#00a4a6) appearing only as a link border. Radii are locked at 4px everywhere — no pills, no soft corners, just sharp rectangular edges. The whole site feels like a movie title card: a single image, a single sentence, and a brand name hovering above it all.
 
 ## Tokens — Colors
@@ -59,13 +61,13 @@ Drepute is a cinematic black-canvas teaser built around a single full-bleed phot
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | 1px | `--text-caption` |
-| body | 16px | 1.5 | 0.07px | `--text-body` |
-| heading-sm | 26px | 1.2 | 4px | `--text-heading-sm` |
-| heading | 44px | 1.25 | — | `--text-heading` |
-| display | 62px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 1px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.07px | `--text-body` |
+| heading-sm | — | — | 26px | 1.2 | 4px | `--text-heading-sm` |
+| heading | — | — | 44px | 1.25 | 0px | `--text-heading` |
+| display | — | — | 62px | 1.2 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -252,8 +254,10 @@ All corners are 4px. This is non-negotiable. No 8px, no 12px, no 9999px pills, n
   --tracking-heading-sm: 4px;
   --text-heading: 44px;
   --leading-heading: 1.25;
+  --tracking-heading: 0px;
   --text-display: 62px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -321,8 +325,10 @@ All corners are 4px. This is non-negotiable. No 8px, no 12px, no 9999px pills, n
   --tracking-heading-sm: 4px;
   --text-heading: 44px;
   --leading-heading: 1.25;
+  --tracking-heading: 0px;
   --text-display: 62px;
   --leading-display: 1.2;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tomorro is a contract-management platform that renders in a neo-botanical dark-and-light system: deep forest-canvas sections alternate with warm bone-white panels, both fed by the same Moss-Shadow text and punctuated by an Electric Sprout green. The visual language is quiet, mature, editorial — Ozik display type at ultra-tight 0.86 line-height anchors the hero, Aeonik carries every UI surface, and Instrument Serif drops in sparingly as accent italic-adjacent voice inside badges. Components are mostly pill-shaped (28-40px radius) rather than squared, the floating nav bar looks like a pressed seed, and the green CTA is treated as botanical accent paint, not a brand wallpaper. Pages should read as 70% typography on flat surfaces, 20% product mockups floating at slight angles, 10% abstract green orb atmosphere.
 
 ## Tokens — Colors
@@ -52,18 +54,18 @@ Tomorro is a contract-management platform that renders in a neo-botanical dark-a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.036px | `--text-caption` |
-| body | 14px | 1.5 | -0.042px | `--text-body` |
-| body-md | 16px | 1.5 | -0.496px | `--text-body-md` |
-| subheading | 18px | 1.5 | -0.378px | `--text-subheading` |
-| heading-sm | 20px | 1.43 | -0.3px | `--text-heading-sm` |
-| heading | 24px | 1.33 | -0.36px | `--text-heading` |
-| heading-lg | 32px | 1.2 | -0.672px | `--text-heading-lg` |
-| display | 40px | 1.2 | -1.24px | `--text-display` |
-| display-xl | 56px | 0.86 | -0.784px | `--text-display-xl` |
-| display-2xl | 80px | 0.9 | -0.8px | `--text-display-2xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.036px | `--text-caption` |
+| body | — | — | 14px | 1.5 | -0.042px | `--text-body` |
+| body-md | — | — | 16px | 1.5 | -0.496px | `--text-body-md` |
+| subheading | — | — | 18px | 1.5 | -0.378px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.43 | -0.3px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.33 | -0.36px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.2 | -0.672px | `--text-heading-lg` |
+| display | — | — | 40px | 1.2 | -1.24px | `--text-display` |
+| display-xl | — | — | 56px | 0.86 | -0.784px | `--text-display-xl` |
+| display-2xl | — | — | 80px | 0.9 | -0.8px | `--text-display-2xl` |
 
 ## Tokens — Spacing & Shapes
 

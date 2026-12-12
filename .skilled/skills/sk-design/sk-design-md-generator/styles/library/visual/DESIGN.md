@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Visual speaks an editorial design dialect: a warm cream canvas (#f6f6f4) holds a high-contrast modern serif at near-poster sizes (64–96px) paired with monospaced UI text at 12–16px. The palette is near-monochrome — warm blacks, olive-sage neutrals, and a single vivid yellow (#fff347) deployed as decorative punctuation on accent bars and highlight washes. Surfaces stay flat with hairline 1px borders; visual hierarchy comes from color contrast and generous 80px section gaps, never from shadows. Components are lightweight and geometric: 8px-radius cards, 3px-radius nav, tiny all-caps mono labels, and a neutral dark button that reads as 'next' rather than 'buy now'. The overall feel is a design museum catalog that happens to contain a product — confident, restrained, and slightly cerebral.
 
 ## Tokens — Colors
@@ -42,17 +44,17 @@ Visual speaks an editorial design dialect: a warm cream canvas (#f6f6f4) holds a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 17 | -0.8px | `--text-caption` |
-| body-sm | 14px | 19 | -0.94px | `--text-body-sm` |
-| body | 16px | 24 | -1.07px | `--text-body` |
-| subheading | 20px | 30 | -0.5px | `--text-subheading` |
-| heading-sm | 24px | 24 | -1.2px | `--text-heading-sm` |
-| heading | 32px | 32 | -1.6px | `--text-heading` |
-| heading-lg | 48px | 54 | -2.4px | `--text-heading-lg` |
-| display-sm | 64px | 64 | -3.2px | `--text-display-sm` |
-| display | 96px | 90 | -4.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 17 | -0.8px | `--text-caption` |
+| body-sm | — | — | 14px | 19 | -0.94px | `--text-body-sm` |
+| body | — | — | 16px | 24 | -1.07px | `--text-body` |
+| subheading | — | — | 20px | 30 | -0.5px | `--text-subheading` |
+| heading-sm | — | — | 24px | 24 | -1.2px | `--text-heading-sm` |
+| heading | — | — | 32px | 32 | -1.6px | `--text-heading` |
+| heading-lg | — | — | 48px | 54 | -2.4px | `--text-heading-lg` |
+| display-sm | — | — | 64px | 64 | -3.2px | `--text-display-sm` |
+| display | — | — | 96px | 90 | -4.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

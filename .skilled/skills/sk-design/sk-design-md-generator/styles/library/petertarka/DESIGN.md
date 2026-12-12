@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Petertarka presents a curated gallery aesthetic: a warm light gray canvas anchors a two-column grid where every project card feels like a framed print. Typography whispers at weight 200-300 in GT America — ultra-light headlines that gain authority through restraint rather than volume, a deliberate anti-convention against the SaaS standard of bold display type. Color is monastic: the system is almost entirely achromatic, with occasional full-bleed color blocks acting as project identifiers rather than brand expression. The signature move is a colorful 3D illustration that breaks the grid by overlapping card boundaries — one moment of visual exuberance against the quiet monochrome. Sharp corners (zero border-radius), 1px hairline borders, and 45px internal padding create an editorial, almost architectural feel — more museum wall than web page.
 
 ## Tokens — Colors
@@ -26,11 +28,11 @@ Petertarka presents a curated gallery aesthetic: a warm light gray canvas anchor
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 2.37 | — | `--text-caption` |
-| subheading | 21px | 1.31 | — | `--text-subheading` |
-| heading | 38px | 1 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 2.37 | 0px | `--text-caption` |
+| subheading | — | — | 21px | 1.31 | — | `--text-subheading` |
+| heading | — | — | 38px | 1 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -195,6 +197,7 @@ Petertarka is a portfolio that behaves like a museum. The system is intentionall
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 2.37;
+  --tracking-caption: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.31;
   --text-heading: 38px;
@@ -246,6 +249,7 @@ Petertarka is a portfolio that behaves like a museum. The system is intentionall
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 2.37;
+  --tracking-caption: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.31;
   --text-heading: 38px;

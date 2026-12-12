@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A-dam speaks through a quiet, honest visual language: a morning sky of off-white and warm gray frames products like specimens on a clean shelf. The dark navy (#000e1f) anchors every text surface with calm authority, while a single saturated blue (#0000c5) appears only in the announcement bar — a deliberate exclamation against an otherwise hushed palette. GT Walsheim Pro at weight 900 and 70px with a 1.00 line-height gives display headlines presence without shouting, the tight leading turning huge type into graphic blocks. Pill-shaped buttons (30px radius) and flat product cards create a friendly, approachable surface where imagery — full-bleed beach photography, material flat-lays, and clean product shots — carries the emotional weight.
 
 ## Tokens — Colors
@@ -50,15 +52,15 @@ A-dam speaks through a quiet, honest visual language: a morning sky of off-white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | — | `--text-caption` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.2 | — | `--text-subheading` |
-| heading-sm | 26px | 1.2 | — | `--text-heading-sm` |
-| heading | 30px | 1.1 | — | `--text-heading` |
-| heading-lg | 44px | 1.1 | — | `--text-heading-lg` |
-| display | 70px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | — | `--text-caption` |
+| body | — | — | 16px | 1.4 | — | `--text-body` |
+| subheading | — | — | 20px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 44px | 1.1 | — | `--text-heading-lg` |
+| display | — | — | 70px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

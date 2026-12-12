@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Perplexity Computer — naturalistic interface camouflage. The design mimics a lush garden: white flower clusters (cards) float against softly blurred botanical photography, like UI elements composited onto nature footage. Warm sepia text (#271a00 — nearly brown) and cream surfaces (#faf8f5) create the impression of aged parchment overlaid on living greenery. Serif headlines at display sizes contrast with sans-serif UI, echoing the organic/digital tension. 4px and 12px radii appear across all elements except nav pills (40px), maintaining subtle roundness without full-pill uniformity. Generous whitespace (28-40px vertical rhythm) lets content breathe like clearings in foliage. The typeface suite — pplxSans for interface, pplxSerif for declarations — reinforces brand identity through custom letterforms rather than stock choices.
 
 ## Tokens — Colors
@@ -66,14 +68,14 @@ Perplexity Computer — naturalistic interface camouflage. The design mimics a l
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | — | `--text-caption` |
-| body-sm | 12px | 1.2 | — | `--text-body-sm` |
-| body | 15px | 1.2 | — | `--text-body` |
-| body-lg | 16px | 1.2 | — | `--text-body-lg` |
-| heading-sm | 32px | 1.2 | — | `--text-heading-sm` |
-| heading | 96px | 1.2 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 12px | 1.2 | — | `--text-body-sm` |
+| body | — | — | 15px | 1.2 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.2 | — | `--text-body-lg` |
+| heading-sm | — | — | 32px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 96px | 1.2 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

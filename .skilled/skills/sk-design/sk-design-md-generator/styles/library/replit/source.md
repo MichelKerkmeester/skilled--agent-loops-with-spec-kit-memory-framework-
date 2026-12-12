@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"warm workshop with coral sparks"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/80531c90-9e07-4340-8503-53e559340fb2.jpg)
 - **Style UUID:** `c556ab50-a242-4854-9395-450c0004bac5`
-- **Captured:** 2026-07-18T07:52:31.084Z
+- **Captured:** 2026-12-12T08:27:39.714Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `replit-canonical.json`

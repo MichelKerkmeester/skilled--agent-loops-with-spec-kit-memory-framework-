@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Quo runs on an almost ruthlessly monochromatic system — white and off-white canvases, black ink, hairline borders, near-zero elevation — with a single chartreuse accent that behaves like a highlighter, not a decoration. Headlines are editorial in scale (Roobert at up to 88px, tight -0.02em tracking) while UI stays compact in Inter, producing a newspaper-meets-app rhythm: massive confident display type above dense functional surfaces. Components are flat and rectangular with 10px corners; depth is communicated by product screenshots and one soft shadow rather than stacking. The chartreuse (#edfc47) never fills a button — it highlights words inside headlines, tags icons, and draws the eye to emphasis, making the primary action (a black filled button) feel like the default rather than a colorful exception.
 
 ## Tokens — Colors
@@ -38,18 +40,18 @@ Quo runs on an almost ruthlessly monochromatic system — white and off-white ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| small | 12px | 1.3 | — | `--text-small` |
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.5 | — | `--text-body` |
-| body-lg | 20px | 1.3 | -0.2px | `--text-body-lg` |
-| subheading | 24px | 1.2 | -0.24px | `--text-subheading` |
-| heading-sm | 48px | 1.1 | -0.96px | `--text-heading-sm` |
-| heading | 56px | 1.1 | -1.12px | `--text-heading` |
-| heading-lg | 64px | 1.05 | -1.28px | `--text-heading-lg` |
-| display | 88px | 1 | -1.76px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| small | — | — | 12px | 1.3 | — | `--text-small` |
+| caption | — | — | 14px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 20px | 1.3 | -0.2px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.2 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 48px | 1.1 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 56px | 1.1 | -1.12px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.05 | -1.28px | `--text-heading-lg` |
+| display | — | — | 88px | 1 | -1.76px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Super runs on a near-monochrome warm-neutral canvas that borrows the tactile grammar of a notebook — cream paper backgrounds, charcoal ink text, hairline dividers — and punctuates it with a single saturated amber that acts as the page's only chromatic accent. The result reads like a well-typeset document that has been wired to one working button: quiet, considered, and immediately legible about where to click. Typography is custom (Beausite) set tight at display sizes and confident at body sizes, giving the page editorial weight without heaviness. Components are lightweight — soft white cards sitting on cream, no decorative gradients, minimal elevation, ghost nav links, and a bold amber filled button as the sole loud element on most screens. The visual system extends Notion's own canvas palette (#f9f9f8, #37352f) and adds a sunlit warm accent to distinguish the brand from its parent tool.
 
 ## Tokens — Colors
@@ -34,16 +36,16 @@ Super runs on a near-monochrome warm-neutral canvas that borrows the tactile gra
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.31px | `--text-caption` |
-| body-sm | 14px | 1.71 | -0.36px | `--text-body-sm` |
-| body | 16px | 1.6 | -0.42px | `--text-body` |
-| subheading | 18px | 1.5 | -0.47px | `--text-subheading` |
-| heading-sm | 20px | 1.33 | -0.52px | `--text-heading-sm` |
-| heading | 26px | 1.3 | -0.75px | `--text-heading` |
-| heading-lg | 38px | 1.13 | -1.18px | `--text-heading-lg` |
-| display | 64px | 1.07 | -2.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.31px | `--text-caption` |
+| body-sm | — | — | 14px | 1.71 | -0.36px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | -0.42px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | -0.47px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.33 | -0.52px | `--text-heading-sm` |
+| heading | — | — | 26px | 1.3 | -0.75px | `--text-heading` |
+| heading-lg | — | — | 38px | 1.13 | -1.18px | `--text-heading-lg` |
+| display | — | — | 64px | 1.07 | -2.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

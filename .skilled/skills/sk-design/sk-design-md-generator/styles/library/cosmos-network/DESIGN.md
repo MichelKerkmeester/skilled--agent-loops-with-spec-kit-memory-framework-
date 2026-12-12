@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cosmos Network presents an institutional dark-mode financial infrastructure aesthetic: a near-black canvas where white typography does all the visual work, supported by pill-shaped ghost controls and generous whitespace. The single custom typeface 'The Future' carries a slight positive tracking that gives headlines a measured, ceremonial quality — authority through restraint rather than volume. Layout follows a disciplined two-column rhythm: large declarative headlines paired with restrained secondary imagery (like the concentric-circle globe diagram), followed by horizontal case-study card carousels. Color is almost entirely suppressed — any chromatic presence is deeply desaturated, creating a quiet, high-trust environment where structure and whitespace carry the weight.
 
 ## Tokens — Colors
@@ -35,15 +37,15 @@ Cosmos Network presents an institutional dark-mode financial infrastructure aest
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.24px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.28px | `--text-body-sm` |
-| body | 16px | 1.6 | 0.4px | `--text-body` |
-| subheading | 24px | 1.33 | 0.6px | `--text-subheading` |
-| heading-sm | 32px | 1.25 | 0.8px | `--text-heading-sm` |
-| heading | 36px | 1.13 | 0.9px | `--text-heading` |
-| display | 60px | 1.13 | 2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | 0.4px | `--text-body` |
+| subheading | — | — | 24px | 1.33 | 0.6px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.25 | 0.8px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.13 | 0.9px | `--text-heading` |
+| display | — | — | 60px | 1.13 | 2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

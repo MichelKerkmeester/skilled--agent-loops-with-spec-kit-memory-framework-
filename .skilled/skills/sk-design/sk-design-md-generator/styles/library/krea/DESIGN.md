@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Krea operates as a cinematic monochrome stage: pure black canvases, surgically tight Suisse Intl type, and zero chromatic noise compete for attention with the AI-generated imagery itself. The interface dissolves into atmosphere — the product floats on darkness rather than sitting on a surface. Buttons toggle between white-fill and ghost-outline pills, never introducing color. Typography does all the heavy lifting: compressed display weights at 96px/72px pull the eye down into the page, while sub-1.0 line-heights on heroes create an almost film-credit density. Spacing is generous but never airy — 80–96px section gaps with 12–20px element rhythm keeps things composed, not floaty.
 
 ## Tokens — Colors
@@ -35,18 +37,18 @@ Krea operates as a cinematic monochrome stage: pure black canvases, surgically t
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading-sm | 20px | 1.38 | -0.3px | `--text-subheading-sm` |
-| subheading | 24px | 1.33 | -0.36px | `--text-subheading` |
-| heading-sm | 36px | 1.2 | -0.54px | `--text-heading-sm` |
-| heading-md | 48px | 1.11 | -1.2px | `--text-heading-md` |
-| heading | 60px | 1.05 | -1.5px | `--text-heading` |
-| heading-lg | 72px | 1 | -1.8px | `--text-heading-lg` |
-| display | 96px | 1 | -2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading-sm | — | — | 20px | 1.38 | -0.3px | `--text-subheading-sm` |
+| subheading | — | — | 24px | 1.33 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.2 | -0.54px | `--text-heading-sm` |
+| heading-md | — | — | 48px | 1.11 | -1.2px | `--text-heading-md` |
+| heading | — | — | 60px | 1.05 | -1.5px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | -1.8px | `--text-heading-lg` |
+| display | — | — | 96px | 1 | -2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -264,8 +266,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.12px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading-sm: 20px;
   --leading-subheading-sm: 1.38;
   --tracking-subheading-sm: -0.3px;
@@ -373,8 +377,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.12px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading-sm: 20px;
   --leading-subheading-sm: 1.38;
   --tracking-subheading-sm: -0.3px;

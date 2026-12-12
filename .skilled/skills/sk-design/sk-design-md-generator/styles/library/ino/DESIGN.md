@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 INO operates as a near-monochrome jewelry gallery: bone-white canvas, one warm near-black ink, and almost no chromatic expression at all. The visual system treats every ring like a museum object — clinical product photography floating in generous negative space, with hierarchy built through position, letter-spacing, and white volume rather than through type scale or color. Navigation lives at the foot of the page as four labeled dots (filled or hollow), a deliberate inversion of the ecommerce top-bar convention. The brand mark itself is a set of concentric ring outlines, echoing the product form and acting as a typographic sculpture rather than a logotype.
 
 ## Tokens — Colors
@@ -34,12 +36,12 @@ INO operates as a near-monochrome jewelry gallery: bone-white canvas, one warm n
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1 | 1.5px | `--text-caption` |
-| body-sm | 14px | 1.2 | 0.4px | `--text-body-sm` |
-| body | 16px | 1.3 | 0.2px | `--text-body` |
-| heading | 18px | 1.5 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1 | 1.5px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | 0.4px | `--text-body-sm` |
+| body | — | — | 16px | 1.3 | 0.2px | `--text-body` |
+| heading | — | — | 18px | 1.5 | 0px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -239,6 +241,7 @@ The type scale only ranges from 11px to 18px. There is no display size, no h1-vs
   --tracking-body: 0.2px;
   --text-heading: 18px;
   --leading-heading: 1.5;
+  --tracking-heading: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -309,6 +312,7 @@ The type scale only ranges from 11px to 18px. There is no display size, no h1-vs
   --tracking-body: 0.2px;
   --text-heading: 18px;
   --leading-heading: 1.5;
+  --tracking-heading: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

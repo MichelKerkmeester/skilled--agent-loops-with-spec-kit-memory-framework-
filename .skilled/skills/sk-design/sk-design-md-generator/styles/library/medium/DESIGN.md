@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Medium operates as a literary reading room translated to the web: a warm cream canvas (#f7f4ed) replaces the sterile white common to SaaS, making long-form prose feel like a printed page. The visual system is aggressively monochromatic — nearly every UI surface, text, and border sits in a narrow band of warm grays from #242424 to #6b6b6b — so the reader's attention goes entirely to content. The single brand gesture is the serif hero headline (GT Super at 120px, weight 400, tracking -0.055em), a deliberate anti-trend choice: a transitional book serif at display scale with whisper weight, not a bold geometric sans, signals 'we publish books, not software.' Buttons are full pills in near-black, the only solid ink on the page.
 
 ## Tokens — Colors
@@ -68,13 +70,13 @@ Medium operates as a literary reading room translated to the web: a warm cream c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.27 | — | `--text-caption` |
-| body | 16px | 1.2 | — | `--text-body` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 22px | 1.54 | — | `--text-heading-sm` |
-| display | 120px | 0.83 | -6.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.27 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.2 | — | `--text-body` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.54 | — | `--text-heading-sm` |
+| display | — | — | 120px | 0.83 | -6.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -258,6 +260,7 @@ Buttons are fully pill-shaped (9999px), but everything else has zero radius. Car
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.27;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.2;
   --text-subheading: 20px;
@@ -326,6 +329,7 @@ Buttons are fully pill-shaped (9999px), but everything else has zero radius. Car
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.27;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.2;
   --text-subheading: 20px;

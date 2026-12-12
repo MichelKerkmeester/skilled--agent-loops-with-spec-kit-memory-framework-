@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Epidemic Sound reads as a music-industry editorial: a warm bone-white canvas, confident black sans-serif UI, and a custom high-contrast serif that carries the brand voice at display sizes. A single vivid hot-pink (#ff82c2) is the signature accent — used sparingly as full-bleed section backgrounds and inline emphasis rather than scattered decoration. Colorfulness sits at 1%, so the system should feel mostly monochrome with chromatic color arriving as deliberate editorial punctuation (pink, signal blue, sun yellow). Components are flat and rectangular, almost no border-radius, very little shadow — the design trusts typography weight and generous spacing to create hierarchy. Italic inside the display serif is a signature move: emphasis is set in the same family rather than a separate color or weight shift, giving headlines a literary, liner-notes quality.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Epidemic Sound reads as a music-industry editorial: a warm bone-white canvas, co
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | 1px | `--text-caption` |
-| body | 16px | 1.56 | — | `--text-body` |
-| subheading | 18px | 1.6 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 40px | 1.2 | -0.8px | `--text-heading` |
-| heading-lg | 48px | 1.13 | -1.44px | `--text-heading-lg` |
-| display | 64px | 1.06 | -2.56px | `--text-display` |
-| display-xl | 80px | 1 | -3.2px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | 1px | `--text-caption` |
+| body | — | — | 16px | 1.56 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.6 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | 0px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.13 | -1.44px | `--text-heading-lg` |
+| display | — | — | 64px | 1.06 | -2.56px | `--text-display` |
+| display-xl | — | — | 80px | 1 | -3.2px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -269,10 +271,13 @@ The page uses chromatic color as a chapter structure, not as decoration. The def
   --tracking-caption: 1px;
   --text-body: 16px;
   --leading-body: 1.56;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.6;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 40px;
   --leading-heading: 1.2;
   --tracking-heading: -0.8px;
@@ -359,10 +364,13 @@ The page uses chromatic color as a chapter structure, not as decoration. The def
   --tracking-caption: 1px;
   --text-body: 16px;
   --leading-body: 1.56;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.6;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 40px;
   --leading-heading: 1.2;
   --tracking-heading: -0.8px;

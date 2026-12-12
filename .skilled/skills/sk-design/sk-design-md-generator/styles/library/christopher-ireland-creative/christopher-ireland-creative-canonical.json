@@ -3,7 +3,7 @@
   "uuid": "295beab5-cd8a-473b-ab7d-3df6cda30231",
   "name": "CHRISTOPHER IRELAND CREATIVE",
   "northStar": "bone-white gallery wall, editorial monograph in morning light",
-  "capturedAt": "2026-07-18T09:31:27.274Z",
+  "capturedAt": "2026-12-12T11:52:45.502Z",
   "meta": {
     "url": "https://christopherireland.net",
     "siteName": "CHRISTOPHER IRELAND CREATIVE",
@@ -199,7 +199,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$29"
+        "content": "$2c"
       }
     ],
     "elevationPhilosophy": "No elevation is used anywhere in the system. There are no shadows, no card lifts, no overlays. The page is flat as a printed page — the 1px hairline rule and the shift from bone to photograph are the only depth cues. This is a deliberate choice: the portfolio is about photography, and any shadow or floating element would compete with the images for visual weight."
@@ -480,5 +480,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/e8353f1a-669b-42bd-93ad-6a424a646cad.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/cd7a1e4e-f706-43dd-baa4-682944bf1b0a.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/295beab5-cd8a-473b-ab7d-3df6cda30231#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"CHRISTOPHER IRELAND CREATIVE design system\",\"item\":\"https://styles.refero.design/style/295beab5-cd8a-473b-ab7d-3df6cda30231\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/295beab5-cd8a-473b-ab7d-3df6cda30231#style-reference\",\"name\":\"CHRISTOPHER IRELAND CREATIVE design system reference\",\"headline\":\"CHRISTOPHER IRELAND CREATIVE design system | Refero Styles\",\"description\":\"Explore CHRISTOPHER IRELAND CREATIVE's light Agency design system: Bone #f2f1ec, Ink #000000 colors, Playfair Display, Rubik typography, and DESIGN.md for...\",\"url\":\"https://styles.refero.design/style/295beab5-cd8a-473b-ab7d-3df6cda30231\",\"mainEntityOfPage\":\"https://styles.refero.design/style/295beab5-cd8a-473b-ab7d-3df6cda30231\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"CHRISTOPHER IRELAND CREATIVE\",\"url\":\"https://christopherireland.net\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/295beab5-cd8a-473b-ab7d-3df6cda30231#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/cd7a1e4e-f706-43dd-baa4-682944bf1b0a.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/cd7a1e4e-f706-43dd-baa4-682944bf1b0a.jpg\",\"caption\":\"Screenshot of CHRISTOPHER IRELAND CREATIVE\"},\"image\":\"https://images.refero.design/styles/refero.design/image/cd7a1e4e-f706-43dd-baa4-682944bf1b0a.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"CHRISTOPHER IRELAND CREATIVE design system\",\"CHRISTOPHER IRELAND CREATIVE website design\",\"CHRISTOPHER IRELAND CREATIVE colors\",\"CHRISTOPHER IRELAND CREATIVE typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Agency design system\",\"Bone\",\"Ink\",\"Graphite\",\"Ash\",\"Playfair Display\",\"Rubik\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"CHRISTOPHER IRELAND CREATIVE design system\"},{\"@type\":\"Thing\",\"name\":\"CHRISTOPHER IRELAND CREATIVE website design\"},{\"@type\":\"Thing\",\"name\":\"CHRISTOPHER IRELAND CREATIVE colors\"},{\"@type\":\"Thing\",\"name\":\"CHRISTOPHER IRELAND CREATIVE typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Agency design system\"}],\"datePublished\":\"2026-02-17T19:29:32.000Z\",\"dateModified\":\"2026-02-17T19:29:32.000Z\"}]}"
+  "agentPromptGuide": null
 }

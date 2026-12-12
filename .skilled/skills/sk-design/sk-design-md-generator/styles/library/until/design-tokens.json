@@ -59,7 +59,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -69,7 +70,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -79,7 +81,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -89,7 +92,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -99,7 +103,8 @@
         "fontFamily": "neueHaasText",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -109,7 +114,8 @@
         "fontFamily": "neueHaasText",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -119,7 +125,8 @@
         "fontFamily": "neueHaasText",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -129,7 +136,8 @@
         "fontFamily": "neueHaasText",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.009em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -139,7 +147,8 @@
         "fontFamily": "neueHaasText",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -149,7 +158,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -159,7 +169,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -169,7 +180,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -179,7 +191,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.037em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -189,7 +202,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 32px"
@@ -199,7 +213,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "39px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 39px"
@@ -209,7 +224,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "56px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"
@@ -219,7 +235,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "56px",
         "fontWeight": 500,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 56px"
@@ -229,7 +246,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "56px",
         "fontWeight": 500,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 56px"
@@ -239,7 +257,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "56px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 56px"
@@ -249,7 +268,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "69px",
         "fontWeight": 500,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.024em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 69px"
@@ -259,7 +279,8 @@
         "fontFamily": "neueHaasDisplay",
         "fontSize": "69px",
         "fontWeight": 500,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 69px"

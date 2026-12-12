@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Front operates in a deep-plum command-center language: a single saturated purple (#300c41) carries the page, lighter lavender cards float above it, and one electric lime accent punches through the darkness as the only warm color. Typography is neo-grotesque and tightly tracked, with display sizes at weight 500 pulling inward at -0.02em so headlines feel machined rather than drawn. Surfaces are flat — no drop shadows, only a hairline 1px inset ring in pale lilac (#d0c6f0) to define interactive edges. The overall rhythm is confident and dense: rounded pill controls (40-64px radius), compact 8/16/24px spacing, and dark-on-dark layering that makes the lime CTA feel switched on.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Front operates in a deep-plum command-center language: a single saturated purple
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 0.003px | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | -0.01px | `--text-subheading` |
-| heading-sm | 25px | 1.2 | -0.25px | `--text-heading-sm` |
-| heading | 36px | 1.19 | -0.54px | `--text-heading` |
-| heading-lg | 43px | 1.17 | -0.73px | `--text-heading-lg` |
-| display | 62px | 1.1 | -1.24px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0.003px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.2 | -0.25px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.19 | -0.54px | `--text-heading` |
+| heading-lg | — | — | 43px | 1.17 | -0.73px | `--text-heading-lg` |
+| display | — | — | 62px | 1.1 | -1.24px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -264,8 +266,10 @@ Max-width 1200px centered for content, but the page itself is full-bleed across 
   --tracking-caption: 0.003px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.01px;
@@ -364,8 +368,10 @@ Max-width 1200px centered for content, but the page itself is full-bleed across 
   --tracking-caption: 0.003px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
   --tracking-subheading: -0.01px;

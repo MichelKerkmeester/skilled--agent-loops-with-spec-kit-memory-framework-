@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Base44 operates in a sunlit, near-monochrome workspace language: a warm off-white canvas (#faf9f7) holds flat white cards with whisper-thin borders and almost no shadow, letting air and generous spacing carry the visual weight. Typography splits between a custom geometric sans for UI chrome and a lighter display face for headlines that breathe at 48-56px with tight tracking — authority through spaciousness, not density. Three signature colors punctuate this quiet system: a lime-green CTA (#ebffb1 fill, #ade900 border) that makes the primary action glow like a fresh highlighter, a vivid orange (#ff631f) reserved for the logo and decorative accents, and a sunset gradient band that breaks the monochrome with warmth. Components feel lightweight and fast — fully-rounded pill buttons, 8px-radius cards, ghost inputs, and minimal elevation. Motion is gentle and spring-like (cubic-bezier(0.22, 1, 0.36, 1)) with everything easing into place rather than snapping.
 
 ## Tokens — Colors
@@ -49,16 +51,16 @@ Base44 operates in a sunlit, near-monochrome workspace language: a warm off-whit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.25 | 0.3px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.1 | — | `--text-subheading` |
-| heading-sm | 25px | 1.2 | — | `--text-heading-sm` |
-| heading | 48px | 1.05 | -0.96px | `--text-heading` |
-| heading-lg | 54px | 1.2 | — | `--text-heading-lg` |
-| display | 56px | 1.05 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.25 | 0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.1 | — | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 48px | 1.05 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 54px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 56px | 1.05 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

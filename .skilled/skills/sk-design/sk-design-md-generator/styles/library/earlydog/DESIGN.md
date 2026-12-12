@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Earlydog operates as a Bauhaus design lab transplanted into DevOps — warm cream paper backgrounds, near-black typography, one vivid blue accent, and geometric illustrations built from primary-color primitives (circles, squares, checkerboards, starbursts, triangles). The display face (degular-display) sets oversized 52–116px headlines with positive letter-spacing, an unusual choice that gives the type geometric breathing room rather than the tight editorial tension most display fonts chase. Body copy stays at 18px in a humanist sans (usual), keeping reading temperature warm against the eggshell canvas. Components are intentionally sparse: pill-shaped outlined buttons, ghost links with play-triangle markers, and generous 96px section gaps that let the geometric artwork breathe. The functional palette is restricted to three colors — cream, ink, blue — while illustrations carry the full primary-color spectrum as decorative punctuation.
 
 ## Tokens — Colors
@@ -36,14 +38,14 @@ Earlydog operates as a Bauhaus design lab transplanted into DevOps — warm crea
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.78 | — | `--text-caption` |
-| body | 18px | 1.82 | — | `--text-body` |
-| subheading | 22px | 1.82 | — | `--text-subheading` |
-| heading-sm | 52px | 1.23 | 0.47px | `--text-heading-sm` |
-| heading | 80px | 1.1 | 1.04px | `--text-heading` |
-| display | 116px | 1.03 | 2.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.78 | 0px | `--text-caption` |
+| body | — | — | 18px | 1.82 | 0px | `--text-body` |
+| subheading | — | — | 22px | 1.82 | 0px | `--text-subheading` |
+| heading-sm | — | — | 52px | 1.23 | 0.47px | `--text-heading-sm` |
+| heading | — | — | 80px | 1.1 | 1.04px | `--text-heading` |
+| display | — | — | 116px | 1.03 | 2.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -227,10 +229,13 @@ Two-column alternating layout on a full-bleed cream canvas. The page is not cont
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 1.78;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.82;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.82;
+  --tracking-subheading: 0px;
   --text-heading-sm: 52px;
   --leading-heading-sm: 1.23;
   --tracking-heading-sm: 0.47px;
@@ -298,10 +303,13 @@ Two-column alternating layout on a full-bleed cream canvas. The page is not cont
   /* Typography — Scale */
   --text-caption: 16px;
   --leading-caption: 1.78;
+  --tracking-caption: 0px;
   --text-body: 18px;
   --leading-body: 1.82;
+  --tracking-body: 0px;
   --text-subheading: 22px;
   --leading-subheading: 1.82;
+  --tracking-subheading: 0px;
   --text-heading-sm: 52px;
   --leading-heading-sm: 1.23;
   --tracking-heading-sm: 0.47px;

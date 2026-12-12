@@ -3,7 +3,7 @@
   "uuid": "ffb945f9-2d70-45e8-9024-492900318fa8",
   "name": "Freelance frontend UI developer and designer, Rou Hun Fan",
   "northStar": "Riso-printed zine on black construction paper",
-  "capturedAt": "2026-07-18T07:21:47.599Z",
+  "capturedAt": "2026-12-12T08:00:48.770Z",
   "meta": {
     "url": "https://flowen.me",
     "siteName": "Freelance frontend UI developer and designer, Rou Hun Fan",
@@ -243,7 +243,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$2c"
+        "content": "$32"
       }
     ],
     "elevationPhilosophy": "No shadows, no depth, no glassmorphism. The design is deliberately flat — every element sits on the same plane. The impression of hierarchy comes from scale contrast (100px display vs 12px caption) and color contrast (white on black, magenta on cyan), not from elevation. This is a print-design, not a UI-design sensibility applied to the web."
@@ -435,5 +435,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/2a528957-ebb4-48e4-8c5c-2146366d656d.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/cae01e99-7bbc-40c1-9177-53783321b707.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/ffb945f9-2d70-45e8-9024-492900318fa8#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Freelance frontend UI developer and designer, Rou Hun Fan design system\",\"item\":\"https://styles.refero.design/style/ffb945f9-2d70-45e8-9024-492900318fa8\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/ffb945f9-2d70-45e8-9024-492900318fa8#style-reference\",\"name\":\"Freelance frontend UI developer and designer, Rou Hun Fan design system reference\",\"headline\":\"Freelance frontend UI develope design system | Refero Styles\",\"description\":\"Explore Freelance frontend UI developer and designer, Rou Hun Fan's dark Agency design system: Carbon #0a0a0a, Bone #ffffff colors, Azeret Mono, AzeretMono...\",\"url\":\"https://styles.refero.design/style/ffb945f9-2d70-45e8-9024-492900318fa8\",\"mainEntityOfPage\":\"https://styles.refero.design/style/ffb945f9-2d70-45e8-9024-492900318fa8\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"Freelance frontend UI developer and designer, Rou Hun Fan\",\"url\":\"https://flowen.me\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/ffb945f9-2d70-45e8-9024-492900318fa8#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/cae01e99-7bbc-40c1-9177-53783321b707.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/cae01e99-7bbc-40c1-9177-53783321b707.jpg\",\"caption\":\"Screenshot of Freelance frontend UI developer and designer, Rou Hun Fan\"},\"image\":\"https://images.refero.design/styles/refero.design/image/cae01e99-7bbc-40c1-9177-53783321b707.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"Freelance frontend UI developer and designer, Rou Hun Fan design system\",\"Freelance frontend UI developer and designer, Rou Hun Fan website design\",\"Freelance frontend UI developer and designer, Rou Hun Fan colors\",\"Freelance frontend UI developer and designer, Rou Hun Fan typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"Agency design system\",\"Carbon\",\"Bone\",\"Voltage Cyan\",\"Plasma Magenta\",\"Azeret Mono\",\"AzeretMono (display variant)\",\"Ephidona\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"Freelance frontend UI developer and designer, Rou Hun Fan design system\"},{\"@type\":\"Thing\",\"name\":\"Freelance frontend UI developer and designer, Rou Hun Fan website design\"},{\"@type\":\"Thing\",\"name\":\"Freelance frontend UI developer and designer, Rou Hun Fan colors\"},{\"@type\":\"Thing\",\"name\":\"Freelance frontend UI developer and designer, Rou Hun Fan typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"Agency design system\"}],\"datePublished\":\"2026-04-30T01:34:37.681Z\",\"dateModified\":\"2026-04-30T01:34:37.681Z\"}]}"
+  "agentPromptGuide": null
 }

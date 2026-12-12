@@ -109,7 +109,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -119,7 +120,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -129,7 +131,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -139,7 +142,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -149,7 +153,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -159,7 +164,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.06em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -169,7 +175,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -179,7 +186,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -189,7 +197,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -199,7 +208,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -209,7 +219,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -219,7 +230,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.32
+        "lineHeight": 1.32,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -229,7 +241,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -239,7 +252,8 @@
         "fontFamily": "Inter",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -249,7 +263,8 @@
         "fontFamily": "JetBrains Mono",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -259,7 +274,8 @@
         "fontFamily": "Inter",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -269,7 +285,8 @@
         "fontFamily": "FFFLAUTA 400",
         "fontSize": "90px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 90px"
@@ -279,7 +296,8 @@
         "fontFamily": "Basement Grotesque Black Expanded",
         "fontSize": "120px",
         "fontWeight": 400,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 120px"
@@ -289,7 +307,8 @@
         "fontFamily": "Mecha Regular",
         "fontSize": "120px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 120px"
@@ -299,7 +318,8 @@
         "fontFamily": "Curia Regular",
         "fontSize": "156px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 156px"
@@ -309,7 +329,8 @@
         "fontFamily": "Adhesion Regular",
         "fontSize": "164px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 164px"
@@ -319,7 +340,8 @@
         "fontFamily": "Carpenter Regular",
         "fontSize": "169px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 169px"
@@ -329,7 +351,8 @@
         "fontFamily": "Bunker Regular",
         "fontSize": "185px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 185px"
@@ -339,7 +362,8 @@
         "fontFamily": "Trovador Regular",
         "fontSize": "198px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 198px"
@@ -349,7 +373,8 @@
         "fontFamily": "XER0 Regular",
         "fontSize": "198px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 198px"
@@ -359,7 +384,8 @@
         "fontFamily": "Caniche Regular",
         "fontSize": "203px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-10 at 203px"
@@ -369,7 +395,8 @@
         "fontFamily": "Blob Regular",
         "fontSize": "234px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-11 at 234px"

@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Boarding pass on black marble"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/f9c45762-dfe4-4cd9-830c-8044d130e75e.jpg)
 - **Style UUID:** `fade1fe1-bbd3-4b1a-ae19-fe88f6744fe0`
-- **Captured:** 2026-07-18T08:55:01.358Z
+- **Captured:** 2026-12-12T11:10:31.233Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `trawelt-canonical.json`

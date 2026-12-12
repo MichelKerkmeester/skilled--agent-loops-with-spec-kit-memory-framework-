@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Flecto is a warm botanical rental platform aesthetic: a cream canvas (#fffbec) replaces pure white, deep forest teal (#004737) anchors hero sections and borders, and vivid mint (#56f09f) punctuates interactive moments. Typography is exclusively Aeonik at weight 400 — no bold, no light — relying on negative letter-spacing (-0.043em at display sizes) to create contrast through tightness rather than weight. The system is flat, border-driven, and color-blocked: large rounded surfaces (40–60px radius) in deep teal sit directly on the warm cream, with thin chromatic borders carrying most of the structural weight instead of shadows. Mint appears sparingly as a functional accent on filled buttons, icons, and decorative shapes, never as large surface area.
 
 ## Tokens — Colors
@@ -46,16 +48,16 @@ Flecto is a warm botanical rental platform aesthetic: a cream canvas (#fffbec) r
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 0.1px | `--text-caption` |
-| body | 14px | 1.4 | — | `--text-body` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| subheading | 20px | 1.3 | -0.2px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | -0.56px | `--text-heading-sm` |
-| heading | 36px | 1.15 | -1.08px | `--text-heading` |
-| heading-lg | 56px | 1.1 | -2.4px | `--text-heading-lg` |
-| display | 74px | 1 | -3.18px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 0.1px | `--text-caption` |
+| body | — | — | 14px | 1.4 | 0px | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.3 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.15 | -1.08px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.1 | -2.4px | `--text-heading-lg` |
+| display | — | — | 74px | 1 | -3.18px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -267,8 +269,10 @@ Page model is max-width 1200px centered, with full-bleed dark teal sections brea
   --tracking-caption: 0.1px;
   --text-body: 14px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.2px;
@@ -372,8 +376,10 @@ Page model is max-width 1200px centered, with full-bleed dark teal sections brea
   --tracking-caption: 0.1px;
   --text-body: 14px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.2px;

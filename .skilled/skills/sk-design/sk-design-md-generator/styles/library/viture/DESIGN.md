@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 VITURE projects a premium consumer-electronics showroom: near-black canvases, photographic product stages lit with neon rim-lighting, and one searing orange accent (#ff5f34) that acts as the brand's heartbeat across links, emphasis text, and filled CTAs. The interface is intentionally restrained — a single custom geometric sans-serif (FontSeasonSans) carries the entire typographic voice, from 12px captions to 340px hero numerals, with positive letter-spacing that widens as type grows, giving display text an airy, almost holographic openness. Surfaces are flat and confident: pure white and pale grays for content cards, deep #0c0c0c for product showcases, and pill-shaped controls (9999px radius) that feel tactile and modern. Rounded cards (28px) and full-bleed gradient washes (orange-to-purple, blue-to-cyan) inject the futuristic XR energy without cluttering the UI.
 
 ## Tokens — Colors
@@ -36,18 +38,18 @@ VITURE projects a premium consumer-electronics showroom: near-black canvases, ph
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.14px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.17px | `--text-body-sm` |
-| body | 16px | 1.63 | 0.19px | `--text-body` |
-| subheading | 20px | 1.4 | 0.4px | `--text-subheading` |
-| heading-sm | 23px | 1.38 | 0.46px | `--text-heading-sm` |
-| heading-lg | 32px | 1.33 | 0.83px | `--text-heading-lg` |
-| display | 60px | 1.2 | 1.56px | `--text-display` |
-| display-lg | 72px | 1.2 | 3.6px | `--text-display-lg` |
-| hero | 105px | 1 | 5.25px | `--text-hero` |
-| mega | 340px | 1 | 17px | `--text-mega` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.14px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.17px | `--text-body-sm` |
+| body | — | — | 16px | 1.63 | 0.19px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 0.4px | `--text-subheading` |
+| heading-sm | — | — | 23px | 1.38 | 0.46px | `--text-heading-sm` |
+| heading-lg | — | — | 32px | 1.33 | 0.83px | `--text-heading-lg` |
+| display | — | — | 60px | 1.2 | 1.56px | `--text-display` |
+| display-lg | — | — | 72px | 1.2 | 3.6px | `--text-display-lg` |
+| hero | — | — | 105px | 1 | 5.25px | `--text-hero` |
+| mega | — | — | 340px | 1 | 17px | `--text-mega` |
 
 ## Tokens — Spacing & Shapes
 

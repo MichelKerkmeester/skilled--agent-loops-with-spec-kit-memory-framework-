@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Architect's drafting table on warm parchment — a quiet, monochrome workspace where every element is a typographic decision."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/2ba5f2d4-947f-442c-b8b2-c5e4d29cefd0.jpg)
 - **Style UUID:** `e1497817-b9f1-4d7a-842f-58a08dd9e455`
-- **Captured:** 2026-07-18T08:43:33.747Z
+- **Captured:** 2026-12-12T09:12:10.994Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `memorisely-canonical.json`

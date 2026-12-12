@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cup of Couple operates as an editorial visual diary: a near-monochrome canvas with warm photography doing all the chromatic work. Every interface element is weight 400 — no bold weights exist in the system, so hierarchy is built through typeface choice (a humanist sans, a classical serif, a titling serif) rather than through thickness. The result reads like a printed magazine spread that happens to scroll: large serif titles, hairline gray rules, generous whitespace, and a gridded portfolio of lifestyle imagery. Brand identity lives almost entirely in one custom display face for the wordmark and the discipline of never adding color to chrome.
 
 ## Tokens — Colors
@@ -46,15 +48,15 @@ Cup of Couple operates as an editorial visual diary: a near-monochrome canvas wi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.05 | — | `--text-caption` |
-| body-sm | 16px | 1.2 | — | `--text-body-sm` |
-| subheading | 25px | 1.2 | — | `--text-subheading` |
-| heading-sm | 28px | 1 | — | `--text-heading-sm` |
-| heading | 32px | 1.2 | — | `--text-heading` |
-| heading-lg | 40px | 1.2 | — | `--text-heading-lg` |
-| display | 48px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.05 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.2 | — | `--text-body-sm` |
+| subheading | — | — | 25px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.2 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

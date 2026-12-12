@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"white gallery wall with a single indigo spotlight."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/451c0fce-2d63-4cf2-a504-7438557a7f1d.jpg)
 - **Style UUID:** `5fd3b3b4-02ab-456a-87aa-e4395636b671`
-- **Captured:** 2026-07-18T08:43:04.701Z
+- **Captured:** 2026-12-12T09:11:46.241Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `figma-canonical.json`

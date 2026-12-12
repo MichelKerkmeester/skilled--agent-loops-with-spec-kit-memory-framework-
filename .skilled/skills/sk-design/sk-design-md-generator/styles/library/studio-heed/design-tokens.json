@@ -34,7 +34,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -44,7 +45,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"

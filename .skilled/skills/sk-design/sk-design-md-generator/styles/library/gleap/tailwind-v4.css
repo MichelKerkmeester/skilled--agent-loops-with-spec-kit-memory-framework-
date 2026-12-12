@@ -21,10 +21,13 @@
   /* Typography — Scale */
   --text-small: 12px;
   --leading-small: 1.77;
+  --tracking-small: 0px;
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 19px;
   --leading-body: 1.4;
   --tracking-body: -0.19px;

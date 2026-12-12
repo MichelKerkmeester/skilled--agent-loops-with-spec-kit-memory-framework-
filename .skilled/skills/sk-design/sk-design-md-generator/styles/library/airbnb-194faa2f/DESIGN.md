@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Airbnb.org is a stripped-down editorial system: pure achromatic canvas, oversized type, and dark-on-white CTAs that feel more like a nonprofit annual report than a tech brand site. Every color decision is denied except a single near-black action button — the page trusts typography and photography to carry emotion, never decoration. Surfaces alternate between stark white and a quiet warm gray (#f7f7f7), creating soft newspaper-like bands rather than dramatic light/dark shifts. Components are flat: no shadows, no gradients, no rounded pill buttons — just 8px-radius rectangles and 12px-radius media frames. The result reads as earnest, restrained, and institutional without feeling corporate.
 
 ## Tokens — Colors
@@ -29,15 +31,15 @@ Airbnb.org is a stripped-down editorial system: pure achromatic canvas, oversize
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body-sm | 16px | 1.56 | — | `--text-body-sm` |
-| body | 18px | 1.56 | — | `--text-body` |
-| subheading | 22px | 1.33 | -0.01px | `--text-subheading` |
-| heading-sm | 26px | 1.29 | -0.01px | `--text-heading-sm` |
-| heading | 48px | 1.18 | -0.02px | `--text-heading` |
-| display | 72px | 1.13 | -0.03px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.56 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.56 | — | `--text-body` |
+| subheading | — | — | 22px | 1.33 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.29 | -0.01px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.18 | -0.02px | `--text-heading` |
+| display | — | — | 72px | 1.13 | -0.03px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -224,6 +226,7 @@ The page follows a strict pattern: **text → media → text → media**, altern
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.56;
   --text-body: 18px;
@@ -300,6 +303,7 @@ The page follows a strict pattern: **text → media → text → media**, altern
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.56;
   --text-body: 18px;

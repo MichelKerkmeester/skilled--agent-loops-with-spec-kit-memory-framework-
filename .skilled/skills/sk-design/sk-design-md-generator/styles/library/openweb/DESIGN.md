@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 OpenWeb reads like an editorial broadsheet printed on warm rose paper: a single blush canvas (#f1e9e7), nearly all-black type set in a sharp transitional serif, and one vivid electric blue as the only chromatic accent. The interface is almost entirely typographic — no card shadows, no panel borders, no decorative dividers — letting huge serif headlines at 70–90px with aggressively tight negative tracking do all the structural work. Black filled buttons and ghost blue links provide the only UI punctuation; everything else is whitespace, line breaks, and the warm paper tone. The mood is literary and considered, not app-like; pages feel closer to a magazine spread than a SaaS dashboard.
 
 ## Tokens — Colors
@@ -36,18 +38,18 @@ OpenWeb reads like an editorial broadsheet printed on warm rose paper: a single 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| nano | 11px | 1.3 | — | `--text-nano` |
-| caption | 14px | 1.3 | — | `--text-caption` |
-| body | 16px | 1.27 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.21 | -0.216px | `--text-body-lg` |
-| subheading | 25px | 1.15 | -0.875px | `--text-subheading` |
-| heading | 40px | 1.08 | -2px | `--text-heading` |
-| heading-lg | 48px | 1.05 | -2.69px | `--text-heading-lg` |
-| heading-xl | 60px | 1.04 | -3.78px | `--text-heading-xl` |
-| display | 70px | 1 | -4.83px | `--text-display` |
-| display-lg | 90px | 0.84 | -8.28px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| nano | — | — | 11px | 1.3 | 0px | `--text-nano` |
+| caption | — | — | 14px | 1.3 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.27 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.21 | -0.216px | `--text-body-lg` |
+| subheading | — | — | 25px | 1.15 | -0.875px | `--text-subheading` |
+| heading | — | — | 40px | 1.08 | -2px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.05 | -2.69px | `--text-heading-lg` |
+| heading-xl | — | — | 60px | 1.04 | -3.78px | `--text-heading-xl` |
+| display | — | — | 70px | 1 | -4.83px | `--text-display` |
+| display-lg | — | — | 90px | 0.84 | -8.28px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -233,8 +235,10 @@ The page model is centered and max-width contained at ~1200px, with the Blush Pa
   /* Typography — Scale */
   --text-nano: 11px;
   --leading-nano: 1.3;
+  --tracking-nano: 0px;
   --text-caption: 14px;
   --leading-caption: 1.3;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.27;
   --tracking-body: -0.16px;
@@ -323,8 +327,10 @@ The page model is centered and max-width contained at ~1200px, with the Blush Pa
   /* Typography — Scale */
   --text-nano: 11px;
   --leading-nano: 1.3;
+  --tracking-nano: 0px;
   --text-caption: 14px;
   --leading-caption: 1.3;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.27;
   --tracking-body: -0.16px;

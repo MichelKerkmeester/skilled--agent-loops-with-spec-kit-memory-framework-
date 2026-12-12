@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Prevalent's visual system is an editorial intelligence briefing set inside a dark observatory: a near-black navy hero anchors large serif headlines in Tiempos, while the body switches to a humanist sans (Matter) for UI, captions, and controls. A single vivid violet (#6360d8) carries the entire chromatic load — it paints the most important nouns in every headline, fills the primary CTA, and underlines article links — leaving the rest of the page in pure black-on-white. The product is illustrated, not photographed: whimsical hand-drawn scenes of miniature people navigating futuristic architecture replace the usual SaaS 3D renders, giving the brand a storybook quality that contrasts sharply with its serious cybersecurity subject matter. Components are flat, borderless by default, and depend on thin black hairlines rather than shadows for separation.
 
 ## Tokens — Colors
@@ -36,17 +38,17 @@ Prevalent's visual system is an editorial intelligence briefing set inside a dar
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| small | 12px | 1.55 | -0.24px | `--text-small` |
-| caption | 14px | 1.43 | -0.28px | `--text-caption` |
-| body-sm | 16px | 1.4 | -0.32px | `--text-body-sm` |
-| body | 18px | 1.33 | -0.36px | `--text-body` |
-| subheading | 20px | 1.22 | -0.4px | `--text-subheading` |
-| heading-sm | 30px | 1.1 | -0.6px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -0.96px | `--text-heading` |
-| heading-lg | 50px | 1 | -1px | `--text-heading-lg` |
-| display | 80px | 0.98 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| small | — | — | 12px | 1.55 | -0.24px | `--text-small` |
+| caption | — | — | 14px | 1.43 | -0.28px | `--text-caption` |
+| body-sm | — | — | 16px | 1.4 | -0.32px | `--text-body-sm` |
+| body | — | — | 18px | 1.33 | -0.36px | `--text-body` |
+| subheading | — | — | 20px | 1.22 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.1 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 50px | 1 | -1px | `--text-heading-lg` |
+| display | — | — | 80px | 0.98 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

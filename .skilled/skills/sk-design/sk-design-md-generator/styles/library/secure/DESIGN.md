@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Whereby presents a warm, humanized SaaS aesthetic that feels more like a thoughtful European brand than a tech tool. The system is defined by a custom condensed serif (Roslindale) used for display headlines, giving every section an editorial, considered feel — paired with Inter for body and UI to keep the interface functional and calm. A single deep violet (#2b189b) carries brand intent on CTAs and active states, while a warm blush (#f8dbd5) provides section-level atmosphere without competing with content. The visual rhythm alternates between full-bleed blush hero, white content sections, and soft gray cards — creating a gentle cadence rather than a stark corporate grid. Photography is warm and lifestyle-driven (people on laptops in real homes), and the overall feeling is unhurried, private, and European.
 
 ## Tokens — Colors
@@ -70,17 +72,17 @@ Whereby presents a warm, humanized SaaS aesthetic that feels more like a thought
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.5 | -0.29px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.67px | `--text-heading-sm` |
-| heading | 40px | 1.15 | — | `--text-heading` |
-| heading-lg | 48px | 1.15 | — | `--text-heading-lg` |
-| display | 80px | 1.15 | — | `--text-display` |
-| display-xl | 120px | 1.15 | — | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.5 | -0.29px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.67px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.15 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.15 | — | `--text-heading-lg` |
+| display | — | — | 80px | 1.15 | — | `--text-display` |
+| display-xl | — | — | 120px | 1.15 | — | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

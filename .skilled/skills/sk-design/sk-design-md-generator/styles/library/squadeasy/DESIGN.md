@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SquadEasy uses a sun-drenched, scrapbook-like language: a warm tan canvas anchors every screen, scattered polaroid photos sit at jaunty angles, and oversized black display type carries the brand voice. Color works as a small but vivid palette — lime CTA, lavender cards, pink headline punctuation, green link underlines — deployed sparingly against the peach ground. Components are pill-shaped and rounded-soft; the floating capsule navigation and 9999px-radius buttons create a sticker-on-paper feel. The system favors warmth, confidence, and craft over minimalism: every screen should feel hand-pinned, not templated.
 
 ## Tokens — Colors
@@ -75,16 +77,16 @@ SquadEasy uses a sun-drenched, scrapbook-like language: a warm tan canvas anchor
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.252px | `--text-caption` |
-| body-sm | 14px | 1.2 | -0.154px | `--text-body-sm` |
-| body | 16px | 1.21 | -0.224px | `--text-body` |
-| subheading | 18px | 1.2 | -0.252px | `--text-subheading` |
-| heading-sm | 22px | 1.2 | -0.396px | `--text-heading-sm` |
-| heading | 50px | 1.05 | -0.8px | `--text-heading` |
-| heading-lg | 80px | 1 | -2px | `--text-heading-lg` |
-| display | 110px | 0.87 | -3.52px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.252px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | -0.154px | `--text-body-sm` |
+| body | — | — | 16px | 1.21 | -0.224px | `--text-body` |
+| subheading | — | — | 18px | 1.2 | -0.252px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | -0.396px | `--text-heading-sm` |
+| heading | — | — | 50px | 1.05 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 80px | 1 | -2px | `--text-heading-lg` |
+| display | — | — | 110px | 0.87 | -3.52px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

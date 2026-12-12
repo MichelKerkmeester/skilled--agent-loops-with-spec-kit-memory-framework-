@@ -39,7 +39,8 @@
         "fontFamily": "Mija webfont",
         "fontSize": "14px",
         "fontWeight": 100,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -49,7 +50,8 @@
         "fontFamily": "Mija webfont",
         "fontSize": "20px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -59,7 +61,8 @@
         "fontFamily": "Mija webfont",
         "fontSize": "24px",
         "fontWeight": 100,
-        "lineHeight": 0.83
+        "lineHeight": 0.83,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -69,7 +72,8 @@
         "fontFamily": "Mija webfont",
         "fontSize": "24px",
         "fontWeight": 100,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -79,7 +83,8 @@
         "fontFamily": "Mija webfont",
         "fontSize": "24px",
         "fontWeight": 100,
-        "lineHeight": 1.42
+        "lineHeight": 1.42,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -89,7 +94,8 @@
         "fontFamily": "Mija webfont",
         "fontSize": "24px",
         "fontWeight": 100,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 24px"
@@ -99,7 +105,8 @@
         "fontFamily": "Mija webfont",
         "fontSize": "25px",
         "fontWeight": 100,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-5 at 25px"
@@ -109,7 +116,8 @@
         "fontFamily": "Mija webfont",
         "fontSize": "32px",
         "fontWeight": 100,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"

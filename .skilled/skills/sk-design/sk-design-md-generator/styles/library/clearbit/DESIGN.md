@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Clearbit reads as a blueprint rendered on white linen: an almost purely achromatic canvas where a single midnight-navy ink carries every word, and one electric blue fires only on actions. The interface floats — product cards, data records, score badges — suspended on a barely-there lavender wash that whispers data-warehouse more than SaaS-template. Typography is InterVar at its most restrained: generous weight range but headlines carry the same navy as body, so hierarchy comes from size and tracking, not color. The product IS the hero: screenshots of company profiles, enrichment tables, and scoring chips do the talking that stock photography would in a less confident design. Components are flat, thin-bordered, and soft-cornered; the only shadow in the system is a deep-blue focus ring, not a drop shadow — elevation is expressed through layering on subtle background tints, not through depth.
 
 ## Tokens — Colors
@@ -31,14 +33,14 @@ Clearbit reads as a blueprint rendered on white linen: an almost purely achromat
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.43 | 0.056px | `--text-caption` |
-| body | 16px | 1.5 | 0.128px | `--text-body` |
-| subheading | 18px | 1.5 | 0.252px | `--text-subheading` |
-| heading-sm | 32px | 1.25 | 0.512px | `--text-heading-sm` |
-| heading | 56px | 1.25 | 1.008px | `--text-heading` |
-| display | 64px | 1.25 | 1.152px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.43 | 0.056px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.128px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 0.252px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.25 | 0.512px | `--text-heading-sm` |
+| heading | — | — | 56px | 1.25 | 1.008px | `--text-heading` |
+| display | — | — | 64px | 1.25 | 1.152px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

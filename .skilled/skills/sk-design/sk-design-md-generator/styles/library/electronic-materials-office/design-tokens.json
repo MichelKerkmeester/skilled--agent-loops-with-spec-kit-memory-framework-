@@ -59,7 +59,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -69,7 +70,8 @@
         "fontFamily": "GT-Flexa",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -79,7 +81,8 @@
         "fontFamily": "GT-Flexa",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -89,7 +92,8 @@
         "fontFamily": "GT-Flexa",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.08
+        "lineHeight": 1.08,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 26px"
@@ -99,7 +103,8 @@
         "fontFamily": "GT-Flexa",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.31
+        "lineHeight": 1.31,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 26px"
@@ -109,7 +114,8 @@
         "fontFamily": "GT-Flexa",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 28px"
@@ -119,7 +125,8 @@
         "fontFamily": "Tobias-light",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.062em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -129,7 +136,8 @@
         "fontFamily": "Tobias-light",
         "fontSize": "42px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.048em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 42px"
@@ -139,7 +147,8 @@
         "fontFamily": "GT-Flexa",
         "fontSize": "42px",
         "fontWeight": 200,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 42px"
@@ -149,7 +158,8 @@
         "fontFamily": "Tobias-Light",
         "fontSize": "42px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.048em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 42px"
@@ -159,7 +169,8 @@
         "fontFamily": "GT-Flexa",
         "fontSize": "68px",
         "fontWeight": 200,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 68px"
@@ -169,7 +180,8 @@
         "fontFamily": "GT-Flexa",
         "fontSize": "68px",
         "fontWeight": 200,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 68px"
@@ -179,7 +191,8 @@
         "fontFamily": "GT-Flexa",
         "fontSize": "86px",
         "fontWeight": 200,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 86px"

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Windsurf's visual system is a midnight IDE that walked out into a marketing site: deep navy canvas (#011c42) with one bioluminescent teal accent (#34e8bb) that makes every action glow against the dark. Display headlines use tomatoGrotesk at weight 300 — size does the heavy lifting while weight stays whisper-thin, an anti-convention choice that creates authority through restraint. An aurora ribbon (blue→purple→pink gradient) sweeps across the hero as the sole moment of color spectacle; everywhere else the palette stays disciplined. Components lean pill-shaped (9999px) for actions and gently squared (6px) for cards, with shadows used sparingly because contrast on the dark canvas already creates depth.
 
 ## Tokens — Colors
@@ -59,16 +61,16 @@ Windsurf's visual system is a midnight IDE that walked out into a marketing site
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.3 | 0.5px | `--text-caption` |
-| body | 16px | 1.56 | -0.34px | `--text-body` |
-| body-lg | 18px | 1.71 | -0.38px | `--text-body-lg` |
-| subheading | 20px | 1.5 | -0.42px | `--text-subheading` |
-| heading-sm | 28px | 1.33 | -0.56px | `--text-heading-sm` |
-| heading | 40px | 1.3 | -0.8px | `--text-heading` |
-| heading-lg | 48px | 1 | -0.58px | `--text-heading-lg` |
-| display | 72px | 1 | -0.65px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.3 | 0.5px | `--text-caption` |
+| body | — | — | 16px | 1.56 | -0.34px | `--text-body` |
+| body-lg | — | — | 18px | 1.71 | -0.38px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.5 | -0.42px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.33 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.3 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | -0.58px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -0.65px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

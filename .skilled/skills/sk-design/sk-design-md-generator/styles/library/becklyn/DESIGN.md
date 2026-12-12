@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Becklyn operates as a near-monochrome dark gallery: an obsidian canvas with a single spectrum beam of color used as identity punctuation. The interface is almost entirely achromatic — white type on near-black, a slightly lifted charcoal for cards, mid-gray for hairline rules and muted copy — so the typography carries the entire expressive load. Headlines lean on Cambon's italic serif cut at hero scale, paired against UniversalSans's quiet neutral geometry for body and UI. Components are deliberately thin: pill-shaped controls, hairline borders, no heavy elevation. A vivid blue-to-plum-to-crimson gradient surfaces only as a brand mark, not as a functional button or accent. The mood is editorial and restrained — closer to a print portfolio than a SaaS dashboard.
 
 ## Tokens — Colors
@@ -35,15 +37,15 @@ Becklyn operates as a near-monochrome dark gallery: an obsidian canvas with a si
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.17px | `--text-caption` |
-| body | 20px | 1.2 | -0.46px | `--text-body` |
-| body-lg | 22px | 1.15 | -0.53px | `--text-body-lg` |
-| subheading | 36px | 1.05 | -0.9px | `--text-subheading` |
-| heading | 42px | 1.05 | -1.76px | `--text-heading` |
-| heading-lg | 68px | 1 | -2.92px | `--text-heading-lg` |
-| display | 92px | 1 | -5.43px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.17px | `--text-caption` |
+| body | — | — | 20px | 1.2 | -0.46px | `--text-body` |
+| body-lg | — | — | 22px | 1.15 | -0.53px | `--text-body-lg` |
+| subheading | — | — | 36px | 1.05 | -0.9px | `--text-subheading` |
+| heading | — | — | 42px | 1.05 | -1.76px | `--text-heading` |
+| heading-lg | — | — | 68px | 1 | -2.92px | `--text-heading-lg` |
+| display | — | — | 92px | 1 | -5.43px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Altitude Beverages reads as a monochrome editorial spread: a near-white canvas (#fafafa) carrying oversized typographic statements while saturated product photography provides the only chromatic energy. The system oscillates between two extremes — an airy, gallery-like light surface with a massive 160px display headline and pill-shaped monospace navigation, and a dense charcoal-to-slate gradient section that functions as a cinematic counterpoint. Every UI element is reduced to its bare geometry: pill buttons, hairline borders, no shadows, no decorative ornamentation. The typographic cast — light-weight serif (EditorialNew) for editorial flourishes, ultra-bold display sans (HelveticaNowDisplay) for hero impact, and a monospaced label face (DepartureMono) for navigation — is the actual identity system; color and components deliberately recede so the type and photography can perform.
 
 ## Tokens — Colors
@@ -51,14 +53,14 @@ Altitude Beverages reads as a monochrome editorial spread: a near-white canvas (
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.79 | -0.78px | `--text-caption` |
-| body | 16px | 1.5 | -1.14px | `--text-body` |
-| subheading | 18px | 1.43 | -0.9px | `--text-subheading` |
-| heading-sm | 40px | 1.06 | -1px | `--text-heading-sm` |
-| heading | 60px | 1.06 | -1.5px | `--text-heading` |
-| display | 160px | 0.9 | -8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.79 | -0.78px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -1.14px | `--text-body` |
+| subheading | — | — | 18px | 1.43 | -0.9px | `--text-subheading` |
+| heading-sm | — | — | 40px | 1.06 | -1px | `--text-heading-sm` |
+| heading | — | — | 60px | 1.06 | -1.5px | `--text-heading` |
+| display | — | — | 160px | 0.9 | -8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ableton's visual system reads like a working studio's editorial wall: stark white canvas, Futura PT geometry, and one confident blue that marks every interactive text. The site is text-first and almost ruthlessly flat — no shadows, no rounded corners, no decorative chrome — letting photography of musicians, hardware, and software do the emotional work. Color appears as small functional punctuation: a vivid blue for links, plus coral and teal tag fills that categorize content without softening it. Navigation is a thin top bar of monospace-feeling product names. The overall feel is that of a well-set technical manual that happens to be beautiful — information density carried by typography and image, not by container design.
 
 ## Tokens — Colors
@@ -29,15 +31,15 @@ Ableton's visual system reads like a working studio's editorial wall: stark whit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 21 | — | `--text-caption` |
-| body | 16px | 24 | — | `--text-body` |
-| subheading | 20px | 30 | — | `--text-subheading` |
-| heading-sm | 24px | 33.6 | — | `--text-heading-sm` |
-| heading | 30px | 36 | — | `--text-heading` |
-| heading-lg | 40px | 48 | — | `--text-heading-lg` |
-| display | 90px | 90 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 21 | — | `--text-caption` |
+| body | — | — | 16px | 24 | — | `--text-body` |
+| subheading | — | — | 20px | 30 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 33.6 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 36 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 48 | — | `--text-heading-lg` |
+| display | — | — | 90px | 90 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

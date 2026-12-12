@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 amp is a single-color, single-typeface system: one warm orange against an achromatic canvas, and one custom sans-serif used at every size. The page reads like a product photography spread — generous whitespace, large editorial headlines, and a single device (the amp column) photographed in a soft beige interior. Orange is rationed: it marks the buy button, the current step indicator, and a thin accent rule. Everything else stays in white, off-white, and near-black, so the accent does the talking. Cards and inputs use small 5px corners; the primary CTA is a 50px pill with a brand-colored glow; secondary controls round to 24px. Typography is one family (PublicaSans) at weights 300/400/500, tightening its tracking aggressively as sizes scale up — -0.036em at display, almost zero at body.
 
 ## Tokens — Colors
@@ -36,16 +38,16 @@ amp is a single-color, single-typeface system: one warm orange against an achrom
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.56 | -0.01px | `--text-body` |
-| subheading | 18px | 1.5 | -0.01px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.02px | `--text-heading-sm` |
-| heading | 32px | 1.22 | -0.02px | `--text-heading` |
-| heading-lg | 48px | 1.2 | -0.03px | `--text-heading-lg` |
-| display | 72px | 1.1 | -0.036px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.56 | -0.01px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.22 | -0.02px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -0.03px | `--text-heading-lg` |
+| display | — | — | 72px | 1.1 | -0.036px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -258,8 +260,10 @@ Max-width 1200px centered, with full-bleed sections that break out for product p
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.56;
   --tracking-body: -0.01px;
@@ -365,8 +369,10 @@ Max-width 1200px centered, with full-bleed sections that break out for product p
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.56;
   --tracking-body: -0.01px;

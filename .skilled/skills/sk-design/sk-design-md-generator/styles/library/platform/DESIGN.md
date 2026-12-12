@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 PLATFORM is a monochromatic gallery vitrine: pure white canvas, pure black type, and a single typographic voice that lets the artworks carry all the color. The interface is editorial rather than commercial — generous negative space, hairline borders, and a compact 15px body size that keeps the catalog dense without feeling utilitarian. Every element is reduced to its essential geometric form: no shadows, no rounded corners, no decorative gradients. Visual weight comes from typography alone, with the display size of 72px and a restrained 1.00 line-height creating the slow, deliberate cadence of a printed exhibition catalog.
 
 ## Tokens — Colors
@@ -30,13 +32,13 @@ PLATFORM is a monochromatic gallery vitrine: pure white canvas, pure black type,
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.01px | `--text-caption` |
-| body-sm | 15px | 1.2 | 0.01px | `--text-body-sm` |
-| subheading | 20px | 1.15 | 0.01px | `--text-subheading` |
-| heading | 48px | 1.15 | 0.02px | `--text-heading` |
-| display | 72px | 1 | 0.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.01px | `--text-caption` |
+| body-sm | — | — | 15px | 1.2 | 0.01px | `--text-body-sm` |
+| subheading | — | — | 20px | 1.15 | 0.01px | `--text-subheading` |
+| heading | — | — | 48px | 1.15 | 0.02px | `--text-heading` |
+| display | — | — | 72px | 1 | 0.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

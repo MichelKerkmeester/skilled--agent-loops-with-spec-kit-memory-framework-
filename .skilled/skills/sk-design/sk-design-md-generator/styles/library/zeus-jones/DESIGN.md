@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Zeus Jones operates on an editorial broadsheet language: a warm cream canvas carries the entire site while one near-black ink (#1a1c2c) does all the typographic and interactive work. The signature move is weight 100 display type at 60–90px — headline copy that whispers rather than shouts, a deliberate inversion of the agency-website reflex to use bold display sans. Interactive elements are fully rounded pills; cards, images, and tags share a 20px radius. Shadows are absent — the design uses border weight and type contrast for separation. The hero breaks the monochrome with a single full-bleed aurora of color, but every section below it returns to the quiet cream-and-ink discipline, with underlined sans-serif and serif italic used as editorial emphasis devices.
 
 ## Tokens — Colors
@@ -35,16 +37,16 @@ Zeus Jones operates on an editorial broadsheet language: a warm cream canvas car
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.6px | `--text-caption` |
-| body-sm | 16px | 1.6 | -0.32px | `--text-body-sm` |
-| body | 18px | 1.5 | -0.36px | `--text-body` |
-| subheading | 24px | 1.3 | -0.48px | `--text-subheading` |
-| heading-sm | 40px | 1.2 | -0.8px | `--text-heading-sm` |
-| heading | 48px | 1.11 | -0.96px | `--text-heading` |
-| display | 60px | 1.07 | -1.2px | `--text-display` |
-| display-lg | 90px | 1.07 | -1.8px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.6px | `--text-caption` |
+| body-sm | — | — | 16px | 1.6 | -0.32px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.36px | `--text-body` |
+| subheading | — | — | 24px | 1.3 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 40px | 1.2 | -0.8px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.11 | -0.96px | `--text-heading` |
+| display | — | — | 60px | 1.07 | -1.2px | `--text-display` |
+| display-lg | — | — | 90px | 1.07 | -1.8px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

@@ -36,8 +36,10 @@
   --tracking-heading: -0.66px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 0.94;
+  --tracking-heading-lg: 0px;
   --text-display: 72px;
   --leading-display: 0.88;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

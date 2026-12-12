@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Blok is a premium analog-watch brand that treats the product page like a gallery wall: generous white space, sharp-cornered cards, and typography that leans on wide tracking to feel considered rather than loud. A single vivid teal — #1dd8e1 — does all the accent work, threading through button strokes, text links, and product dial highlights, while the rest of the palette stays architectural in dark navy-blacks and warm off-whites. Headlines are set in a heavy, wide-tracked Jost that feels almost industrial-luxe, contrasted against the rounded Poppins used for body and UI. Layout is centered, max-width-contained, and product-first: a dark hero with organic teal shapes gives way to white product grids, a single light-gray press band, and flat-light product detail pages. Components are flat, hairline-bordered, and almost shadeless — confidence comes from type scale and spacing, not elevation.
 
 ## Tokens — Colors
@@ -53,16 +55,16 @@ Blok is a premium analog-watch brand that treats the product page like a gallery
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.77px | `--text-caption` |
-| body-sm | 14px | 1.42 | — | `--text-body-sm` |
-| body-lg | 17px | 1.5 | — | `--text-body-lg` |
-| subheading | 21px | 1.38 | — | `--text-subheading` |
-| heading-sm | 24px | 1.38 | — | `--text-heading-sm` |
-| heading | 34px | 1.37 | 3.06px | `--text-heading` |
-| heading-lg | 42px | 1.25 | 3.78px | `--text-heading-lg` |
-| display | 68px | 1.2 | 6.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.77px | `--text-caption` |
+| body-sm | — | — | 14px | 1.42 | 0px | `--text-body-sm` |
+| body-lg | — | — | 17px | 1.5 | 0px | `--text-body-lg` |
+| subheading | — | — | 21px | 1.38 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.38 | 0px | `--text-heading-sm` |
+| heading | — | — | 34px | 1.37 | 3.06px | `--text-heading` |
+| heading-lg | — | — | 42px | 1.25 | 3.78px | `--text-heading-lg` |
+| display | — | — | 68px | 1.2 | 6.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -275,12 +277,16 @@ Three-font system with clear role separation: Jost 700 is the showpiece — rese
   --tracking-caption: 0.77px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.42;
+  --tracking-body-sm: 0px;
   --text-body-lg: 17px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.38;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.38;
+  --tracking-heading-sm: 0px;
   --text-heading: 34px;
   --leading-heading: 1.37;
   --tracking-heading: 3.06px;
@@ -366,12 +372,16 @@ Three-font system with clear role separation: Jost 700 is the showpiece — rese
   --tracking-caption: 0.77px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.42;
+  --tracking-body-sm: 0px;
   --text-body-lg: 17px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.38;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.38;
+  --tracking-heading-sm: 0px;
   --text-heading: 34px;
   --leading-heading: 1.37;
   --tracking-heading: 3.06px;

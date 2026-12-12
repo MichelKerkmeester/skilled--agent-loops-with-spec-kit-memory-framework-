@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Haus Otto operates as a typographic monolith: a single ultra-condensed wordmark stretches across a vast white void, treating the brand name as both logo and content. The entire interface is two-tone — near-black on paper-white — with no shadows, no gradients, no borders, and no decorative geometry. Typography is the only material; Monument at 216px dominates with weight 400 and aggressive negative tracking, while smaller sizes at 13–23px handle navigation and metadata at near-whisper volumes. The layout is radically spacious, using emptiness as the primary compositional tool rather than fills, cards, or dividers. Every screen should feel like walking into a gallery where one object occupies the room.
 
 ## Tokens — Colors
@@ -25,12 +27,12 @@ Haus Otto operates as a typographic monolith: a single ultra-condensed wordmark 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 2 | — | `--text-caption` |
-| body | 20px | 1.23 | — | `--text-body` |
-| subheading | 23px | 1.16 | — | `--text-subheading` |
-| display | 216px | 1 | -7.13px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 2 | 0px | `--text-caption` |
+| body | — | — | 20px | 1.23 | 0px | `--text-body` |
+| subheading | — | — | 23px | 1.16 | 0px | `--text-subheading` |
+| display | — | — | 216px | 1 | -7.13px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -185,10 +187,13 @@ The layout follows a single principle: the wordmark commands the first viewport,
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 2;
+  --tracking-caption: 0px;
   --text-body: 20px;
   --leading-body: 1.23;
+  --tracking-body: 0px;
   --text-subheading: 23px;
   --leading-subheading: 1.16;
+  --tracking-subheading: 0px;
   --text-display: 216px;
   --leading-display: 1;
   --tracking-display: -7.13px;
@@ -237,10 +242,13 @@ The layout follows a single principle: the wordmark commands the first viewport,
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 2;
+  --tracking-caption: 0px;
   --text-body: 20px;
   --leading-body: 1.23;
+  --tracking-body: 0px;
   --text-subheading: 23px;
   --leading-subheading: 1.16;
+  --tracking-subheading: 0px;
   --text-display: 216px;
   --leading-display: 1;
   --tracking-display: -7.13px;

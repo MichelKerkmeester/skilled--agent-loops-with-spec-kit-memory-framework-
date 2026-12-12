@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Shop runs on a white-canvas discovery model where products float as large, heavily-rounded image cards instead of grid-locked thumbnails. The entire interface is pillow-soft: 20–28px radii everywhere, pill-shaped controls, a compact 16px GT Standard body with tight negative tracking that pulls text into crisp shapes. A single vivid violet (#5433eb) is the system's only saturated accent — it appears in the wordmark, the circular search submit, and as a tinted shadow on that same button. The rest of the palette is warm-neutral: white surfaces, a faint cool-gray canvas, hairline borders, and near-black text. Density stays compact with 12px gaps, but the hero and category bands breathe through generous 64–80px vertical rhythm, making commerce feel browsable rather than catalog-like.
 
 ## Tokens — Colors
@@ -41,12 +43,12 @@ Shop runs on a white-canvas discovery model where products float as large, heavi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.33 | — | `--text-caption` |
-| body-sm | 12px | 1.33 | — | `--text-body-sm` |
-| body | 14px | 1.33 | — | `--text-body` |
-| body-lg | 16px | 1.33 | — | `--text-body-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.33 | — | `--text-caption` |
+| body-sm | — | — | 12px | 1.33 | — | `--text-body-sm` |
+| body | — | — | 14px | 1.33 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.33 | — | `--text-body-lg` |
 
 ## Tokens — Spacing & Shapes
 

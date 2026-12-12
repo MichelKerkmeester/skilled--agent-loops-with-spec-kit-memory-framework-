@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Typeset on drafting paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/7fb81784-828b-4f1e-adfd-e4bb85cac284.jpg)
 - **Style UUID:** `670869ea-9576-4f9d-af3a-038910f8b9b8`
-- **Captured:** 2026-07-18T07:29:49.665Z
+- **Captured:** 2026-12-12T08:07:49.910Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `studio-emmerer-canonical.json`

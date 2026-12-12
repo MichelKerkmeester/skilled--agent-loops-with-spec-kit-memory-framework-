@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Shortcut's visual language is an indigo-ink-on-white-paper system: a quiet, high-key canvas interrupted by a single vivid violet that does the talking. The product lives on flat white surfaces with near-invisible hairline borders; depth comes from generous whitespace and the occasional pale lavender card, never from drop shadows. Typography is a single geometric sans (Satoshi) set tight and confident at modest sizes — the interface never shouts, it narrates. Color is rationed like punctuation: deep midnight (#08093f) anchors dark sections and footers, vivid indigo (#494bcb) marks every primary action, and a single warm yellow badge appears as decorative accent. The mood is professional, restrained, and tool-like — a workhorse product UI dressed in just enough brand to feel deliberate without becoming decorative.
 
 ## Tokens — Colors
@@ -35,14 +37,14 @@ Shortcut's visual language is an indigo-ink-on-white-paper system: a quiet, high
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | -0.26px | `--text-caption` |
-| body | 15px | 1.5 | -0.3px | `--text-body` |
-| heading-sm | 19px | 1.27 | -0.38px | `--text-heading-sm` |
-| heading | 21px | 1.27 | -0.42px | `--text-heading` |
-| heading-lg | 46px | 1.1 | -0.92px | `--text-heading-lg` |
-| display | 61px | 1.1 | -1.22px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | -0.26px | `--text-caption` |
+| body | — | — | 15px | 1.5 | -0.3px | `--text-body` |
+| heading-sm | — | — | 19px | 1.27 | -0.38px | `--text-heading-sm` |
+| heading | — | — | 21px | 1.27 | -0.42px | `--text-heading` |
+| heading-lg | — | — | 46px | 1.1 | -0.92px | `--text-heading-lg` |
+| display | — | — | 61px | 1.1 | -1.22px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

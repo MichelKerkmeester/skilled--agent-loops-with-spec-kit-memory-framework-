@@ -29,7 +29,8 @@
         "fontFamily": "TWKLausanne",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.017em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -39,7 +40,8 @@
         "fontFamily": "TWKLausanne",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 23px"
@@ -49,7 +51,8 @@
         "fontFamily": "Favorit Times",
         "fontSize": "44px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 44px"
@@ -59,7 +62,8 @@
         "fontFamily": "Favorit Times",
         "fontSize": "55px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 55px"
@@ -69,7 +73,8 @@
         "fontFamily": "TWKLausanne",
         "fontSize": "135px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 135px"
@@ -79,7 +84,8 @@
         "fontFamily": "TWKLausanne",
         "fontSize": "159px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 159px"
@@ -89,7 +95,8 @@
         "fontFamily": "Favorit Times",
         "fontSize": "179px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 179px"
@@ -99,7 +106,8 @@
         "fontFamily": "TWKLausanne",
         "fontSize": "189px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 189px"

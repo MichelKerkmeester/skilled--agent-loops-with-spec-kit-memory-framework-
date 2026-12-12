@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Stripe uses a near-monochrome financial-instrument language: a soft cool-white canvas with deep navy headings, almost no decorative chrome, and one vivid indigo (#533afd) that earns the right to be a button, link, or icon stroke. Typography is exclusively sohne-var at weight 300 — even at 56px display size — which reads as confident restraint rather than corporate shouting; letter-spacing tightens aggressively as size grows. Buttons are small, squared at 4px, and use violet fills or hairline violet outlines. The system avoids shadows entirely; depth comes from background tint shifts (white → #f8fafd → #e5edf5 → violet washes) rather than elevation. The whole interface behaves like a ledger or terminal: dense information, crisp rules, generous whitespace between sections, and color appearing only when something needs to be acted on.
 
 ## Tokens — Colors
@@ -37,17 +39,17 @@ Stripe uses a near-monochrome financial-instrument language: a soft cool-white c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.45 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.2 | -0.16px | `--text-body` |
-| body-lg | 20px | 1.4 | -0.2px | `--text-body-lg` |
-| subheading | 22px | 1.1 | -0.22px | `--text-subheading` |
-| heading-sm | 26px | 1.12 | -0.26px | `--text-heading-sm` |
-| heading | 32px | 1.1 | -0.64px | `--text-heading` |
-| heading-lg | 48px | 1.03 | -0.96px | `--text-heading-lg` |
-| display | 56px | 1.03 | -1.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.45 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.2 | -0.16px | `--text-body` |
+| body-lg | — | — | 20px | 1.4 | -0.2px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.1 | -0.22px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.12 | -0.26px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.03 | -0.96px | `--text-heading-lg` |
+| display | — | — | 56px | 1.03 | -1.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,7 +3,7 @@
   "uuid": "34baa524-5d5b-4165-bbab-d01f05e6d6b9",
   "name": "General Intelligence Company",
   "northStar": "Literary journal beside a bonfire",
-  "capturedAt": "2026-07-18T07:12:45.457Z",
+  "capturedAt": "2026-12-12T07:52:47.832Z",
   "meta": {
     "url": "https://www.generalintelligencecompany.com",
     "siteName": "General Intelligence Company",
@@ -334,7 +334,7 @@
     "customSections": [
       {
         "title": "Agent Prompt Guide",
-        "content": "$29"
+        "content": "$2c"
       }
     ]
   },
@@ -1820,5 +1820,5 @@
     "url": "https://images.refero.design/styles/refero.design/image/b9fe3776-1c5c-46b6-bf7c-0642249582d0.jpg",
     "thumbnail": "https://images.refero.design/styles/refero.design/image/85fe2cbf-0516-415e-8d4f-5ece0ccfc405.jpg"
   },
-  "agentPromptGuide": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://styles.refero.design/style/34baa524-5d5b-4165-bbab-d01f05e6d6b9#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Refero Styles\",\"item\":\"https://styles.refero.design\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"General Intelligence Company design system\",\"item\":\"https://styles.refero.design/style/34baa524-5d5b-4165-bbab-d01f05e6d6b9\"}]},{\"@type\":\"CreativeWork\",\"@id\":\"https://styles.refero.design/style/34baa524-5d5b-4165-bbab-d01f05e6d6b9#style-reference\",\"name\":\"General Intelligence Company design system reference\",\"headline\":\"General Intelligence Company design system | Refero Styles\",\"description\":\"Explore General Intelligence Company's light AI design system: Parchment #fefffc, Paper #ffffff colors, ppmondwest, af typography, and DESIGN.md for AI agents.\",\"url\":\"https://styles.refero.design/style/34baa524-5d5b-4165-bbab-d01f05e6d6b9\",\"mainEntityOfPage\":\"https://styles.refero.design/style/34baa524-5d5b-4165-bbab-d01f05e6d6b9\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"isBasedOn\":{\"@type\":\"WebSite\",\"name\":\"General Intelligence Company\",\"url\":\"https://www.generalintelligencecompany.com\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"@id\":\"https://styles.refero.design/style/34baa524-5d5b-4165-bbab-d01f05e6d6b9#primaryimage\",\"url\":\"https://images.refero.design/styles/refero.design/image/85fe2cbf-0516-415e-8d4f-5ece0ccfc405.jpg\",\"contentUrl\":\"https://images.refero.design/styles/refero.design/image/85fe2cbf-0516-415e-8d4f-5ece0ccfc405.jpg\",\"caption\":\"Screenshot of General Intelligence Company\"},\"image\":\"https://images.refero.design/styles/refero.design/image/85fe2cbf-0516-415e-8d4f-5ece0ccfc405.jpg\",\"author\":{\"@type\":\"Organization\",\"name\":\"Refero Styles\",\"url\":\"https://styles.refero.design\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Refero\",\"url\":\"https://refero.design\"},\"keywords\":[\"General Intelligence Company design system\",\"General Intelligence Company website design\",\"General Intelligence Company colors\",\"General Intelligence Company typography\",\"DESIGN.md\",\"AI agent design\",\"website design inspiration\",\"AI design system\",\"Parchment\",\"Paper\",\"Linen\",\"Ink Black\",\"ppmondwest\",\"af\"],\"about\":[{\"@type\":\"Thing\",\"name\":\"General Intelligence Company design system\"},{\"@type\":\"Thing\",\"name\":\"General Intelligence Company website design\"},{\"@type\":\"Thing\",\"name\":\"General Intelligence Company colors\"},{\"@type\":\"Thing\",\"name\":\"General Intelligence Company typography\"},{\"@type\":\"Thing\",\"name\":\"DESIGN.md\"},{\"@type\":\"Thing\",\"name\":\"AI agent design\"},{\"@type\":\"Thing\",\"name\":\"website design inspiration\"},{\"@type\":\"Thing\",\"name\":\"AI design system\"}],\"datePublished\":\"2026-04-30T00:31:30.491Z\",\"dateModified\":\"2026-04-30T00:31:30.491Z\"}]}"
+  "agentPromptGuide": null
 }

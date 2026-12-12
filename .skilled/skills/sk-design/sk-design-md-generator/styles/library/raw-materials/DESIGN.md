@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Raw Materials operates as a typographic maximalist system: a warm cream canvas carrying display type that regularly exceeds 200px, with every major surface element given its own vivid color identity. The system abandons a single brand color in favor of seven section-marker hues (orange, violet, ink, cobalt, crimson, yellow, green) that label navigation and content blocks alike, creating a zine-like rhythm where the color tells you which chapter you're in. Surfaces are flat and rounded at 16px — no shadows, no gradients, no elevation. Typography does all the hierarchy work, jumping from 12px captions to 259px display headlines with a cast of four custom typefaces, all sharing the "ss02" stylistic alternate.
 
 ## Tokens — Colors
@@ -102,18 +104,18 @@ Raw Materials operates as a typographic maximalist system: a warm cream canvas c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.38 | -0.6px | `--text-caption` |
-| body-sm | 14px | 1.38 | -0.7px | `--text-body-sm` |
-| body | 16px | 1.38 | -0.32px | `--text-body` |
-| subheading | 20px | 1.2 | -0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.17 | -0.32px | `--text-heading` |
-| heading-lg | 46px | 1.14 | -0.46px | `--text-heading-lg` |
-| display | 100px | 1.03 | -1px | `--text-display` |
-| display-lg | 200px | 1 | -2px | `--text-display-lg` |
-| display-xl | 259px | 1 | -10.36px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.38 | -0.6px | `--text-caption` |
+| body-sm | — | — | 14px | 1.38 | -0.7px | `--text-body-sm` |
+| body | — | — | 16px | 1.38 | -0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.17 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 46px | 1.14 | -0.46px | `--text-heading-lg` |
+| display | — | — | 100px | 1.03 | -1px | `--text-display` |
+| display-lg | — | — | 200px | 1 | -2px | `--text-display-lg` |
+| display-xl | — | — | 259px | 1 | -10.36px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

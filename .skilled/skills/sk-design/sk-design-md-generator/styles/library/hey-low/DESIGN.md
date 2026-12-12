@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Hey Low is an ecological field journal rendered as a website: white paper, forest-ink typography, and a single sprig of chartreuse that makes actions feel alive. The composition is generous and unhurried — most of the canvas stays quiet and near-white, with dark evergreen as the structural color and pale lime appearing only where a system needs to pulse. Headlines are set in a tight, geometric sans with aggressive negative tracking at large sizes, then punctuated by a hand-set italic serif accent that injects warmth into otherwise clinical copy. Cards, buttons, and project tiles are flat and low-elevation; visual weight comes from type contrast and illustration, not shadows or gradients. Everything should feel like a studio that designs for the planet — restrained, botanical, and deliberately spare.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ Hey Low is an ecological field journal rendered as a website: white paper, fores
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.67px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.35px | `--text-body-sm` |
-| body-lg | 17px | 1.5 | -0.34px | `--text-body-lg` |
-| subheading | 24px | 1.13 | -0.6px | `--text-subheading` |
-| heading-sm | 36px | 1 | -1.4px | `--text-heading-sm` |
-| heading | 43px | 0.9 | -2.19px | `--text-heading` |
-| heading-lg | 52px | 0.83 | -3.07px | `--text-heading-lg` |
-| display | 62px | 0.8 | -3.97px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.67px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.35px | `--text-body-sm` |
+| body-lg | — | — | 17px | 1.5 | -0.34px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.13 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1 | -1.4px | `--text-heading-sm` |
+| heading | — | — | 43px | 0.9 | -2.19px | `--text-heading` |
+| heading-lg | — | — | 52px | 0.83 | -3.07px | `--text-heading-lg` |
+| display | — | — | 62px | 0.8 | -3.97px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

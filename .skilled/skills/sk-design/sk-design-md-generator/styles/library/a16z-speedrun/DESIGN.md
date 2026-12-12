@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 a16z speedrun operates on near-zero chroma: a 1% colorfulness canvas of cool grays, warm beige washes, and pure white surfaces, interrupted by one signature gradient (mint → cyan → blue → purple) that acts as a signal flare for action. The typography does all the emotional work — messinaSans at weights 600–900 with aggressively tight tracking on display sizes, paired with messinaSansCondensed for uppercase eyebrows that breathe outward. Layout alternates between full-bleed dark photography heroes (where the mint gradient becomes the only light source) and airy white card grids at 12px radius. Components are deliberately flat: no shadows, only hairline borders, with color reserved exclusively for brand expression and the single primary action.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ a16z speedrun operates on near-zero chroma: a 1% colorfulness canvas of cool gra
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | 0.72px | `--text-caption` |
-| body | 16px | 1.5 | -0.48px | `--text-body` |
-| subheading | 20px | 1.25 | -0.2px | `--text-subheading` |
-| heading-sm | 32px | 1.23 | -0.96px | `--text-heading-sm` |
-| heading | 48px | 1.2 | -1.44px | `--text-heading` |
-| heading-lg | 64px | 1.2 | -3.2px | `--text-heading-lg` |
-| display | 72px | 1 | -3.6px | `--text-display` |
-| hero | 243px | 1 | -17.98px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | 0.72px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.48px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.23 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.2 | -1.44px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.2 | -3.2px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -3.6px | `--text-display` |
+| hero | — | — | 243px | 1 | -17.98px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

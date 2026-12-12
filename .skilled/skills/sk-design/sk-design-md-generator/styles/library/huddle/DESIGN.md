@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Huddle uses a quiet, editorial curation language: off-white canvas, large confident headlines, and three muted pastel card colors (sage, lavender, dusty rose) that function as category tiles for project listings. The palette is intentionally desaturated — no vivid neons, no high-saturation accents — so the system reads as a considered directory rather than a marketplace. Typography is set in a single custom sans (Nng) that carries the entire information hierarchy, with all-caps micro-labels and dot-prefixed status tags adding a catalog/inventory feel. Components lean pill-shaped (100px radius on links, 1000px on primary buttons) and borders are thin 1px hairlines rather than heavy shadows, keeping the surface flat and poster-like.
 
 ## Tokens — Colors
@@ -60,17 +62,17 @@ Huddle uses a quiet, editorial curation language: off-white canvas, large confid
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 1.58 | — | `--text-micro` |
-| caption | 14px | 1.5 | -0.01px | `--text-caption` |
-| body-sm | 16px | 1.45 | -0.13px | `--text-body-sm` |
-| body | 18px | 1.42 | -0.14px | `--text-body` |
-| subheading | 22px | 1.32 | -0.22px | `--text-subheading` |
-| heading-sm | 29px | 1.3 | -0.32px | `--text-heading-sm` |
-| heading | 40px | 1.22 | -0.48px | `--text-heading` |
-| heading-lg | 44px | 1.2 | -0.92px | `--text-heading-lg` |
-| display | 69px | 1.1 | -1.45px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 1.58 | 0px | `--text-micro` |
+| caption | — | — | 14px | 1.5 | -0.01px | `--text-caption` |
+| body-sm | — | — | 16px | 1.45 | -0.13px | `--text-body-sm` |
+| body | — | — | 18px | 1.42 | -0.14px | `--text-body` |
+| subheading | — | — | 22px | 1.32 | -0.22px | `--text-subheading` |
+| heading-sm | — | — | 29px | 1.3 | -0.32px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.22 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.2 | -0.92px | `--text-heading-lg` |
+| display | — | — | 69px | 1.1 | -1.45px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -310,6 +312,7 @@ Never use 0px (sharp corners) — even the smallest badges get 4px. The progress
   /* Typography — Scale */
   --text-micro: 12px;
   --leading-micro: 1.58;
+  --tracking-micro: 0px;
   --text-caption: 14px;
   --leading-caption: 1.5;
   --tracking-caption: -0.01px;
@@ -423,6 +426,7 @@ Never use 0px (sharp corners) — even the smallest badges get 4px. The progress
   /* Typography — Scale */
   --text-micro: 12px;
   --leading-micro: 1.58;
+  --tracking-micro: 0px;
   --text-caption: 14px;
   --leading-caption: 1.5;
   --tracking-caption: -0.01px;

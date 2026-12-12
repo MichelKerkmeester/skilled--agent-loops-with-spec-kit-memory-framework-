@@ -94,7 +94,8 @@
         "fontFamily": "angellist",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.08em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -104,7 +105,8 @@
         "fontFamily": "angellist",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -114,7 +116,8 @@
         "fontFamily": "angellist",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.003em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -124,7 +127,8 @@
         "fontFamily": "angellist",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -134,7 +138,8 @@
         "fontFamily": "angellist",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -144,7 +149,8 @@
         "fontFamily": "angellist",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -154,7 +160,8 @@
         "fontFamily": "angellist",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -164,7 +171,8 @@
         "fontFamily": "angellist",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -174,7 +182,8 @@
         "fontFamily": "angellist",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -184,7 +193,8 @@
         "fontFamily": "AngelList",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -194,7 +204,8 @@
         "fontFamily": "angellist",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 2.64
+        "lineHeight": 2.64,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -204,7 +215,8 @@
         "fontFamily": "angellist",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -214,7 +226,8 @@
         "fontFamily": "AngelList",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -224,7 +237,8 @@
         "fontFamily": "angellist",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -234,7 +248,8 @@
         "fontFamily": "angellist",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -244,7 +259,8 @@
         "fontFamily": "angellist",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "-0.002em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -254,7 +270,8 @@
         "fontFamily": "angellist",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -264,7 +281,8 @@
         "fontFamily": "angellistDisplay",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 28px"
@@ -274,7 +292,8 @@
         "fontFamily": "angellistDisplay",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -284,7 +303,8 @@
         "fontFamily": "angellistDisplay",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"
@@ -294,7 +314,8 @@
         "fontFamily": "angellistDisplay",
         "fontSize": "90px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 90px"
@@ -304,7 +325,8 @@
         "fontFamily": "angellist",
         "fontSize": "90px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 90px"
@@ -314,7 +336,8 @@
         "fontFamily": "angellistDisplay",
         "fontSize": "112px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 112px"
@@ -324,7 +347,8 @@
         "fontFamily": "angellistDisplay",
         "fontSize": "216px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 216px"
@@ -334,7 +358,8 @@
         "fontFamily": "angellist",
         "fontSize": "216px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 216px"

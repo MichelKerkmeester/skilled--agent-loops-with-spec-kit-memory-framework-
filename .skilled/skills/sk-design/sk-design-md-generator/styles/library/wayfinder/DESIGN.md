@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Wayfinder is an immersive interactive film that treats the entire viewport as a stage for animated illustration. The UI is deliberately vestigial: a pure black canvas, a single light-weight display title, two compact action buttons, and a few icon-only controls in the corners. Almost everything visual is illustration content — stylized trees, mushrooms, flowers, earth textures — while the interface stays flat, borderless, and silent. The design discipline is subtraction: no shadows, no gradients, no card layers, no decorative color. The wide letter-spacing on the display type and the centered composition give every screen a cinematic, title-card quality.
 
 ## Tokens — Colors
@@ -42,11 +44,11 @@ Wayfinder is an immersive interactive film that treats the entire viewport as a 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | — | `--text-caption` |
-| body | 16px | 1.2 | 0.67px | `--text-body` |
-| subheading | 24px | 1.2 | 1.01px | `--text-subheading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.2 | 0.67px | `--text-body` |
+| subheading | — | — | 24px | 1.2 | 1.01px | `--text-subheading` |
 
 ## Tokens — Spacing & Shapes
 
@@ -209,6 +211,7 @@ The display title uses weight 300 specifically because a heavier weight would ov
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.2;
   --tracking-body: 0.67px;
@@ -267,6 +270,7 @@ The display title uses weight 300 specifically because a heavier weight would ov
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.2;
   --tracking-body: 0.67px;

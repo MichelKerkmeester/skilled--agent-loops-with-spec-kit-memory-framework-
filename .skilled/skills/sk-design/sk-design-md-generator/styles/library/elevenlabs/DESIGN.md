@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 ElevenLabs runs on a warm-white minimalism: an off-white eggshell canvas (#fdfcfc) holding black type and a single layer of warm taupe surfaces (#f5f3f1). The brand voice is quiet and confident — whisper-weight Waldenburg at 300 carves display headlines with extreme tightness (-0.02em), while Inter at 400/500 carries everything else with calm neutrality. Two accent sparks — vivid violet #0447ff and vivid orange #ff4704 — only ignite inside product visuals (audio spheres, product icons), never as UI chrome. Components stay flat or barely elevated with hairline 1px borders, generous 20px radii on cards, and fully-pilled 9999px buttons. The system feels like a Bauhaus studio on cream paper: restrained, editorial, and technically precise.
 
 ## Tokens — Colors
@@ -47,16 +49,16 @@ ElevenLabs runs on a warm-white minimalism: an off-white eggshell canvas (#fdfcf
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.6 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.16px | `--text-body` |
-| subheading | 18px | 1.6 | — | `--text-subheading` |
-| body-lg | 20px | 1.35 | — | `--text-body-lg` |
-| heading-sm | 32px | 1.13 | -0.64px | `--text-heading-sm` |
-| heading | 36px | 1.17 | -0.72px | `--text-heading` |
-| display | 48px | 1.08 | -0.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.6 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.6 | — | `--text-subheading` |
+| body-lg | — | — | 20px | 1.35 | — | `--text-body-lg` |
+| heading-sm | — | — | 32px | 1.13 | -0.64px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.17 | -0.72px | `--text-heading` |
+| display | — | — | 48px | 1.08 | -0.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

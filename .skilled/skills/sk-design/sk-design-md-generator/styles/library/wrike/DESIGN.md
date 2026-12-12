@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Wrike's design language is built on a stark white canvas punctuated by a single vivid lime green that acts as a power switch across the interface. The system uses a deep midnight navy for authority text and dark sections, with cool blue-gray neutrals providing soft surface separation rather than warm grays or heavy shadows. Typography is carried by TT Norms Pro at comfortable 4px-grid spacing, with weight 700 headlines that command attention against whisper-thin 400 body text. Components are pill-shaped (40px radius) and card-soft (20px radius), using one signature shadow recipe that floats product mockups off the page. The overall feel is enterprise-confident but energetic — a work-management tool that looks like a productivity OS, not a form.
 
 ## Tokens — Colors
@@ -40,17 +42,17 @@ Wrike's design language is built on a stark white canvas punctuated by a single 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | 0.125px | `--text-caption` |
-| body-sm | 14px | 1.4 | 0.014px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.013px | `--text-body` |
-| subheading | 18px | 1.4 | 0.013px | `--text-subheading` |
-| heading-sm | 20px | 1.38 | 0.014px | `--text-heading-sm` |
-| heading | 24px | 1.3 | 0.013px | `--text-heading` |
-| heading-lg | 32px | 1.25 | — | `--text-heading-lg` |
-| display | 48px | 1.2 | — | `--text-display` |
-| hero | 64px | 1.1 | — | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | 0.125px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0.014px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.013px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | 0.013px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.38 | 0.014px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.3 | 0.013px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.25 | — | `--text-heading-lg` |
+| display | — | — | 48px | 1.2 | — | `--text-display` |
+| hero | — | — | 64px | 1.1 | — | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

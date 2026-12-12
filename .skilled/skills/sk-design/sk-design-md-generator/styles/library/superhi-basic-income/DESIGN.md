@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 SuperHi Basic Income is a two-color editorial system: a permanent electric-violet column anchored to the left edge, a white broadsheet of generous typography scrolling to its right. The palette is ruthlessly binary — #2727e6 and #ffffff — with no shadows, gradients, or secondary surfaces to dilute the message. Typography carries all the personality: Basis (a geometric sans) handles every functional role, DDC (a more humanist display face) appears only where character is needed, and line heights breathe generously (1.46–1.67 for body text). Components are flat and shape-defined — pill tags at 50px radius, softly rounded buttons at 16px, a dotted globe illustration as the only graphic. The mood is campaign-poster confidence: one loud color, zero decoration, and text that does the heavy lifting.
 
 ## Tokens — Colors
@@ -31,14 +33,14 @@ SuperHi Basic Income is a two-color editorial system: a permanent electric-viole
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.46 | — | `--text-caption` |
-| body | 16px | 1.67 | — | `--text-body` |
-| subheading | 21px | 1.33 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | — | `--text-heading-sm` |
-| heading | 32px | 1.17 | — | `--text-heading` |
-| display | 48px | 1.14 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.46 | — | `--text-caption` |
+| body | — | — | 16px | 1.67 | — | `--text-body` |
+| subheading | — | — | 21px | 1.33 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.17 | — | `--text-heading` |
+| display | — | — | 48px | 1.14 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

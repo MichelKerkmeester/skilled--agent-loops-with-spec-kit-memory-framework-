@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Harvest uses a sunlit productivity-workspace language: warm cream canvas (#fff8f1) replaces the typical SaaS white, giving every screen a golden-hour warmth, while white cards and panels float above that base for product surfaces. One vivid orange (#fa5d00) carries all the energy — every CTA, link, icon accent, and brand border — making it the only chromatic decision in an otherwise achromatic system of warm grays. Typography is confident and editorial: a geometric sans (MuotoWeb) for everything functional, with a serif display face (Monarch) reserved for hero-grade emotional moments. Components are soft and tactile: 16–20px radii, low warm-tinted shadows, generous breathing room, and decorative orange wash gradients that suggest movement without ever competing with content.
 
 ## Tokens — Colors
@@ -44,15 +46,15 @@ Harvest uses a sunlit productivity-workspace language: warm cream canvas (#fff8f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.35 | 0.2px | `--text-caption` |
-| subheading | 18px | 1.4 | 0.27px | `--text-subheading` |
-| heading-sm | 20px | 1.3 | 0.3px | `--text-heading-sm` |
-| heading | 24px | 1.26 | 0.36px | `--text-heading` |
-| heading-lg | 28px | 1.2 | 0.42px | `--text-heading-lg` |
-| display | 48px | 1.15 | 0.72px | `--text-display` |
-| display-lg | 72px | 1.2 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.35 | 0.2px | `--text-caption` |
+| subheading | — | — | 18px | 1.4 | 0.27px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.3 | 0.3px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.26 | 0.36px | `--text-heading` |
+| heading-lg | — | — | 28px | 1.2 | 0.42px | `--text-heading-lg` |
+| display | — | — | 48px | 1.15 | 0.72px | `--text-display` |
+| display-lg | — | — | 72px | 1.2 | 0px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -291,6 +293,7 @@ Navigation: Sticky top bar with logo left, menu center, sign-in + primary CTA ri
   --tracking-display: 0.72px;
   --text-display-lg: 72px;
   --leading-display-lg: 1.2;
+  --tracking-display-lg: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -390,6 +393,7 @@ Navigation: Sticky top bar with logo left, menu center, sign-in + primary CTA ri
   --tracking-display: 0.72px;
   --text-display-lg: 72px;
   --leading-display-lg: 1.2;
+  --tracking-display-lg: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

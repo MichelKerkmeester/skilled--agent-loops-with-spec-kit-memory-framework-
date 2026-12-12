@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 July Fund is an editorial venture-capital mosaic rendered in a dark, museum-like gallery space. The base is near-black (#000000 and #433e3c warm charcoals), and content is built from individual themed cards — each one a saturated color field acting as a chapter in a visual index. Typography is deliberately split: a high-contrast custom serif (Portrait) sets headlines that feel like gallery wall text, while compact Helvetica Neue runs the labels, metadata, and body copy underneath in a quiet, typewriter-precise voice. The system reads as a printed monograph made interactive — generous padding inside cards, pill-shaped controls, uppercase letter-spaced badges, and zero decorative shadow. Color is not decoration here; it is categorization. Each chromatic card (forest green, twilight violet, olive, solar yellow, ember red) signals a different fund vertical or post type, so the grid itself becomes a navigation system.
 
 ## Tokens — Colors
@@ -44,14 +46,14 @@ July Fund is an editorial venture-capital mosaic rendered in a dark, museum-like
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-lg | 16px | 1.3 | — | `--text-body-lg` |
-| subheading | 18px | 1.3 | — | `--text-subheading` |
-| heading-sm | 30px | 1.2 | — | `--text-heading-sm` |
-| heading | 35px | 1.2 | — | `--text-heading` |
-| heading-lg | 40px | 1.2 | — | `--text-heading-lg` |
-| display | 96px | 1.05 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-lg | — | — | 16px | 1.3 | — | `--text-body-lg` |
+| subheading | — | — | 18px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 35px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 96px | 1.05 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

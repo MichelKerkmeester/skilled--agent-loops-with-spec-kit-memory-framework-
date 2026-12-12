@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 June uses a soft editorial language: warm off-white canvas, generous spacing, and SF Pro Rounded giving every line of text a gentle, book-like friendliness. The signature is a deep midnight violet (#2a2a63) that carries headlines, body text, and border accents — never shouting, always present, like ink on cream paper. A single vivid periwinkle (#6868f7) is reserved for the rare accent surface, creating punctuation against the otherwise monochrome body. Components are flat and rounded (12–20px radii), elevated by hairline borders rather than drop shadows, giving the interface a notebook-page weight. Layouts breathe: centered single-column articles, comfortable line-height, and vertical rhythm that treats reading as the primary interaction.
 
 ## Tokens — Colors
@@ -41,15 +43,15 @@ June uses a soft editorial language: warm off-white canvas, generous spacing, an
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.3px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.35px | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.43 | -0.27px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.36px | `--text-heading-sm` |
-| heading | 40px | 1.17 | -0.6px | `--text-heading` |
-| display | 60px | 1 | -0.9px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.43 | -0.27px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.17 | -0.6px | `--text-heading` |
+| display | — | — | 60px | 1 | -0.9px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

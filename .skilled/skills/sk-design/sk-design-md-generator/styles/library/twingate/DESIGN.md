@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Twingate operates as a midnight command center: an almost pure-black canvas layered with charcoal surfaces, where electric violet and chartreuse act as live-signal accents rather than decoration. The system speaks in quiet, light-weight typography — large headlines sit at TT Hoves Light with tight negative tracking, body text at TT Hoves Regular — letting the type architecture carry the weight while color is used as functional punctuation. Components feel instrument-panel: pill buttons, hairline-inset highlights replacing drop shadows, and rounded-but-not-soft 8–12px radii that read as engineered hardware rather than soft material. The result is a dark, security-grade interface that feels more like a control surface than a marketing page: every chromatic moment earns its screen real estate.
 
 ## Tokens — Colors
@@ -75,16 +77,16 @@ Twingate operates as a midnight command center: an almost pure-black canvas laye
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.31 | 0.014px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.01px | `--text-body-sm` |
-| body | 16px | 1.7 | -0.01px | `--text-body` |
-| subheading | 20px | 1.29 | -0.02px | `--text-subheading` |
-| heading-sm | 32px | 1.27 | -0.02px | `--text-heading-sm` |
-| heading | 48px | 1.2 | -0.007px | `--text-heading` |
-| heading-lg | 55px | 1.2 | -0.009px | `--text-heading-lg` |
-| display | 68px | 1.1 | -0.018px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.31 | 0.014px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.01px | `--text-body-sm` |
+| body | — | — | 16px | 1.7 | -0.01px | `--text-body` |
+| subheading | — | — | 20px | 1.29 | -0.02px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.27 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.2 | -0.007px | `--text-heading` |
+| heading-lg | — | — | 55px | 1.2 | -0.009px | `--text-heading-lg` |
+| display | — | — | 68px | 1.1 | -0.018px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
