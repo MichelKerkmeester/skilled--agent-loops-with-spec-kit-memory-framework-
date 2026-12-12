@@ -8,16 +8,26 @@ contextType: "general"
 _memory:
   continuity:
     packet_pointer: "mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode"
-    last_updated_at: "2026-12-12T11:22:07Z"
-    last_updated_by: "template-author"
-    recent_action: "Swapped the figma manual and rewrote the route docs"
-    next_safe_action: "Operator adds figma_FIGMA_ACCESS_TOKEN and imports the Desktop Bridge plugin"
+    last_updated_at: "2026-12-12T13:10:36Z"
+    last_updated_by: "generate-context"
+    recent_action: "Live-checked the figma manual reads and pushed packets 004 and 011 to origin main"
+    next_safe_action: "Run a write probe through the Desktop Bridge when the operator wants the write path proven"
+    packet_purpose: "Purpose: Every runtime reaches a read and write Figma MCP through Code Mode, and the `mcp-figma` docs say which of the three routes each runtime should use."
     blockers: []
-    key_files: []
+    key_files:
+      - ".utcp_config.json"
+      - "specs/mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode/implementation-summary.md"
     session_dedup:
-      fingerprint: "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+      fingerprint: "sha256:4cfc4d640a452094e6f36f0f205834ef8e87dace24e807e5c4e656ee1b177dc7"
       session_id: "scaffold-004-figma-console-mcp-code-mode"
       parent_session_id: null
+    session_ref:
+      runtime: "claude"
+      sessionId: "7c75847f-17bc-4aba-b41a-8691c9a5fd32"
+      workspace: "/Users/michelkerkmeester/MEGA/Development/Skilled"
+      savedAt: "2026-12-12T13:10:36Z"
+      locatorKind: "transcript_path"
+      version: 1
     completion_pct: 100
     open_questions: []
     answered_questions: []

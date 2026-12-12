@@ -73,6 +73,7 @@ and findings belong here.
 | Manual swap | Done | `validate_config.py` exit 0 |
 | Route docs | Done | `validate_document.py` exit 0 on 33 docs |
 | Probes | Done | 30 / 155 tools; `Access as: <manual>.<manual>_figma_get_status` |
+| Live check | Reads pass, write skipped | get_status, REST get_file_data, bridge get_selection answered; pushed 62ebe8ddfe5 |
 
 ### Deviations and findings
 

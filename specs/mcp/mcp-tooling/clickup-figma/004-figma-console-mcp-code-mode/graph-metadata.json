@@ -17,6 +17,7 @@
       "figma console mcp code mode tasks",
       "figma console mcp code mode acceptance criteria",
       "figma console mcp code mode goal",
+      "004-figma-console-mcp-code-mode operator decisions",
       "figma console mcp code mode implementation summary"
     ],
     "key_topics": [
@@ -41,6 +42,7 @@
       "tasks.md",
       "acceptance-criteria.md",
       "goal.md",
+      "decision-record.md",
       "implementation-summary.md",
       ".skilled/skills/mcp-tooling/mcp-figma/changelog/v1.3.0.0.md",
       ".skilled/skills/sk-code/sk-code-frontend/references/figma-to-code.md",
@@ -76,6 +78,12 @@
         "name": "goal.md",
         "kind": "doc",
         "path": "goal.md",
+        "source": "derived"
+      },
+      {
+        "name": "decision-record.md",
+        "kind": "doc",
+        "path": "decision-record.md",
         "source": "derived"
       },
       {
@@ -185,18 +193,12 @@
         "kind": "proper_noun",
         "path": "tasks.md",
         "source": "derived"
-      },
-      {
-        "name": "Acceptance Criteria",
-        "kind": "proper_noun",
-        "path": "acceptance-criteria.md",
-        "source": "derived"
       }
     ],
     "causal_summary": "The Code Mode `figma` manual ran the Framelink `figma-developer-mcp`, which is read-only with two tools",
     "created_at": "2026-12-12T11:22:07Z",
-    "last_save_at": "2026-12-12T12:15:27.358Z",
-    "save_lineage": "graph_only",
+    "last_save_at": "2026-12-12T13:10:56.653Z",
+    "save_lineage": "same_pass",
     "last_accessed_at": null,
     "source_docs": [
       "spec.md",
@@ -204,15 +206,17 @@
       "tasks.md",
       "acceptance-criteria.md",
       "goal.md",
+      "decision-record.md",
       "implementation-summary.md"
     ],
-    "source_fingerprint": "sha256:60c4a1d7dfe11b9a85a3f79bbe6e207e472d0841d565dc962bef7f72b77aa74f",
+    "source_fingerprint": "sha256:8d5324cee80cca048ae277e85444fe78afa26508f81f044500caeb71ce2e5e3c",
     "source_fingerprint_docset": 3,
     "source_doc_hashes": {
       "spec.md": "c29e62512a34242a03f8fd45b219372d68513dca8ee85c9771b7a668498984b0",
       "plan.md": "40404ac34b03546dbed34b1b5a1d92b45cac21ddd8efc0b261fffeea1d8c6e6e",
       "tasks.md": "497c304bb0c495f723051ea411f1f1875437665046462e682ce66c565560af6f",
-      "implementation-summary.md": "8981273439d4f7c2e2a2f850f1263dd39e2ae0962e8973b1da8f4051784578af"
+      "decision-record.md": "f44e2867d8cf64e9279ef2213250e6674dff8f939c3717f1715d557fe94763d9",
+      "implementation-summary.md": "e778520a05115fb8dab916dcf5a12fd93dbd9e764f1eec764a288b3201fd4eec"
     },
     "last_active_at": null
   }
