@@ -199,7 +199,7 @@
     ],
     "causal_summary": "The operator runs two alignment commands, `/local-skilled-alignment` for what a git change broke and `/local-doc-alignment` for whether a topic's docs match its code",
     "created_at": "2026-12-12T14:57:39Z",
-    "last_save_at": "2026-12-12T15:04:56.493Z",
+    "last_save_at": "2026-12-12T15:15:11.247Z",
     "save_lineage": "graph_only",
     "last_accessed_at": null,
     "source_docs": [
@@ -209,13 +209,13 @@
       "goal.md",
       "implementation-summary.md"
     ],
-    "source_fingerprint": "sha256:f2e58b4d8e818682042af519591caebf2c9f3981e24d302b59eb4fe7ba2fad03",
+    "source_fingerprint": "sha256:e77e3b623095a780d1acd15488c577c44d39bb48ee2592359c8682b6d235524f",
     "source_fingerprint_docset": 3,
     "source_doc_hashes": {
       "spec.md": "d1e412d222e0f5bcb92ce588a961417066663ee6c9a51158855917715072f330",
       "plan.md": "1f77e772295a480d371e3c9e9ca9ddeccc7656c287f1871d8c07f6c3c9bc409a",
       "tasks.md": "6d3bd0f35f2364f118da064378726cc4602b3dd650c34f25244a5da1b07eea71",
-      "implementation-summary.md": "5c8af8fe74da73a5d3059a991cdc2c0d79c05dc14c0fb3b106c4b54d6ee2223e"
+      "implementation-summary.md": "9bd7f97f5488253be001520b3bb08df5fe63e6cdcd70e4895e0ca1c8db1aa155"
     },
     "last_active_at": null
   }

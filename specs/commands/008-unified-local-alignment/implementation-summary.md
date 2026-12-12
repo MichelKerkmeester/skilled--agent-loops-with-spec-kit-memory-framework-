@@ -104,6 +104,8 @@ The baseline of the existing alignment suites came first: 110 tests, 107 passing
 | Prompt sync `--check` for codex, pi, dsh and vibe | PASS, 53 prompts each |
 | `topics-for-scope` on a real change scope | Printed `doctor-ownership` and `system-skilled-bots` |
 | Live `/local-alignment HEAD :auto --no-lanes` | Wrote `scope.json`, `battery.json`, `findings.json`, `fix-plan.md` and `report.md` |
+| sk-create-command `validate_document.py --type command` on the router and both aliases | VALID, 0 issues each, after the router took the canonical six sections and the aliases a PURPOSE and INSTRUCTIONS section |
+| `generate-command-routers.cjs --check` | routers=43 clean=43, no drift |
 <!-- /ANCHOR:verification -->
 
 ---
