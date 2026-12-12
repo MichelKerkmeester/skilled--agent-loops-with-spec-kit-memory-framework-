@@ -1,0 +1,24 @@
+{
+  "specFolder": "commands/008-unified-local-alignment",
+  "description": "Merge /local-skilled-alignment and /local-doc-alignment into one /local-alignment command with change and topic scopes",
+  "keywords": [
+    "merge",
+    "local-skilled-alignment",
+    "local-doc-alignment",
+    "one",
+    "local-alignment",
+    "command",
+    "change",
+    "topic",
+    "scopes"
+  ],
+  "lastUpdated": "2026-12-12T14:57:39.334Z",
+  "specId": "008",
+  "folderSlug": "unified-local-alignment",
+  "parentChain": [
+    "commands"
+  ],
+  "memorySequence": 0,
+  "memoryNameHistory": [],
+  "level": "1"
+}

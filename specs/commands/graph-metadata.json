@@ -9,7 +9,8 @@
     "commands/003-local-command-support",
     "commands/004-doctor-sk-skill-command",
     "commands/005-doctor-symlink-install",
-    "commands/007-alignment-lane-runner"
+    "commands/007-alignment-lane-runner",
+    "commands/008-unified-local-alignment"
   ],
   "manual": {
     "depends_on": [],

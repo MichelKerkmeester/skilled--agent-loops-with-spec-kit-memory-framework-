@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "packet_id": "commands/008-unified-local-alignment",
+  "spec_folder": "commands/008-unified-local-alignment",
+  "parent_id": null,
+  "children_ids": [],
+  "manual": {
+    "depends_on": [],
+    "supersedes": [],
+    "related_to": []
+  },
+  "derived": {
+    "trigger_phrases": [
+      "unified local alignment",
+      "merge local skilled alignment and local doc alignment",
+      "/local-alignment command",
+      "unified local alignment plan",
+      "unified local alignment tasks",
+      "unified local alignment goal",
+      "unified local alignment implementation summary"
+    ],
+    "key_topics": [
+      "unified",
+      "local",
+      "alignment",
+      "merge",
+      "skilled",
+      "doc",
+      "local-alignment",
+      "command",
+      "plan",
+      "tasks",
+      "goal",
+      "implementation"
+    ],
+    "importance_tier": "normal",
+    "status": "complete",
+    "key_files": [
+      "spec.md",
+      "plan.md",
+      "tasks.md",
+      "goal.md",
+      "implementation-summary.md",
+      ".skilled/commands/local-alignment.md",
+      ".skilled/commands/assets/local-alignment/resolve-mode.cjs",
+      ".skilled/commands/assets/local-alignment/tests/resolve-mode.test.cjs",
+      ".skilled/commands/assets/local-alignment/local-alignment-presentation.txt",
+      ".skilled/commands/local-skilled-alignment.md",
+      ".skilled/commands/local-doc-alignment.md",
+      ".skilled/skills/sk-doc/sk-create-command/assets/command-contract.json",
+      ".claude/commands/local-alignment.md",
+      ".codex/prompts/local-alignment.md"
+    ],
+    "entities": [
+      {
+        "name": "spec.md",
+        "kind": "doc",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "plan.md",
+        "kind": "doc",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "tasks.md",
+        "kind": "doc",
+        "path": "tasks.md",
+        "source": "derived"
+      },
+      {
+        "name": "goal.md",
+        "kind": "doc",
+        "path": "goal.md",
+        "source": "derived"
+      },
+      {
+        "name": "implementation-summary.md",
+        "kind": "doc",
+        "path": "implementation-summary.md",
+        "source": "derived"
+      },
+      {
+        "name": "local-alignment.md",
+        "kind": "doc",
+        "path": ".skilled/commands/local-alignment.md",
+        "source": "derived"
+      },
+      {
+        "name": "resolve-mode.cjs",
+        "kind": "file",
+        "path": ".skilled/commands/assets/local-alignment/resolve-mode.cjs",
+        "source": "derived"
+      },
+      {
+        "name": "resolve-mode.test.cjs",
+        "kind": "file",
+        "path": ".skilled/commands/assets/local-alignment/tests/resolve-mode.test.cjs",
+        "source": "derived"
+      },
+      {
+        "name": "local-alignment-presentation.txt",
+        "kind": "file",
+        "path": ".skilled/commands/assets/local-alignment/local-alignment-presentation.txt",
+        "source": "derived"
+      },
+      {
+        "name": "local-skilled-alignment.md",
+        "kind": "doc",
+        "path": ".skilled/commands/local-skilled-alignment.md",
+        "source": "derived"
+      },
+      {
+        "name": "local-doc-alignment.md",
+        "kind": "doc",
+        "path": ".skilled/commands/local-doc-alignment.md",
+        "source": "derived"
+      },
+      {
+        "name": "command-contract.json",
+        "kind": "config",
+        "path": ".skilled/skills/sk-doc/sk-create-command/assets/command-contract.json",
+        "source": "derived"
+      },
+      {
+        "name": "Feature Specification",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Status Draft",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Problem Statement The",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Purpose One",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Measured Behavior",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "In Scope",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Implementation Plan",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Technical Context",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Overview Add",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Pattern Thin",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Key Components",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Data Flow Arguments",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      }
+    ],
+    "causal_summary": "The operator runs two alignment commands, `/local-skilled-alignment` for what a git change broke and `/local-doc-alignment` for whether a topic's docs match its code",
+    "created_at": "2026-12-12T14:57:39Z",
+    "last_save_at": "2026-12-12T15:04:56.493Z",
+    "save_lineage": "graph_only",
+    "last_accessed_at": null,
+    "source_docs": [
+      "spec.md",
+      "plan.md",
+      "tasks.md",
+      "goal.md",
+      "implementation-summary.md"
+    ],
+    "source_fingerprint": "sha256:f2e58b4d8e818682042af519591caebf2c9f3981e24d302b59eb4fe7ba2fad03",
+    "source_fingerprint_docset": 3,
+    "source_doc_hashes": {
+      "spec.md": "d1e412d222e0f5bcb92ce588a961417066663ee6c9a51158855917715072f330",
+      "plan.md": "1f77e772295a480d371e3c9e9ca9ddeccc7656c287f1871d8c07f6c3c9bc409a",
+      "tasks.md": "6d3bd0f35f2364f118da064378726cc4602b3dd650c34f25244a5da1b07eea71",
+      "implementation-summary.md": "5c8af8fe74da73a5d3059a991cdc2c0d79c05dc14c0fb3b106c4b54d6ee2223e"
+    },
+    "last_active_at": null
+  }
+}
