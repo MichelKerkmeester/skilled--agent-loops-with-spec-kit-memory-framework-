@@ -1,0 +1,161 @@
+{
+  "topic": "Review: specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction",
+  "sessionId": "2026-12-12T13:48:18.000Z",
+  "parentSessionId": null,
+  "lineageMode": "new",
+  "generation": 1,
+  "continuedFromRun": null,
+  "migrationWindowEndsAt": "",
+  "maxIterations": 3,
+  "convergenceThreshold": 0.1,
+  "antiConvergence": {
+    "minIterations": 2,
+    "convergenceMode": "default",
+    "depthMode": "default",
+    "stopPolicy": "fail-closed",
+    "divergent": {}
+  },
+  "expansiveDepth": {
+    "maxDepth": 3,
+    "maxChildrenPerNode": 6,
+    "budgetSplit": {
+      "depth1": 0.5,
+      "depth2": 0.35,
+      "depth3": 0.15
+    },
+    "maxFrontierNodes": null
+  },
+  "stuckThreshold": 2,
+  "maxDurationMinutes": 120,
+  "maxToolCallsPerIteration": 24,
+  "maxMinutesPerIteration": 10,
+  "progressiveSynthesis": false,
+  "specFolder": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction",
+  "createdAt": "2026-12-12T13:48:18.000Z",
+  "status": "complete",
+  "releaseReadinessState": "in-progress",
+  "executionMode": "auto",
+  "executor": {
+    "kind": "native",
+    "model": "opus",
+    "reasoningEffort": "medium",
+    "serviceTier": null,
+    "sandboxMode": null,
+    "timeoutSeconds": 900
+  },
+  "mode": "review",
+  "reviewTarget": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction",
+  "reviewTargetType": "spec-folder",
+  "reviewDimensions": [
+    "correctness",
+    "security",
+    "traceability",
+    "maintainability"
+  ],
+  "reviewFocus": "The merged change is commit 297c26caba5 on main (git show 297c26caba5). Review its code: spec-gate-core.mjs worktree binding, single-packet detection, edit sizing and trivial skip, the eight enforce adapters' toolInput pass-through and bound-notice delivery (DSH tools/post-execute, OpenCode tool.execute.after, Pi sendMessage), and the AGENTS.md and system-spec-kit SKILL.md Gate 3 text, against spec.md REQ-001 to REQ-008. Limitations already recorded in implementation-summary.md are known; report them only with new evidence.",
+  "severityThreshold": "P2",
+  "crossReference": {
+    "core": [
+      "spec_code",
+      "checklist_evidence"
+    ],
+    "overlay": [
+      "skill_agent",
+      "agent_cross_runtime",
+      "feature_catalog_code",
+      "playbook_capability"
+    ]
+  },
+  "qualityGateThreshold": true,
+  "runtimeCapabilityResolver": ".skilled/skills/system-deep-loop/deep-review/scripts/runtime-capabilities.cjs",
+  "reducerScriptPath": ".skilled/skills/system-deep-loop/runtime/scripts/reduce-state.cjs",
+  "fileProtection": {
+    "deep-review-config.json": "immutable",
+    "deep-review-state.jsonl": "append-only",
+    "deep-review-findings-registry.json": "auto-generated",
+    "deep-review-strategy.md": "mutable",
+    "deep-review-dashboard.md": "auto-generated",
+    ".deep-review-pause": "operator-controlled",
+    "review-report.md": "mutable",
+    "review-report-v*.md": "write-once",
+    "iteration-*.md": "write-once"
+  },
+  "reducer": {
+    "enabled": true,
+    "inputs": [
+      "latestJSONLDelta",
+      "newIterationFile",
+      "priorReducedState"
+    ],
+    "outputs": [
+      "findingsRegistry",
+      "dashboardMetrics",
+      "strategyUpdates"
+    ],
+    "metrics": [
+      "dimensionsCovered",
+      "findingsBySeverity",
+      "openFindings",
+      "resolvedFindings",
+      "convergenceScore"
+    ]
+  },
+  "_optimizerManaged": {
+    "description": "Fields managed by the offline loop optimizer (042.004). See optimizer-manifest.json for the canonical tunable/locked field registry.",
+    "manifestPath": ".skilled/skills/system-spec-kit/runtime/cli/optimizer/optimizer-manifest.json",
+    "tunableFields": [
+      "convergenceThreshold",
+      "stuckThreshold",
+      "maxIterations"
+    ],
+    "lockedFields": [
+      "lineageMode",
+      "reducer",
+      "fileProtection",
+      "sessionId",
+      "mode",
+      "reviewDimensions",
+      "antiConvergence.convergenceMode",
+      "antiConvergence.depthMode",
+      "antiConvergence.stopPolicy"
+    ],
+    "promotionMode": "advisory-only"
+  },
+  "resource_map_present": false,
+  "reviewScopeFiles": [
+    "AGENTS.md",
+    ".skilled/skills/system-spec-kit/SKILL.md",
+    ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs",
+    ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/README.md",
+    ".skilled/skills/system-spec-kit/runtime/hooks/claude/spec-gate-enforce.mjs",
+    ".skilled/skills/system-spec-kit/runtime/hooks/codex/spec-gate-enforce.mjs",
+    ".skilled/skills/system-spec-kit/runtime/hooks/cursor/spec-gate-enforce.mjs",
+    ".skilled/skills/system-spec-kit/runtime/hooks/devin/spec-gate-enforce.mjs",
+    ".skilled/skills/system-spec-kit/runtime/hooks/dsh/spec-gate-enforce.mjs",
+    ".skilled/skills/system-spec-kit/runtime/hooks/pi/spec-gate-enforce.ts",
+    ".opencode/plugins/system-spec-gate.js",
+    ".vibe/plugins/repo-guards/spec-gate.mjs",
+    ".skilled/commands/doctor/assets/agents-md-manifest.json",
+    ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs",
+    ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-codex.test.mjs",
+    ".skilled/skills/system-spec-kit/runtime/tests/spec-gate-pi-extension.vitest.ts",
+    ".opencode/plugins/tests/system-spec-gate.test.cjs",
+    ".vibe/plugins/repo-guards/tests/spec-gate.test.mjs",
+    ".skilled/hooks/spec-gate/tests/dsh-spec-gate.test.mjs",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/spec.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/plan.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/tasks.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/acceptance-criteria.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/implementation-summary.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/decision-record.md",
+    ".skilled/skills/system-spec-kit/references/config/environment-variables.md",
+    ".skilled/skills/system-spec-kit/runtime/ENV-REFERENCE.md",
+    ".skilled/skills/system-spec-kit/runtime/hooks/README.md",
+    ".skilled/skills/system-spec-kit/manual-testing-playbook/plugins-and-hooks/spec-mutation-gate-enforce.md"
+  ],
+  "rereview": null,
+  "stopPolicy": "max-iterations",
+  "resource_map": {
+    "emit": true
+  }
+}

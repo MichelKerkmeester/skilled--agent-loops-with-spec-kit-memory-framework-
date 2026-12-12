@@ -213,7 +213,7 @@ The pre-rename forms (SYSTEM_SKILL_ADVISOR_* variables, /tmp/system-skill-adviso
 
 A missing or unreadable file leaves every hook as the environment decides, so a broken file never switches a hook off by accident. Running `/doctor:env` shows where each switch is set and writes a config file here after your yes.
 
-Some switches in the file are not hook concerns. `SPECKIT_SKIP_VALIDATION` switches spec folder validation off, and `SKDOC_SKIP_VALIDATION` switches off every sk-doc validator. `SYSTEM_SPEC_GATE_ENFORCE` is the separate opt-in for spec-gate denial, and it must come from the process environment, so the file cannot set it. `hook_flag_on` in the shell mirror and `isFlagOn` in `hook-flags.cjs` resolve a named switch such as these.
+Some switches in the file are not hook concerns. `SPECKIT_SKIP_VALIDATION` switches spec folder validation off, and `SKDOC_SKIP_VALIDATION` switches off every sk-doc validator. `SYSTEM_SPEC_GATE_ENFORCE` is the separate opt-in for spec-gate denial, and it must come from the process environment, so the file cannot set it. `SYSTEM_SPEC_GATE_TRIVIAL_MAX_LINES` sets the spec-gate trivial-skip line limit, default `10`, and also comes only from the process environment. `hook_flag_on` in the shell mirror and `isFlagOn` in `hook-flags.cjs` resolve a named switch such as these.
 
 [ENV-REFERENCE.md](../skills/system-spec-kit/runtime/ENV-REFERENCE.md) documents the settings the spec-kit engine reads, and the root `.env.example` holds every other setting with its default. sk-doc's [validation-and-enforcement.md](../skills/sk-doc/sk-create-quality-control/references/validation-and-enforcement.md) covers the validator switches.
 

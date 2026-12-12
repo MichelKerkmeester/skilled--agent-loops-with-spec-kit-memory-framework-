@@ -1,0 +1,25 @@
+A classify:
+ [exit=0]
+A write (question):
+{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny","permissionDecisionReason":"DE
+A answer:
+ [exit=0]
+A retry:
+ [exit=0]
+binding:
+{
+  "path": "specs/demo/001-demo",
+  "validatedResolvedPath": "<tmp>/wt/specs/demo/001-demo",
+  "boundAtMs": 1797086281672,
+  "source": "prior_answer"
+}
+
+B classify:
+ [exit=0]
+B write1:
+{"hookSpecificOutput":{"hookEventName":"PreToolUse","additionalContext":"SPEC GATE: bound this session to specs/demo/001-demo (this worktree's earlier answer).\nTell the operator in one line: \"Using specs/demo/001-demo, say otherwise.\" Th
+B write2:
+ [exit=0]
+log:
+2026-12-12T14:38:01.624Z [system-spec-gate] claude | sess-a | write | src/new.ts | would-deny
+2026-12-12T14:38:01.859Z [system-spec-gate] claude | sess-b | write | src/other.ts | auto-bound

@@ -66,12 +66,26 @@ contextType: "implementation"
 
 ---
 
+## Phase 4: Deep-Review Remediation
+
+A three-iteration deep review of the merged change returned FAIL with one P1 and seven P2 findings (`review/review-report.md` section 3). These tasks fix every one in worktree 680.
+
+- [x] T016 An edit that replaces every occurrence is never trivial, and patch headers are found by position (`$C`). Verify: `measureEditLines` returns null for `replace_all` and `replaceAll`, an apply_patch `--- x` line counts, and a counted git hunk counts changed lines that look like headers. [EVIDENCE: Luna brief `scratch/brief-7-edit-sizing.md` 211/0; the orchestrator replaced the adjacent-pair header rule with hunk-count consumption and added `a counted hunk counts changed lines that look like file headers`, which fails on the adjacent-pair rule (0 pass, 1 fail) and passes now]
+- [x] T017 Detection runs only in a linked worktree, the worktree binding file is not exempt for tool writes, and a packet whose `spec.md` changed at or after the gate opened never auto-binds (`$C`, spec-gate README). Verify: the four new core tests pass. [EVIDENCE: Luna brief `scratch/brief-8-detection-limits.md` 215/0; the OpenCode and Pi detected-packet tests moved into linked worktrees with a backdated `spec.md`]
+- [x] T018 Make absolute home paths in scratch/ and review/ files relative. Verify: `rg -n '/Users/[a-z]' scratch review` prints nothing. [EVIDENCE: rg prints nothing; the review report and iteration 2 still quote the pattern `/Users/...` when describing the finding, which is not a path]
+- [x] T019 Document `SYSTEM_SPEC_GATE_TRIVIAL_MAX_LINES` in ENV-REFERENCE.md, environment-variables.md and the hooks README. Verify: `rg -l SYSTEM_SPEC_GATE_TRIVIAL_MAX_LINES` lists all three. [EVIDENCE: all three list it]
+- [x] T020 Update the enforce playbook for the three allow paths, add a trivial-skip step and refresh the suite counts. Verify: replaying steps 3 to 7 matches every expected signal. [EVIDENCE: replay shows the step 6 deny and the step 7 `trivial-skip` log line; steps 1 and 2 now expect 13 and 146]
+- [x] T021 Shorten the AGENTS.md Gate 3 section to 14 lines and 2,570 bytes or fewer, and add acceptance rows for SC-001 to SC-003. Verify: the section measures within both limits and `agents-md-check.cjs` passes. [EVIDENCE: 14 lines, 2,484 bytes; manifest rewritten; STATUS=OK rows=12 findings=0; AC-009 to AC-011 added]
+- [x] T022 Rerun every suite from the final state (`scratch/final-suite.txt`). Verify: all three groups exit 0. [EVIDENCE: node 215/0, menu+Vibe+OpenCode 33/0, Pi+path-parity vitest 166/0]
+
+---
+
 <!-- ANCHOR:completion -->
 ## Completion Criteria
 
 - [x] All tasks marked `[x]`
 - [x] No `[B]` blocked tasks remaining
-- [x] Every acceptance-criteria row is `Met`, and `scratch/final-suite.txt` holds the passing run [EVIDENCE: 8 of 8 Met; final-suite.txt 208/0]
+- [x] Every acceptance-criteria row is `Met`, and `scratch/final-suite.txt` holds the passing run [EVIDENCE: every row Met; final-suite.txt node 215/0, menu+Vibe+OpenCode 33/0, vitest 166/0]
 <!-- /ANCHOR:completion -->
 
 ---
@@ -126,8 +140,8 @@ A blocked task is marked `[B]` with its failing command in `scratch/blocked.md`.
 <!-- ANCHOR:testing -->
 ## Testing Checklist
 
-- [x] CHK-020 [P0] All acceptance criteria met [EVIDENCE: acceptance-criteria.md 8 of 8 Met; validate AC_CLOSURE closeable]
-- [x] CHK-021 [P0] `$SUITE` passes from the final state [EVIDENCE: scratch/final-suite.txt 208/0; OpenCode+Vibe+menu 33/0; Pi and path-parity vitest 161/0]
+- [x] CHK-020 [P0] All acceptance criteria met [EVIDENCE: acceptance-criteria.md every row Met; validate AC_CLOSURE closeable]
+- [x] CHK-021 [P0] `$SUITE` passes from the final state [EVIDENCE: scratch/final-suite.txt 215/0; OpenCode+Vibe+menu 33/0; Pi and path-parity vitest 166/0]
 - [x] CHK-022 [P1] Edge cases tested: zero and two candidates, primary checkout, deleted bound packet, limit 0 [EVIDENCE: spec-gate-core.test.mjs cases for zero and two changed packets, primary checkout, deleted and out-of-spec bindings, trivial line limit zero]
 - [x] CHK-023 [P1] Error scenarios validated: git missing or failing falls back to the question [EVIDENCE: tests `a non-Git project keeps the spec-folder question` and `isLinkedWorktree fails open`; scratch/budget-probe.txt slow-git run returns the question]
 <!-- /ANCHOR:testing -->
@@ -231,7 +245,7 @@ A blocked task is marked `[B]` with its failing command in `scratch/blocked.md`.
 <!-- ANCHOR:docs-verify -->
 ## L3+: Documentation Verification
 
-- [x] CHK-140 [P1] All spec documents synchronized at close [EVIDENCE: tasks, acceptance criteria and implementation summary carry the 208/33/161 counts and the six review rounds]
+- [x] CHK-140 [P1] All spec documents synchronized at close [EVIDENCE: tasks, acceptance criteria and implementation summary carry the 215/33/166 counts and the six review rounds]
 - [x] CHK-141 [P1] The operator's private `~/.claude/CLAUDE.md` difference is named in implementation-summary.md as an operator follow-up [EVIDENCE: implementation-summary.md known limitation 1; the operator approved the copy and it was synced 2026-12-12]
 <!-- /ANCHOR:docs-verify -->
 

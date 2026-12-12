@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "head": "d4547a3a08eaad47c2c9da69b0360071c1f529be",
+  "dirty": {
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/decision-record.md": "610576b78d311fe01a68e859c4e7e43fdd90432f"
+  },
+  "excludes": [
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/review-archive"
+  ]
+}

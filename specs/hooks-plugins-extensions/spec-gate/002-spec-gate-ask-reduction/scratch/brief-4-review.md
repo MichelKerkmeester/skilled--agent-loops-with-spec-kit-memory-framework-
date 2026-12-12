@@ -1,4 +1,4 @@
-REPOSITORY ROOT: /Users/michelkerkmeester/worktrees/public/678-spec-gate-ask-reduction
+REPOSITORY ROOT: .
 Every read and command uses this root.
 
 GATE 3 IS PRE-RESOLVED. DO NOT ASK THE DOCUMENTATION-SCOPE QUESTION.

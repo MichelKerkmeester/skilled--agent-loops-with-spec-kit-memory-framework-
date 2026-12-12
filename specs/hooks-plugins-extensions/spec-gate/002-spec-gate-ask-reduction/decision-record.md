@@ -259,6 +259,8 @@ When a branch has already changed exactly one packet under `specs/`, the answer 
 **We chose**: when the gate is open and undelivered and exactly one packet folder changed on the branch or in the working tree, the first non-exempt mutation binds it and delivers a one-line announcement instead of the question.
 
 **How it works**: the candidate set is the deepest folders holding a `spec.md` among paths from `git diff --name-only <merge-base>...HEAD` and `git status --porcelain`. A later user turn that names a different spec path, or skips, rebinds even though the gate is already satisfied, because the binding source is marked as detected.
+
+**Amended after the deep review**: detection runs only in a linked worktree, as worktree binding already does, because the primary checkout hosts unrelated work and a detected binding there replaced an enforce deny. A candidate whose `spec.md` changed at or after the gate opened never binds, so a model cannot answer its own gate by creating a packet after a deny. A tool write to `worktree-binding.json` is no longer exempt, for the same reason.
 <!-- /ANCHOR:adr-003-decision -->
 
 ---
@@ -431,6 +433,9 @@ AGENTS.md §6 exempts only "a trivial fix of a few characters in one file", so a
 | Q005 | Land the branch by merging locally into main, with no push | Operator picked the recommended finish option | None | `tasks.md` |
 | Q006 | Keep the dispatch briefs and review outputs in `scratch/` and reword the checklist to list them | They are the review evidence for T014 | The original scratch/ contents rule | `tasks.md` |
 | Q007 | Replace the private `~/.claude/CLAUDE.md` with the new AGENTS.md text | The private copy still carried the old Gate 3 text | None | `implementation-summary.md` |
+| Q008 | Recorded automatically: Merge locally (Recommended) | The automatic capture of the answer recorded by hand as Q005; same decision | None | `tasks.md` |
+| Q009 | Recorded automatically: Keep, amend checklist (Recommended) | The automatic capture of the answer recorded by hand as Q006; same decision | None | `tasks.md` |
+| Q010 | Run the 3-iteration Opus medium deep review as one headless `claude -p` session with bypassPermissions | The loop's state scripts need Bash, which a `-p` session only gets under bypassPermissions, and a headless run keeps the orchestrating session light | None | `implementation-summary.md` |
 <!-- /ANCHOR:operator-decisions -->
 
 ---
@@ -447,6 +452,66 @@ Each appendix item uses the same id as its operator decision. The options are in
 - Q005: "Merge locally (Recommended)" from Merge locally, Push and open a PR, Keep the branch.
 - Q006: "Keep, amend checklist (Recommended)" from Keep and amend checklist, Delete the extras, Keep and don't commit.
 - Q007: "and yes fix private md".
+
+### Q008
+<!-- source: claude:3356512a-8456-4032-93bf-b9a01e2b79fe:toolu_017zUkB2RHhLVmuSRPwmQPMu:0 -->
+
+Question:
+```text
+How should the spec-gate ask-reduction branch (worktrees/678-spec-gate-ask-reduction) land once review round four is clean and strict validation passes?
+```
+
+Options:
+```text
+Merge locally (Recommended)
+Push and open a PR
+Keep the branch
+```
+
+Answer:
+```text
+Merge locally (Recommended)
+```
+
+### Q009
+<!-- source: claude:3356512a-8456-4032-93bf-b9a01e2b79fe:toolu_017zUkB2RHhLVmuSRPwmQPMu:1 -->
+
+Question:
+```text
+The packet's scratch/ folder holds 15 earlier dispatch briefs and review outputs besides the baseline, adapter inventory and suite output that its checklist allows. What should happen to them before the commit?
+```
+
+Options:
+```text
+Keep, amend checklist (Recommended)
+Delete the extras
+Keep, don't commit
+```
+
+Answer:
+```text
+Keep, amend checklist (Recommended)
+```
+
+### Q010
+<!-- source: claude:3356512a-8456-4032-93bf-b9a01e2b79fe:toolu_013E83BScQugfWmykhCKtbRW:0 -->
+
+Question:
+```text
+How should the 3-iteration Opus medium deep review of the spec-gate change run? A headless Opus session can only run the loop's state scripts with bypassPermissions, which the cli-claude-code skill says needs your explicit approval.
+```
+
+Options:
+```text
+Headless, bypass (Recommended)
+Inline, native agents
+```
+
+Answer:
+```text
+Headless, bypass (Recommended)
+```
+
 <!-- /ANCHOR:operator-answers-verbatim -->
 
 ---

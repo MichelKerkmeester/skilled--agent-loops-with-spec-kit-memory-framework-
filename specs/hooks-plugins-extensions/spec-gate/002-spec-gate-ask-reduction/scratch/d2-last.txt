@@ -21,4 +21,4 @@ The requested command’s last 10 lines:
 
 Operator action: none for this code scope. Packet closure requires a separate documentation repair.
 
-FILES CHANGED: [.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs](/Users/michelkerkmeester/worktrees/public/678-spec-gate-ask-reduction/.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs), [.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs](/Users/michelkerkmeester/worktrees/public/678-spec-gate-ask-reduction/.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs), TESTS: 191/0, EXIT: 0.
+FILES CHANGED: [.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs](.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs), [.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs](.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs), TESTS: 191/0, EXIT: 0.

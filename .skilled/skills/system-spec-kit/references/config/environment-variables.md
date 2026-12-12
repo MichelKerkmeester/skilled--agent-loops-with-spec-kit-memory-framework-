@@ -7,7 +7,7 @@ trigger_phrases:
   - "script execution configuration"
 importance_tier: normal
 contextType: general
-version: 2.7.6.0
+version: 2.7.7.0
 ---
 
 # Environment Variables Reference
@@ -134,7 +134,7 @@ The live half of the package. `lib/validation/orchestrator.ts` runs the rule set
 
 ### Gate-3 policy
 
-The runtime-neutral spec-gate envs (`SYSTEM_SPEC_GATE_ENFORCE`, `SYSTEM_SPEC_GATE_DISABLED`, `SYSTEM_SPEC_GATE_3_DELIVERY_SUPPRESSION`, `AI_SESSION_CHILD`) are read by `runtime/hooks/lib/spec-gate/spec-gate-core.mjs`. Defaults, retention and sweep tuning: [`../../runtime/hooks/lib/spec-gate/README.md`](../../runtime/hooks/lib/spec-gate/README.md).
+The runtime-neutral spec-gate envs (`SYSTEM_SPEC_GATE_ENFORCE`, `SYSTEM_SPEC_GATE_DISABLED`, `SYSTEM_SPEC_GATE_3_DELIVERY_SUPPRESSION`, `SYSTEM_SPEC_GATE_TRIVIAL_MAX_LINES`, `AI_SESSION_CHILD`) are read by `runtime/hooks/lib/spec-gate/spec-gate-core.mjs`. Defaults, retention and sweep tuning: [`../../runtime/hooks/lib/spec-gate/README.md`](../../runtime/hooks/lib/spec-gate/README.md).
 
 ### Production recommendations
 

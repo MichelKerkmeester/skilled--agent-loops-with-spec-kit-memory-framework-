@@ -490,20 +490,27 @@ test('a detected packet binding is announced on the output of the call that boun
   const core = await loadCore();
   const { execFileSync } = require('node:child_process');
   const projectDir = makeProjectDir();
+  const mainDir = makeProjectDir();
   try {
     await withEnv('SYSTEM_SPEC_GATE_ENFORCE', undefined, () => withEnv('AI_SESSION_CHILD', undefined, async () => {
-      const git = (args) => execFileSync('git', args, { cwd: projectDir, stdio: 'ignore' });
-      git(['init', '-q', '-b', 'main']);
-      fs.mkdirSync(path.join(projectDir, 'src'), { recursive: true });
-      fs.writeFileSync(path.join(projectDir, 'src', 'login.ts'), '// placeholder\n');
-      git(['add', '-f', '--', '.']);
-      git(['-c', 'user.name=Spec Gate Tests', '-c', 'user.email=spec-gate-tests@example.invalid',
+      // Detection runs only in a linked worktree, so the project is one.
+      const mainGit = (args) => execFileSync('git', args, { cwd: mainDir, stdio: 'ignore' });
+      mainGit(['init', '-q', '-b', 'main']);
+      fs.mkdirSync(path.join(mainDir, 'src'), { recursive: true });
+      fs.writeFileSync(path.join(mainDir, 'src', 'login.ts'), '// placeholder\n');
+      mainGit(['add', '-f', '--', '.']);
+      mainGit(['-c', 'user.name=Spec Gate Tests', '-c', 'user.email=spec-gate-tests@example.invalid',
         '-c', 'commit.gpgsign=false', 'commit', '-qm', 'init']);
+      mainGit(['worktree', 'add', '-q', projectDir, '-b', 'test-wt']);
+      const git = (args) => execFileSync('git', args, { cwd: projectDir, stdio: 'ignore' });
       const packet = path.join(projectDir, 'specs', '001-only');
       fs.mkdirSync(packet, { recursive: true });
       fs.writeFileSync(path.join(packet, 'spec.md'), '# Test Spec\n\n| **Status** | Active |\n');
       fs.writeFileSync(path.join(packet, 'description.json'), '{}\n');
       fs.writeFileSync(path.join(packet, 'graph-metadata.json'), '{}\n');
+      // A packet changed after the gate opened never binds, so this one predates it.
+      const before = new Date(Date.now() - 60_000);
+      fs.utimesSync(path.join(packet, 'spec.md'), before, before);
       git(['add', '-f', '--', 'specs']);
 
       const sessionID = 'bound-notice-session';
@@ -519,5 +526,6 @@ test('a detected packet binding is announced on the output of the call that boun
     }));
   } finally {
     fs.rmSync(projectDir, { recursive: true, force: true });
+    fs.rmSync(mainDir, { recursive: true, force: true });
   }
 });

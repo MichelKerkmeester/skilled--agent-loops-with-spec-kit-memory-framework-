@@ -6,7 +6,7 @@
 // retry, repeat suppression, and fail-open on cancel.
 
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
@@ -272,27 +272,43 @@ describe("pi enforce", () => {
     expect(readState(root).status).toBe("open");
   });
   it("announces a detected packet to the model instead of asking", async () => {
-    const git = (args: string[]) => execFileSync("git", args, { cwd: root, stdio: "ignore" });
-    git(["init", "-q", "-b", "main"]);
-    git(["add", "-f", "--", "src"]);
-    git(["-c", "user.name=Spec Gate Tests", "-c", "user.email=spec-gate-tests@example.invalid",
+    // Detection runs only in a linked worktree, so the test moves into one.
+    const mainRoot = root;
+    const mainGit = (args: string[]) => execFileSync("git", args, { cwd: mainRoot, stdio: "ignore" });
+    mainGit(["init", "-q", "-b", "main"]);
+    mainGit(["add", "-f", "--", "src"]);
+    mainGit(["-c", "user.name=Spec Gate Tests", "-c", "user.email=spec-gate-tests@example.invalid",
       "-c", "commit.gpgsign=false", "commit", "-qm", "init"]);
-    git(["add", "-f", "--", ".opencode/specs"]);
-    await openGate();
+    root = mkdtempSync(join(tmpdir(), "spec-gate-pi-wt-"));
+    mainGit(["worktree", "add", "-q", root, "-b", "test-wt"]);
+    try {
+      const folder = join(root, FOLDER_REL);
+      mkdirSync(folder, { recursive: true });
+      writeFileSync(join(folder, "spec.md"), "# Test Spec\n\n| **Status** | Active |\n");
+      writeFileSync(join(folder, "description.json"), "{}\n");
+      writeFileSync(join(folder, "graph-metadata.json"), "{}\n");
+      // A packet changed after the gate opened never binds, so this one predates it.
+      const before = new Date(Date.now() - 60_000);
+      utimesSync(join(folder, "spec.md"), before, before);
+      execFileSync("git", ["add", "-f", "--", ".opencode/specs"], { cwd: root, stdio: "ignore" });
+      await openGate();
 
-    const sent: Array<{ message: any; options: any }> = [];
-    const { api, handlers } = makeApi();
-    (api as any).sendMessage = (message: unknown, options: unknown) => { sent.push({ message, options }); };
-    specGateEnforce(api);
-    let asked = false;
-    const ctx = makeCtx(root, { select: async () => { asked = true; return undefined; } });
+      const sent: Array<{ message: any; options: any }> = [];
+      const { api, handlers } = makeApi();
+      (api as any).sendMessage = (message: unknown, options: unknown) => { sent.push({ message, options }); };
+      specGateEnforce(api);
+      let asked = false;
+      const ctx = makeCtx(root, { select: async () => { asked = true; return undefined; } });
 
-    const outcome = await invoke(handlers, "tool_call", writeCall, ctx);
-    expect(outcome).toBeUndefined();
-    expect(asked).toBe(false);
-    expect(sent).toHaveLength(1);
-    expect(sent[0].message.content).toContain(`SPEC GATE: bound this session to ${FOLDER_REL}`);
-    expect(sent[0].options).toEqual({ deliverAs: "steer" });
-    expect(readState(root).status).toBe("satisfied");
+      const outcome = await invoke(handlers, "tool_call", writeCall, ctx);
+      expect(outcome).toBeUndefined();
+      expect(asked).toBe(false);
+      expect(sent).toHaveLength(1);
+      expect(sent[0].message.content).toContain(`SPEC GATE: bound this session to ${FOLDER_REL}`);
+      expect(sent[0].options).toEqual({ deliverAs: "steer" });
+      expect(readState(root).status).toBe("satisfied");
+    } finally {
+      rmSync(mainRoot, { recursive: true, force: true });
+    }
   });
 });

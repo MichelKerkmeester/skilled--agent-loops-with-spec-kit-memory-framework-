@@ -1,0 +1,3 @@
+STATUS: DONE
+TESTS: 215/0
+FILES CHANGED: .skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs, .skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs, .skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/README.md
