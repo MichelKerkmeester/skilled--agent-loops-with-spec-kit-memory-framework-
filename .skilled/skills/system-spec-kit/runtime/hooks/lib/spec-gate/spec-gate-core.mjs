@@ -187,7 +187,7 @@ export const GATE_3_MUTATION_NOTICE = [
   `B) ${GATE_3_CHOICE_NEW} - reply with its path, e.g. specs/<track>/<NNN-name> (it does not have to exist yet)`,
   'C) A related folder, a phase child, a new or existing sub-track, or a series parent for a different change to the same artifact as an existing packet in the same track - reply with its path',
   `D) ${GATE_3_CHOICE_SKIP}`,
-  'The answer holds for the rest of this session: do not ask this again on later turns.',
+  'The answer holds for the rest of this session: ask again only when the operator starts work outside that folder.',
   'For a new folder, start /speckit:plan, or /speckit:complete when the operator asked for the build itself: read that command document in full and follow it without :auto.',
   'Once the folder is chosen, write its spec documents by following .skilled/skills/system-spec-kit/references/workflows/spec-authoring-card.md.',
 ].join('\n');
@@ -2023,7 +2023,15 @@ export function classifyIntent(request) {
     const boundSpecFolder = state.boundSpecFolder;
     const canRebind = state.status === 'satisfied'
       && (boundSpecFolder?.source === 'worktree_binding' || boundSpecFolder?.source === 'detected');
-    const answer = answerParse(prompt, state.status === 'open' || canRebind);
+    let answer = answerParse(prompt, state.status === 'open' || canRebind);
+    // New work can start mid-session, and the agent then asks again. Its
+    // answer has to move the session, whatever bound it first, or the record
+    // stays on the old packet. Only a full spec path counts here: a letter or
+    // a skip word in an ordinary follow-up must never move a bound session.
+    if (!answer && (state.status === 'satisfied' || state.status === 'skipped')) {
+      const pathMatch = SPEC_PATH_REGEX.exec(typeof prompt === 'string' ? prompt : '');
+      if (pathMatch) answer = { type: 'binding', path: pathMatch[0].replace(TRAILING_PUNCTUATION_REGEX, '') };
+    }
     if (answer?.type === 'skip') {
       writeGateStateAtomic(stateDir, sessionID, { status: 'skipped', answeredAtMs: Date.now() });
       return { status: 'skipped', question: null };

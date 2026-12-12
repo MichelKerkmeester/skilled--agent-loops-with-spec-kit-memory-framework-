@@ -71,7 +71,7 @@ Trigger: EACH new user message (re-evaluate even in ongoing conversations)
 - Skip: trivial queries only (greetings, single-line questions). The artifact trigger skips only the §6 exemption class.
 
 #### GATE 3: SPEC FOLDER QUESTION [HARD] BLOCK — THE HOOK ASKS
-Every write, to a file or to continuity state, lives in a spec folder or a recorded skip. **The spec-gate hook decides when to ask, not you:** never run this gate yourself, and never ask on a turn it left quiet. Its machine contract is `system-spec-kit/shared/gate-3-classifier.ts` (`classifyPrompt()`). Read-only turns never open it.
+Every write, to a file or to continuity state, lives in a spec folder or a recorded skip. **The spec-gate hook decides when to ask, not you:** never run this gate yourself, and never ask on a turn it left quiet, except for new work as below. Its machine contract is `system-spec-kit/shared/gate-3-classifier.ts` (`classifyPrompt()`). Read-only turns never open it.
 
 - **Act on the hook:** a notice starting `SPEC FOLDER QUESTION` or a denied write gets one ask, one option recommended. A notice starting `SPEC GATE: bound` gets a one-line announce ("Using `<path>`, say otherwise"), then continue. A one-file edit of 10 lines or fewer is a logged skip. With no live hook (`/doctor:setup` reports it), ask once before the session's first write.
 - **Options (stable labels, recommend one), via the `communication-handoff.md` §5 tool:**
@@ -81,7 +81,7 @@ Every write, to a file or to continuity state, lives in a spec folder or a recor
   - **D) Skip** - Explicitly skip documentation after the required warning or when an exemption applies. Never the default.
 - **Which to choose:** `system-spec-kit/references/workflows/quick-reference.md` §8 and §9 for the priority, `system-spec-kit/references/structure/phase-definitions.md` §2 for the two phase thresholds and the series parent.
 - **Router commands:** evaluate Gate 3 per selected route. A read-only route needs no write path; a writing one is bound like any mutation.
-- **The answer holds for the ENTIRE session**, and in a linked worktree for its later sessions too. A relaunch hop is the same session. Re-ask only on "new task" or "different feature", a different spec folder named, or a request.
+- **The answer holds for the ENTIRE session**, and in a linked worktree for its later sessions too. A relaunch hop is the same session. Ask once more when new work falls outside the bound packet (`quick-reference.md` §8), another folder is named, or the user asks; the reply rebinds.
 - **Autonomous child-dispatch exemption.** `AI_SESSION_CHILD=1` marks a non-interactive worker bound to a lineage directory. Gate 3 is PRE-RESOLVED; there Law 4, Halt Conditions, Logic-Sync, Escalation and stop-for-yes are record-and-continue; acting outside it is barred.
 
 #### GATE 4: SKILL-OWNED WORKFLOW TIEBREAKERS
