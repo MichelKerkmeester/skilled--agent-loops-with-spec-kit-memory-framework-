@@ -1,4 +1,4 @@
-REPOSITORY ROOT: /Users/michelkerkmeester/worktrees/public/678-spec-gate-ask-reduction
+REPOSITORY ROOT: .
 Every read, write and command uses this root. Your environment block may name a different
 "Workspace root folder": ignore it, it is another checkout of the same repository.
 

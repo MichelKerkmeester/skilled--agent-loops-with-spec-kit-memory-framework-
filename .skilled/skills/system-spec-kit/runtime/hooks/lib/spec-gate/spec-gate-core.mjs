@@ -1783,6 +1783,7 @@ export function isExemptTargetPath(filePath, projectDir) {
   if (!isPathWithin(projectDirReal, absolute)) return true;
 
   const relative = absolute.slice(projectDirReal.length + 1);
+  if (relative === `${GATE_STATE_DIR_RELATIVE_PATH}/${WORKTREE_BINDING_FILENAME}`) return false;
   if (relative === '.opencode/specs' || relative.startsWith('.opencode/specs/')) return true;
   if (relative === 'specs' || relative.startsWith('specs/')) return true;
   const specsDirOverride = (process.env.SPEC_KIT_SPECS_DIR || process.env.SPECKIT_SPECS_DIR || '').trim();
@@ -1813,6 +1814,7 @@ function splitEditTextLines(text) {
 
 function measureStringPair(pair) {
   if (!pair || typeof pair !== 'object') return null;
+  if (pair.replace_all === true || pair.replaceAll === true) return null;
   const oldString = typeof pair.old_string === 'string' ? pair.old_string : pair.oldString;
   const newString = typeof pair.new_string === 'string' ? pair.new_string : pair.newString;
   if (typeof oldString !== 'string' || typeof newString !== 'string') return null;
@@ -1866,11 +1868,44 @@ function measurePatchText(patch) {
   const files = fileMarkers.length || gitHeaders.length;
   if (files === 0) return null;
 
-  const lines = patchLines.reduce((count, line) => {
-    if (line.startsWith('+') && !line.startsWith('+++') && !line.startsWith('***')) return count + 1;
-    if (line.startsWith('-') && !line.startsWith('---') && !line.startsWith('***')) return count + 1;
-    return count;
-  }, 0);
+  const isApplyPatch = patchLines.some((line) => (
+    line.startsWith('*** Begin Patch')
+    || /^\*\*\* (?:Update|Add|Delete) File:/.test(line)
+  ));
+  let lines = 0;
+  if (isApplyPatch) {
+    for (const line of patchLines) {
+      if ((line.startsWith('+') || line.startsWith('-')) && !line.startsWith('***')) lines += 1;
+    }
+  } else {
+    // A full hunk header states how many old and new lines follow, so that
+    // body is consumed by count: a removed `-- x` line reads as `--- x`, and
+    // only its position inside a hunk tells it from a file header. A bare
+    // `@@` or a missing header falls back to treating an adjacent
+    // `---`/`+++` pair as the file header.
+    let oldLeft = 0;
+    let newLeft = 0;
+    patchLines.forEach((line, index) => {
+      if (oldLeft > 0 || newLeft > 0) {
+        if (line.startsWith('-')) { oldLeft -= 1; lines += 1; return; }
+        if (line.startsWith('+')) { newLeft -= 1; lines += 1; return; }
+        if (line.startsWith('\\')) return;
+        oldLeft -= 1;
+        newLeft -= 1;
+        return;
+      }
+      const hunk = /^@@ -\d+(?:,(\d+))? \+\d+(?:,(\d+))? @@/.exec(line);
+      if (hunk) {
+        oldLeft = hunk[1] === undefined ? 1 : Number(hunk[1]);
+        newLeft = hunk[2] === undefined ? 1 : Number(hunk[2]);
+        return;
+      }
+      if (!line.startsWith('+') && !line.startsWith('-')) return;
+      const isFileHeader = (line.startsWith('--- ') && patchLines[index + 1]?.startsWith('+++ '))
+        || (line.startsWith('+++ ') && patchLines[index - 1]?.startsWith('--- '));
+      if (!isFileHeader) lines += 1;
+    });
+  }
   const newFile = patchLines.some((line) => (
     /^\*\*\* Add File:\s*\S/.test(line)
     || /^\*\*\* Delete File:\s*\S/.test(line)
@@ -2267,8 +2302,20 @@ export function evaluateMutation(request) {
 
     const undelivered = !gate3DeliveryMarker(state) || gate3EmissionAlwaysOn(environment);
     if (tool !== 'bash' && undelivered) {
-      const candidatePath = detectCandidatePacket(dir);
-      if (candidatePath) {
+      const candidatePath = isLinkedWorktree(dir) ? detectCandidatePacket(dir) : null;
+      let candidateSpecMtimeMs = null;
+      if (candidatePath && typeof state.askedAtMs === 'number' && Number.isFinite(state.askedAtMs)) {
+        try {
+          candidateSpecMtimeMs = statSync(join(resolve(dir, candidatePath), 'spec.md')).mtimeMs;
+        } catch (_) {
+          candidateSpecMtimeMs = null;
+        }
+      }
+      if (
+        candidatePath
+        && Number.isFinite(candidateSpecMtimeMs)
+        && candidateSpecMtimeMs < state.askedAtMs
+      ) {
         const accepted = acceptPriorAnswerBinding(candidatePath, dir);
         if (
           accepted.accepted

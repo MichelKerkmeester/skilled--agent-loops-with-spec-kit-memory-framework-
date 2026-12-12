@@ -19,4 +19,4 @@ The broader runtime `npm test` exited 1. Its captured output did not identify th
 
 Operator action: identify the failing runtime test lane and resolve the metadata drift before closing the packet.
 
-FILES CHANGED: [.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs](/Users/michelkerkmeester/worktrees/public/678-spec-gate-ask-reduction/.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs), [.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs](/Users/michelkerkmeester/worktrees/public/678-spec-gate-ask-reduction/.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs), TESTS: 205/0, EXIT: 0.
+FILES CHANGED: [.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs](.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs), [.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs](.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs), TESTS: 205/0, EXIT: 0.

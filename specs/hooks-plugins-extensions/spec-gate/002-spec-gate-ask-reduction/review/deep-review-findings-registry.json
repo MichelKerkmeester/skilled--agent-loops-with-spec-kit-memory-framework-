@@ -1,0 +1,815 @@
+{
+  "sessionId": "2026-12-12T13:48:18.000Z",
+  "parentSessionId": null,
+  "generation": 1,
+  "lineageMode": "new",
+  "continuedFromRun": null,
+  "terminalStop": {
+    "stopReason": "maxIterationsReached",
+    "totalIterations": 3,
+    "timestamp": "2026-12-12T14:07:40.248Z"
+  },
+  "status": "COMPLETE",
+  "openFindings": [
+    {
+      "findingId": "F-001",
+      "severity": "P1",
+      "title": "Trivial-skip sizing ignores replace-all edits, so an unbounded multi-occurrence edit passes as a 2-line skip",
+      "file": ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs",
+      "line": 1819,
+      "description": "",
+      "findingClass": null,
+      "deltaStatus": null,
+      "scopeProof": null,
+      "affectedSurfaceHints": [],
+      "contentHash": null,
+      "refines": null,
+      "dimension": "correctness",
+      "firstSeen": 1,
+      "lastSeen": 1,
+      "status": "active",
+      "transitions": [
+        {
+          "iteration": 1,
+          "from": null,
+          "to": "P1",
+          "reason": "Initial discovery (delta)"
+        }
+      ],
+      "dimensions": [
+        "correctness"
+      ],
+      "mergedFindingIds": []
+    },
+    {
+      "findingId": "F-002",
+      "severity": "P2",
+      "title": "Patch sizing drops changed lines whose content starts with -- or ++",
+      "file": ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs",
+      "line": 1870,
+      "description": "",
+      "findingClass": null,
+      "deltaStatus": null,
+      "scopeProof": null,
+      "affectedSurfaceHints": [],
+      "contentHash": null,
+      "refines": null,
+      "dimension": "correctness",
+      "firstSeen": 1,
+      "lastSeen": 1,
+      "status": "active",
+      "transitions": [
+        {
+          "iteration": 1,
+          "from": null,
+          "to": "P2",
+          "reason": "Initial discovery (delta)"
+        }
+      ],
+      "dimensions": [
+        "correctness"
+      ],
+      "mergedFindingIds": []
+    },
+    {
+      "findingId": "F-003",
+      "severity": "P2",
+      "title": "Detection runs in the primary checkout and binds another task's in-flight packet, including in place of an enforce deny",
+      "file": ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs",
+      "line": 2270,
+      "description": "",
+      "findingClass": "design_gap",
+      "deltaStatus": null,
+      "scopeProof": "detectCandidatePacket and call site added by 297c26caba5; ADR-002 excludes primary checkout for binding only",
+      "affectedSurfaceHints": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs",
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/README.md",
+        "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/decision-record.md"
+      ],
+      "contentHash": null,
+      "refines": null,
+      "dimension": "security",
+      "firstSeen": 2,
+      "lastSeen": 2,
+      "status": "active",
+      "transitions": [
+        {
+          "iteration": 2,
+          "from": null,
+          "to": "P2",
+          "reason": "Initial discovery (delta)"
+        }
+      ],
+      "dimensions": [
+        "security"
+      ],
+      "mergedFindingIds": []
+    },
+    {
+      "findingId": "F-004",
+      "severity": "P2",
+      "title": "Enforce mode is not a boundary against the model: exempt writes can satisfy it, and a worktree binding written that way persists across sessions",
+      "file": ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs",
+      "line": 1797,
+      "description": "",
+      "findingClass": "trust_boundary",
+      "deltaStatus": null,
+      "scopeProof": "worktree-binding.json and detection added by 297c26caba5; exemptions predate it",
+      "affectedSurfaceHints": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs",
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/README.md"
+      ],
+      "contentHash": null,
+      "refines": null,
+      "dimension": "security",
+      "firstSeen": 2,
+      "lastSeen": 2,
+      "status": "active",
+      "transitions": [
+        {
+          "iteration": 2,
+          "from": null,
+          "to": "P2",
+          "reason": "Initial discovery (delta)"
+        }
+      ],
+      "dimensions": [
+        "security"
+      ],
+      "mergedFindingIds": []
+    },
+    {
+      "findingId": "F-005",
+      "severity": "P2",
+      "title": "Twenty scratch files committed to the packet, ten with absolute home-directory paths",
+      "file": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/scratch/review-b-last.txt",
+      "line": 1,
+      "description": "",
+      "findingClass": "hygiene",
+      "deltaStatus": null,
+      "scopeProof": "files added by 297c26caba5 inside the review target packet",
+      "affectedSurfaceHints": [
+        "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/scratch/"
+      ],
+      "contentHash": null,
+      "refines": null,
+      "dimension": "security",
+      "firstSeen": 2,
+      "lastSeen": 2,
+      "status": "active",
+      "transitions": [
+        {
+          "iteration": 2,
+          "from": null,
+          "to": "P2",
+          "reason": "Initial discovery (delta)"
+        }
+      ],
+      "dimensions": [
+        "security"
+      ],
+      "mergedFindingIds": []
+    },
+    {
+      "findingId": "F-006",
+      "severity": "P2",
+      "title": "SYSTEM_SPEC_GATE_TRIVIAL_MAX_LINES missing from the env-var inventories that list the other spec-gate envs",
+      "file": ".skilled/skills/system-spec-kit/references/config/environment-variables.md",
+      "line": 137,
+      "description": "",
+      "findingClass": "documentation_drift",
+      "deltaStatus": null,
+      "scopeProof": "env var introduced by 297c26caba5; inventories in review scope",
+      "affectedSurfaceHints": [
+        ".skilled/skills/system-spec-kit/references/config/environment-variables.md",
+        ".skilled/skills/system-spec-kit/runtime/ENV-REFERENCE.md"
+      ],
+      "contentHash": null,
+      "refines": null,
+      "dimension": "security",
+      "firstSeen": 2,
+      "lastSeen": 2,
+      "status": "active",
+      "transitions": [
+        {
+          "iteration": 2,
+          "from": null,
+          "to": "P2",
+          "reason": "Initial discovery (delta)"
+        }
+      ],
+      "dimensions": [
+        "security"
+      ],
+      "mergedFindingIds": []
+    },
+    {
+      "findingId": "F-007",
+      "severity": "P2",
+      "title": "Enforce playbook not updated for the trivial-skip, detection and worktree-binding allow paths, so its deny contract no longer describes enforce mode",
+      "file": ".skilled/skills/system-spec-kit/manual-testing-playbook/plugins-and-hooks/spec-mutation-gate-enforce.md",
+      "line": 29,
+      "description": "",
+      "findingClass": "documentation_drift",
+      "deltaStatus": null,
+      "scopeProof": "playbook in declared scope; behavior that outdated it added by 297c26caba5; playbook not in the commit",
+      "affectedSurfaceHints": [
+        ".skilled/skills/system-spec-kit/manual-testing-playbook/plugins-and-hooks/spec-mutation-gate-enforce.md",
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/README.md"
+      ],
+      "contentHash": null,
+      "refines": null,
+      "dimension": "traceability",
+      "firstSeen": 3,
+      "lastSeen": 3,
+      "status": "active",
+      "transitions": [
+        {
+          "iteration": 3,
+          "from": null,
+          "to": "P2",
+          "reason": "Initial discovery (delta)"
+        }
+      ],
+      "dimensions": [
+        "traceability"
+      ],
+      "mergedFindingIds": []
+    },
+    {
+      "findingId": "F-008",
+      "severity": "P2",
+      "title": "SC-002 not met: the AGENTS.md Gate 3 section grew (14 to 17 lines, 2570 to 2794 bytes) and no acceptance row traces the success criteria",
+      "file": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/spec.md",
+      "line": 142,
+      "description": "",
+      "findingClass": "spec_mismatch",
+      "deltaStatus": null,
+      "scopeProof": "SC-002 is an acceptance condition in the target; AGENTS.md growth comes from 297c26caba5",
+      "affectedSurfaceHints": [
+        "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/spec.md",
+        "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/acceptance-criteria.md",
+        "AGENTS.md"
+      ],
+      "contentHash": null,
+      "refines": null,
+      "dimension": "traceability",
+      "firstSeen": 3,
+      "lastSeen": 3,
+      "status": "active",
+      "transitions": [
+        {
+          "iteration": 3,
+          "from": null,
+          "to": "P2",
+          "reason": "Initial discovery (delta)"
+        }
+      ],
+      "dimensions": [
+        "traceability"
+      ],
+      "mergedFindingIds": []
+    }
+  ],
+  "resolvedFindings": [],
+  "blockedStopHistory": [],
+  "terminalGates": {
+    "run": 4,
+    "stopReason": "maxIterationsReached",
+    "failedRequiredGateIds": [
+      "coverage"
+    ]
+  },
+  "persistentSameSeverity": [],
+  "severityChanged": [],
+  "repeatedFindings": [],
+  "dimensionCoverage": {
+    "correctness": true,
+    "security": true,
+    "traceability": true,
+    "maintainability": true
+  },
+  "findingsBySeverity": {
+    "P0": 0,
+    "P1": 1,
+    "P2": 7
+  },
+  "openFindingsCount": 8,
+  "resolvedFindingsCount": 0,
+  "convergenceScore": 0.833,
+  "graphConvergenceScore": 0.975,
+  "graphDecision": "STOP_ALLOWED",
+  "graphBlockers": [],
+  "graphSignals": {
+    "dimensionCoverage": 1,
+    "evidenceDensity": 1,
+    "findingStability": 0.875,
+    "hotspotSaturation": 1,
+    "p0ResolutionRate": 1,
+    "score": 0.975
+  },
+  "candidateCoverage": {
+    "covered": [
+      "artifact_hygiene",
+      "authorization_bypass",
+      "boundary_handling",
+      "documentation_drift",
+      "parsing",
+      "spec_mismatch",
+      "trust_boundary"
+    ],
+    "ruledOut": [
+      "command_injection",
+      "comment_hygiene",
+      "evidence_fabrication",
+      "log_injection",
+      "path_containment",
+      "state_transition"
+    ],
+    "deferred": [
+      "delivery"
+    ],
+    "blocked": [],
+    "byBugClass": {
+      "boundary_handling": {
+        "covered": true,
+        "ruledOut": false,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          1
+        ]
+      },
+      "parsing": {
+        "covered": true,
+        "ruledOut": false,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          1
+        ]
+      },
+      "state_transition": {
+        "covered": false,
+        "ruledOut": true,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          1
+        ]
+      },
+      "delivery": {
+        "covered": false,
+        "ruledOut": false,
+        "deferred": true,
+        "blocked": false,
+        "iterations": [
+          1
+        ]
+      },
+      "authorization_bypass": {
+        "covered": true,
+        "ruledOut": false,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          2
+        ]
+      },
+      "trust_boundary": {
+        "covered": true,
+        "ruledOut": false,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          2
+        ]
+      },
+      "artifact_hygiene": {
+        "covered": true,
+        "ruledOut": false,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          2
+        ]
+      },
+      "documentation_drift": {
+        "covered": true,
+        "ruledOut": false,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          2,
+          3
+        ]
+      },
+      "path_containment": {
+        "covered": false,
+        "ruledOut": true,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          2
+        ]
+      },
+      "command_injection": {
+        "covered": false,
+        "ruledOut": true,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          2
+        ]
+      },
+      "log_injection": {
+        "covered": false,
+        "ruledOut": true,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          2
+        ]
+      },
+      "comment_hygiene": {
+        "covered": false,
+        "ruledOut": true,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          2
+        ]
+      },
+      "spec_mismatch": {
+        "covered": true,
+        "ruledOut": false,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          3
+        ]
+      },
+      "evidence_fabrication": {
+        "covered": false,
+        "ruledOut": true,
+        "deferred": false,
+        "blocked": false,
+        "iterations": [
+          3
+        ]
+      }
+    }
+  },
+  "searchDebt": [
+    {
+      "iteration": 1,
+      "id": "SL-005",
+      "dimension": "correctness",
+      "targetRefs": [
+        ".opencode/plugins/system-spec-gate.js",
+        ".skilled/skills/system-spec-kit/runtime/hooks/dsh/spec-gate-enforce.mjs"
+      ],
+      "bugClass": "delivery",
+      "disposition": "deferred",
+      "rationale": "runtime after-hook semantics not in repo",
+      "evidenceRefs": [
+        ".opencode/plugins/system-spec-gate.js:297"
+      ],
+      "reason": "needs runtime behavior evidence"
+    }
+  ],
+  "ruledOutCandidates": [
+    {
+      "iteration": 1,
+      "id": "SL-003",
+      "dimension": "correctness",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "state_transition",
+      "disposition": "ruled_out",
+      "rationale": "guarded",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:964"
+      ],
+      "reason": "verified by direct read"
+    },
+    {
+      "iteration": 1,
+      "id": "SL-004",
+      "dimension": "correctness",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "state_transition",
+      "disposition": "ruled_out",
+      "rationale": "exactly-one check present",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1611"
+      ],
+      "reason": "verified by direct read"
+    },
+    {
+      "iteration": 2,
+      "id": "SL-201",
+      "dimension": "security",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "path_containment",
+      "disposition": "ruled_out",
+      "rationale": "NFR-S01 holds",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:972",
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1708"
+      ],
+      "reason": "verified by direct read"
+    },
+    {
+      "iteration": 2,
+      "id": "SL-202",
+      "dimension": "security",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "command_injection",
+      "disposition": "ruled_out",
+      "rationale": "no shell, fixed args",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1621"
+      ],
+      "reason": "verified by direct read"
+    },
+    {
+      "iteration": 2,
+      "id": "SL-203",
+      "dimension": "security",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "log_injection",
+      "disposition": "ruled_out",
+      "rationale": "sanitized per field",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1034",
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1094"
+      ],
+      "reason": "verified by direct read"
+    },
+    {
+      "iteration": 2,
+      "id": "SL-208",
+      "dimension": "maintainability",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "comment_hygiene",
+      "disposition": "ruled_out",
+      "rationale": "clean",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1680"
+      ],
+      "reason": "grep over added lines"
+    },
+    {
+      "iteration": 3,
+      "id": "SL-303",
+      "dimension": "traceability",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs"
+      ],
+      "bugClass": "evidence_fabrication",
+      "disposition": "ruled_out",
+      "rationale": "every cited test exists",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs:2755",
+        ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs:3585"
+      ],
+      "reason": "exact grep found each test name"
+    }
+  ],
+  "cleanSearchProof": [
+    {
+      "iteration": 1,
+      "id": "SL-003",
+      "dimension": "correctness",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "state_transition",
+      "disposition": "ruled_out",
+      "rationale": "guarded",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:964"
+      ],
+      "proof": "verified by direct read"
+    },
+    {
+      "iteration": 1,
+      "id": "SL-004",
+      "dimension": "correctness",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "state_transition",
+      "disposition": "ruled_out",
+      "rationale": "exactly-one check present",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1611"
+      ],
+      "proof": "verified by direct read"
+    },
+    {
+      "iteration": 2,
+      "id": "SL-201",
+      "dimension": "security",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "path_containment",
+      "disposition": "ruled_out",
+      "rationale": "NFR-S01 holds",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:972",
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1708"
+      ],
+      "proof": "verified by direct read"
+    },
+    {
+      "iteration": 2,
+      "id": "SL-202",
+      "dimension": "security",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "command_injection",
+      "disposition": "ruled_out",
+      "rationale": "no shell, fixed args",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1621"
+      ],
+      "proof": "verified by direct read"
+    },
+    {
+      "iteration": 2,
+      "id": "SL-203",
+      "dimension": "security",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "log_injection",
+      "disposition": "ruled_out",
+      "rationale": "sanitized per field",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1034",
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1094"
+      ],
+      "proof": "verified by direct read"
+    },
+    {
+      "iteration": 2,
+      "id": "SL-208",
+      "dimension": "maintainability",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs"
+      ],
+      "bugClass": "comment_hygiene",
+      "disposition": "ruled_out",
+      "rationale": "clean",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1680"
+      ],
+      "proof": "grep over added lines"
+    },
+    {
+      "iteration": 3,
+      "id": "SL-303",
+      "dimension": "traceability",
+      "targetRefs": [
+        ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs"
+      ],
+      "bugClass": "evidence_fabrication",
+      "disposition": "ruled_out",
+      "rationale": "every cited test exists",
+      "evidenceRefs": [
+        ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs:2755",
+        ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs:3585"
+      ],
+      "proof": "exact grep found each test name"
+    }
+  ],
+  "searchCoverage": {
+    "requiredBugClasses": [
+      "spec_mismatch",
+      "documentation_drift",
+      "evidence_fabrication"
+    ],
+    "covered": [
+      "spec_mismatch",
+      "documentation_drift"
+    ],
+    "ruledOut": [
+      "evidence_fabrication"
+    ],
+    "deferred": [],
+    "blocked": [],
+    "graphCoverageMode": "graphless_fallback"
+  },
+  "traceability": {
+    "summary": {
+      "required": 4,
+      "executed": 4,
+      "pass": 1,
+      "partial": 3,
+      "fail": 0,
+      "blocked": 0,
+      "notApplicable": 0,
+      "gatingFailures": 2
+    },
+    "results": [
+      {
+        "applicable": true,
+        "evidence": [
+          "AGENTS.md:73",
+          "AGENTS.md:79",
+          ".skilled/skills/system-spec-kit/SKILL.md:204",
+          ".skilled/skills/system-spec-kit/SKILL.md:252",
+          ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:79",
+          ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:851",
+          ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:964",
+          ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/README.md:56",
+          ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs:2776",
+          ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs:3085",
+          ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs:3545"
+        ],
+        "evidenceRefs": [
+          "AGENTS.md:73",
+          ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:964",
+          ".skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs:2776"
+        ],
+        "gateClass": "hard",
+        "protocolId": "spec_code",
+        "status": "partial",
+        "summary": "REQ-001/002/003/006/007/008 and NFR-S01/R01 trace to code and tests; REQ-005 suites rerun green (core 139/0, OpenCode 13/0); REQ-004 partial (F-001, F-002); SC-002 unmet (F-008)."
+      },
+      {
+        "applicable": true,
+        "evidence": [
+          "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/acceptance-criteria.md:56",
+          "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/acceptance-criteria.md:59",
+          "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/acceptance-criteria.md:89",
+          "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/tasks.md:74"
+        ],
+        "evidenceRefs": [
+          "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/acceptance-criteria.md:59",
+          "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/acceptance-criteria.md:89"
+        ],
+        "gateClass": "hard",
+        "protocolId": "checklist_evidence",
+        "status": "partial",
+        "summary": "Every AC row names evidence that exists; AC-004 Met misses replace-all (F-001); success criteria have no AC row and SC-002 is false (F-008)."
+      },
+      {
+        "applicable": true,
+        "evidence": [
+          ".skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs:1093"
+        ],
+        "gateClass": "advisory",
+        "protocolId": "agent_cross_runtime",
+        "status": "pass",
+        "summary": "adapters share formatSpecGateEvent and appendWarningLog on security paths"
+      },
+      {
+        "applicable": true,
+        "evidence": [
+          ".skilled/skills/system-spec-kit/manual-testing-playbook/plugins-and-hooks/spec-mutation-gate-enforce.md:29",
+          ".skilled/skills/system-spec-kit/manual-testing-playbook/plugins-and-hooks/spec-mutation-gate-enforce.md:39",
+          ".skilled/skills/system-spec-kit/manual-testing-playbook/plugins-and-hooks/spec-mutation-gate-enforce.md:107"
+        ],
+        "evidenceRefs": [
+          ".skilled/skills/system-spec-kit/manual-testing-playbook/plugins-and-hooks/spec-mutation-gate-enforce.md:29",
+          ".skilled/skills/system-spec-kit/manual-testing-playbook/plugins-and-hooks/spec-mutation-gate-enforce.md:107"
+        ],
+        "gateClass": "advisory",
+        "protocolId": "playbook_capability",
+        "status": "partial",
+        "summary": "Playbook steps 4-6 still pass as written; its contract does not cover trivial skip, detection or worktree binding (F-007)."
+      }
+    ],
+    "unfinishedCoreProtocols": [
+      "spec_code",
+      "checklist_evidence"
+    ]
+  },
+  "divergence": {
+    "started": [],
+    "completed": [],
+    "failed": [],
+    "overrides": [],
+    "saturatedDirections": [],
+    "remainingFrontier": [],
+    "currentFocus": ""
+  },
+  "fieldWarnings": [],
+  "corruptionWarnings": []
+}
