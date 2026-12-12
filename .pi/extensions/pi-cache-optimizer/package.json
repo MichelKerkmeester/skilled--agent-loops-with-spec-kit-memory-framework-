@@ -43,7 +43,9 @@
     "@earendil-works/pi-coding-agent": "*"
   },
   "overrides": {
-    "undici": "^8.9.0"
+    "undici": "^8.9.0",
+    "minimatch": "^11.0.12",
+    "cross-spawn": "^7.1.2"
   },
   "repository": {
     "type": "git",
