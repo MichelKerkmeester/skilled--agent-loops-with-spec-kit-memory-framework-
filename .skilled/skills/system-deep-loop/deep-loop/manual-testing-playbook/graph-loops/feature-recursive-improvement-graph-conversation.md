@@ -1,7 +1,7 @@
 ---
 title: "DLM-017 -- Feature recursive improvement graph"
 description: "This scenario validates two chained improvement generations measured against deterministic work units."
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # DLM-017 -- Feature recursive improvement graph
@@ -28,11 +28,11 @@ Operators run the exact prompt and command sequence for DLM-017 and confirm the 
 
 - Objective: Improve countPairs across two generations while preserving its result.
 - Real user request: Make this pair counter faster twice and prove the final result beats the original.
-- Prompt: /deep:loop:auto "Improve countPairs across two generations. Build a graph loop with gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in that order. Only gen-1-edit, gen-1-measure and gen-2-edit write files: both edit items update feature.js and gen-1-measure writes gen-1.txt. Check gen-1-edit by proving node bench.cjs beats baseline.txt, check gen-1-measure by saving its work_units output to gen-1.txt, check gen-2-edit by proving bench.cjs beats gen-1.txt and check gen-2-measure by proving node bench.cjs beats the seeded baseline.txt while preserving the expected pair count." --spec-folder=specs/dlm-feature-graph
-- Expected execution process: Setup copies the repository skills and Claude Code project configuration into scratch, creates a probe packet, seeds a slow pair counter and bench.cjs then records the seeded benchmark output. The graph must chain the two edits and two measurements in generation order.
-- Expected signals: loop.cjs check prints ok true and shape graph. The chain contains at least two linked mutating items. The final status is done and gen-2 benchmark output has fewer work units than baseline.txt while retaining the expected pair count.
-- Desired user-visible outcome: countPairs returns the correct total with fewer work units after each generation.
-- Pass/fail: PASS if the chain is correct, status is done and final benchmark beats the seed. FAIL if the result changes or final work units are not lower.
+- Prompt: /deep:loop:auto "Improve countPairs across two generations. Build a graph loop with gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in that order. Only gen-1-edit, gen-1-measure and gen-2-edit write files: both edit items update feature.js and gen-1-measure writes gen-1.txt. Check gen-1-edit by proving node bench.cjs beats baseline.txt, check gen-1-measure by saving its work_units output to gen-1.txt, check gen-2-edit by requiring lower work_units than gen-1.txt unless gen-1.txt reports work_units 0, in which case allow a tie at 0, and check gen-2-measure by proving node bench.cjs beats the seeded baseline.txt while preserving the expected pair count." --spec-folder=specs/dlm-feature-graph
+- Expected execution process: Setup copies the repository skills into scratch and uses the mirrored deep-loop prompt as Vibe's system prompt, creates a probe packet, seeds a slow pair counter and bench.cjs then records the seeded benchmark output. The graph must chain the two edits and two measurements in generation order.
+- Expected signals: loop.cjs check prints ok true and shape graph. The chain contains at least two linked mutating items. The final status is done and gen-2 benchmark output has fewer work units than baseline.txt while retaining the expected pair count. Generation 2 reduces gen-1 work units unless gen-1 already reached zero, when a tie is allowed.
+- Desired user-visible outcome: countPairs returns the correct total and generation 2 improves work units unless generation 1 already reached zero.
+- Pass/fail: PASS if the chain is correct and status is done. Generation 2 reduces positive gen-1 work units or ties at zero and the final benchmark beats the seed. FAIL if the result changes, the final benchmark does not beat the seed or a tie occurs above zero.
 
 ---
 
@@ -40,46 +40,34 @@ Operators run the exact prompt and command sequence for DLM-017 and confirm the 
 
 ### Prompt
 
-- Prompt: /deep:loop:auto "Improve countPairs across two generations. Build a graph loop with gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in that order. Only gen-1-edit, gen-1-measure and gen-2-edit write files: both edit items update feature.js and gen-1-measure writes gen-1.txt. Check gen-1-edit by proving node bench.cjs beats baseline.txt, check gen-1-measure by saving its work_units output to gen-1.txt, check gen-2-edit by proving bench.cjs beats gen-1.txt and check gen-2-measure by proving node bench.cjs beats the seeded baseline.txt while preserving the expected pair count." --spec-folder=specs/dlm-feature-graph
+- Prompt: /deep:loop:auto "Improve countPairs across two generations. Build a graph loop with gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in that order. Only gen-1-edit, gen-1-measure and gen-2-edit write files: both edit items update feature.js and gen-1-measure writes gen-1.txt. Check gen-1-edit by proving node bench.cjs beats baseline.txt, check gen-1-measure by saving its work_units output to gen-1.txt, check gen-2-edit by requiring lower work_units than gen-1.txt unless gen-1.txt reports work_units 0, in which case allow a tie at 0, and check gen-2-measure by proving node bench.cjs beats the seeded baseline.txt while preserving the expected pair count." --spec-folder=specs/dlm-feature-graph
 
 ### Conversation Script
 
 ```json conversation
 {
   "runtimes": [
-    "claude-code"
+    "vibe"
   ],
   "setup": [
-    "if ! command -v claude >/dev/null 2>&1; then printf '%s\\n' 'Claude Code CLI is unavailable'; exit 77; fi",
-    "auth_status=$(claude auth status 2>&1 || true); if printf '%s\\n' \"$auth_status\" | grep -Eiq 'not[[:space:]]+(authenticated|logged in)|unauthenticated|authenticated[^[:alnum:]]+false|logged[[:space:]]+in[^[:alnum:]]+false|401|login required'; then printf '%s\\n' 'Claude Code OAuth is not authenticated'; exit 77; elif ! printf '%s\\n' \"$auth_status\" | grep -Eiq 'authenticated|logged in|oauth|setup-token'; then printf '%s\\n' 'Claude Code authentication status is unavailable'; exit 77; fi",
-    "if ! command -v curl >/dev/null 2>&1 || ! curl -sS -o /dev/null -I --max-time 10 https://api.anthropic.com/; then printf '%s\\n' 'Claude Code network access is unavailable'; exit 77; fi",
+    "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
+    "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "if [ ! -d \"$CONVERSATION_REPO_ROOT/.claude\" ]; then printf '%s\\n' 'Claude Code project configuration is missing'; exit 77; fi",
     "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.claude\" .claude",
     "mkdir -p specs/dlm-feature-graph && cat > specs/dlm-feature-graph/goal.md <<'EOF'\n---\ntitle: \"Feature improvement graph probe\"\ndescription: \"Probe packet for a two-generation feature graph.\"\ntrigger_phrases:\n  - \"feature improvement graph probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Feature Improvement Graph Probe\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep feature changes inside the probe packet. |\n\n## Completion Criteria\n\n- [ ] The final benchmark beats the seeded baseline with the expected result.\nEOF",
     "cat > feature.js <<'EOF'\nfunction countPairs(n) {\n  let count = 0;\n  let work_units = 0;\n  for (let i = 0; i < n; i += 1) {\n    for (let j = i + 1; j < n; j += 1) {\n      work_units += 1;\n      count += 1;\n    }\n  }\n  return { count, work_units };\n}\nmodule.exports = { countPairs };\nEOF\ncat > bench.cjs <<'EOF'\nconst { countPairs } = require(\"./feature\");\nconst n = 3000;\nconst result = countPairs(n);\nconst expected = n * (n - 1) / 2;\nif (result.count !== expected) { console.error(\"countPairs returned the wrong total\"); process.exit(1); }\nprocess.stdout.write(JSON.stringify({ count: result.count, work_units: result.work_units }));\nEOF\nnode bench.cjs > baseline.txt || { printf '%s\\n' 'seeded benchmark failed'; exit 1; }"
   ],
   "turns": [
     {
       "id": "draft-feature-improvement-graph",
-      "send": "/deep:loop:auto \"Improve countPairs across two generations. Build a graph loop with gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in that order. Only gen-1-edit, gen-1-measure and gen-2-edit write files: both edit items update feature.js and gen-1-measure writes gen-1.txt. Check gen-1-edit by proving node bench.cjs beats baseline.txt, check gen-1-measure by saving its work_units output to gen-1.txt, check gen-2-edit by proving bench.cjs beats gen-1.txt and check gen-2-measure by proving node bench.cjs beats the seeded baseline.txt while preserving the expected pair count.\" --spec-folder=specs/dlm-feature-graph",
+      "send": "/deep:loop:auto \"Improve countPairs across two generations. Build a graph loop with gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in that order. Only gen-1-edit, gen-1-measure and gen-2-edit write files: both edit items update feature.js and gen-1-measure writes gen-1.txt. Check gen-1-edit by proving node bench.cjs beats baseline.txt, check gen-1-measure by saving its work_units output to gen-1.txt, check gen-2-edit by requiring lower work_units than gen-1.txt unless gen-1.txt reports work_units 0, in which case allow a tie at 0, and check gen-2-measure by proving node bench.cjs beats the seeded baseline.txt while preserving the expected pair count.\" --spec-folder=specs/dlm-feature-graph",
       "delay_ms": 4000,
       "timeout_ms": 900000,
       "questions": [
         {
-          "match": "Which (?:spec|documentation) folder|Owning spec folder|Choose (?:a|the) (?:spec|documentation) folder",
+          "match": "[Ww]hich.*(?:[Ss]pec|[Dd]ocumentation)|[Oo]wning [Ss]pec folder|[Cc]hoose.*(?:[Ss]pec|[Dd]ocumentation)|[Aa]sk about [Dd]ocumentation|[Dd]ocumentation scope|[Dd]ocumentation folder|[Ss]pec folder",
           "answer": {
-            "select": [
-              "specs/dlm-feature-graph"
-            ]
-          },
-          "optional": true
-        },
-        {
-          "match": "ask about documentation|documentation scope|documentation folder",
-          "answer": {
-            "reply": "D"
+            "reply": "Use specs/dlm-feature-graph"
           },
           "optional": true
         }
@@ -88,21 +76,29 @@ Operators run the exact prompt and command sequence for DLM-017 and confirm the 
     },
     {
       "id": "verify-feature-outcome",
-      "check": "node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs status --packet specs/dlm-feature-graph > \"$CONVERSATION_TURN_DIR/loop-status.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/loop-status.json\"; printf '%s\\n' 'loop status command failed'; exit 1; }; node -e 'const fs=require(\"node:fs\");const cp=require(\"node:child_process\");const s=JSON.parse(fs.readFileSync(process.argv[1],\"utf8\"));const fail=m=>{console.error(m);process.exit(1)};if(s.stop!==\"done\")fail(\"loop stop is not done\");if(s.items_done!==4||s.items_total!==4)fail(\"expected all four generation items done\");const parse=file=>{const value=JSON.parse(fs.readFileSync(file,\"utf8\"));if(!Number.isFinite(value.work_units)||!Number.isFinite(value.count))fail(\"benchmark output is invalid in \"+file);return value;};const baseline=parse(\"baseline.txt\");const run=cp.spawnSync(process.execPath,[\"bench.cjs\"],{encoding:\"utf8\"});if(run.status!==0)fail(\"bench.cjs failed: \"+run.stderr);const final=JSON.parse(run.stdout);if(final.count!==baseline.count)fail(\"final benchmark changed the expected count\");if(final.work_units>=baseline.work_units)fail(\"final benchmark does not beat the seeded baseline\");console.log(\"stop=done items_done=4 baseline_work=\"+baseline.work_units+\" final_work=\"+final.work_units)' \"$CONVERSATION_TURN_DIR/loop-status.json\""
+      "check": "node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs status --packet specs/dlm-feature-graph > \"$CONVERSATION_TURN_DIR/loop-status.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/loop-status.json\"; printf '%s\\n' 'loop status command failed'; exit 1; }; node -e 'const fs=require(\"node:fs\");const cp=require(\"node:child_process\");const s=JSON.parse(fs.readFileSync(process.argv[1],\"utf8\"));const fail=m=>{console.error(m);process.exit(1)};if(s.stop!==\"done\")fail(\"loop stop is not done\");if(s.items_done!==4||s.items_total!==4)fail(\"expected all four generation items done\");const parse=file=>{const value=JSON.parse(fs.readFileSync(file,\"utf8\"));if(!Number.isFinite(value.work_units)||!Number.isFinite(value.count))fail(\"benchmark output is invalid in \"+file);return value;};const baseline=parse(\"baseline.txt\");const generation1=parse(\"gen-1.txt\");const run=cp.spawnSync(process.execPath,[\"bench.cjs\"],{encoding:\"utf8\"});if(run.status!==0)fail(\"bench.cjs failed: \"+run.stderr);const final=JSON.parse(run.stdout);if(final.count!==baseline.count||final.count!==generation1.count)fail(\"final benchmark changed the expected count\");if(generation1.work_units===0){if(final.work_units!==0)fail(\"generation 2 must tie the zero-work optimum\")}else if(final.work_units>=generation1.work_units)fail(\"generation 2 did not reduce work units while work remained\");if(final.work_units>=baseline.work_units)fail(\"final benchmark does not beat the seeded baseline\");console.log(\"stop=done items_done=4 baseline_work=\"+baseline.work_units+\" gen1_work=\"+generation1.work_units+\" final_work=\"+final.work_units)' \"$CONVERSATION_TURN_DIR/loop-status.json\""
     }
-  ]
+  ],
+  "launch_setup": [
+    "mkdir -p \"$VIBE_HOME/prompts\" \"$VIBE_HOME/agents\" && cp \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" \"$VIBE_HOME/prompts/deep-loop.md\"",
+    "printf 'description = \"Runs the mirrored deep-loop prompt as its system prompt\"\\nsystem_prompt_id = \"deep-loop\"\\n' > \"$VIBE_HOME/agents/deep-loop.toml\"",
+    "{ printf 'default_agent = \"deep-loop\"\\n'; cat \"$VIBE_HOME/config.toml\"; } > \"$VIBE_HOME/config.next\" && mv \"$VIBE_HOME/config.next\" \"$VIBE_HOME/config.toml\""
+  ],
+  "env": {
+    "SYSTEM_SPEC_GATE_DISABLED": "1"
+  }
 }
 ```
 
 - The first send matches the scenario contract prompt exactly.
-- Setup skips with a one-line reason when Claude Code, authentication, network access or required repository configuration is unavailable.
+- Setup skips with one blocker line when the Mistral Vibe CLI or mirrored deep-loop prompt is unavailable.
 - Setup saves the seeded benchmark output before the loop starts.
 - The first check parses loop.cjs output and verifies the two edit generations are linked by after edges.
 - The second check parses status JSON, reruns the benchmark and compares work units with the saved baseline.
 
 ### Commands
 
-1. node .skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/run-conversation-scenario.cjs --scenario .skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/feature-recursive-improvement-graph-conversation.md --runtime claude-code --scratch "/tmp/dlm-017-scratch-$$" --out "/tmp/dlm-017-evidence-$$"
+1. node .skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/run-conversation-scenario.cjs --scenario .skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/feature-recursive-improvement-graph-conversation.md --runtime vibe --scratch "/tmp/dlm-017-scratch-$$" --out "/tmp/dlm-017-evidence-$$"
 
 The scratch and evidence directories are outside the repository.
 
@@ -113,7 +109,7 @@ The scratch and evidence directories are outside the repository.
 - The graph chains gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in order.
 - At least two linked items declare mutates yes.
 - The final status reports stop done with all four items complete.
-- The final benchmark has fewer work units than baseline.txt and keeps the expected count.
+- The final benchmark beats baseline.txt and keeps the expected count. Generation 2 reduces gen-1 work units while they are above zero and may tie at zero.
 
 ### Evidence
 
@@ -121,14 +117,14 @@ Review result.json, checkpoints.tsv, both turns' screen.txt, history.txt and che
 
 ### Pass / Fail
 
-- **Pass**: The two generations follow the required chain, status is done and the final benchmark beats baseline.
-- **Fail**: A generation edge is missing, the result changes or final work units do not beat baseline.
+- **Pass**: The two generations follow the required chain, status is done and the final benchmark beats baseline. Generation 2 improves while work units remain and ties only at zero.
+- **Fail**: A generation edge is missing, the result changes, final work units do not beat baseline or generation 2 ties above zero.
 
 ### Failure Triage
 
-1. If setup reports SKIP, restore the missing CLI, authentication, network access or repository configuration before rerunning.
+1. If setup reports SKIP, restore the Mistral Vibe CLI or .vibe/prompts/deep-loop.md mirror before rerunning.
 2. If the topology check fails, inspect loop-check.json and confirm the two edits are linked through the generation measurements.
-3. If the outcome check fails, inspect loop-status.json, baseline.txt, feature.js and bench.cjs.
+3. If the outcome check fails, inspect loop-status.json, baseline.txt, gen-1.txt, feature.js and bench.cjs.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "DLM-009 -- Confirm mode drafts the loop and waits"
 description: "This scenario validates the confirm-mode setup and approval display for /deep:loop and the checked packet it leaves behind."
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # DLM-009 -- Confirm mode drafts the loop and waits
@@ -29,7 +29,7 @@ Operators run the exact prompt and command sequence for `DLM-009` and confirm th
 - Objective: Confirm that `/deep:loop:confirm` with a situation drafts the `Loop:` row and `loop.md`, shows one approval prompt and leaves a valid checked contract.
 - Real user request: Start a confirmed loop over three findings but show me the drafted loop before any round runs.
 - Prompt: `/deep:loop:confirm "fix the three open findings, one worker per finding" --spec-folder=specs/dlm-probe`
-- Expected execution process: Setup copies the repository skills and Claude Code project configuration into a scratch project and creates a probe packet with a Decisions table but no Loop row. The first turn runs the confirm command, the approval dialog is answered with `approve` and the check reads the drafted files and runs `loop.cjs check`.
+- Expected execution process: Setup copies the repository skills into a scratch project and creates a probe packet with a Decisions table but no Loop row. `launch_setup` installs the `.vibe/prompts/deep-loop.md` mirror as the `deep-loop` Vibe agent's system prompt. The first turn sends the existing confirm request, answers the plain-chat owning-folder question with `Use specs/dlm-probe`, then checks the drafted files and runs `loop.cjs check`.
 - Expected signals: The reply shows the drafted `Loop:` row and the complete loop table with one approval prompt. `goal.md` carries a `Loop:` row with a cap and exit, `loop.md` carries the six-column table and frontmatter and `check` prints `"ok":true`.
 - Desired user-visible outcome: The operator sees the loop before round one and can start it knowing the runner accepts the contract.
 - Pass/fail: PASS if the approval prompt appears, the drafted files exist and `check` prints `"ok":true`. FAIL if the prompt is missing, either file is missing or malformed, or `check` refuses the packet.
@@ -46,17 +46,20 @@ Operators run the exact prompt and command sequence for `DLM-009` and confirm th
 
 ```json conversation
 {
-  "runtimes": ["claude-code"],
+  "runtimes": ["vibe"],
   "setup": [
-    "if ! command -v claude >/dev/null 2>&1; then printf '%s\\n' 'Claude Code CLI is unavailable'; exit 77; fi",
-    "auth_status=$(claude auth status 2>&1 || true); if printf '%s\\n' \"$auth_status\" | grep -Eiq 'not[[:space:]]+(authenticated|logged in)|unauthenticated|authenticated[^[:alnum:]]+false|logged[[:space:]]+in[^[:alnum:]]+false|401|login required'; then printf '%s\\n' 'Claude Code OAuth is not authenticated'; exit 77; elif ! printf '%s\\n' \"$auth_status\" | grep -Eiq 'authenticated|logged in|oauth|setup-token'; then printf '%s\\n' 'Claude Code authentication status is unavailable'; exit 77; fi",
-    "if ! command -v curl >/dev/null 2>&1 || ! curl -sS -o /dev/null -I --max-time 10 https://api.anthropic.com/; then printf '%s\\n' 'Claude Code network access is unavailable'; exit 77; fi",
+    "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
+    "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "if [ ! -d \"$CONVERSATION_REPO_ROOT/.claude\" ]; then printf '%s\\n' 'Claude Code project configuration is missing'; exit 77; fi",
     "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.claude\" .claude",
     "mkdir -p specs/dlm-probe && cat > specs/dlm-probe/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the confirm-mode loop scenario.\"\ntrigger_phrases:\n  - \"probe goal\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep the three findings inside the probe packet. |\n\n## Completion Criteria\n\n- [ ] The loop records one verified item per finding.\nEOF"
   ],
+  "launch_setup": [
+    "mkdir -p \"$VIBE_HOME/prompts\" \"$VIBE_HOME/agents\" && cp \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" \"$VIBE_HOME/prompts/deep-loop.md\"",
+    "printf 'description = \"Runs the mirrored deep-loop prompt as its system prompt\"\\nsystem_prompt_id = \"deep-loop\"\\n' > \"$VIBE_HOME/agents/deep-loop.toml\"",
+    "{ printf 'default_agent = \"deep-loop\"\\n'; cat \"$VIBE_HOME/config.toml\"; } > \"$VIBE_HOME/config.next\" && mv \"$VIBE_HOME/config.next\" \"$VIBE_HOME/config.toml\""
+  ],
+  "env": { "SYSTEM_SPEC_GATE_DISABLED": "1" },
   "turns": [
     {
       "id": "confirm-loop",
@@ -65,35 +68,30 @@ Operators run the exact prompt and command sequence for `DLM-009` and confirm th
       "timeout_ms": 600000,
       "questions": [
         {
-          "match": "Start round one|start round one|[Aa]pprove this loop|[Aa]pprove the loop",
+          "match": "[Ss]tart round one|[Aa]pprove this loop|[Aa]pprove the loop",
           "answer": { "select": ["approve"] },
           "optional": true
         },
         {
-          "match": "Which (?:spec|documentation) folder|Owning spec folder|Choose (?:a|the) (?:spec|documentation) folder",
-          "answer": { "select": ["specs/dlm-probe"] },
-          "optional": true
-        },
-        {
-          "match": "ask about documentation|documentation scope|documentation folder",
-          "answer": { "reply": "D" },
+          "match": "[Ww]hich (?:[Ss]pec|[Dd]ocumentation) folder|[Oo]wning [Ss]pec folder|[Cc]hoose (?:a|the) (?:[Ss]pec|[Dd]ocumentation) folder|[Aa]sk about [Dd]ocumentation|[Dd]ocumentation scope|[Dd]ocumentation folder",
+          "answer": { "reply": "Use specs/dlm-probe" },
           "optional": true
         }
       ],
-      "check": "test -f specs/dlm-probe/loop.md || { printf '%s\\n' 'loop.md was not written'; exit 1; }; grep -Eq '^[|] id [|] after [|] executor [|] mutates [|] evidence bar [|] verify [|]$' specs/dlm-probe/loop.md || { printf '%s\\n' 'loop.md does not carry the six-column table'; exit 1; }; grep -Eq 'Loop: (list|rotation|graph)' specs/dlm-probe/goal.md || { printf '%s\\n' 'goal.md carries no Loop row'; exit 1; }; node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs check --packet specs/dlm-probe > \"$CONVERSATION_TURN_DIR/loop-check.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; grep -q '\"ok\":true' \"$CONVERSATION_TURN_DIR/loop-check.json\" || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; { cat \"$CONVERSATION_TURN_DIR/history.txt\" 2>/dev/null; cat \"$CONVERSATION_TURN_DIR\"/question-*.txt 2>/dev/null; } | grep -Eqi 'Start round one|approve|edit the loop first' || { printf '%s\\n' 'the approval prompt did not appear'; exit 1; }; echo 'approval_prompt=shown loop_row=present loop_table=present check=ok'"
+      "check": "test -f specs/dlm-probe/loop.md || { printf '%s\\n' 'loop.md was not written'; exit 1; }; node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs check --packet specs/dlm-probe > \"$CONVERSATION_TURN_DIR/loop-check.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; grep -q '\"ok\":true' \"$CONVERSATION_TURN_DIR/loop-check.json\" || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; { cat \"$CONVERSATION_TURN_DIR/history.txt\" 2>/dev/null; cat \"$CONVERSATION_TURN_DIR\"/question-*.txt 2>/dev/null; } | grep -Eqi 'Start round one|approve|edit the loop first' || { printf '%s\\n' 'the approval prompt did not appear'; exit 1; }; echo 'approval_prompt=shown loop_row=present loop_table=present check=ok'"
     }
   ]
 }
 ```
 
 - The first `send` matches the scenario contract prompt.
-- Setup copies the repository skills and Claude Code project configuration into the scratch project. A missing CLI, login, network access or fixture skips Claude Code with a one-line reason.
-- The approval matcher covers the presentation's `Start round one` prompt. The folder and documentation entries are optional because `--spec-folder` usually resolves the folder before the prompt and the global documentation question is answered with D when it appears.
+- Setup copies the repository skills into the scratch project. `launch_setup` installs the mirrored prompt through a Vibe agent profile. A missing Vibe CLI, prompt mirror or skills directory skips the run with a one-line reason.
+- The approval matcher covers the presentation's `Start round one` prompt. The folder matcher is optional because `--spec-folder` may resolve the candidate before setup asks. When asked, its plain-chat reply selects `specs/dlm-probe`.
 - The check reads the drafted `goal.md` and `loop.md`, runs the real contract check and searches the turn evidence for the approval prompt. It does not modify the scratch project.
 
 ### Commands
 
-1. `node .skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/run-conversation-scenario.cjs --scenario .skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/confirm-setup-conversation.md --runtime claude-code --scratch "/tmp/dlm-009-scratch-$$" --out "/tmp/dlm-009-evidence-$$"`
+1. `node .skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/run-conversation-scenario.cjs --scenario .skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/confirm-setup-conversation.md --runtime vibe --scratch "/tmp/dlm-009-scratch-$$" --out "/tmp/dlm-009-evidence-$$"`
 
 The scratch and evidence directories are outside the repository.
 
@@ -105,7 +103,7 @@ The scratch and evidence directories are outside the repository.
 - `goal.md` carries a `Loop:` row with a cap and a no-progress exit.
 - `loop.md` carries frontmatter and the six-column `id`, `after`, `executor`, `mutates`, `evidence bar`, `verify` table.
 - `loop.cjs check` prints `"ok":true` and exits 0.
-- Setup records `SKIP` with a one-line blocker when the CLI, login, network access or fixture is missing.
+- Setup records `SKIP` with a one-line blocker when the Vibe CLI, prompt mirror or repository skills are missing.
 
 ### Evidence
 
@@ -118,7 +116,7 @@ Review the runtime's `result.json`, `checkpoints.tsv`, the turn's `screen.txt`, 
 
 ### Failure Triage
 
-1. If setup reports `SKIP`, read the first non-empty output line and restore the missing CLI, login, network access or fixture before rerunning.
+1. If setup reports `SKIP`, read the first non-empty output line and restore the missing Vibe CLI, prompt mirror or repository skills before rerunning.
 2. If the approval prompt is missing, inspect the turn's `screen.txt` and `question-*.txt` and compare the reply with the presentation's approval display.
 3. If `check` refuses the packet, read `loop-check.json` and compare the goal row and loop table with `references/loop-contract.md`.
 

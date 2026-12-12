@@ -1,0 +1,1021 @@
+{
+  "sessionId": "2026-12-12T13:27:21Z",
+  "parentSessionId": null,
+  "lineageMode": "new",
+  "generation": 1,
+  "continuedFromRun": null,
+  "terminalStop": {
+    "stopReason": "maxIterationsReached",
+    "totalIterations": 5,
+    "answeredCount": 5,
+    "totalQuestions": 5,
+    "timestamp": "2026-12-12T13:49:02.749Z"
+  },
+  "keyQuestions": [
+    {
+      "id": "question-1-q1-runner-logic-where-do-loop-cjs-and-loop-contract-md-fall-short-on-the-list-ro",
+      "inboxId": null,
+      "text": "Q1 Runner logic: where do loop.cjs and loop-contract.md fall short on the list, rotation and graph shapes, stop rules, state binding and the single-writer rule, and what small change fixes each gap?",
+      "origin": "legacy-import",
+      "source": "key-questions",
+      "injectedAtIteration": 0,
+      "promotedQuestionId": null,
+      "addedAtIteration": 0,
+      "resolvedAtIteration": 1,
+      "resolved": true
+    },
+    {
+      "id": "question-2-q2-integration-where-do-the-system-deep-loop-hub-and-mode-registry-skill-advisor",
+      "inboxId": null,
+      "text": "Q2 Integration: where do the system-deep-loop hub and mode registry, skill advisor routing, the sk-create-goal Loop row lint, the system-spec-kit packet docs and the runtime mirrors (Claude, Codex, OpenCode, Pi, Devin, DSH, Vibe) disagree with the loop mode or with each other?",
+      "origin": "legacy-import",
+      "source": "key-questions",
+      "injectedAtIteration": 0,
+      "promotedQuestionId": null,
+      "addedAtIteration": 0,
+      "resolvedAtIteration": 2,
+      "resolved": true
+    },
+    {
+      "id": "question-3-q3-automation-what-does-the-ai-do-by-hand-in-a-deep-loop-run-that-loop-cjs-or-th",
+      "inboxId": null,
+      "text": "Q3 Automation: what does the AI do by hand in a /deep:loop run that loop.cjs or the command could do, and what would resume after interruption, fan-out of independent graph items across executors and unattended runs need?",
+      "origin": "legacy-import",
+      "source": "key-questions",
+      "injectedAtIteration": 0,
+      "promotedQuestionId": null,
+      "addedAtIteration": 0,
+      "resolvedAtIteration": 3,
+      "resolved": true
+    },
+    {
+      "id": "question-4-q4-ux-where-do-the-deep-loop-command-flow-loop-md-its-yaml-and-presentation-asse",
+      "inboxId": null,
+      "text": "Q4 UX: where do the /deep:loop command flow (loop.md, its YAML and presentation asset), setup prompts, status and close reporting, error and refusal messages, docs and playbook confuse or slow the operator?",
+      "origin": "legacy-import",
+      "source": "key-questions",
+      "injectedAtIteration": 0,
+      "promotedQuestionId": null,
+      "addedAtIteration": 0,
+      "resolvedAtIteration": 4,
+      "resolved": true
+    },
+    {
+      "id": "question-5-q5-ranking-which-recommendations-across-the-four-lenses-give-the-most-benefit-fo",
+      "inboxId": null,
+      "text": "Q5 Ranking: which recommendations across the four lenses give the most benefit for their cost and risk, and what priority does each get?",
+      "origin": "legacy-import",
+      "source": "key-questions",
+      "injectedAtIteration": 0,
+      "promotedQuestionId": null,
+      "addedAtIteration": 0,
+      "resolvedAtIteration": 5,
+      "resolved": true
+    }
+  ],
+  "openQuestions": [],
+  "resolvedQuestions": [
+    {
+      "id": "question-1-q1-runner-logic-where-do-loop-cjs-and-loop-contract-md-fall-short-on-the-list-ro",
+      "inboxId": null,
+      "text": "Q1 Runner logic: where do loop.cjs and loop-contract.md fall short on the list, rotation and graph shapes, stop rules, state binding and the single-writer rule, and what small change fixes each gap?",
+      "origin": "legacy-import",
+      "source": "key-questions",
+      "injectedAtIteration": 0,
+      "promotedQuestionId": null,
+      "addedAtIteration": 0,
+      "resolvedAtIteration": 1
+    },
+    {
+      "id": "question-2-q2-integration-where-do-the-system-deep-loop-hub-and-mode-registry-skill-advisor",
+      "inboxId": null,
+      "text": "Q2 Integration: where do the system-deep-loop hub and mode registry, skill advisor routing, the sk-create-goal Loop row lint, the system-spec-kit packet docs and the runtime mirrors (Claude, Codex, OpenCode, Pi, Devin, DSH, Vibe) disagree with the loop mode or with each other?",
+      "origin": "legacy-import",
+      "source": "key-questions",
+      "injectedAtIteration": 0,
+      "promotedQuestionId": null,
+      "addedAtIteration": 0,
+      "resolvedAtIteration": 2
+    },
+    {
+      "id": "question-3-q3-automation-what-does-the-ai-do-by-hand-in-a-deep-loop-run-that-loop-cjs-or-th",
+      "inboxId": null,
+      "text": "Q3 Automation: what does the AI do by hand in a /deep:loop run that loop.cjs or the command could do, and what would resume after interruption, fan-out of independent graph items across executors and unattended runs need?",
+      "origin": "legacy-import",
+      "source": "key-questions",
+      "injectedAtIteration": 0,
+      "promotedQuestionId": null,
+      "addedAtIteration": 0,
+      "resolvedAtIteration": 3
+    },
+    {
+      "id": "question-4-q4-ux-where-do-the-deep-loop-command-flow-loop-md-its-yaml-and-presentation-asse",
+      "inboxId": null,
+      "text": "Q4 UX: where do the /deep:loop command flow (loop.md, its YAML and presentation asset), setup prompts, status and close reporting, error and refusal messages, docs and playbook confuse or slow the operator?",
+      "origin": "legacy-import",
+      "source": "key-questions",
+      "injectedAtIteration": 0,
+      "promotedQuestionId": null,
+      "addedAtIteration": 0,
+      "resolvedAtIteration": 4
+    },
+    {
+      "id": "question-5-q5-ranking-which-recommendations-across-the-four-lenses-give-the-most-benefit-fo",
+      "inboxId": null,
+      "text": "Q5 Ranking: which recommendations across the four lenses give the most benefit for their cost and risk, and what priority does each get?",
+      "origin": "legacy-import",
+      "source": "key-questions",
+      "injectedAtIteration": 0,
+      "promotedQuestionId": null,
+      "addedAtIteration": 0,
+      "resolvedAtIteration": 5
+    }
+  ],
+  "carriedForwardOpenQuestions": [],
+  "uncoveredQuestions": [],
+  "keyFindings": [
+    {
+      "id": "finding-1-14-benefit-closes-a-gate-weakening-path-cost-about-20-lines-plus-path-parsing-risk-",
+      "text": "Benefit: closes a gate-weakening path. Cost: about 20 lines plus path parsing. Risk: false refusals on legitimate script fixes, which `rebind` already handles. Priority: P3, adopt-later. Promote when a verify script is edited mid-run.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-5-benefit-prevents-a-silently-partial-summary-cost-one-sentence-risk-none",
+      "text": "Benefit: prevents a silently partial summary. Cost: one sentence. Risk: none.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-8-benefit-removes-a-false-belief-about-bounded-retries-cost-one-sentence-risk-none",
+      "text": "Benefit: removes a false belief about bounded retries. Cost: one sentence. Risk: none. Priority: P3.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-12-benefit-removes-one-avoidable-stop-of-an-unattended-run-cost-low-risk-low-priori",
+      "text": "Benefit: removes one avoidable stop of an unattended run. Cost: low. Risk: low. Priority: P3.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-2-benefit-the-cap-and-the-no-progress-exit-become-runner-enforced-at-the-write-not",
+      "text": "Benefit: the cap and the no-progress exit become runner-enforced at the write, not only at `next`. Cost and risk: low. A driver that today records out of order would be refused, which is the intent. The `repaired` path must stay open on `blocked` or the O7 recovery breaks.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-10-benefit-the-error-names-the-real-repair-and-the-workflow-does-not-send-the-ai-to",
+      "text": "Benefit: the error names the real repair, and the workflow does not send the AI to a rebind that cannot fix it. Cost: trivial. Risk: none. Priority: P3.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-13-fix-when-promoted-hash-packet-relative-files-named-in-verify-cells-and-store-the",
+      "text": "Fix when promoted: hash packet-relative files named in verify cells and store them beside the two digests.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-11-fix-accept-the-flag-value-form-for-free-text-flags-note-reason-old-cmd-new-cmd-v",
+      "text": "Fix: accept the `--flag=value` form for free-text flags (`--note`, `--reason`, `--old-cmd`, `--new-cmd`, `--verify-cmd`), or apply the `--` check only to the next token when it is itself a known flag. About 5 lines and 1 test.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-9-fix-change-the-message-to-loop-state-jsonl-line-n-is-not-a-json-object-one-line-",
+      "text": "Fix: change the message to `loop-state.jsonl line N is not a JSON object`. One line and one test.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-1-fix-in-runrunner-refuse-record-when-status-stop-is-done-capped-or-no-progress-an",
+      "text": "Fix: in `runRunner`, refuse `record` when `status.stop` is `done`, `capped` or `no_progress`, and refuse `verified` for an item that is not in `getReadyItems(contract, rows, status)`, allowing `failed` and `repaired` rows while `blocked` so the existing O7 recovery keeps working. About 10 runner lines and 3 tests.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-4-fix-one-contract-sentence-in-section-5-stating-the-rule-plus-pointing-to-a-child",
+      "text": "Fix: one contract sentence in section 5 stating the rule, plus pointing to a child loop or a trailing item that depends on every repeat item when an all-area summary is wanted. The behavior is locked by a test that prevents a deadlock, so documenting it is cheaper and safer than changing it.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-7-fix-one-sentence-in-section-2-a-list-or-graph-reads-the-cap-and-the-exit-but-nev",
+      "text": "Fix: one sentence in section 2: \"A list or graph reads the cap and the exit but never stops on them. Only a rotation is capped. A list or graph stops at `done` or `blocked`.\"",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-3-priority-p1-not-in-007-s-adopt-later-or-rejected-tables",
+      "text": "Priority: P1. Not in 007's adopt-later or rejected tables.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-1-6-priority-p2",
+      "text": "Priority: P2.",
+      "addedAtIteration": 1,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:1-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:1-966",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:571-667",
+        ".skilled/commands/deep/assets/deep-loop.yaml:30-79",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-125",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67-164"
+      ]
+    },
+    {
+      "id": "finding-2-5-benefit-a-goal-that-passes-create-goal-also-passes-loop-cjs-check-so-the-first-d",
+      "text": "Benefit: a goal that passes `/create:goal` also passes `loop.cjs check`, so the first `/deep:loop` step stops failing on a goal the author was told is valid. Cost: about 20 lines moved and 2 tests. Risk: low. Goals that keep the cap only in a criterion get a new lint finding, which is the intent.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-11-benefit-graph-consumers-and-the-doctor-s-graph-freshness-audit-see-three-modes-c",
+      "text": "Benefit: graph consumers and the doctor's graph-freshness audit see three modes. Cost: about 6 JSON lines plus a regeneration. Risk: low.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-8-benefit-loop-routing-recall-becomes-measured-rather-than-assumed-and-a-plain-go-",
+      "text": "Benefit: loop routing recall becomes measured rather than assumed, and a plain \"go through these and verify each\" prompt is less likely to land on `/deep:research`. Cost: corpus rows plus one baseline run. The relabel touches the drift guard named at [SOURCE: .skilled/skills/system-deep-loop/mode-registry.json:26]. Risk: low for the corpus. The relabel risks a drift-guard failure if the guard keys on the class.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-14-benefit-removes-a-false-reading-of-the-hub-cost-one-sentence-risk-none-priority-",
+      "text": "Benefit: removes a false reading of the hub. Cost: one sentence. Risk: none. Priority: P3.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-10-fix-add-deep-loop-skill-md-and-deep-loop-scripts-loop-cjs-to-the-key-files-and-e",
+      "text": "Fix: add `deep-loop/SKILL.md` and `deep-loop/scripts/loop.cjs` to the key files and entities, add a loop domain, and name the loop mode and its custom backend in the causal summary. Then regenerate the skill graph.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-7-fix-add-about-8-loop-prompts-rotation-graph-and-list-phrasings-plus-two-near-mis",
+      "text": "Fix: add about 8 loop prompts (rotation, graph and list phrasings, plus two near-misses that must stay `/deep:research`) to the command corpus and rerun the baseline. Separately, relabel loop to `command-bridge`, or document why `metadata` is right.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-13-fix-keep-the-tie-break-and-change-leads-to-say-loop-is-listed-first-or-add-one-s",
+      "text": "Fix: keep the tie-break and change \"leads\" to say loop is listed first, or add one sentence stating that a tie prefers the read-only modes.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-4-fix-move-the-loop-row-parse-shape-regex-quote-mask-one-row-rule-row-scoped-cap-a",
+      "text": "Fix: move the Loop row parse (shape regex, quote mask, one-row rule, row-scoped cap and exit) into `loop-patterns.cjs` as one exported function. `parseGoal` calls it, and the lint calls it whenever a `Loop:` Decisions row exists. The lint keeps its section-wide rule for prose review loops that have no Loop row.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-9-priority-p2-for-the-corpus-p3-for-the-relabel",
+      "text": "Priority: P2 for the corpus, P3 for the relabel.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-6-priority-p2",
+      "text": "Priority: P2.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-12-priority-p3",
+      "text": "Priority: P3.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-3-the-runner-masks-quoted-text-before-parsing-source-skilled-skills-system-deep-lo",
+      "text": "The runner masks quoted text before parsing [SOURCE: .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:105]. The lint does not.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-2-the-runner-refuses-a-second-loop-row-source-skilled-skills-system-deep-loop-deep",
+      "text": "The runner refuses a second Loop row [SOURCE: .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:101-103]. The lint reports one finding per loop line and never flags a duplicate [SOURCE: .skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:302-317].",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-2-1-the-shape-regex-differs-the-lint-uses-bloop-s-source-skilled-skills-sk-doc-sk-cr",
+      "text": "The shape regex differs. The lint uses `\\bLoop:\\s*` [SOURCE: .skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:68], the runner `\\bLoop\\s*:\\s*` [SOURCE: .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:106], and the shared module `\\bloop\\s*:\\s*` [SOURCE: .skilled/skills/system-deep-loop/deep-loop/scripts/loop-patterns.cjs:71]. So `Loop : graph` is a loop to the runner but not to the lint.",
+      "addedAtIteration": 2,
+      "sources": [
+        ".skilled/skills/system-deep-loop/{mode-registry.json, hub-router.json, SKILL.md, graph-metadata.json, command-metadata.json, leaf-manifest.json, description.json}",
+        ".skilled/skills/system-skilled-advisor/runtime/lib/command-attach.ts:41-45,157",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/skill_advisor.py:2955-2963,3551-3557",
+        ".skilled/skills/system-skilled-advisor/runtime/scripts/routing-accuracy/command-prompts.jsonl:114-116",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:21-24,62-72,246-317",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:94-122; loop-patterns.cjs:64-71,138",
+        "Runtime trees .claude, .codex, .opencode, .pi, .devin, .dsh, .vibe; both deep-loop guard plugins",
+        ".skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312"
+      ]
+    },
+    {
+      "id": "finding-3-6-benefit-avoids-double-applying-a-finished-change-cost-about-3-yaml-lines-risk-lo",
+      "text": "**Benefit:** avoids double-applying a finished change. **Cost:** about 3 YAML lines. **Risk:** low. A verify that passes before the work is done is already a contract defect [SOURCE: .skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:51]. **Priority:** P2.",
+      "addedAtIteration": 3,
+      "sources": [
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/loop.md:13-23",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:60-100",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:470-569, 740-966",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:49-51, 86-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:942-968",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-130"
+      ]
+    },
+    {
+      "id": "finding-3-2-benefit-closes-the-only-window-where-the-digest-guard-does-not-run-cost-about-4-",
+      "text": "**Benefit:** closes the only window where the digest guard does not run. **Cost:** about 4 YAML lines, 1 contract sentence, 1 test, no runner code. **Risk:** low. The row is labelled `rebind` although nothing was bound before. If that reads wrong, a `start` alias is a 3-line runner change. **Priority:** P1.",
+      "addedAtIteration": 3,
+      "sources": [
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/loop.md:13-23",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:60-100",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:470-569, 740-966",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:49-51, 86-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:942-968",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-130"
+      ]
+    },
+    {
+      "id": "finding-3-7-benefit-no-transcribed-exit-and-no-quoting-failure-cost-about-25-to-35-runner-li",
+      "text": "**Benefit:** no transcribed exit and no quoting failure. **Cost:** about 25 to 35 runner lines plus tests for timeout and cwd. **Risk:** medium, because the runner starts executing shell. **Priority:** P3. Promote when a recorded exit code is found to differ from the real one.",
+      "addedAtIteration": 3,
+      "sources": [
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/loop.md:13-23",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:60-100",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:470-569, 740-966",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:49-51, 86-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:942-968",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-130"
+      ]
+    },
+    {
+      "id": "finding-3-4-benefit-resume-becomes-one-command-and-an-interrupted-run-cannot-silently-re-app",
+      "text": "**Benefit:** resume becomes one command, and an interrupted run cannot silently re-approve a redrafted contract. **Cost:** about 6 YAML lines, 2 command lines, 1 presentation line. **Risk:** low. Resume must still refuse when `next` exits 1, which the existing `on_exit_1` already does. **Priority:** P1.",
+      "addedAtIteration": 3,
+      "sources": [
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/loop.md:13-23",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:60-100",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:470-569, 740-966",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:49-51, 86-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:942-968",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-130"
+      ]
+    },
+    {
+      "id": "finding-3-8-benefit-shorter-wall-clock-for-graphs-with-two-or-more-independent-readers-the-c",
+      "text": "**Benefit:** shorter wall-clock for graphs with two or more independent readers, the case the decision guide reserves graph for. **Cost:** 2 YAML lines. **Risk:** readers whose verify commands write shared temp paths could collide. The design question is 007's. **Priority:** P3.",
+      "addedAtIteration": 3,
+      "sources": [
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/loop.md:13-23",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:60-100",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:470-569, 740-966",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:49-51, 86-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:942-968",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-130"
+      ]
+    },
+    {
+      "id": "finding-3-1-fix-add-one-yaml-step-after-the-gate-confirm-and-after-step-check-contract-auto-",
+      "text": "**Fix:** add one YAML step after the gate (confirm) and after `step_check_contract` (auto) that runs `loop.cjs rebind --packet '{spec_folder}'`. `rebind` already writes the binding and both digests on an empty state file [SOURCE: .skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:145]. Add one contract sentence saying the first row is that pin, and one test.",
+      "addedAtIteration": 3,
+      "sources": [
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/loop.md:13-23",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:60-100",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:470-569, 740-966",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:49-51, 86-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:942-968",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-130"
+      ]
+    },
+    {
+      "id": "finding-3-3-fix-in-phase-prepare-when-loop-state-jsonl-exists-in-the-owning-folder-skip-draf",
+      "text": "**Fix:** in `phase_prepare`, when `loop-state.jsonl` exists in the owning folder, skip drafting and checking the contract, run `status`, show its round and open items, and enter `phase_loop` at `step_get_next`. In `loop.md`, accept `--spec-folder` with no situation as resume when that file exists.",
+      "addedAtIteration": 3,
+      "sources": [
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/loop.md:13-23",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:60-100",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:470-569, 740-966",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:49-51, 86-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:942-968",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-130"
+      ]
+    },
+    {
+      "id": "finding-3-9-fix-one-yaml-requirement-when-item-executor-names-a-cli-skill-load-its-skill-md-",
+      "text": "**Fix:** one YAML requirement: when `item.executor` names a `cli-*` skill, load its `SKILL.md` before dispatch and pass `item.evidence_bar` and the COUNTS and FIXED output lines the item must print. **Benefit:** a consistent dispatch across runtimes. **Cost:** 1 to 2 YAML lines. **Risk:** low. **Priority:** P3.",
+      "addedAtIteration": 3,
+      "sources": [
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/loop.md:13-23",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:60-100",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:470-569, 740-966",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:49-51, 86-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:942-968",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-130"
+      ]
+    },
+    {
+      "id": "finding-3-5-smaller-fix-now-yaml-only-on-resume-a2-before-dispatching-a-writer-run-its-verif",
+      "text": "**Smaller fix now (YAML only):** on resume (A2), before dispatching a writer, run its verify. If it exits 0, record it verified with no redispatch. Otherwise read the diff before dispatching. The step already requires running verify and reading the diff [SOURCE: .skilled/commands/deep/assets/deep-loop.yaml:52].",
+      "addedAtIteration": 3,
+      "sources": [
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/loop.md:13-23",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:60-100",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:470-569, 740-966",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:49-51, 86-159",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs:942-968",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:84-130"
+      ]
+    },
+    {
+      "id": "finding-4-2-benefit-a-blocked-operator-gets-the-correct-repair-and-rebind-stops-being-the-re",
+      "text": "**Benefit:** a blocked operator gets the correct repair, and `rebind` stops being the reflex that approves whatever is on disk. **Cost:** about 10 presentation lines, 1 contract sentence, 1 playbook turn, no runner code. **Risk:** low. **Priority:** P1.",
+      "addedAtIteration": 4,
+      "sources": [
+        ".skilled/commands/deep/loop.md:3-24",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:1-119",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:329-461, 670-710, 795-835",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:91, 117-139",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/resume-after-restart-conversation.md:1-120",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/auto-missing-situation-conversation.md:1-90",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/blocked-graph-conversation.md:25-40"
+      ]
+    },
+    {
+      "id": "finding-4-6-benefit-one-folder-question-instead-of-two-and-no-skip-answer-that-the-command-c",
+      "text": "**Benefit:** one folder question instead of two, and no skip answer that the command cannot honor. **Cost:** 2 lines. **Risk:** low. The double ask is inferred from the two documents. I did not run the spec-gate hook. **Priority:** P2.",
+      "addedAtIteration": 4,
+      "sources": [
+        ".skilled/commands/deep/loop.md:3-24",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:1-119",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:329-461, 670-710, 795-835",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:91, 117-139",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/resume-after-restart-conversation.md:1-120",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/auto-missing-situation-conversation.md:1-90",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/blocked-graph-conversation.md:25-40"
+      ]
+    },
+    {
+      "id": "finding-4-4-benefit-resume-is-visible-and-tested-as-designed-cost-about-2-command-lines-5-pr",
+      "text": "**Benefit:** resume is visible and tested as designed. **Cost:** about 2 command lines, 5 presentation lines and 1 playbook turn, on top of A2. **Risk:** low. **Priority:** P1, bundled with A2.",
+      "addedAtIteration": 4,
+      "sources": [
+        ".skilled/commands/deep/loop.md:3-24",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:1-119",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:329-461, 670-710, 795-835",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:91, 117-139",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/resume-after-restart-conversation.md:1-120",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/auto-missing-situation-conversation.md:1-90",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/blocked-graph-conversation.md:25-40"
+      ]
+    },
+    {
+      "id": "finding-4-7-fix-an-item-line-after-each-successful-record-id-area-status-exit-n-p0-n-p1-n-fi",
+      "text": "**Fix:** an item line after each successful `record`: `<id>[@<area>]: <status> exit=<n> p0=<n> p1=<n> fixed=<n>`, printed from the values just recorded. **Benefit:** the operator can follow and audit a long run as it goes. **Cost:** 3 presentation lines and 1 YAML pointer. **Risk:** low, since the values are already the recorded ones. **Priority:** P2.",
+      "addedAtIteration": 4,
+      "sources": [
+        ".skilled/commands/deep/loop.md:3-24",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:1-119",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:329-461, 670-710, 795-835",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:91, 117-139",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/resume-after-restart-conversation.md:1-120",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/auto-missing-situation-conversation.md:1-90",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/blocked-graph-conversation.md:25-40"
+      ]
+    },
+    {
+      "id": "finding-4-8-fix-bound-the-rerun-to-three-attempts-after-the-third-show-the-contract-refused-",
+      "text": "**Fix:** bound the rerun to three attempts. After the third, show the \"Contract refused\" display (U1) with the check's errors array and stop. **Benefit:** a bad situation fails fast and visibly instead of being silently redrafted. **Cost:** 1 YAML line. **Risk:** low. **Priority:** P2.",
+      "addedAtIteration": 4,
+      "sources": [
+        ".skilled/commands/deep/loop.md:3-24",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:1-119",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:329-461, 670-710, 795-835",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:91, 117-139",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/resume-after-restart-conversation.md:1-120",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/auto-missing-situation-conversation.md:1-90",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/blocked-graph-conversation.md:25-40"
+      ]
+    },
+    {
+      "id": "finding-4-9-fix-in-step-report-when-the-run-is-unattended-write-the-close-display-into-the-p",
+      "text": "**Fix:** in `step_report`, when the run is unattended, write the close display into the packet's continuity through `/speckit:save`, which the success next-step row already suggests [SOURCE: .skilled/commands/deep/assets/deep-loop-presentation.txt:115], for every stop instead of only `done`. **Benefit:** an operator reading an overnight run in the morning sees the stop and the exit taken. **Cost:** 1 to 2 YAML lines. **Risk:** low to medium, because it adds a spec-doc write to the close phase. **Priority:** P3.",
+      "addedAtIteration": 4,
+      "sources": [
+        ".skilled/commands/deep/loop.md:3-24",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:1-119",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:329-461, 670-710, 795-835",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:91, 117-139",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/resume-after-restart-conversation.md:1-120",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/auto-missing-situation-conversation.md:1-90",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/blocked-graph-conversation.md:25-40"
+      ]
+    },
+    {
+      "id": "finding-4-5-fix-one-router-sentence-the-consolidated-prompt-s-question-2-or-spec-folder-is-t",
+      "text": "**Fix:** one router sentence: the consolidated prompt's question 2, or `--spec-folder`, is the Gate 3 answer for this command, and a Skip answer still requires an owning folder because the loop files are the packet. Drop question 2 when Gate 3 already bound a folder.",
+      "addedAtIteration": 4,
+      "sources": [
+        ".skilled/commands/deep/loop.md:3-24",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:1-119",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:329-461, 670-710, 795-835",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:91, 117-139",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/resume-after-restart-conversation.md:1-120",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/auto-missing-situation-conversation.md:1-90",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/blocked-graph-conversation.md:25-40"
+      ]
+    },
+    {
+      "id": "finding-4-10-fix-one-sentence-fail-fast-applies-only-when-the-targeted-ask-gets-no-usable-rep",
+      "text": "**Fix:** one sentence: fail-fast applies only when the targeted ask gets no usable reply, or in a non-interactive dispatch. **Cost:** 1 line. **Risk:** none. **Priority:** P3.",
+      "addedAtIteration": 4,
+      "sources": [
+        ".skilled/commands/deep/loop.md:3-24",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:1-119",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:329-461, 670-710, 795-835",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:91, 117-139",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/resume-after-restart-conversation.md:1-120",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/auto-missing-situation-conversation.md:1-90",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/blocked-graph-conversation.md:25-40"
+      ]
+    },
+    {
+      "id": "finding-4-3-fix-ship-with-a2-add-the-resume-form-to-the-argument-hint-add-a-resumed-display-",
+      "text": "**Fix:** ship with A2. Add the resume form to the argument hint, add a \"Resumed\" display (round, items done and open items from `status`), and rewrite DLM-012's third turn to the resume form so the scenario tests the specified path.",
+      "addedAtIteration": 4,
+      "sources": [
+        ".skilled/commands/deep/loop.md:3-24",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:1-119",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:329-461, 670-710, 795-835",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:91, 117-139",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/resume-after-restart-conversation.md:1-120",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/auto-missing-situation-conversation.md:1-90",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/blocked-graph-conversation.md:25-40"
+      ]
+    },
+    {
+      "id": "finding-4-1-fix-split-the-failure-display-into-contract-refused-exit-1-repair-rebind-after-a",
+      "text": "**Fix:** split the Failure display into \"Contract refused\" (exit 1, repair `rebind` after approval) and \"Item failed\" (stop `blocked`, repair: fix the cause, rerun `<item.verify>`, record `verified` for `<item>`, then resume). Add one contract sentence that a later `verified` row for the failed item clears `blocked`, and one next-step row. Extend DLM-021 with a recovery turn.",
+      "addedAtIteration": 4,
+      "sources": [
+        ".skilled/commands/deep/loop.md:3-24",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-79",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:1-119",
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:329-461, 670-710, 795-835",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:91, 117-139",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/resume-after-restart-conversation.md:1-120",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/command-flow/auto-missing-situation-conversation.md:1-90",
+        ".skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/blocked-graph-conversation.md:25-40"
+      ]
+    },
+    {
+      "id": "finding-5-3-lock-the-reconciled-rule-with-a-test-that-records-failed-then-verified-for-the-s",
+      "text": "Lock the reconciled rule with a test that records `failed`, then `verified` for the same item, and reads `stop=continue`.",
+      "addedAtIteration": 5,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:670-700, 745-750, 786-920",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:117-146",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-56",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:24-29, 87-92",
+        ".skilled/commands/deep/loop.md:3, 13-16",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:309-313",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:100",
+        "research/iterations/iteration-001.md to iteration-004.md"
+      ]
+    },
+    {
+      "id": "finding-5-2-refuse-verified-for-an-item-that-is-neither-in-getreadyitems-nor-the-item-or-ite",
+      "text": "Refuse `verified` for an item that is neither in `getReadyItems` nor the item (or item-area) whose latest row is `failed` or `repaired`.",
+      "addedAtIteration": 5,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:670-700, 745-750, 786-920",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:117-146",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-56",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:24-29, 87-92",
+        ".skilled/commands/deep/loop.md:3, 13-16",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:309-313",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:100",
+        "research/iterations/iteration-001.md to iteration-004.md"
+      ]
+    },
+    {
+      "id": "finding-5-1-refuse-any-record-when-stop-is-done-capped-or-no-progress-this-is-the-cap-guaran",
+      "text": "Refuse any `record` when `stop` is `done`, `capped` or `no_progress`. This is the cap guarantee, and it does not touch the unblock path.",
+      "addedAtIteration": 5,
+      "sources": [
+        ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:670-700, 745-750, 786-920",
+        ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:117-146",
+        ".skilled/commands/deep/assets/deep-loop.yaml:5-56",
+        ".skilled/commands/deep/assets/deep-loop-presentation.txt:24-29, 87-92",
+        ".skilled/commands/deep/loop.md:3, 13-16",
+        ".skilled/skills/sk-doc/sk-create-goal/scripts/lint-goal-criteria.cjs:309-313",
+        "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:100",
+        "research/iterations/iteration-001.md to iteration-004.md"
+      ]
+    }
+  ],
+  "ruledOutDirections": [
+    {
+      "id": "ruled-out-3ebb472c011d",
+      "text": "`status` printing open items: already shipped by 009 [SOURCE: specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation/implementation-summary.md:67].",
+      "contentHash": "3ebb472c011d",
+      "addedAtIteration": 1
+    },
+    {
+      "id": "ruled-out-5ccd4a8afa86",
+      "text": "Re-recommending an optional cap for lists and graphs, a lock or lease, verify equality, or a sixth stop value: 007 decided each with evidence [SOURCE: specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:111-125], and this iteration found no new fact that reopens them.",
+      "contentHash": "5ccd4a8afa86",
+      "addedAtIteration": 1
+    },
+    {
+      "id": "ruled-out-5cc2573ae178",
+      "text": "Refusing a `failed` row recorded with exit 0: the YAML uses exactly that for a missing COUNTS line [SOURCE: .skilled/commands/deep/assets/deep-loop.yaml:62], so it is legitimate.",
+      "contentHash": "5cc2573ae178",
+      "addedAtIteration": 1
+    },
+    {
+      "id": "ruled-out-56b3c8a97386",
+      "text": "Leaf manifest drift. The loop leaf is the contract alone [SOURCE: .skilled/skills/system-deep-loop/leaf-manifest.json:4-8], which matches the packet SKILL.md rule to load it on every invocation [SOURCE: .skilled/skills/system-deep-loop/deep-loop/SKILL.md:35].",
+      "contentHash": "56b3c8a97386",
+      "addedAtIteration": 2
+    },
+    {
+      "id": "ruled-out-5a5fd9c12ae4",
+      "text": "Mirror drift for `/deep:loop`. All seven runtimes reach the canonical command. Claude symlinks the file [SOURCE: .claude/commands/deep/loop.md:1], OpenCode symlinks the whole `deep` directory, Codex, Pi, DSH and Vibe carry generated pointer prompts [SOURCE: .codex/prompts/deep-loop.md:1] [SOURCE: .pi/prompts/deep-loop.md:1] [SOURCE: .dsh/prompts/deep-loop.md:1] [SOURCE: .vibe/prompts/deep-loop.md:1], and Devin has no command tree and reaches skills through its `skills` symlink, the same as research and review. Loop has no agent, so no agent mirror is missing.",
+      "contentHash": "5a5fd9c12ae4",
+      "addedAtIteration": 2
+    },
+    {
+      "id": "ruled-out-9abd816955d4",
+      "text": "Mirror parity for `/deep:loop` is settled. Do not re-check it unless a mirror generator changes.",
+      "contentHash": "9abd816955d4",
+      "addedAtIteration": 2
+    },
+    {
+      "id": "ruled-out-b343fc54c3e4",
+      "text": "Spec-kit doc drift. `folder-structure.md` names the Loop row, the frontmatter requirement and the single writer [SOURCE: .skilled/skills/system-spec-kit/references/structure/folder-structure.md:306-312], matching the contract [SOURCE: .skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md:36].",
+      "contentHash": "b343fc54c3e4",
+      "addedAtIteration": 2
+    },
+    {
+      "id": "ruled-out-7e5c48856a48",
+      "text": "Tool surface drift. The registry's loop tool surface matches the command's `allowed-tools`, Task included [SOURCE: .skilled/skills/system-deep-loop/mode-registry.json:85-90] [SOURCE: .skilled/commands/deep/loop.md:4].",
+      "contentHash": "7e5c48856a48",
+      "addedAtIteration": 2
+    },
+    {
+      "id": "ruled-out-1ad7f230aa71",
+      "text": "A runner change for resume. The fold already resumes, so the gap is only in the command (A2).",
+      "contentHash": "1ad7f230aa71",
+      "addedAtIteration": 3
+    },
+    {
+      "id": "ruled-out-684f25006755",
+      "text": "A scratch reproduction of A1 was not run, because writes outside the research packet are barred. A1 rests on the code trace at `loop.cjs:852-859` and on the missing test case.",
+      "contentHash": "684f25006755",
+      "addedAtIteration": 3
+    },
+    {
+      "id": "ruled-out-23f84c1e19fe",
+      "text": "Having `loop.cjs` dispatch executors. The router forbids it [SOURCE: .skilled/commands/deep/loop.md:23], and A4 is limited to running the verify.",
+      "contentHash": "23f84c1e19fe",
+      "addedAtIteration": 3
+    },
+    {
+      "id": "ruled-out-670de8a5bfeb",
+      "text": "Re-proposing `next --claim`, a lease or a retry. 007 holds them adopt-later with named triggers [SOURCE: specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md:98-100], and no crash or double dispatch has been observed.",
+      "contentHash": "670de8a5bfeb",
+      "addedAtIteration": 3
+    },
+    {
+      "id": "ruled-out-e4c56c4e6117",
+      "text": "A `record` readiness guard to stop out-of-loop records. It would remove the only unblock path U1 relies on.",
+      "contentHash": "e4c56c4e6117",
+      "addedAtIteration": 4
+    },
+    {
+      "id": "ruled-out-9d85b5ab31ba",
+      "text": "A missing display for `capped` or `no_progress` without open findings. Both stops require an unclean completed round, so P0 plus P1 is above zero whenever either fires [SOURCE: .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs:684-694]. The three result displays cover every stop other than `continue`.",
+      "contentHash": "9d85b5ab31ba",
+      "addedAtIteration": 4
+    },
+    {
+      "id": "ruled-out-a685315d2ac9",
+      "text": "The spec-gate hook was not run, so U3's double ask rests on the two documents, not on an observed session.",
+      "contentHash": "a685315d2ac9",
+      "addedAtIteration": 4
+    },
+    {
+      "id": "ruled-out-3132db8d20c0",
+      "text": "Keeping F1 in its iteration 1 form. It blocks the U1 unblock path (N1).",
+      "contentHash": "3132db8d20c0",
+      "addedAtIteration": 5
+    },
+    {
+      "id": "ruled-out-35adfc458710",
+      "text": "Keeping iteration 4's blanket rejection of a readiness guard. The terminal-stop half of F1 never touches the unblock path (N1).",
+      "contentHash": "35adfc458710",
+      "addedAtIteration": 5
+    },
+    {
+      "id": "ruled-out-eb5cc97354a4",
+      "text": "No executed reproduction of F1 or A1, because writes outside the research packet are barred. Both stay code-traced, and bundles 1 and 3 each start with a failing test.",
+      "contentHash": "eb5cc97354a4",
+      "addedAtIteration": 5
+    },
+    {
+      "id": "ruled-out-f71d4377c6de",
+      "text": "Rating any item P0. No finding corrupts state or approves an unapproved contract without an executor or driver first acting outside the workflow.",
+      "contentHash": "f71d4377c6de",
+      "addedAtIteration": 5
+    }
+  ],
+  "rejectedPatterns": [],
+  "rejectedPatternIndex": {
+    "maxEntries": 100,
+    "fuzzyThreshold": 0.85,
+    "entries": []
+  },
+  "rejectedPatternWarnings": [],
+  "suppressedCandidates": [],
+  "minIdeaObservations": 2,
+  "observedIdeas": [],
+  "promotedIdeas": [],
+  "suppressedIdeas": [],
+  "blockedStopHistory": [],
+  "graphConvergenceScore": 0,
+  "graphDecision": null,
+  "graphBlockers": [],
+  "divergence": {
+    "started": [],
+    "completed": [],
+    "failed": [],
+    "overrides": [],
+    "saturatedDirections": [],
+    "remainingFrontier": [],
+    "currentFocus": "",
+    "activePivotId": null,
+    "activeSourceIteration": null
+  },
+  "metrics": {
+    "iterationsCompleted": 5,
+    "openQuestions": 0,
+    "resolvedQuestions": 5,
+    "carriedForwardOpenQuestions": 0,
+    "keyFindings": 50,
+    "sourceFindings": 50,
+    "rejectedPatterns": 0,
+    "suppressedCandidates": 0,
+    "observedIdeas": 0,
+    "promotedIdeas": 0,
+    "suppressedIdeas": 0,
+    "convergenceScore": 0.6,
+    "coverageBySources": {
+      "code": 39,
+      "other": 25
+    },
+    "completedPivots": 0,
+    "failedPivots": 0,
+    "pivotOverrides": 0
+  },
+  "corruptionWarnings": [],
+  "inboxPath": "/Users/michelkerkmeester/worktrees/public/673-dynamic-loop-mode/specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research/research/inbox.jsonl",
+  "inboxWarnings": [],
+  "status": "COMPLETE",
+  "advisoryEvents": [],
+  "strategyWarnings": []
+}

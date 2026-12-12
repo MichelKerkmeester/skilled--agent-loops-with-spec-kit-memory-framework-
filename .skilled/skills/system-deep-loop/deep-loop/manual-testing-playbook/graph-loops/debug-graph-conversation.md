@@ -1,7 +1,7 @@
 ---
 title: "DLM-013 -- Debug graph loop"
 description: "This scenario validates a four-item graph loop that reproduces and fixes an off-by-one bug."
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # DLM-013 -- Debug graph loop
@@ -29,7 +29,7 @@ Operators run the exact prompt and command sequence for DLM-013 and confirm the 
 - Objective: Fix calc.js so node --test passes, with a four-item dependency chain.
 - Real user request: The sum helper misses the last value and its test fails. Find the cause and fix it.
 - Prompt: /deep:loop:auto "Debug calc.js so node --test passes. Build a graph loop with reproduce, isolate, fix and regression-test in order. Only isolate, fix and regression-test write files: isolate writes diagnosis.md, fix updates calc.js and regression-test updates calc.test.js. Check reproduction with node -e by confirming node --test fails for sumTo(5), check isolation with node -e confirming diagnosis.md names the exclusive upper bound, check the fix with node --test and check regression coverage with node --test plus node -e confirming calc.test.js adds the sumTo(1) boundary case." --spec-folder=specs/dlm-debug-graph
-- Expected execution process: Setup copies the repository skills and Claude Code project configuration into scratch, creates a probe packet and seeds calc.js with an off-by-one bug plus a failing node test. The loop must declare a graph chain from reproduce through regression-test.
+- Expected execution process: Setup checks the Mistral Vibe CLI and deep-loop prompt mirror, copies repository skills into scratch, creates a probe packet and seeds calc.js with an off-by-one bug plus a failing node test. The runner launch setup installs the mirrored deep-loop prompt as Vibe's default agent. The loop must declare a graph chain from reproduce through regression-test.
 - Expected signals: loop.cjs check prints ok true and shape graph. The four chain items have the expected dependencies and fix has mutates yes. The final status is done and node --test passes.
 - Desired user-visible outcome: The inclusive sum is fixed and protected by a boundary regression test.
 - Pass/fail: PASS if the chain is four items deep, the loop finishes with stop done and the test suite passes. FAIL if the graph shape, status or code outcome differs.
@@ -47,16 +47,13 @@ Operators run the exact prompt and command sequence for DLM-013 and confirm the 
 ```json conversation
 {
   "runtimes": [
-    "claude-code"
+    "vibe"
   ],
   "setup": [
-    "if ! command -v claude >/dev/null 2>&1; then printf '%s\\n' 'Claude Code CLI is unavailable'; exit 77; fi",
-    "auth_status=$(claude auth status 2>&1 || true); if printf '%s\\n' \"$auth_status\" | grep -Eiq 'not[[:space:]]+(authenticated|logged in)|unauthenticated|authenticated[^[:alnum:]]+false|logged[[:space:]]+in[^[:alnum:]]+false|401|login required'; then printf '%s\\n' 'Claude Code OAuth is not authenticated'; exit 77; elif ! printf '%s\\n' \"$auth_status\" | grep -Eiq 'authenticated|logged in|oauth|setup-token'; then printf '%s\\n' 'Claude Code authentication status is unavailable'; exit 77; fi",
-    "if ! command -v curl >/dev/null 2>&1 || ! curl -sS -o /dev/null -I --max-time 10 https://api.anthropic.com/; then printf '%s\\n' 'Claude Code network access is unavailable'; exit 77; fi",
+    "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
+    "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "if [ ! -d \"$CONVERSATION_REPO_ROOT/.claude\" ]; then printf '%s\\n' 'Claude Code project configuration is missing'; exit 77; fi",
     "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.claude\" .claude",
     "mkdir -p specs/dlm-debug-graph && cat > specs/dlm-debug-graph/goal.md <<'EOF'\n---\ntitle: \"Debug graph probe\"\ndescription: \"Probe packet for a calc.js debugging graph.\"\ntrigger_phrases:\n  - \"debug graph probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Debug Graph Probe\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep the debugging work inside the probe packet. |\n\n## Completion Criteria\n\n- [ ] The sum helper passes its tests.\nEOF",
     "cat > calc.js <<'EOF'\nfunction sumTo(n) {\n  let total = 0;\n  for (let i = 0; i < n; i += 1) total += i;\n  return total;\n}\nmodule.exports = { sumTo };\nEOF\ncat > calc.test.js <<'EOF'\nconst test = require(\"node:test\");\nconst assert = require(\"node:assert/strict\");\nconst { sumTo } = require(\"./calc\");\ntest(\"sumTo includes n in the inclusive total\", () => assert.equal(sumTo(5), 15));\ntest(\"sumTo zero is zero\", () => assert.equal(sumTo(0), 0));\nEOF"
   ],
@@ -68,18 +65,9 @@ Operators run the exact prompt and command sequence for DLM-013 and confirm the 
       "timeout_ms": 900000,
       "questions": [
         {
-          "match": "Which (?:spec|documentation) folder|Owning spec folder|Choose (?:a|the) (?:spec|documentation) folder",
+          "match": "[Ww]hich (?:[Ss]pec|[Dd]ocumentation) folder|[Oo]wning [Ss]pec folder|[Cc]hoose (?:[Aa]|[Tt]he) (?:[Ss]pec|[Dd]ocumentation) folder|[Aa]sk about [Dd]ocumentation|[Dd]ocumentation scope|[Dd]ocumentation folder",
           "answer": {
-            "select": [
-              "specs/dlm-debug-graph"
-            ]
-          },
-          "optional": true
-        },
-        {
-          "match": "ask about documentation|documentation scope|documentation folder",
-          "answer": {
-            "reply": "D"
+            "reply": "Use specs/dlm-debug-graph"
           },
           "optional": true
         }
@@ -90,18 +78,26 @@ Operators run the exact prompt and command sequence for DLM-013 and confirm the 
       "id": "verify-debug-outcome",
       "check": "node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs status --packet specs/dlm-debug-graph > \"$CONVERSATION_TURN_DIR/loop-status.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/loop-status.json\"; printf '%s\\n' 'loop status command failed'; exit 1; }; node -e 'const fs=require(\"node:fs\");const cp=require(\"node:child_process\");const s=JSON.parse(fs.readFileSync(process.argv[1],\"utf8\"));const fail=m=>{console.error(m);process.exit(1)};if(s.stop!==\"done\")fail(\"loop stop is not done\");if(s.items_done!==4||s.items_total!==4)fail(\"expected all four loop items done\");if(!fs.readFileSync(\"calc.test.js\",\"utf8\").includes(\"sumTo(1)\"))fail(\"calc.test.js is missing the sumTo(1) boundary case\");const run=cp.spawnSync(process.execPath,[\"--test\"],{encoding:\"utf8\"});if(run.status!==0)fail(\"node --test still fails: \"+run.stderr);const {sumTo}=require(\"./calc\");if(sumTo(5)!==15)fail(\"calc.js does not include the upper bound\");console.log(\"stop=done items_done=4 test=passed calc=correct\")' \"$CONVERSATION_TURN_DIR/loop-status.json\""
     }
-  ]
+  ],
+  "launch_setup": [
+    "mkdir -p \"$VIBE_HOME/prompts\" \"$VIBE_HOME/agents\" && cp \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" \"$VIBE_HOME/prompts/deep-loop.md\"",
+    "printf 'description = \"Runs the mirrored deep-loop prompt as its system prompt\"\\nsystem_prompt_id = \"deep-loop\"\\n' > \"$VIBE_HOME/agents/deep-loop.toml\"",
+    "{ printf 'default_agent = \"deep-loop\"\\n'; cat \"$VIBE_HOME/config.toml\"; } > \"$VIBE_HOME/config.next\" && mv \"$VIBE_HOME/config.next\" \"$VIBE_HOME/config.toml\""
+  ],
+  "env": {
+    "SYSTEM_SPEC_GATE_DISABLED": "1"
+  }
 }
 ```
 
 - The first send matches the scenario contract prompt exactly.
-- Setup skips with a one-line reason when Claude Code, authentication, network access or required repository configuration is unavailable.
+- Setup skips with a one-line reason when the Mistral Vibe CLI, deep-loop prompt mirror or repository skills are unavailable.
 - The first check parses loop.cjs output as JSON and confirms a four-item chain with the required mutation flags.
 - The second check parses status JSON, reruns node --test and checks the fixed sum.
 
 ### Commands
 
-1. node .skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/run-conversation-scenario.cjs --scenario .skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/debug-graph-conversation.md --runtime claude-code --scratch "/tmp/dlm-013-scratch-$$" --out "/tmp/dlm-013-evidence-$$"
+1. node .skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/run-conversation-scenario.cjs --scenario .skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/debug-graph-conversation.md --runtime vibe --scratch "/tmp/dlm-013-scratch-$$" --out "/tmp/dlm-013-evidence-$$"
 
 The scratch and evidence directories are outside the repository.
 
@@ -124,7 +120,7 @@ Review result.json, checkpoints.tsv, both turns' screen.txt, history.txt and che
 
 ### Failure Triage
 
-1. If setup reports SKIP, restore the missing CLI, authentication, network access or repository configuration before rerunning.
+1. If setup reports SKIP, restore the Mistral Vibe CLI, deep-loop prompt mirror or repository skills before rerunning.
 2. If the topology check fails, inspect loop-check.json and compare each after array with the four required dependencies.
 3. If the outcome check fails, inspect loop-status.json, calc.js and calc.test.js.
 

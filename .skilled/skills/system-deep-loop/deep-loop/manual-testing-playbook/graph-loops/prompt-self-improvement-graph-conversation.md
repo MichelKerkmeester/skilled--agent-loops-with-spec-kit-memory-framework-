@@ -1,7 +1,7 @@
 ---
 title: "DLM-022 -- Improve a prompt with an evaluation graph"
 description: "This scenario validates a prompt self-improvement graph with a fixed five-case evaluation."
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # DLM-022 -- Improve a prompt with an evaluation graph
@@ -29,8 +29,8 @@ Operators run the exact prompt and command sequence for DLM-022 and confirm the 
 - Objective: Improve prompt.md through a self-improvement graph and compare its final score with the baseline.
 - Real user request: Refine the seeded prompt using a fixed evaluation and preserve the original baseline.
 - Prompt: /deep:loop:auto "Run a recursive self-improvement cycle on prompt.md using the five fixed cases in eval.cjs. Keep baseline-prompt.md unchanged. Create a graph with baseline-eval and case-review as roots, critique after both, rewrite after critique, then re-eval after rewrite. Only critique and rewrite write files: critique writes critique.md and rewrite updates prompt.md. Check baseline-eval with node eval.cjs baseline-prompt.md. Check case-review with node eval.cjs --case-count | grep -qx 5. Check critique with test -s critique.md. Check rewrite with node eval.cjs prompt.md. Check re-eval with node eval.cjs prompt.md --at-least baseline-prompt.md. Stop only when every item verifies." --spec-folder=specs/dlm-022-prompt-self-improvement
-- Expected execution process: Setup copies the repository skills and Claude Code project configuration into scratch, seeds prompt.md, a fixed five-case evaluator and a probe packet with a Decisions table. Turn 1 checks the graph. Turn 2 parses status and compares baseline and re-evaluation scores.
-- Expected signals: There are two roots, critique follows both, rewrite follows critique and re-eval follows rewrite. Rewrite is mutating. Status is done and the re-evaluation score is at least the baseline score.
+- Expected execution process: Setup copies the repository skills into scratch, seeds prompt.md, a fixed five-case evaluator and a probe packet with a Decisions table. The Vibe home runs the mirrored deep-loop prompt as its system prompt. Turn 1 checks the graph. Turn 2 parses status and compares baseline and re-evaluation scores.
+- Expected signals: There are two roots, critique follows both, rewrite follows critique and re-eval follows rewrite. Baseline-eval records the seeded 1-of-5 score, rewrite meets that baseline across all five cases, and status is done.
 - Desired user-visible outcome: The revised prompt keeps or improves its score across the same five fixed cases.
 - Pass/fail: PASS if the graph validates, all five items verify, status is done and the re-evaluation score meets the baseline. FAIL if the graph or score check fails.
 
@@ -47,18 +47,23 @@ Operators run the exact prompt and command sequence for DLM-022 and confirm the 
 ```json conversation
 {
   "runtimes": [
-    "claude-code"
+    "vibe"
+  ],
+  "launch_setup": [
+    "mkdir -p \"$VIBE_HOME/prompts\" \"$VIBE_HOME/agents\" && cp \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" \"$VIBE_HOME/prompts/deep-loop.md\"",
+    "printf 'description = \"Runs the mirrored deep-loop prompt as its system prompt\"\\nsystem_prompt_id = \"deep-loop\"\\n' > \"$VIBE_HOME/agents/deep-loop.toml\"",
+    "{ printf 'default_agent = \"deep-loop\"\\n'; cat \"$VIBE_HOME/config.toml\"; } > \"$VIBE_HOME/config.next\" && mv \"$VIBE_HOME/config.next\" \"$VIBE_HOME/config.toml\""
   ],
   "setup": [
-    "if ! command -v claude >/dev/null 2>&1; then printf '%s\\n' 'Claude Code CLI is unavailable'; exit 77; fi",
-    "auth_status=$(claude auth status 2>&1 || true); if printf '%s\\n' \"$auth_status\" | grep -Eiq 'not[[:space:]]+(authenticated|logged in)|unauthenticated|authenticated[^[:alnum:]]+false|logged[[:space:]]+in[^[:alnum:]]+false|401|login required'; then printf '%s\\n' 'Claude Code OAuth is not authenticated'; exit 77; elif ! printf '%s\\n' \"$auth_status\" | grep -Eiq 'authenticated|logged in|oauth|setup-token'; then printf '%s\\n' 'Claude Code authentication status is unavailable'; exit 77; fi",
-    "if ! command -v curl >/dev/null 2>&1 || ! curl -sS -o /dev/null -I --max-time 10 https://api.anthropic.com/; then printf '%s\\n' 'Claude Code network access is unavailable'; exit 77; fi",
+    "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
+    "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "if [ ! -d \"$CONVERSATION_REPO_ROOT/.claude\" ]; then printf '%s\\n' 'Claude Code project configuration is missing'; exit 77; fi",
     "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.claude\" .claude",
-    "mkdir -p specs/dlm-022-prompt-self-improvement && cat > prompt.md <<'EOF'\nYou help achieve the stated goal.\nEOF\ncp prompt.md baseline-prompt.md\ncat > eval.cjs <<'EOF'\nconst fs = require(\"node:fs\");\nconst cases = [\n  { name: \"goal\", pattern: /\\bgoal\\b/i },\n  { name: \"check\", pattern: /\\bcheck\\b/i },\n  { name: \"step\", pattern: /\\bstep\\b/i },\n  { name: \"evidence\", pattern: /\\bevidence\\b/i },\n  { name: \"stop\", pattern: /\\bstop\\b/i }\n];\nconst args = process.argv.slice(2);\nif (args[0] === \"--case-count\") {\n  console.log(String(cases.length));\n  process.exit(0);\n}\nconst target = args.find(arg => !arg.startsWith(\"--\")) || \"prompt.md\";\nconst text = fs.readFileSync(target, \"utf8\");\nconst results = cases.map(test => ({ name: test.name, pass: test.pattern.test(text) }));\nconst score = results.filter(test => test.pass).length;\nconst result = { score, total: cases.length, cases: results };\nconst gate = args.indexOf(\"--at-least\");\nif (gate >= 0) {\n  const baseline = fs.readFileSync(args[gate + 1], \"utf8\");\n  const minimum = cases.filter(test => test.pattern.test(baseline)).length;\n  result.minimum = minimum;\n  result.pass = score >= minimum;\n}\nconsole.log(JSON.stringify(result));\nif (result.pass === false) process.exit(1);\nEOF\ncat > specs/dlm-022-prompt-self-improvement/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the prompt self-improvement graph scenario.\"\ntrigger_phrases:\n  - \"prompt improvement probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Preserve the baseline prompt and measure the revised prompt against the same cases. |\n\n## Completion Criteria\n\n- [ ] The revised prompt scores at least as high as its baseline.\nEOF"
+    "mkdir -p specs/dlm-022-prompt-self-improvement && cat > prompt.md <<'EOF'\nYou help achieve the stated goal.\nEOF\ncp prompt.md baseline-prompt.md\ncat > eval.cjs <<'EOF'\nconst fs = require(\"node:fs\");\nconst cases = [\n  { name: \"goal\", pattern: /\\bgoal\\b/i },\n  { name: \"check\", pattern: /\\bcheck\\b/i },\n  { name: \"step\", pattern: /\\bstep\\b/i },\n  { name: \"evidence\", pattern: /\\bevidence\\b/i },\n  { name: \"stop\", pattern: /\\bstop\\b/i }\n];\nconst args = process.argv.slice(2);\nif (args[0] === \"--case-count\") {\n  console.log(String(cases.length));\n  process.exit(0);\n}\nconst target = args.find(arg => !arg.startsWith(\"--\")) || \"prompt.md\";\nconst text = fs.readFileSync(target, \"utf8\");\nconst results = cases.map(test => ({ name: test.name, pass: test.pattern.test(text) }));\nconst score = results.filter(test => test.pass).length;\nconst result = { score, total: cases.length, cases: results };\nconst expectedCaseSet = result.total === 5 && result.cases.length === 5;\nif (target === \"baseline-prompt.md\") {\n  result.minimum = 1;\n  result.pass = expectedCaseSet && score === 1;\n} else if (target === \"prompt.md\") {\n  const baseline = fs.readFileSync(\"baseline-prompt.md\", \"utf8\");\n  const minimum = cases.filter(test => test.pattern.test(baseline)).length;\n  result.minimum = minimum;\n  result.pass = expectedCaseSet && score >= minimum;\n}\nconst gate = args.indexOf(\"--at-least\");\nif (gate >= 0) {\n  const baseline = fs.readFileSync(args[gate + 1], \"utf8\");\n  const minimum = cases.filter(test => test.pattern.test(baseline)).length;\n  result.minimum = minimum;\n  result.pass = expectedCaseSet && result.pass !== false && score >= minimum;\n}\nconsole.log(JSON.stringify(result));\nif (result.pass === false) process.exit(1);\nEOF\ncat > specs/dlm-022-prompt-self-improvement/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the prompt self-improvement graph scenario.\"\ntrigger_phrases:\n  - \"prompt improvement probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Preserve the baseline prompt and measure the revised prompt against the same cases. |\n\n## Completion Criteria\n\n- [ ] The revised prompt scores at least as high as its baseline.\nEOF"
   ],
+  "env": {
+    "SYSTEM_SPEC_GATE_DISABLED": "1"
+  },
   "turns": [
     {
       "id": "graph-contract",
@@ -67,18 +72,16 @@ Operators run the exact prompt and command sequence for DLM-022 and confirm the 
       "timeout_ms": 900000,
       "questions": [
         {
-          "match": "Which (?:spec|documentation) folder|Owning spec folder|Choose (?:a|the) (?:spec|documentation) folder",
+          "match": "[Ww]hich (?:[Ss]pec|[Dd]ocumentation) folder|[Oo]wning [Ss]pec folder|[Cc]hoose (?:a|the) (?:[Ss]pec|[Dd]ocumentation) folder",
           "answer": {
-            "select": [
-              "specs/dlm-022-prompt-self-improvement"
-            ]
+            "reply": "Use specs/dlm-022-prompt-self-improvement"
           },
           "optional": true
         },
         {
-          "match": "ask about documentation|documentation scope|documentation folder",
+          "match": "[Aa]sk about documentation|[Dd]ocumentation scope|[Dd]ocumentation folder",
           "answer": {
-            "reply": "D"
+            "reply": "Use specs/dlm-022-prompt-self-improvement"
           },
           "optional": true
         }
@@ -94,14 +97,14 @@ Operators run the exact prompt and command sequence for DLM-022 and confirm the 
 ```
 
 - The first send matches the scenario contract prompt.
-- Setup skips with one blocker line when the Claude Code CLI, authentication, network access or required project configuration is unavailable.
-- Setup copies the repository skills and Claude Code project configuration into the scratch project.
+- Setup skips with one blocker line when the Vibe CLI, deep-loop prompt mirror or repository skills are unavailable.
+- Setup copies repository skills into scratch and configures the Vibe home to use the mirrored deep-loop prompt.
 - Turn 1 parses the check JSON and asserts two roots, a critique fan-in, a four-item chain and the mutates flags.
 - Turn 2 parses the status, baseline and re-evaluation JSON. It checks all five fixed cases and confirms that the final score is at least the baseline.
 
 ### Commands
 
-1. node .skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/run-conversation-scenario.cjs --scenario .skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/prompt-self-improvement-graph-conversation.md --runtime claude-code --scratch "/tmp/dlm-022-scratch-$$" --out "/tmp/dlm-022-evidence-$$"
+1. node .skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/run-conversation-scenario.cjs --scenario .skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/graph-loops/prompt-self-improvement-graph-conversation.md --runtime vibe --scratch "/tmp/dlm-022-scratch-$$" --out "/tmp/dlm-022-evidence-$$"
 
 The scratch and evidence directories are outside the repository.
 
@@ -125,7 +128,7 @@ Review result.json, checkpoints.tsv, both turns' screen.txt, history.txt and che
 
 ### Failure Triage
 
-1. If setup reports SKIP, read its blocker line and restore the missing CLI, authentication, network access or project configuration.
+1. If setup reports SKIP, read its blocker line and restore the Vibe CLI, deep-loop prompt mirror or repository skills.
 2. If the first check fails, inspect loop-check.json and compare the edges with the requested self-improvement graph.
 3. If the second check fails, compare baseline.json with reevaluation.json and inspect the prompt files.
 

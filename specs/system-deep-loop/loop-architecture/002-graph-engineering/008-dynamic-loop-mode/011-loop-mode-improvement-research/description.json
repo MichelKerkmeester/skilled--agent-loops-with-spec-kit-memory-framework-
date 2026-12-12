@@ -1,0 +1,22 @@
+{
+  "level": "1",
+  "specFolder": "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research",
+  "description": "Phase 11: loop-mode-improvement-research",
+  "keywords": [
+    "phase",
+    "loop-mode-improvement-research"
+  ],
+  "lastUpdated": "2026-12-12T13:49:49.895Z",
+  "specId": "011",
+  "folderSlug": "loop-mode-improvement-research",
+  "parentChain": [
+    "system-deep-loop",
+    "loop-architecture",
+    "002-graph-engineering",
+    "008-dynamic-loop-mode"
+  ],
+  "memorySequence": 1,
+  "memoryNameHistory": [
+    "12-12-26_14-49__deep-research-completed-after-5-iterations-on-cli.md"
+  ]
+}
