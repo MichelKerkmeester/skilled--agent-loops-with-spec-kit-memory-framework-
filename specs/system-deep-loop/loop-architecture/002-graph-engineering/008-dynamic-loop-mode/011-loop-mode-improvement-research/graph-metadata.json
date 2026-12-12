@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "packet_id": "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research",
+  "spec_folder": "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research",
+  "parent_id": "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode",
+  "children_ids": [],
+  "manual": {
+    "depends_on": [],
+    "supersedes": [],
+    "related_to": []
+  },
+  "derived": {
+    "trigger_phrases": [
+      "loop mode improvement research",
+      "phase 11 loop mode improvement research",
+      "deep loop improvement recommendations",
+      "loop mode improvement research plan",
+      "loop mode improvement research tasks",
+      "loop mode improvement research implementation summary"
+    ],
+    "key_topics": [
+      "loop",
+      "mode",
+      "improvement",
+      "research",
+      "phase",
+      "deep",
+      "recommendations",
+      "plan",
+      "tasks",
+      "implementation",
+      "summary",
+      "phases"
+    ],
+    "importance_tier": "normal",
+    "status": "complete",
+    "key_files": [
+      "spec.md",
+      "plan.md",
+      "tasks.md",
+      "implementation-summary.md",
+      "research/research.md",
+      "research/deep-research-state.jsonl",
+      "research/deep-research-config.json",
+      ".skilled/commands/deep/assets/deep-research.yaml",
+      "research/deep-research-strategy.md",
+      "research/iterations/iteration-001.md",
+      "research/resource-map.md",
+      "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research/research/research.md",
+      ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs",
+      ".skilled/commands/deep/loop.md"
+    ],
+    "entities": [
+      {
+        "name": "spec.md",
+        "kind": "doc",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "plan.md",
+        "kind": "doc",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "tasks.md",
+        "kind": "doc",
+        "path": "tasks.md",
+        "source": "derived"
+      },
+      {
+        "name": "implementation-summary.md",
+        "kind": "doc",
+        "path": "implementation-summary.md",
+        "source": "derived"
+      },
+      {
+        "name": "research.md",
+        "kind": "doc",
+        "path": "research/research.md",
+        "source": "derived"
+      },
+      {
+        "name": "deep-research-state.jsonl",
+        "kind": "file",
+        "path": "research/deep-research-state.jsonl",
+        "source": "derived"
+      },
+      {
+        "name": "deep-research-config.json",
+        "kind": "config",
+        "path": "research/deep-research-config.json",
+        "source": "derived"
+      },
+      {
+        "name": "deep-research.yaml",
+        "kind": "config",
+        "path": ".skilled/commands/deep/assets/deep-research.yaml",
+        "source": "derived"
+      },
+      {
+        "name": "deep-research-strategy.md",
+        "kind": "doc",
+        "path": "research/deep-research-strategy.md",
+        "source": "derived"
+      },
+      {
+        "name": "iteration-001.md",
+        "kind": "doc",
+        "path": "research/iterations/iteration-001.md",
+        "source": "derived"
+      },
+      {
+        "name": "loop.cjs",
+        "kind": "file",
+        "path": ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs",
+        "source": "derived"
+      },
+      {
+        "name": "loop.md",
+        "kind": "doc",
+        "path": ".skilled/commands/deep/loop.md",
+        "source": "derived"
+      },
+      {
+        "name": "Feature Specification",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Parent Spec",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Handoff Criteria",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Phase Context This",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Scope Boundary",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Problem Statement Phases",
+        "kind": "proper_noun",
+        "path": "spec.md",
+        "source": "derived"
+      },
+      {
+        "name": "Implementation Plan",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Technical Context",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Overview The",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Pattern Other",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Key Components",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      },
+      {
+        "name": "Data Flow Prompt",
+        "kind": "proper_noun",
+        "path": "plan.md",
+        "source": "derived"
+      }
+    ],
+    "causal_summary": "Phases 001 to 010 built, trialled, reviewed and polished `/deep:loop`, but each phase looked at one slice",
+    "created_at": "2026-12-12T13:25:45Z",
+    "last_save_at": "2026-12-12T14:47:12.475Z",
+    "save_lineage": "same_pass",
+    "last_accessed_at": null,
+    "source_docs": [
+      "spec.md",
+      "plan.md",
+      "tasks.md",
+      "implementation-summary.md",
+      "research/research.md"
+    ],
+    "source_fingerprint": "sha256:19fcfa88e5819c28a6280724b9c3edaf0dd3fe8ad9f594e062eb8bca93adef7c",
+    "source_fingerprint_docset": 3,
+    "source_doc_hashes": {
+      "spec.md": "d8e58e030a973909e5b287fa77eba1bbaa3595caad625a7d28a674611bf5e4e7",
+      "plan.md": "b238b0a3450e7a0ee8ff2c37a21c1bd6baea20bbef2f93359f0c4d02e407e805",
+      "tasks.md": "2ba653120838974aceb592b9b6add6bb6c7ad202e8a01dded8a951f48e03bc76",
+      "implementation-summary.md": "66ffc560cf4187ba8240d393eedfccfa399445ab5816fda3efe9dc1df90cc69d",
+      "research/research.md": "41d80fceb7d2affa0c6b388b4b9ec55d3299a99fd18991462bbd2908a784edb3"
+    },
+    "last_active_at": null
+  }
+}

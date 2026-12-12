@@ -13,7 +13,8 @@
     "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/007-graph-teachings-research",
     "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/008-teachings-build",
     "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/009-review-remediation",
-    "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/010-integration-polish"
+    "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/010-integration-polish",
+    "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research"
   ],
   "manual": {
     "depends_on": [],
@@ -47,7 +48,7 @@
       "directive"
     ],
     "importance_tier": "normal",
-    "status": "complete",
+    "status": "in_progress",
     "key_files": [
       "spec.md",
       "goal.md",
@@ -55,6 +56,7 @@
       "001-research/spec.md",
       ".skilled/commands/deep/assets/deep-research.yaml",
       "007-graph-teachings-research/implementation-summary.md",
+      "010-integration-polish/implementation-summary.md",
       "001-research/goal.md",
       "002-contract/goal.md",
       "003-runner/goal.md",
@@ -202,7 +204,7 @@
     ],
     "causal_summary": "`system-deep-loop` offers two fixed loop modes, `research` and `review`, each with a large pre-defined workflow (`.skilled/commands/deep/assets/deep-research.yaml` alone runs to 2,322 lines)",
     "created_at": "2026-12-10T17:26:48Z",
-    "last_save_at": "2026-12-11T18:02:35.245Z",
+    "last_save_at": "2026-12-12T13:50:29.246Z",
     "save_lineage": "same_pass",
     "last_accessed_at": null,
     "source_docs": [
@@ -210,13 +212,13 @@
       "goal.md",
       "decision-record.md"
     ],
-    "source_fingerprint": "sha256:0db0c35891b9f7eb514b3fac7e7b47a797b126de7f30d195b7ec6d7a8711bb68",
+    "source_fingerprint": "sha256:dff2458dd0f52a79869f24b824932b2465e3a1fbacefda6d5556cbcc1de1dfa6",
     "source_fingerprint_docset": 3,
     "source_doc_hashes": {
-      "spec.md": "c5724f102bd473b5bd4b611af7bf8067a82f3645c6d2de8ed29a5ed3a4a9c2fe",
+      "spec.md": "563ef572e035791d5b7a24a52d32e4a270539e7d444bd881456edbbc9ac8e719",
       "decision-record.md": "0b7126b68d30061bfc742e8a42e2e88ccf3652fa98697cdc543d10eb500026ad"
     },
-    "last_active_child_id": "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/010-integration-polish",
-    "last_active_at": "2026-12-11T18:02:35.245Z"
+    "last_active_child_id": "system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research",
+    "last_active_at": "2026-12-12T13:49:49.917Z"
   }
 }

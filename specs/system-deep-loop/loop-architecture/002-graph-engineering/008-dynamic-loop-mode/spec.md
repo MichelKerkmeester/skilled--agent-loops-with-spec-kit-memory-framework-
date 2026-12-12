@@ -100,6 +100,7 @@ Each child owns its file list. The research phase writes only inside `001-resear
 | 8 | 008-teachings-build/ | DeepSeek workers build the adopt-now items from the 007 research, unattended, each verified against the deep-loop gates | Complete |
 | 9 | 009-review-remediation/ | Close every finding three read-only checks raised against /deep:loop, so its runner, routing, mirrors and docs agree | Complete |
 | 10 | 010-integration-polish/ | Finish /deep:loop integration: command presentation and input gate, changelogs, loop.md frontmatter and the spec kit docs | Complete |
+| 11 | 011-loop-mode-improvement-research/ | Five-iteration deep research into the /deep:loop runner, integration, automation and UX, returning cited, prioritized improvements | Complete |
 
 ### Phase Transition Rules
 
@@ -121,6 +122,7 @@ Each child owns its file list. The research phase writes only inside `001-resear
 | 007-graph-teachings-research | 008-teachings-build | The Opus high final ranking marks each recommendation adopt-now, adopt-later or reject | `007-graph-teachings-research/implementation-summary.md` holds the final ranking |
 | 008-teachings-build | 009-review-remediation | [Criteria TBD] | [Verification TBD] |
 | 009-review-remediation | 010-integration-polish | [Criteria TBD] | [Verification TBD] |
+| 010-integration-polish | 011-loop-mode-improvement-research | /deep:loop is integrated and its review findings are closed | `010-integration-polish/implementation-summary.md` |
 <!-- /ANCHOR:phase-map -->
 
 ---

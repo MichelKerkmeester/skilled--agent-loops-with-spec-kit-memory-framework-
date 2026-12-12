@@ -6,7 +6,7 @@ trigger_phrases:
   - "list loop"
   - "rotation loop"
   - "graph loop"
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # Loop shapes
@@ -15,7 +15,7 @@ version: 1.0.0.0
 
 Matches the work table to a list, rotation or graph plan.
 
-The shape word in the goal row decides how the runner reads the table. A list runs each item once. A rotation repeats a set of items over declared areas until a round is clean or the cap is reached. A graph runs items under dependency edges. The table rules are the same for every shape, and each shape adds one structural requirement.
+The shape word in the goal row decides how the runner reads the table. Lists and graphs are one-pass shapes. `next` scans items in table order and considers an item ready when its `after` dependencies have verified records. If any ready item mutates, `next` returns only the first ready mutating item. Otherwise, it returns all ready items together in table order. Table order therefore determines selection order among ready items, but does not make a list run one item at a time. A rotation repeats a set of items over declared areas until a round is clean or the cap is reached. The table rules are the same for every shape, and each shape adds one structural requirement.
 
 ---
 
@@ -23,7 +23,7 @@ The shape word in the goal row decides how the runner reads the table. A list ru
 
 ### List
 
-A list shape runs each item once in table order, subject to any `after` edges. It must not contain a repeat line. The loop is done when every item has a verified record. A list is the smallest shape and fits work whose items are known up front.
+A list shape runs each item once and must not contain a repeat line. The loop is done when every item has a verified record. A list is the smallest shape and fits work whose items are known up front.
 
 ### Rotation
 
@@ -33,7 +33,7 @@ The rotation close uses the findings from the last completed round. A clean roun
 
 ### Graph
 
-A graph shape runs items under `after` edges and must not contain a repeat line. An item becomes ready only when every dependency has a verified record. The loop is done when every item is verified. A graph can also be written without edges when the order does not matter, which makes it behave like a set of independent items.
+A graph shape runs each item once and must not contain a repeat line. An item becomes ready only when every dependency has a verified record. With no edges, the items are independent and are offered under the same `next` rules as a list. The loop is done when every item is verified.
 
 ### Repeat Line
 

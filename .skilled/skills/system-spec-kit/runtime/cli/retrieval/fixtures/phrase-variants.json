@@ -1,5 +1,5 @@
 {
-  "manifestHash": "b300d9f0cd9407519e7586c6ba010515cdee862b446bc86489cd6df3b2279462",
+  "manifestHash": "6699ac9c1461d94e13fc06f6a86912cabfc853975089e4600cedd2118ab72196",
   "parserVersion": "1.0.0",
   "variants": {
     "0 05 ambiguity window": [
@@ -38591,6 +38591,9 @@
     "deep loop improvement findings": [
       "deep loop improvement findings"
     ],
+    "deep loop improvement recommendations": [
+      "deep loop improvement recommendations"
+    ],
     "deep loop improvement research": [
       "deep loop improvement research"
     ],
@@ -69807,6 +69810,18 @@
     "loop mode deep loop": [
       "Loop Mode (/deep:loop)"
     ],
+    "loop mode improvement research": [
+      "loop mode improvement research"
+    ],
+    "loop mode improvement research implementation summary": [
+      "loop mode improvement research implementation summary"
+    ],
+    "loop mode improvement research plan": [
+      "loop mode improvement research plan"
+    ],
+    "loop mode improvement research tasks": [
+      "loop mode improvement research tasks"
+    ],
     "loop progress": [
       "loop progress"
     ],
@@ -86687,6 +86702,9 @@
     ],
     "phase 11 level match operator record": [
       "phase 11 level match operator record"
+    ],
+    "phase 11 loop mode improvement research": [
+      "phase 11 loop mode improvement research"
     ],
     "phase 11 messaging channels": [
       "phase 11 messaging channels"

@@ -1,7 +1,7 @@
 ---
 title: "deep-loop: Manual Testing Playbook"
 description: "Operator-facing reference combining the manual testing directory with integrated review and orchestration guidance plus the per-scenario validation files for the deep-loop mode."
-version: 1.0.1.0
+version: 1.0.2.0
 ---
 
 # deep-loop: Manual Testing Playbook
@@ -400,7 +400,7 @@ Improve mini-skill/SKILL.md and raise the quality score computed by score.cjs.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Recursively improve mini-skill/SKILL.md using a graph loop with baseline, diagnose, edit, rebenchmark and compare in order. Only diagnose and edit write files: diagnose writes diagnosis.md and edit updates mini-skill/SKILL.md. Check baseline with node score.cjs baseline/SKILL.md, diagnosis with grep for the identified weakness in diagnosis.md, edit with node score.cjs mini-skill/SKILL.md, rebenchmark with node score.cjs mini-skill/SKILL.md and compare with node -e recomputing baseline and final scores from baseline/SKILL.md and mini-skill/SKILL.md." --spec-folder=specs/dlm-skill-graph`
+Prompt: `/deep:loop:auto "Recursively improve mini-skill/SKILL.md using a graph loop with baseline, diagnose, edit, rebenchmark and compare in order. Only diagnose and edit write files: diagnose writes diagnosis.md and edit updates mini-skill/SKILL.md. Check baseline with node score.cjs baseline/SKILL.md, diagnosis with grep for the identified weakness in diagnosis.md, edit with node score.cjs --min "$(( $(node score.cjs baseline/SKILL.md) + 1 ))" mini-skill/SKILL.md, rebenchmark with node score.cjs --min "$(( $(node score.cjs baseline/SKILL.md) + 1 ))" mini-skill/SKILL.md and compare with node -e recomputing baseline and final scores from baseline/SKILL.md and mini-skill/SKILL.md." --spec-folder=specs/dlm-skill-graph`
 
 Expected signals: loop.cjs check prints ok true and shape graph with baseline, diagnose, edit, rebenchmark and compare in sequence. The final status is done and the score from the edited skill exceeds the score from the saved copy.
 
@@ -415,7 +415,7 @@ Improve countPairs across two generations while preserving its result.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Improve countPairs across two generations. Build a graph loop with gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in that order. Only gen-1-edit, gen-1-measure and gen-2-edit write files: both edit items update feature.js and gen-1-measure writes gen-1.txt. Check gen-1-edit by proving node bench.cjs beats baseline.txt, check gen-1-measure by saving its work_units output to gen-1.txt, check gen-2-edit by proving bench.cjs beats gen-1.txt and check gen-2-measure by proving node bench.cjs beats the seeded baseline.txt while preserving the expected pair count." --spec-folder=specs/dlm-feature-graph`
+Prompt: `/deep:loop:auto "Improve countPairs across two generations. Build a graph loop with gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in that order. Only gen-1-edit, gen-1-measure and gen-2-edit write files: both edit items update feature.js and gen-1-measure writes gen-1.txt. Check gen-1-edit by proving node bench.cjs beats baseline.txt, check gen-1-measure by saving its work_units output to gen-1.txt, check gen-2-edit by requiring lower work_units than gen-1.txt unless gen-1.txt reports work_units 0, in which case allow a tie at 0, and check gen-2-measure by proving node bench.cjs beats the seeded baseline.txt while preserving the expected pair count." --spec-folder=specs/dlm-feature-graph`
 
 Expected signals: loop.cjs check prints ok true and shape graph. The chain contains at least two linked mutating items. The final status is done and gen-2 benchmark output has fewer work units than baseline.txt while retaining the expected pair count.
 
@@ -430,7 +430,7 @@ Build a small named greeting CLI and verify the graph dependencies.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Build a small CLI in src/cli.cjs that accepts --name NAME and prints Hello, NAME. Create a graph loop with spec-read as the root, implement and write-tests as sibling items after spec-read, then integrate after both. Only implement and write-tests write files. Check spec-read with test -s README.md. Check implement with node src/cli.cjs --name Ada | grep -Fxq 'Hello, Ada'. Check write-tests with node --test. Check integrate with node --test. Stop only when every item verifies." --spec-folder=specs/dlm-018-feature-build`
+Prompt: `/deep:loop:auto "Build a small CLI in src/cli.cjs that accepts --name NAME and prints Hello, NAME. Create a graph loop with spec-read as the root, implement and write-tests as sibling items after spec-read, then integrate after both. Only implement and write-tests write files. Check spec-read with test -s README.md. Check implement with node src/cli.cjs --name Ada | grep -Fxq 'Hello, Ada'. Check write-tests with test -s test/cli.test.cjs && grep -Eq '^[[:space:]]*test[[:space:]]*\(' test/cli.test.cjs && tap_output=$(node --test --test-reporter=tap) && echo \"$tap_output\" | grep -Eq \"^#[[:space:]]tests[[:space:]][1-9][0-9]*$\". Check integrate with the same test file, registered-test check and positive test-count command. Stop only when every item verifies." --spec-folder=specs/dlm-018-feature-build`
 
 Expected signals: The checked contract has one root, two sibling mutating items after it and one integration item after both. The loop stops done with all four items verified. Graph rows use round 1, so the state log must keep each dependency before its dependent and record the two mutating items in table order.
 

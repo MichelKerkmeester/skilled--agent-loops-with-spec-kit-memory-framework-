@@ -207,7 +207,7 @@
     ],
     "causal_summary": "`/deep:loop` routes and runs, but three standards still fail on it",
     "created_at": "2026-12-11T15:00:52Z",
-    "last_save_at": "2026-12-12T11:18:34.117Z",
+    "last_save_at": "2026-12-12T13:17:14.049Z",
     "save_lineage": "same_pass",
     "last_accessed_at": null,
     "source_docs": [
@@ -219,14 +219,14 @@
       "decision-record.md",
       "implementation-summary.md"
     ],
-    "source_fingerprint": "sha256:00ef6c567e54ee0c61687fa779c8240feb2b8e11f2d059bfab307bee9ee5da0b",
+    "source_fingerprint": "sha256:a6ca6147529bac0e43190f1406c92d0c1559bb1a008ddc560aef33ff8fdf8bc6",
     "source_fingerprint_docset": 3,
     "source_doc_hashes": {
       "spec.md": "edd4e9aff6071e380e860f57cf748480b9fb65771796a19a410611b63de56e22",
       "plan.md": "60281ea86a36dcebbb584aae24cf610bdc5756a3ba88a9328e54d056a8a8df81",
       "tasks.md": "9fb748e2843470b2aecd640694ee12619eb4bd175b788df4f033223e11296ac6",
       "decision-record.md": "5e4b146f956fb195a3d341e2a5f122c4a01c020610c90c3468dc7ad4aaf82420",
-      "implementation-summary.md": "78a4f04a97e0d8516a5325be911939c6de3106f79c635135ae0cec91bec2d87d"
+      "implementation-summary.md": "129666c47f52e5f970bc6f9f2e76ebedabf54877fba4fca8775c4e7e73470b88"
     },
     "last_active_at": null
   }
