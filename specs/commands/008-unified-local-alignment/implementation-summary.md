@@ -108,6 +108,7 @@ The baseline of the existing alignment suites came first: 110 tests, 107 passing
 | `generate-command-routers.cjs --check` | routers=43 clean=43, no drift |
 | Fresh Opus review, read-only | Six findings, all reproduced and fixed: a custom `--config` preset was rejected (P1), and five P2 edge cases: Object prototype words, empty flag values, a suffix on `--flag=value`, a missing `scope.json` crashing `topics-for-scope`, and arguments glued into one word. The resolver now also reports `scope_source`. Resolver tests 15 of 15 |
 | Review rounds 2 to 5, each a fresh read-only Opus reviewer | Round 2: 1 P1, 3 P2. Round 3: 3 P2. Round 4: 6 P2. Round 5: 1 P2. All fixed, each with a regression test: a change-only flag now picks the change scope over a topic name, `--with-topics` refuses a custom `--config`, the combined status covers FAIL, CANCELLED and a declined chain, glued arguments and `--no-value-flag=value` are rejected, malformed JSON exits 2, and `/local-doc-alignment` with no topic keeps `ERROR="no topic"`. Resolver tests 21 of 21 |
+| Review rounds 6 to 8 | Round 6: 3 P2 (spaced non-path values, hint pointers, the `overlays` target note). Round 7: 1 P2 (a single-dash word such as `-h` became the target). Round 8: NO FINDINGS. Resolver tests 23 of 23 |
 <!-- /ANCHOR:verification -->
 
 ---
