@@ -1,0 +1,92 @@
+---
+title: "Acceptance Criteria: Spec-gate ask reduction"
+description: "The criteria this packet must satisfy before it may be closed, each one met, waived by a decision record, or superseded by one."
+trigger_phrases:
+  - "spec gate ask reduction acceptance criteria"
+importance_tier: "important"
+contextType: "implementation"
+_memory:
+  continuity:
+    packet_pointer: "hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction"
+    last_updated_at: "2026-12-12T07:52:56Z"
+    last_updated_by: "scaffold"
+    recent_action: "Authored the acceptance criteria for this packet"
+    next_safe_action: "Meet, waive or supersede the open criteria"
+    blockers: []
+    key_files: []
+    session_dedup:
+      fingerprint: "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+      session_id: "scaffold-002-spec-gate-ask-reduction"
+      parent_session_id: null
+    completion_pct: 0
+    open_questions: []
+    answered_questions: []
+---
+<!-- SPECKIT_TEMPLATE_SOURCE: acceptance-criteria | v2.4 -->
+# Acceptance Criteria: Spec-gate ask reduction
+
+<!-- HVR_REFERENCE: .skilled/skills/sk-doc/sk-create-with-human-voice/references/hvr-rules.md -->
+
+> This document decides whether the packet may close. A packet is closeable when
+> every row below is `Met`, `Waived` or `Superseded`. A `Waived` or `Superseded`
+> row MUST name an ADR that exists in `decision-record.md`.
+
+---
+
+<!-- ANCHOR:metadata -->
+## 1. METADATA
+<!-- FILL: Fill the packet id, the level, the status and the date. GOOD: `004-rotate-logs-keep`. Level 1. Draft. 2026-10-24. WEAK: Packet TBD. -->
+
+**Packet:** 002-spec-gate-ask-reduction
+**Level:** 3
+**Status:** Complete
+**Date:** 2026-12-12
+<!-- /ANCHOR:metadata -->
+
+---
+
+<!-- ANCHOR:criteria -->
+## 2. CRITERIA
+<!-- FILL: Write one row per requirement. The Then clause names a command. GOOD: AC-001: When `--keep 3` runs, Then `ls logs/archive | wc -l` prints 3. WEAK: The feature works. When a row repeats a review until no P0 or P1 is left, name a round cap and the exit for a round that makes no progress in the same row. GOOD: review again after each fix, at most 3 rounds, and a round whose P1 count does not fall stops with its findings kept as follow-ups. WEAK: review again until a round reports 0 active P1. -->
+
+One row per criterion. `AC-ID` is stable once written: supersede a criterion, never renumber it. A new row takes the highest AC-ID plus one.
+
+| AC-ID | REQ | Given / When / Then | Verification | Status | Waiver |
+|-------|-----|---------------------|--------------|--------|--------|
+| AC-001 | REQ-001 | Given the edited AGENTS.md, When the Gate 3 section is read and `/doctor:agents-md` check runs, Then the section tells the model to ask only on a spec-gate notice or denied write, with a once-before-first-write fallback where no hook is live, still names `gate-3-classifier.ts`, `classifyPrompt` and `AI_SESSION_CHILD=1`, and the check passes | AGENTS.md Gate 3 read: asks only on a `SPEC FOLDER QUESTION` notice or denied write, no-hook fallback, names `gate-3-classifier.ts`, `classifyPrompt` and `AI_SESSION_CHILD=1`; `agents-md-check.cjs` STATUS=OK rows=12 findings=0 | Met | - |
+| AC-002 | REQ-002 | Given a linked worktree where session A bound a spec folder, When session B opens the gate and makes its first non-exempt write, Then `evaluateMutation` returns a one-time `SPEC GATE: bound` notice naming the packet instead of the question, later writes are a silent allow, and the same scenario in a non-linked checkout returns today's advise notice | tests `linked worktree binding satisfies later sessions and survives state sweeps` and `primary checkout keeps the existing question and never writes a worktree binding` pass, scratch/final-suite.txt 208/0 | Met | - |
+| AC-003 | REQ-003 | Given an open undelivered gate and exactly one changed packet folder, When the first non-exempt mutation is evaluated, Then it returns advise with an announcement naming that packet and the gate state reads satisfied, while zero or two candidates return today's question | tests `one uncommitted changed packet auto-binds and announces once`, `two changed packets keep the spec-folder question` and `zero changed packets keep the spec-folder question` pass | Met | - |
+| AC-004 | REQ-004 | Given an open gate, When an edit of 10 or fewer changed lines targets one existing file, Then the decision is allow, a `trivial-skip` row is logged and no delivery marker is written, and a second file, a new file or an 11th cumulative line returns today's notice | tests `trivial skip allows one small edit, logs it and leaves delivery untouched`, `trivial skip is limited to one resolved target file`, `trivial skip requires the target file to exist` and `trivial skip total over the limit returns the existing notice` pass | Met | - |
+| AC-005 | REQ-005 | Given the finished change, When every spec-gate suite under `runtime/tests/hooks/` and the DSH adapter suite run, Then all pass, with any updated pre-existing case named in implementation-summary.md | node suites 208/0 exit 0 (scratch/final-suite.txt), OpenCode+Vibe+menu 33/0, Pi+path-parity vitest 161/0; the updated Codex `apply_patch` fixture is named in implementation-summary.md | Met | - |
+| AC-006 | REQ-006 | Given a detected or worktree binding, When a user turn names a different spec path or answers skip, Then the session rebinds or records a skip, and a path also overwrites the worktree binding | tests `worktree path answers rebind while skip leaves the shared binding unchanged` and `a detected binding can be rebound to a different valid spec folder` pass | Met | - |
+| AC-007 | REQ-007 | Given `SYSTEM_SPEC_GATE_TRIVIAL_MAX_LINES=0`, When a one-line edit hits an open gate, Then today's notice returns, and the spec-gate README documents the switch, the worktree binding and detection | test `trivial line limit zero disables the skip and non-integers use the default` passes; `rg` finds the switch, worktree binding and detection in the spec-gate README | Met | - |
+| AC-008 | REQ-008 | Given the edited system-spec-kit SKILL.md, When its ALWAYS 4 and NEVER 7 rules are read, Then they defer asking to the spec-gate hook instead of asking on every file modification | `rg -n` shows SKILL.md ALWAYS 4 asks when the hook raises the question and NEVER 7 forbids asking on turns the hook left quiet | Met | - |
+
+### Status values
+
+| Value | Meaning |
+|-------|---------|
+| `Met` | Verified. The Verification cell names evidence that was actually observed. |
+| `Unmet` | Not yet satisfied. Blocks closure. |
+| `Waived` | Deliberately not pursued. Requires an ADR in the Waiver cell. |
+| `Superseded` | Replaced by a different criterion or decision. Requires an ADR in the Waiver cell. |
+
+### Waiver cell
+
+Write `-` when the row is `Met` or `Unmet`. Write `ADR-NNN` when the row is
+`Waived` or `Superseded`, naming a decision record that exists in
+`decision-record.md`. A waiver naming an ADR that is not there fails validation:
+the point of a waiver is that someone recorded the reasoning, so an unbacked
+waiver is treated as an unmet criterion rather than as a pass.
+<!-- /ANCHOR:criteria -->
+
+---
+
+<!-- ANCHOR:closure -->
+## 3. CLOSURE STATEMENT
+<!-- FILL: Write Yes or No and one sentence. Name a criterion by its id only when it blocks closure. Never write a count of criteria or an id range, because every added row makes it wrong. GOOD: No. AC-002 is unmet. WEAK: All eight criteria AC-001 to AC-008 are met. -->
+
+**Closeable:** Yes
+
+Every criterion is met with observed evidence.
+<!-- /ANCHOR:closure -->

@@ -175,6 +175,7 @@ async function MkSpecGatePlugin(ctx) {
   const projectDir = ctx?.directory || process.cwd();
   const { stateDir } = guardCore.resolveGuardPaths(projectDir);
   const runtimeState = { lastGateSweepAtMs: 0 };
+  const pendingBoundNotices = new Map();
 
   function disabled() {
     return !isHookEnabled('spec-gate');
@@ -270,6 +271,7 @@ async function MkSpecGatePlugin(ctx) {
         const result = guardCore.evaluateMutation({
           tool,
           filePath,
+          toolInput: args,
           sessionID,
           projectDir,
           env: process.env,
@@ -292,9 +294,26 @@ async function MkSpecGatePlugin(ctx) {
         if (result.decision === 'deny') {
           throw new Error(`system-spec-gate: ${result.detail}`);
         }
+        if (result.autoBound && result.detail) pendingBoundNotices.set(sessionID, result.detail);
       } catch (err) {
         if (err instanceof Error && err.message.startsWith('system-spec-gate:')) throw err;
         // Fail open on any unexpected internal error -- never block unrelated tool calls.
+      }
+    },
+
+    // A detected packet binds without asking, and this surface cannot speak
+    // before a call, so the announcement is appended to the output of the call
+    // that bound it; the model reads it there and can correct the binding.
+    async 'tool.execute.after'(input, output) {
+      try {
+        const sessionID = sessionIdFrom(input);
+        const detail = pendingBoundNotices.get(sessionID);
+        if (!detail || !output || typeof output !== 'object') return;
+        pendingBoundNotices.delete(sessionID);
+        const text = typeof output.output === 'string' ? output.output : '';
+        output.output = `${text}${text ? '\n' : ''}${detail}`;
+      } catch (_) {
+        // Fail open: a missed announcement must never break the tool result.
       }
     },
   };

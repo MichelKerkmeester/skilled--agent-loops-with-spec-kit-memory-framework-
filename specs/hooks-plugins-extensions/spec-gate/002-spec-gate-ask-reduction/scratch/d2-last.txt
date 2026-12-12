@@ -1,0 +1,24 @@
+Implemented the requested detection, binding and one-time notices in the two scoped files. The final suite passed **191 tests**, up from 183 at baseline. `node --check` passed, the author quality gate found no blockers and alignment drift passed with zero findings.
+
+Strict validation returned `RESULT: FAILED` with exit 2. It found a stale source fingerprint in `graph-metadata.json` and drifted metadata in `description.json`. It also warned about six placeholders in the Draft implementation summary. Those packet documents are outside your two-file scope, so packet-level closure remains blocked.
+
+The packet’s AC-002 still expects a silent allow on the first linked-worktree write, while your task requires a one-time notice. I followed your task and left the acceptance text unchanged.
+
+The requested command’s last 10 lines:
+
+```text
+✔ a missing/blank path resolves to an exempt allow, not a deny (731.601083ms)
+✔ a truthy non-string in an earlier field does not mask a valid string in a later field (276.344875ms)
+ℹ tests 191
+ℹ suites 0
+ℹ pass 191
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 21990.477833
+```
+
+Operator action: none for this code scope. Packet closure requires a separate documentation repair.
+
+FILES CHANGED: [.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs](/Users/michelkerkmeester/worktrees/public/678-spec-gate-ask-reduction/.skilled/skills/system-spec-kit/runtime/hooks/lib/spec-gate/spec-gate-core.mjs), [.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs](/Users/michelkerkmeester/worktrees/public/678-spec-gate-ask-reduction/.skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs), TESTS: 191/0, EXIT: 0.

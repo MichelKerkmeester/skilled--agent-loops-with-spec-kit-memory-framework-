@@ -484,3 +484,40 @@ test('WS4: AI_SESSION_CHILD=1 never opens, advises, logs, or denies through the 
     fs.rmSync(projectDir, { recursive: true, force: true });
   }
 });
+
+test('a detected packet binding is announced on the output of the call that bound it', async () => {
+  const { default: MkSpecGatePlugin } = await loadPlugin();
+  const core = await loadCore();
+  const { execFileSync } = require('node:child_process');
+  const projectDir = makeProjectDir();
+  try {
+    await withEnv('SYSTEM_SPEC_GATE_ENFORCE', undefined, () => withEnv('AI_SESSION_CHILD', undefined, async () => {
+      const git = (args) => execFileSync('git', args, { cwd: projectDir, stdio: 'ignore' });
+      git(['init', '-q', '-b', 'main']);
+      fs.mkdirSync(path.join(projectDir, 'src'), { recursive: true });
+      fs.writeFileSync(path.join(projectDir, 'src', 'login.ts'), '// placeholder\n');
+      git(['add', '-f', '--', '.']);
+      git(['-c', 'user.name=Spec Gate Tests', '-c', 'user.email=spec-gate-tests@example.invalid',
+        '-c', 'commit.gpgsign=false', 'commit', '-qm', 'init']);
+      const packet = path.join(projectDir, 'specs', '001-only');
+      fs.mkdirSync(packet, { recursive: true });
+      fs.writeFileSync(path.join(packet, 'spec.md'), '# Test Spec\n\n| **Status** | Active |\n');
+      fs.writeFileSync(path.join(packet, 'description.json'), '{}\n');
+      fs.writeFileSync(path.join(packet, 'graph-metadata.json'), '{}\n');
+      git(['add', '-f', '--', 'specs']);
+
+      const sessionID = 'bound-notice-session';
+      core.classifyIntent({ prompt: 'implement the export pipeline', sessionID, projectDir });
+      const hooks = await MkSpecGatePlugin.factory({ directory: projectDir });
+      await hooks['tool.execute.before']({ tool: 'write', sessionID }, { args: { filePath: 'src/login.ts' } });
+      const output = { output: 'File written.' };
+      await hooks['tool.execute.after']({ tool: 'write', sessionID }, output);
+      assert.match(output.output, /^File written\.\nSPEC GATE: bound this session to specs\/001-only/);
+      const later = { output: 'File written.' };
+      await hooks['tool.execute.after']({ tool: 'write', sessionID }, later);
+      assert.equal(later.output, 'File written.');
+    }));
+  } finally {
+    fs.rmSync(projectDir, { recursive: true, force: true });
+  }
+});

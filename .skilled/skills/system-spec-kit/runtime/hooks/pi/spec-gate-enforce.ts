@@ -102,6 +102,7 @@ export default function specGateEnforce(pi: ExtensionAPI): void {
       const result = guard.runEnforceGate({
         tool: event.toolName,
         filePath: projectFilePath(event.input),
+        toolInput: event.input,
         sessionID,
         projectDir: ctx.cwd,
         env: process.env,
@@ -125,6 +126,14 @@ export default function specGateEnforce(pi: ExtensionAPI): void {
 
       if (result.decision === "deny") {
         return { block: true, reason: result.detail || "Mutation blocked by the spec gate." };
+      }
+      if (result.autoBound && result.detail) {
+        // A detected packet binds without asking, so the model is told which
+        // packet it is recording to and can correct the binding.
+        pi.sendMessage(
+          { customType: "spec-gate-bound", content: result.detail, display: true },
+          { deliverAs: "steer" },
+        );
       }
     } catch {
       // Fail open because a guard bug must never block correctly-scoped work.

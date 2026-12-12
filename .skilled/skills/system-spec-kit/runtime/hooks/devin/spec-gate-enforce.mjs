@@ -31,7 +31,7 @@ async function main() {
   if (sessionID.trim().length === 0) return approve();
   const projectDir = (typeof payload?.cwd === 'string' && payload.cwd.trim()) ? payload.cwd : (process.env.DEVIN_PROJECT_DIR || process.cwd());
   const filePath = filePathFrom(payload?.tool_input, projectDir);
-  const result = guardCore.runEnforceGate({ tool, filePath, sessionID, projectDir, env: process.env, runtimeKey: 'devin' });
+  const result = guardCore.runEnforceGate({ tool, filePath, toolInput: payload?.tool_input, sessionID, projectDir, env: process.env, runtimeKey: 'devin' });
   if (result.decision === 'deny') {
     process.stdout.write(JSON.stringify({
       hookSpecificOutput: {

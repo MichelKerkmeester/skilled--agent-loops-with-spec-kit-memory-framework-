@@ -31,7 +31,7 @@ async function main() {
   const sessionID = payload?.session_id;
   const projectDir = (typeof payload?.workspace_roots?.[0] === 'string' && payload.workspace_roots[0].trim()) ? payload.workspace_roots[0] : process.cwd();
   const filePath = filePathFrom(payload?.tool_input, projectDir);
-  const result = guardCore.runEnforceGate({ tool, filePath, sessionID, projectDir, env: process.env, runtimeKey: 'cursor' });
+  const result = guardCore.runEnforceGate({ tool, filePath, toolInput: payload?.tool_input, sessionID, projectDir, env: process.env, runtimeKey: 'cursor' });
   if (result.decision === 'deny') {
     process.stdout.write(JSON.stringify({
       permission: 'deny',

@@ -1,0 +1,45 @@
+{
+  "level": "3",
+  "specFolder": "hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction",
+  "description": "Reduce how often AI sessions ask the Gate 3 spec-folder question: the spec-gate hook becomes the only asker, answers bind per linked worktree, a detec",
+  "keywords": [
+    "reduce",
+    "often",
+    "sessions",
+    "ask",
+    "gate",
+    "spec-folder",
+    "question",
+    "spec-gate",
+    "hook",
+    "becomes",
+    "only",
+    "asker",
+    "answers",
+    "bind",
+    "per",
+    "linked",
+    "worktree",
+    "detected",
+    "packet",
+    "auto-bound",
+    "announced",
+    "one-file",
+    "edit",
+    "lines",
+    "fewer",
+    "logged",
+    "skip"
+  ],
+  "lastUpdated": "2026-12-12T11:57:40.574Z",
+  "specId": "002",
+  "folderSlug": "spec-gate-ask-reduction",
+  "parentChain": [
+    "hooks-plugins-extensions",
+    "spec-gate"
+  ],
+  "memorySequence": 1,
+  "memoryNameHistory": [
+    "12-12-26_12-57__all-four-gate-3-ask-reduction-behaviors-built-and.md"
+  ]
+}

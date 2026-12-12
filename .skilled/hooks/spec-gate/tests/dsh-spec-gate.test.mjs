@@ -153,3 +153,23 @@ test('spec enforcement records the notice it delivers through ask, and only then
   assert.equal(passed.kind, 'allow');
   assert.equal(observed, 1);
 });
+
+test('spec enforcement announces a detected binding on the result of the call that bound it', async () => {
+  const detail = 'SPEC GATE: bound this session to specs/001-a';
+  const { ctx, handlers } = adapterHarness();
+  registerSpecGateEnforce(ctx, {
+    core: {
+      resolveSessionKey: specGateCore.resolveSessionKey,
+      runEnforceGate() { return { decision: 'advise', detail, autoBound: true, gateOpenUndelivered: false }; },
+    },
+    createNotice: async (text) => ({ role: 'user', content: [{ type: 'text', text }] }),
+  });
+  const call = { name: 'edit', arguments: { path: 'notes.txt' }, agent: { session: { id: 'enforce-bound' } } };
+  const passed = await handlers.get('tools/pre-execute')(call, allow);
+  assert.equal(passed.kind, 'allow');
+  const after = await handlers.get('tools/post-execute')(call, { content: 'ok' }, async () => ({ kind: 'result' }));
+  assert.equal(after.additionalContexts.length, 1);
+  assert.equal(after.additionalContexts[0].content[0].text, detail);
+  const later = await handlers.get('tools/post-execute')(call, { content: 'ok' }, async () => ({ kind: 'result' }));
+  assert.equal(later.additionalContexts, undefined);
+});

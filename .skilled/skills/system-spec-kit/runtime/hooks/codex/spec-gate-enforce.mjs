@@ -46,7 +46,7 @@ async function main() {
   const sessionID = payload?.session_id;
   const projectDir = payload?.cwd || process.env.CODEX_PROJECT_DIR || process.cwd();
   const filePath = filePathFrom(payload?.tool_input, projectDir);
-  const result = guardCore.runEnforceGate({ tool, filePath, sessionID, projectDir, env: process.env, runtimeKey: 'codex' });
+  const result = guardCore.runEnforceGate({ tool, filePath, toolInput: payload?.tool_input, sessionID, projectDir, env: process.env, runtimeKey: 'codex' });
   if (result.decision === 'deny') {
     process.stdout.write(JSON.stringify({
       hookSpecificOutput: {

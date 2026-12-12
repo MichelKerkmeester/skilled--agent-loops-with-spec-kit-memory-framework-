@@ -11,7 +11,7 @@
 
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import test from 'node:test';
@@ -105,6 +105,25 @@ test('a background shell command is annotated like a foreground one while the ga
       assert.equal(typeof reply.system_message, 'string', toolName);
       assert.equal(reply.decision, undefined, toolName);
     }
+  } finally {
+    rmSync(cwd, { recursive: true, force: true });
+  }
+});
+
+test('a one-line edit to an existing file passes an open gate as a trivial skip', () => {
+  const cwd = mkdtempSync(join(tmpdir(), 'vibe-spec-gate-'));
+  try {
+    writeFileSync(join(cwd, 'notes.txt'), 'hello\n');
+    const base = { session_id: 'vibe-test-trivial-edit', cwd, parent_session_id: null };
+    const classify = runHook('spec-gate-classify.mjs', {
+      ...base, hook_event_name: 'pre_agent', agent_name: 'default', turn_id: 'turn-1', prompt: PROMPT,
+    }, {});
+    assert.match(classify, /first file mutation/);
+    const edit = runHook('spec-gate.mjs', {
+      ...base, hook_event_name: 'pre_tool', tool_name: 'file_system.edit', tool_call_id: 'call-1',
+      tool_input: { file_path: 'notes.txt', old_string: 'hello', new_string: 'hello there' },
+    }, {});
+    assert.equal(edit, '');
   } finally {
     rmSync(cwd, { recursive: true, force: true });
   }

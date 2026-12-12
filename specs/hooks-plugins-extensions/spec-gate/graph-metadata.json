@@ -4,7 +4,8 @@
   "spec_folder": "hooks-plugins-extensions/spec-gate",
   "parent_id": "hooks-plugins-extensions",
   "children_ids": [
-    "hooks-plugins-extensions/spec-gate/001-spec-gate-question-noise"
+    "hooks-plugins-extensions/spec-gate/001-spec-gate-question-noise",
+    "hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction"
   ],
   "manual": {
     "depends_on": [],

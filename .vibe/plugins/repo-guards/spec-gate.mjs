@@ -62,6 +62,8 @@ async function main() {
   const result = core.runEnforceGate({
     tool: call.tool,
     filePath: call.input.file_path,
+    // The core sizes edits from the raw arguments; toCoreCall keeps only the path.
+    toolInput: payload.tool_input,
     sessionID: payload.session_id,
     projectDir: sessionDirFor(payload.cwd),
     env: sessionEnv(core, payload),

@@ -48,7 +48,7 @@ Think of it as a "project folder" for AI-assisted development - it keeps context
 ### When NOT to Use
 
 - Pure exploration/reading (no file modifications)
-- Single typo fixes (<5 characters in one file)
+- Single typo fixes (<5 characters in one file), and a one-file edit of 10 lines or fewer that the spec-gate hook logs as a `trivial-skip`
 - Whitespace-only changes
 - Auto-generated file updates (package-lock.json)
 - User explicitly selects Option D (skip documentation)
@@ -102,7 +102,7 @@ Read [`ROUTER.md`](./ROUTER.md) before selecting skill-local resources; open onl
 
 ### Core Workflow
 
-1. Gate 3 selects an existing, new, related, skipped, or phase spec folder before file changes.
+1. Gate 3 selects an existing, new, related, skipped, or phase spec folder before file changes. The spec-gate hook raises the question, binds a packet it can detect, or lets a one-file edit of 10 lines or fewer pass as a logged skip.
 2. For new folders, estimate level from LOC, risk, affected systems, and verification needs; create from contract-backed templates.
 3. Keep phase parents lean: parent folders hold `spec.md`, `description.json`, and `graph-metadata.json`; child phases hold working docs.
 4. Clear both completion gates before claiming done: the priority-ordered checklist in the `tasks.md` verification section, and the closure verdict in `acceptance-criteria.md`. See Two Completion Gates below.
@@ -201,7 +201,7 @@ That README covers Claude and OpenCode hook folders. OpenCode uses plugin-backed
 1. **Determine level (1/2/3/3+) before ANY file changes** - Count LOC, assess complexity/risk
 2. **Scaffold from contract-backed templates** - Use `create.sh` or `inline-gate-renderer`, NEVER create from scratch
 3. **Fill ALL placeholders** - Remove placeholder markers and sample content
-4. **Ask A/B/C/D when file modification detected** - Present options, wait for selection. **Child dispatch:** when `AI_SESSION_CHILD=1` marks a non-interactive worker bound to a lineage directory, Gate 3 is pre-resolved to that directory and the worker does not ask. Interactive sessions always ask.
+4. **Ask A/B/C/D when the spec-gate hook raises the question** - A `SPEC FOLDER QUESTION` notice or a denied write is the signal: present the options with one recommended, wait for selection. A `SPEC GATE: bound` notice is announced in one line instead of asked. With no live spec-gate hook, ask once before the session's first write. **Child dispatch:** when `AI_SESSION_CHILD=1` marks a non-interactive worker bound to a lineage directory, Gate 3 is pre-resolved to that directory and the worker does not ask.
 5. **Prefer coordinated related packets before new top-level folders** - Check active and related specs, their scope, status, and Phase Documentation Map. When related work qualifies for phase decomposition, recommend one phased packet rather than separate single-spec folders.
 6. **Get explicit user approval before changes** - Show level, path, templates, approach. **Child dispatch:** when `AI_SESSION_CHILD=1` marks a non-interactive worker bound to a lineage directory, record the approval request in that directory and continue. Interactive sessions always ask.
 7. **Use consistent folder naming** - `specs/###-short-name/` format
@@ -244,12 +244,12 @@ That README covers Claude and OpenCode hook folders. OpenCode uses plugin-backed
 ### ⛔ NEVER
 
 1. **Create documentation from scratch** - Use templates only
-2. **Skip spec folder creation** - Unless user explicitly selects D
+2. **Skip spec folder creation** - Unless the user explicitly selects D, or the spec-gate hook logs a one-file `trivial-skip`
 3. **Make changes before spec + approval** - Spec folder is prerequisite. **Child dispatch:** when `AI_SESSION_CHILD=1` marks a non-interactive worker bound to a lineage directory, record the approval request in that directory and continue. Interactive sessions always ask.
 4. **Leave placeholders in final docs** - All must be replaced
 5. **Decide autonomously update vs create** - Always ask user. When `AI_SESSION_CHILD=1` marks a non-interactive child, record the update-or-create question with its default in the lineage directory and continue.
 6. **Claim done without clearing both completion gates** - Level 2+ requires the `tasks.md` verification checklist verified with evidence AND every `acceptance-criteria.md` criterion `Met`, `Waived` or `Superseded`
-7. **Proceed without spec folder confirmation** - Wait for A/B/C/D. **Child dispatch:** when `AI_SESSION_CHILD=1` marks a non-interactive worker bound to a lineage directory, Gate 3 is pre-resolved to that directory and the worker does not ask. Interactive sessions always ask.
+7. **Write past an unanswered spec-gate question** - Once the spec-gate hook raised the question, wait for A/B/C/D before the write. Do not ask it on turns the hook left quiet. **Child dispatch:** when `AI_SESSION_CHILD=1` marks a non-interactive worker bound to a lineage directory, Gate 3 is pre-resolved to that directory and the worker does not ask.
 8. **Skip validation before completion** - Completion Verification hard block
 9. **Add ToC sections to standard spec artifacts** - `spec.md`, `plan.md`, `tasks.md`, `acceptance-criteria.md`, `decision-record.md`, `implementation-summary.md`, `handover.md` and `debug-delegation.md` must not contain ToC headings
 
@@ -305,7 +305,7 @@ Canonical command lifecycle:
 - Either `/speckit:plan` or `/speckit:complete` continues from the same folder. It reuses the shared intake contract (`.skilled/skills/system-spec-kit/references/workflows/intake-contract.md`) only when local `folder_state` still needs repair.
 - When intake runs, the returned `start_state` is the canonical downstream field.
 
-**Remember**: This skill is the foundational documentation orchestrator. It enforces structure, template usage, context preservation, and workflow-required validation for all file modifications. Every conversation that modifies files MUST have a spec folder.
+**Remember**: This skill is the foundational documentation orchestrator. It enforces structure, template usage, context preservation, and workflow-required validation for all file modifications. Every conversation that modifies files MUST have a spec folder, apart from the exemptions in When NOT to Use.
 
 ---
 

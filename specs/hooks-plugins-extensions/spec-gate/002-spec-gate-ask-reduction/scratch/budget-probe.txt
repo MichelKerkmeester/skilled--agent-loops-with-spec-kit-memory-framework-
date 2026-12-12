@@ -1,0 +1,13 @@
+Detection budget probe, 2026-12-12, run against the worktree core through runEnforceGate.
+Fixture: temp git repo, one force-staged packet specs/001-one (the global gitignore hides specs/).
+
+control, real git:      {"elapsedMs":87,"decision":"advise","question":false,"detail":"SPEC GATE: bound this session to specs/001-one ..."}
+git stub sleeping 3 s:  {"elapsedMs":2030,"decision":"advise","question":true,"detail":"SPEC FOLDER QUESTION ..."}
+
+Stub call log (ms):
+  +0     rev-parse --git-dir   (classifyIntent worktree check, killed at 1000 ms)
+  +994   rev-parse --git-dir   (runEnforceGate worktree check, killed at 1000 ms)
+  +2002  for-each-ref          (detection, killed at 1000 ms, inside its 1500 ms budget; falls back to the question)
+
+Reading: detection keeps its 1500 ms cap and fails open to the question. The 2 s total in runEnforceGate
+is the 1000 ms worktree check plus detection, which NFR-P01 does not cap. Residual, not a requirement breach.
