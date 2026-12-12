@@ -5,7 +5,7 @@ trigger_phrases:
   - "figma-ds-cli"
   - "figma cli install"
   - "figma cli naming trap"
-version: 1.0.1.0
+version: 1.0.2.0
 ---
 
 # figma-cli
@@ -60,7 +60,7 @@ Expected result: a silships version string of `1.2.0` or newer, and a `--help` l
 | Operating system | macOS | The supported baseline. Linux and Windows are experimental and unverified |
 | Figma API key | None | The local daemon drives the live Desktop session instead of the REST API |
 
-Connect modes (the safe plugin bridge vs. the gated yolo patch), the daemon, and the optional Framelink MCP are covered in [`../../INSTALL-GUIDE.md`](../../INSTALL-GUIDE.md) and [`../../references/figma-cli-reference.md`](../../references/figma-cli-reference.md).
+Connect modes (the safe plugin bridge vs. the gated yolo patch), the daemon, and the optional MCP routes are covered in [`../../INSTALL-GUIDE.md`](../../INSTALL-GUIDE.md) and [`../../references/figma-cli-reference.md`](../../references/figma-cli-reference.md).
 
 ---
 

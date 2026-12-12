@@ -9,7 +9,7 @@ trigger_phrases:
   - "figma eval raw run rule"
 importance_tier: "normal"
 contextType: "implementation"
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # Figma CLI Tool Surface
@@ -37,7 +37,7 @@ Surface read-only commands freely, gate every mutating verb behind confirmation 
 ### Key Sources
 
 - [figma-cli-reference.md](figma-cli-reference.md) - the binary identity, connect modes, daemon model, and command examples.
-- [mcp-wiring.md](mcp-wiring.md) - the optional Framelink Figma MCP via Code Mode (a separate, opt-in surface, not part of this CLI gating).
+- [mcp-wiring.md](mcp-wiring.md) - the opt-in MCP routes (official server natively, `figma-console-mcp` via Code Mode). Their write tools follow the same MUTATING and DESTRUCTIVE gates as the CLI verbs here.
 
 Claims here are tagged **READ-ONLY**, **MUTATING**, **DESTRUCTIVE**, or **ARBITRARY** as defined in Section 2, and were read from a source scan of the silships figma-cli during the skill's build research. They are **source-verified for repo `main`**, not live-verified against an installed binary.
 
@@ -273,6 +273,6 @@ The command surface drifts between `REFERENCE.md`, `CLAUDE.md`, and the actual `
 ## 10. REFERENCES
 
 - [figma-cli-reference.md](figma-cli-reference.md) - binary identity, connect modes, daemon model, command examples.
-- [mcp-wiring.md](mcp-wiring.md) - the optional Framelink Figma MCP via Code Mode (separate, opt-in surface).
+- [mcp-wiring.md](mcp-wiring.md) - the opt-in MCP routes, whose writes follow these same gates.
 - [troubleshooting.md](troubleshooting.md) - failure modes and fixes.
 - [SKILL.md](../SKILL.md) - the skill contract this reference supports.

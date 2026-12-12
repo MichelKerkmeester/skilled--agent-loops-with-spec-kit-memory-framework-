@@ -9,7 +9,7 @@ trigger_phrases:
   - "api token rotation"
 importance_tier: normal
 contextType: implementation
-version: 1.0.3.0
+version: 1.0.4.0
 ---
 
 # Environment Variables Template
@@ -51,7 +51,7 @@ clickup_CLICKUP_TEAM_ID=your_team_id_here
 
 # Figma Configuration
 # (Code Mode prefixes all env vars with the manual name from .utcp_config.json)
-figma_FIGMA_API_KEY=figd_your_token_here
+figma_FIGMA_ACCESS_TOKEN=figd_your_token_here
 
 # Notion Configuration
 # (Code Mode prefixes all env vars with the manual name from .utcp_config.json)
@@ -101,7 +101,7 @@ clickup_CLICKUP_TEAM_ID=12345678
 ### Figma
 
 **Required Variables:**
-- `figma_FIGMA_API_KEY` - Personal access token for Figma API (prefixed)
+- `figma_FIGMA_ACCESS_TOKEN` - Personal access token for Figma API (prefixed)
 
 **How to Obtain:**
 1. Log in to Figma
@@ -112,7 +112,7 @@ clickup_CLICKUP_TEAM_ID=12345678
 **Format (Code Mode prefixed):**
 ```bash
 # Code Mode requires prefixed variable names: {manual_name with each _ doubled}_{VAR}
-figma_FIGMA_API_KEY=figd_abcdefghijklmnopqrstuvwxyz1234567890
+figma_FIGMA_ACCESS_TOKEN=figd_abcdefghijklmnopqrstuvwxyz1234567890
 ```
 
 **Permissions**: Token inherits your Figma account permissions
@@ -223,7 +223,7 @@ This error occurs when your `.env` uses `CLICKUP_API_KEY` (non-prefixed) but Cod
 | Manual Name (in config) | Config Reference | .env Variable Name |
 |-------------------------|------------------|-------------------|
 | `clickup` | `${CLICKUP_API_KEY}` | `clickup_CLICKUP_API_KEY` |
-| `figma` | `${FIGMA_API_KEY}` | `figma_FIGMA_API_KEY` |
+| `figma` | `${FIGMA_ACCESS_TOKEN}` | `figma_FIGMA_ACCESS_TOKEN` |
 | `notion` | `${NOTION_TOKEN}` | `notion_NOTION_TOKEN` |
 | `github` | `${GITHUB_TOKEN}` | `github_GITHUB_TOKEN` |
 
@@ -236,7 +236,7 @@ grep '"name":' .utcp_config.json
 
 # Verify your .env has the prefixed variables
 grep '_CLICKUP_API_KEY' .env  # Should show: clickup_CLICKUP_API_KEY=...
-grep '_FIGMA_API_KEY' .env    # Should show: figma_FIGMA_API_KEY=...
+grep '_FIGMA_ACCESS_TOKEN' .env    # Should show: figma_FIGMA_ACCESS_TOKEN=...
 ```
 
 ---
@@ -441,7 +441,7 @@ Then reference in `.utcp_config.json`:
 **Example:**
 ```bash
 # Figma Configuration (removed - no longer using)
-# FIGMA_API_KEY=figd_old_token
+# FIGMA_ACCESS_TOKEN=figd_old_token
 ```
 
 ---

@@ -9,7 +9,7 @@ trigger_phrases:
   - "namespace dot notation"
 importance_tier: important
 contextType: implementation
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # Tool Naming Convention - Complete Guide
@@ -271,9 +271,10 @@ await clickup.clickup_create_list({ name: "..." });
       "figma": {
         "transport": "stdio",
         "command": "npx",
-        "args": ["-y", "figma-developer-mcp", "--stdio"],
+        "args": ["-y", "figma-console-mcp@latest"],
         "env": {
-          "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+          "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}",
+          "FIGMA_TOOLSETS": "all"
         }
       }
     }

@@ -1,6 +1,6 @@
 ---
 title: mcp-figma
-description: Drives Figma Desktop from the terminal so an agent can read, author, modify and export designs, tokens, components and variables with no API key, plus an optional MCP that pulls design context into the agent through Code Mode.
+description: "Drives Figma Desktop from the terminal so an agent can read, author, modify and export designs, tokens, components and variables with no API key, plus two opt-in MCP routes: Figma's official server natively and figma-console-mcp through Code Mode."
 trigger_phrases:
   - "figma cli"
   - "figma-ds-cli"
@@ -8,7 +8,7 @@ trigger_phrases:
   - "render in figma"
   - "drive figma from the terminal"
   - "figma mcp"
-version: 1.1.13.0
+version: 1.2.0.0
 ---
 
 # mcp-figma
@@ -28,7 +28,7 @@ The work runs through a terminal CLI that drives the live desktop session. An op
 | **Use it for** | Reading and building design work in the Figma file you have open |
 | **Invoke with** | "figma cli", "figma-ds-cli", "render in figma", "figma tokens", "figma mcp" |
 | **Works on** | Figma Desktop with a file open, through `figma-ds-cli` and its local daemon |
-| **Produces** | Frames and components in the open file, tokens and variables, export files, design context through the optional MCP |
+| **Produces** | Frames and components in the open file, tokens and variables, export files, design context and writes through the opt-in MCP routes |
 
 ### What It Does
 
@@ -136,11 +136,15 @@ Yolo mode is bare `figma-ds-cli connect`. It rewrites Figma Desktop's `app.asar`
 
 The full per-command list lives in [`references/tool-surface.md`](./references/tool-surface.md). The destructive set there is wider than the rows above. Every member carries its own rollback.
 
-### The Optional MCP Path
+### The MCP Routes
 
-The CLI works alone. Most work ends there. When an agent needs Figma content as model input, the community Framelink `figma-developer-mcp` server is already registered in this repository's Code Mode as the `figma` manual. It runs over stdio through `npx` and reads a Figma personal access token from `.env`. Code Mode prefixes the manual name, so the key is `figma_FIGMA_API_KEY`.
+The CLI works alone. Most work ends there. Two MCP routes sit beside it, and the runtime decides which one is open.
 
-Discovery comes before the first call. An agent lists the tools and confirms the name it wants before calling it through `call_tool_chain` as `figma.figma_<tool>`. Two tools were confirmed live, `figma.figma_get_figma_data` and `figma.figma_download_figma_images`. The wiring and a call example live in [`references/mcp-wiring.md`](./references/mcp-wiring.md). The official Figma Dev Mode MCP is outside this skill.
+Figma's official remote server reads and writes, with about 60 tools such as `get_design_context`, `use_figma` and `generate_figma_design`. It signs in with OAuth and admits only clients on Figma's allowlist. Claude Code reaches it natively as `figma-remote` and defers its tools until a task needs them. Codex reaches it through the ChatGPT Figma app. OpenCode and Pi are not on the allowlist, and Code Mode cannot reach it either: Figma answered Code Mode's `mcp-remote` client with 403.
+
+The Code Mode route is the `figma` manual, which runs Southleft's `figma-console-mcp` over stdio and works in every runtime. It reads a Figma personal access token from `.env` as `figma_FIGMA_ACCESS_TOKEN`, and its write tools need the Desktop Bridge plugin running in the Figma file. It lists 155 tools with `FIGMA_TOOLSETS=all`. Calls go through `call_tool_chain` as `figma.figma_<tool>`, so `figma_get_status` is called as `figma.figma_figma_get_status`. It replaced the Framelink manual, which was read-only with two tools.
+
+The route choice per runtime, the plugin setup and call examples live in [`references/mcp-wiring.md`](./references/mcp-wiring.md).
 
 ### Where The Files Sit
 
@@ -180,7 +184,7 @@ Leave it to a sibling when Figma is not the surface. Generic app code with no de
 | `Unauthorized` from a daemon verb | The CLI token and the daemon token differ | Run `figma-ds-cli daemon diagnose`, then `daemon restart`. Never delete the token file or print its contents |
 | Every command hangs | Figma Desktop is closed or open with no file | Open a file in Figma. The CLI has no API-key fallback |
 | The yolo connect stopped working after a Figma update | The update replaced the patched `app.asar` | Run `figma-ds-cli connect --safe` or re-run the patch with consent. `figma-ds-cli unpatch` restores the original |
-| A `figma.figma_<tool>` call fails | The manual, the token or the tool name is not what the call assumed | Confirm `figma_FIGMA_API_KEY` in `.env`, then list the tools before the call |
+| A `figma.figma_<tool>` call fails | The manual, the token, the plugin or the tool name is not what the call assumed | Confirm `figma_FIGMA_ACCESS_TOKEN` in `.env`, run the Desktop Bridge plugin for writes, then list the tools before the call |
 
 Full recovery steps live in [`references/troubleshooting.md`](./references/troubleshooting.md).
 
@@ -190,15 +194,15 @@ Full recovery steps live in [`references/troubleshooting.md`](./references/troub
 
 ### Is a Figma API key needed?
 
-No, not for the CLI. `figma-ds-cli` drives the live desktop session, so the app has to be open with a file and no key is involved. A key is needed only for the optional MCP, where the `figma` manual reads `figma_FIGMA_API_KEY` from `.env`.
+No, not for the CLI. `figma-ds-cli` drives the live desktop session, so the app has to be open with a file and no key is involved. A token is needed only for the Code Mode route, where the `figma` manual reads `figma_FIGMA_ACCESS_TOKEN` from `.env`. The official server signs in with OAuth instead.
 
 ### Which package belongs on PATH?
 
 `figma-ds-cli`. The npm package named `figma-cli` is a separate project from unic that installs a `figma` binary, so `npm i -g figma-cli` puts the wrong tool on your PATH. The `figma-cli` command is the silships tool only when you build it from the silships repo.
 
-### Is the optional MCP required?
+### Is an MCP route required?
 
-No. The CLI covers every task. The MCP only pulls design context into the agent. Reach for it when code generation needs the design as input. Confirm the tool names with a discovery call first.
+No. The CLI covers every task. An MCP route helps when code generation needs the design as input, or when a runtime-native write such as `use_figma` or a token export fits the task better. Confirm the tool names with a discovery call first.
 
 ### What is the difference between safe and yolo connect?
 
@@ -231,16 +235,16 @@ This skill is the transport. It reads Figma and writes Figma. The `sk-design-md-
 | [`INSTALL-GUIDE.md`](./INSTALL-GUIDE.md) | Install and verification steps for `figma-ds-cli`, plus the connect-mode setup |
 | [`references/figma-cli-reference.md`](./references/figma-cli-reference.md) | Binary identity, prerequisites, connect modes, the daemon and command examples |
 | [`references/tool-surface.md`](./references/tool-surface.md) | The full read-only, mutating, destructive and arbitrary taxonomy |
-| [`references/mcp-wiring.md`](./references/mcp-wiring.md) | The optional Figma MCP through Code Mode, with the token and a call example |
+| [`references/mcp-wiring.md`](./references/mcp-wiring.md) | The three Figma routes, the route choice per runtime, the console token, plugin and call examples |
 | [`references/troubleshooting.md`](./references/troubleshooting.md) | Failure modes and fixes for the binary collision, a closed app, daemon auth and port conflicts |
 | [`assets/utcp-figma-manual.md`](./assets/utcp-figma-manual.md) | Paste-ready `figma` manual entry for `.utcp_config.json` |
-| [`assets/env-template.md`](./assets/env-template.md) | The prefixed `figma_FIGMA_API_KEY` line for `.env` |
+| [`assets/env-template.md`](./assets/env-template.md) | The prefixed `figma_FIGMA_ACCESS_TOKEN` line for `.env` and the token scopes |
 | [`examples/README.md`](./examples/README.md) | Safe worked walkthroughs: connect, daemon health, read-only export and the MCP pull |
 | [`scripts/README.md`](./scripts/README.md) | What each setup, connect, daemon and diagnostic script changes |
 | [`feature-catalog/feature-catalog.md`](./feature-catalog/feature-catalog.md) | Capability inventory tagged read-only, mutating, destructive or arbitrary |
 | [`manual-testing-playbook/manual-testing-playbook.md`](./manual-testing-playbook/manual-testing-playbook.md) | Operator scenarios across detection, daemon health, read-only access, the gate and routing |
 | [`mcp-servers/figma-cli/README.md`](./mcp-servers/figma-cli/README.md) | Install and verification notes for the binary the skill drives |
-| [`mcp-servers/figma-mcp/README.md`](./mcp-servers/figma-mcp/README.md) | The optional MCP registration and its two confirmed tools |
+| [`mcp-servers/figma-mcp/README.md`](./mcp-servers/figma-mcp/README.md) | The Code Mode `figma-console-mcp` registration and its setup |
 | [Skills Library](../../README.txt) | The skill catalog and routing front door |
 
 <!-- readme-check

@@ -6,7 +6,7 @@ trigger_phrases:
   - "figma-ds-cli"
   - "feature catalog"
 last_updated: "2026-06-14"
-version: 1.0.2.0
+version: 1.1.0.0
 ---
 
 # mcp-figma: Feature Catalog
@@ -23,9 +23,9 @@ This document is the canonical capability inventory for the `mcp-figma` skill. T
 
 Use this catalog as the inventory for the live `mcp-figma` surface. The numbered sections below group the skill by capability area so readers can move from a top-level summary into the per-command detail without losing the gating context.
 
-The capability surface has one hard prerequisite and three working directions, plus an optional context pull. Everything depends on a **connection**: figma-cli drives **Figma Desktop (open with a file)**, with no Figma API key, over a local daemon. From there the **read** direction inspects and exports without changing the document, the **write** direction authors, renders, sets tokens, and imports design systems behind gates, and a small **destructive** subset deletes content behind hard confirms. Underneath the optional last direction sits the community Figma MCP, reached through this repo's Code Mode rather than by anything figma-cli ships.
+The capability surface has one hard prerequisite and three working directions, plus an optional context pull. Everything depends on a **connection**: figma-cli drives **Figma Desktop (open with a file)**, with no Figma API key, over a local daemon. From there the **read** direction inspects and exports without changing the document, the **write** direction authors, renders, sets tokens, and imports design systems behind gates, and a small **destructive** subset deletes content behind hard confirms. Beside the CLI sit two opt-in MCP routes, Figma's official server natively and `figma-console-mcp` through this repo's Code Mode, neither of which figma-cli ships.
 
-A note on what stays out of scope. This skill is the terminal transport, not the measured design reference: a measured Style Reference (extracted design tokens) is produced by `sk-design-md-generator`. figma-cli does **not** ship or spawn its own MCP (source-verified zero hits), and its daemon is a private HTTP/WebSocket bridge, not an MCP server. The OFFICIAL Figma Dev Mode MCP is out of scope for this release, and only the community Framelink `figma` manual is documented as a supported optional path.
+A note on what stays out of scope. This skill is the terminal transport, not the measured design reference: a measured Style Reference (extracted design tokens) is produced by `sk-design-md-generator`. figma-cli does **not** ship or spawn its own MCP (source-verified zero hits), and its daemon is a private HTTP/WebSocket bridge, not an MCP server. Figma's official remote server is documented as a native route for runtimes on Figma's OAuth allowlist, and it cannot run through Code Mode; the Code Mode route is the `figma` manual running `figma-console-mcp`.
 
 ### Command class tags
 
@@ -187,14 +187,15 @@ See [`a11y-and-analysis/a11y-and-analysis.md`](../feature-catalog/a11y-and-analy
 
 ## 9. OPTIONAL MCP CONTEXT
 
-The skill works fully with the CLI alone. When the agent must pull design context FROM Figma as model input, use the **community Framelink `figma-developer-mcp` manual already registered as `figma` in this repo's Code Mode** (`.utcp_config.json`, stdio). It needs a Figma personal token in `.env` as `figma_FIGMA_API_KEY` (Code Mode prefixes the manual name). Calls go through `call_tool_chain()` with the naming `figma.figma_<tool>`. Always discover first with `search_tools()` / `tool_info()` before invoking, and never claim a tool works until discovery confirms it. The OFFICIAL Figma Dev Mode MCP is out of scope for this release and is not a supported path (a future option only).
+The skill works fully with the CLI alone. Two MCP routes sit beside it. The **Code Mode `figma` manual** runs Southleft's `figma-console-mcp` (`.utcp_config.json`, stdio, 155 tools with `FIGMA_TOOLSETS=all`). It needs a Figma personal access token in `.env` as `figma_FIGMA_ACCESS_TOKEN` (Code Mode prefixes the manual name), and its write tools need the Desktop Bridge plugin running in the Figma file. Calls go through `call_tool_chain()` as `figma.figma_<tool>`, for example `figma.figma_figma_get_status`. **Figma's official server** is a native route in Claude Code and Codex only. Always discover first with `search_tools()` / `tool_info()` before invoking, and never claim a tool works until discovery confirms it.
 
 | Feature | One-line description | Class | Invocation |
 |---|---|---|---|
 | Discover MCP tools | Confirms the `figma` manual and its tool names before use | READ-ONLY | `search_tools()` / `tool_info()` (Code Mode) |
-| Pull design context | Calls a Framelink `figma` tool to pull design data into the agent | READ-ONLY (opt-in) | `call_tool_chain()` with `figma.figma_<tool>` |
+| Pull design context | Calls a console read tool such as `figma_get_variables` or `figma_get_file_data` | READ-ONLY (opt-in) | `call_tool_chain()` with `figma.figma_<tool>` |
+| Write through the console | Calls a console write tool such as `figma_execute` or `figma_create_variable`, with the plugin running | MUTATING (gated) | `call_tool_chain()` with `figma.figma_<tool>` |
 
-See [`optional-mcp/optional-mcp-context.md`](../feature-catalog/optional-mcp/optional-mcp-context.md) for the Code Mode discovery-first contract and the Dev Mode out-of-scope boundary.
+See [`optional-mcp/optional-mcp-context.md`](../feature-catalog/optional-mcp/optional-mcp-context.md) for the discovery-first contract and the route choice per runtime.
 
 ---
 

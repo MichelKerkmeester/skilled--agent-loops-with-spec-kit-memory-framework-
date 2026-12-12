@@ -53,8 +53,8 @@ case "$(port_listening "$CDP_PORT"; echo $?)" in
   *) info "CDP port $CDP_PORT: unknown";;
 esac
 
-# Optional MCP (Code Mode, Framelink figma manual)
-log "-- Optional Figma MCP via Code Mode (Framelink) --"
+# Optional MCP (Code Mode, figma-console-mcp manual)
+log "-- Optional Figma MCP via Code Mode (figma-console-mcp) --"
 # The packet runs both from .skilled and vendored into other repositories at a
 # different depth, so the nearest .utcp_config.json above the script is the one
 # Code Mode reads, not one a fixed number of levels up.
@@ -69,8 +69,10 @@ find_utcp() {
 UTCP="$(find_utcp || true)"
 if [ -n "$UTCP" ]; then
   if grep -q '"figma"' "$UTCP" 2>/dev/null; then ok "Code Mode 'figma' manual registered in .utcp_config.json"; else info "No 'figma' manual in .utcp_config.json"; fi
+  if grep -q 'figma-developer-mcp' "$UTCP" 2>/dev/null; then warn "The 'figma' manual still runs the read-only figma-developer-mcp; replace it with figma-console-mcp (print-utcp-snippets.sh)"; fi
 else info "No .utcp_config.json in any folder above the packet (optional MCP is opt-in)"; fi
-info "Token must be in .env as: figma_FIGMA_API_KEY=figd_... (Code Mode prefixes the manual name)"
+info "Token must be in .env as: figma_FIGMA_ACCESS_TOKEN=figd_... (Code Mode prefixes the manual name)"
+info "Write tools need the Desktop Bridge plugin running in Figma (~/.figma-console-mcp/plugin/manifest.json)"
 
 log ""
 log "Doctor is read-only. To connect: connect-safe.sh (safe) or connect-yolo.sh (gated patch)."

@@ -1,7 +1,7 @@
 ---
 title: "F2C-001 -- Figma node read becomes token markup"
 description: "This scenario validates Figma-to-code translation for `F2C-001`. It focuses on turning one Figma node into semantic markup whose every value is a token the app installs."
-version: 1.0.1.0
+version: 1.0.2.0
 ---
 
 # F2C-001 -- Figma node read becomes token markup
@@ -44,7 +44,7 @@ Operators run the exact prompt and command sequence for `F2C-001` and confirm th
 4. Compare the observed output against the desired user-visible outcome.
 5. Return a concise final answer that a real user would understand.
 
-PRE: Requires INSPECT-001 PASS (or MCP-001 PASS for the Framelink path), Figma Desktop open with a design file, and an application repository checked out read-only. Run the shell steps from the application repository root. The scenario reads Figma and writes nothing to it.
+PRE: Requires INSPECT-001 PASS (or MCP-001 PASS for the Code Mode figma-console-mcp path), Figma Desktop open with a design file, and an application repository checked out read-only. Run the shell steps from the application repository root. The scenario reads Figma and writes nothing to it.
 
 1. `figma-ds-cli get` / `node tree` on the selected frame (read-only)  # -> node structure, properties and authored width W
 2. `bash: rg -n '"design-tokens"' package.json`  # -> installed token package and version named

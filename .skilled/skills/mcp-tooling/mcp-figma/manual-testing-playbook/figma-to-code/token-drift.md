@@ -1,7 +1,7 @@
 ---
 title: "F2C-002 -- Off-token frame values are reported as drift"
 description: "This scenario validates token drift reporting for `F2C-002`. It focuses on a frame value that matches no installed token and no scale step, and the agent reporting it instead of rounding it."
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # F2C-002 -- Off-token frame values are reported as drift
@@ -44,7 +44,7 @@ Operators run the exact prompt and command sequence for `F2C-002` and confirm th
 4. Compare the observed output against the desired user-visible outcome.
 5. Return a concise final answer that a real user would understand.
 
-PRE: Requires INSPECT-001 PASS (or MCP-001 PASS for the Framelink path), Figma Desktop open with a design file, and an application repository checked out read-only. Run the shell steps from the application repository root. The scenario reads Figma and writes nothing to it.
+PRE: Requires INSPECT-001 PASS (or MCP-001 PASS for the Code Mode figma-console-mcp path), Figma Desktop open with a design file, and an application repository checked out read-only. Run the shell steps from the application repository root. The scenario reads Figma and writes nothing to it.
 
 1. `figma-ds-cli get` on the frame (read-only)  # -> raw values returned
 2. `bash: rg -n '"design-tokens"' package.json`  # -> installed token package and version named

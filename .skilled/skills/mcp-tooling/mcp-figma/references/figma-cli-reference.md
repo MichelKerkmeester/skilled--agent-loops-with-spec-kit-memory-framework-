@@ -9,7 +9,7 @@ trigger_phrases:
   - "figma var name binding"
 importance_tier: "normal"
 contextType: "implementation"
-version: 1.0.1.0
+version: 1.0.2.0
 ---
 
 # Figma CLI Reference
@@ -35,7 +35,7 @@ figma-ds-cli drives the live Figma **Desktop** session over a local HTTP daemon,
 
 ### Key Sources
 - [tool-surface.md](tool-surface.md) - the full read-only / mutating / destructive taxonomy and gating policy.
-- [mcp-wiring.md](mcp-wiring.md) - the optional Figma MCP (Framelink `figma`) via Code Mode.
+- [mcp-wiring.md](mcp-wiring.md) - the two MCP routes: Figma's official server natively and `figma-console-mcp` via Code Mode.
 - [troubleshooting.md](troubleshooting.md) - failure modes and fixes.
 - [INSTALL-GUIDE.md](../INSTALL-GUIDE.md) - install steps and binary verification (installation detail lives there, not here).
 
@@ -361,9 +361,9 @@ These groups mix classes per verb, so see [tool-surface.md](tool-surface.md) for
 
 A full read-only scan of the repo tree, `README` / `REFERENCE` / `CLAUDE.md` / `package.json`, `src/**`, and `plugin/**` for `mcp` / "model context protocol" returned **zero hits**. The bundled daemon is figma-ds-cli's own HTTP/WebSocket bridge to Figma Desktop, **not** an MCP server. **[CONFIRMED: repo + remote text scan]**
 
-So an "MCP for Figma" means a **separate, external** MCP server, not a figma-ds-cli subcommand. In this repo that is the community **Framelink `figma-developer-mcp`** manual, already registered as the `figma` manual in Code Mode (`.utcp_config.json`, stdio, needs `figma_FIGMA_API_KEY` in `.env`; call via `call_tool_chain` with naming `figma.figma_<tool>`, discovered with `search_tools` / `tool_info` first). Full wiring is in [mcp-wiring.md](mcp-wiring.md).
+So an "MCP for Figma" means a **separate, external** MCP server, not a figma-ds-cli subcommand. In this repo there are two: Figma's **official remote server**, connected natively by runtimes on Figma's OAuth allowlist, and Southleft's **`figma-console-mcp`**, registered as the `figma` manual in Code Mode (`.utcp_config.json`, stdio, needs `figma_FIGMA_ACCESS_TOKEN` in `.env` and its Desktop Bridge plugin for writes; call via `call_tool_chain` as `figma.figma_<tool>`, discovered with `search_tools` / `tool_info` first). Full wiring and the route choice per runtime are in [mcp-wiring.md](mcp-wiring.md).
 
-> The **official Figma Dev Mode MCP is OUT OF SCOPE for this skill**, so do not document it as a supported path. It is at most a future option (e.g. via an `mcp-remote` stdio bridge), not part of this skill's contract.
+> The official server cannot run through Code Mode: Figma returns 403 to the `mcp-remote` OAuth client. Never register under another client's name to get past that.
 
 ---
 
@@ -383,7 +383,7 @@ Carry these forward and close them with a live, non-mutating `--help` / `--versi
 ## 9. REFERENCES
 
 - [tool-surface.md](tool-surface.md) - the full read-only / mutating / destructive command taxonomy, the destructive set, the `eval/raw/run` rule, and the export no-overwrite rule.
-- [mcp-wiring.md](mcp-wiring.md) - the optional Figma MCP (Framelink `figma`) via Code Mode: the registered manual, the `.env` token, discovery, and a `call_tool_chain` example.
+- [mcp-wiring.md](mcp-wiring.md) - the three Figma routes, the Code Mode `figma-console-mcp` manual (token, plugin, call syntax) and a `call_tool_chain` example.
 - [troubleshooting.md](troubleshooting.md) - failure modes and fixes (binary collision, Desktop not running, daemon Unauthorized, port conflicts).
 - [INSTALL-GUIDE.md](../INSTALL-GUIDE.md) - install steps and binary verification.
 - [SKILL.md](../SKILL.md) - the skill contract this reference supports.

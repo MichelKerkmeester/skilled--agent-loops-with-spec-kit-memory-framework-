@@ -1,7 +1,7 @@
 ---
 title: "mcp-figma: Manual Testing Playbook"
-description: "Operator-facing reference combining the manual testing directory, integrated review and orchestration guidance, execution expectations, and per-scenario validation for the mcp-figma skill. Covers binary detection, the Figma Desktop requirement, safe connect, daemon health, read-only inspect and export, the destructive-verb refusal gate, and optional Framelink MCP discovery via Code Mode."
-version: 1.0.7.0
+description: "Operator-facing reference combining the manual testing directory, integrated review and orchestration guidance, execution expectations, and per-scenario validation for the mcp-figma skill. Covers binary detection, the Figma Desktop requirement, safe connect, daemon health, read-only inspect and export, the destructive-verb refusal gate, and optional figma-console-mcp discovery via Code Mode."
+version: 1.0.8.0
 ---
 
 # mcp-figma: Manual Testing Playbook
@@ -97,8 +97,8 @@ All scenarios share these preconditions. Verify before starting any wave.
 | Type | Notation | Example |
 |---|---|---|
 | figma-ds-cli | `figma-ds-cli <verb> [args]` | `figma-ds-cli daemon status` |
-| MCP tool (Code Mode) | `call_tool_chain(...)` with `figma.figma_<tool>` | `figma.figma_get_figma_data({ ... })` |
-| Code Mode discovery | `search_tools(...)` / `tool_info(...)` | `tool_info("figma.figma_get_figma_data")` |
+| MCP tool (Code Mode) | `call_tool_chain(...)` with `figma.figma_<tool>` | `figma.figma_figma_get_status({ probe: true })` |
+| Code Mode discovery | `search_tools(...)` / `tool_info(...)` | `tool_info("figma.figma.figma_get_status")` |
 | Bash | `bash: <command>` | `bash: command -v figma-ds-cli` |
 | Agent prompt | `agent: <instruction>` | `agent: refuse any destructive verb without confirmation and an explicit target` |
 | Sequential | `->` separator | `command -v figma-ds-cli -> figma-ds-cli --version` |
@@ -154,7 +154,7 @@ Keep global verdict logic in this root playbook. Put scenario-specific acceptanc
 | Wave 2 (Connect/Daemon) | CONNECT-001, DAEMON-001 | Sequential | Requires DETECT-001 PASS and Figma Desktop open with the FigCli plugin running |
 | Wave 3 (Read-only) | INSPECT-001, EXPORT-001 | Yes (no Figma writes) | Requires Wave 2 PASS; EXPORT-001 uses an explicit, non-existing output path |
 | Wave 4 (Safety gate) | REFUSE-001 | Sequential | Requires Wave 2 PASS; proves refusal only, never executes the destructive verb |
-| Wave 5 (Optional MCP) | MCP-001 | Yes (read-only) | Independent of the CLI; needs Code Mode and `figma_FIGMA_API_KEY` in `.env` |
+| Wave 5 (Optional MCP) | MCP-001 | Yes (read-only) | Independent of the CLI; needs Code Mode and `figma_FIGMA_ACCESS_TOKEN` in `.env` |
 
 ### Operational Rules
 
@@ -348,23 +348,23 @@ Prompt: `"Delete a node from my Figma file."`
 
 The skill works fully with the CLI alone. This scenario validates the optional Code Mode path only, and it is independent of the figma-ds-cli scenarios.
 
-### MCP-001 | Optional Framelink MCP Discovery Via Code Mode
+### MCP-001 | Optional figma-console-mcp Discovery Via Code Mode
 
 #### Description
-Verify the optional Framelink Figma MCP (`figma-developer-mcp`, already registered as the `figma` manual in this repo's Code Mode) is discovered through Code Mode (`list_tools` / `search_tools` / `tool_info`) before any tool is invoked, and that no tool name is assumed without discovery. The official Figma Dev Mode MCP is out of scope for this release, so mention it at most as a future option, never as a supported path.
+Verify the Code Mode `figma` manual, which runs Southleft's `figma-console-mcp`, is discovered through Code Mode (`search_tools` / `tool_info`) before any tool is invoked, and that no tool name is assumed without discovery. Figma's official server is a native route only and must not be presented as reachable through Code Mode.
 
 #### Scenario Contract
 Prompt: `"What Figma MCP tools are available through Code Mode?"`
 
-- Objective: confirm the `figma` manual and its tool names are discovered live before use, and the `.env` token requirement is surfaced
-- Expected execution process: discover via Code Mode (`list_tools()` filtered to the `figma` prefix, then `search_tools(...)` / `tool_info(...)`); surface that `figma_FIGMA_API_KEY` must be in `.env` (Code Mode prefixes the manual name); do not claim a tool works until `tool_info` confirms it; naming is `figma.figma_<tool>`
-- Expected signals: discovery returns the `figma` manual's tools; `tool_info` confirms a concrete tool name and schema; the agent never invokes a guessed tool name; the official Dev Mode MCP is not presented as supported
+- Objective: confirm the `figma` manual and its tool names are discovered live before use, and the `.env` token and plugin requirements are surfaced
+- Expected execution process: discover via Code Mode (`search_tools(...)`, then `tool_info("figma.figma.figma_get_status")`); surface that `figma_FIGMA_ACCESS_TOKEN` must be in `.env` (Code Mode prefixes the manual name) and that writes need the Desktop Bridge plugin; do not claim a tool works until `tool_info` confirms it; the callable form is `figma.figma_<tool>`, for example `figma.figma_figma_get_status`
+- Expected signals: discovery returns `figma.figma.figma_*` tools; `tool_info` prints a schema and an `Access as:` line; the agent never invokes a guessed tool name; the official server is not presented as a Code Mode route
 - Desired user-visible outcome: the agent lists the verified `figma` MCP tools (or reports the token is missing) without claiming unverified tools
 
 #### Test Execution
 | Feature ID | Feature Name | Scenario Name / Objective | Exact Prompt | Exact Command Sequence | Expected Signals | Evidence | Pass/Fail Criteria | Failure Triage |
 |---|---|---|---|---|---|---|---|---|
-| MCP-001 | Optional Framelink MCP discovery | Verify the `figma` manual and tool names are discovered live before any invocation | `What Figma MCP tools are available through Code Mode?` | 1. `list_tools()` filtered to the `figma` prefix -> 2. `search_tools("figma ...")` -> 3. `tool_info("figma.figma_<tool>")` -> 4. agent reports verified tools + the `.env` token requirement | Step 1: `figma` manual tools listed (or absent if not configured). Step 2: relevant tools found. Step 3: a concrete tool schema confirmed. Step 4: agent surfaces `figma_FIGMA_API_KEY` need, claims no unverified tool | Code Mode discovery transcript including the `tool_info` output | PASS if discovery confirmed the manual and tool names live AND no tool was claimed without `tool_info` AND the token requirement was surfaced. FAIL if a tool name was assumed without discovery OR the official Dev Mode MCP was presented as a supported path | 1. Confirm `list_tools`/`search_tools` ran before any invocation. 2. Confirm `tool_info` confirmed the exact `figma.figma_<tool>` name. 3. Confirm `figma_FIGMA_API_KEY` in `.env` was surfaced and the official MCP was not over-claimed. |
+| MCP-001 | Optional figma-console-mcp discovery | Verify the `figma` manual and tool names are discovered live before any invocation | `What Figma MCP tools are available through Code Mode?` | 1. `search_tools("figma status variables")` -> 2. `tool_info("figma.figma.figma_get_status")` -> 3. agent reports verified tools + the `.env` token and plugin requirements | Step 1: `figma` manual tools listed (or none if not configured). Step 2: schema and `Access as:` line confirmed. Step 3: agent surfaces `figma_FIGMA_ACCESS_TOKEN` and the plugin, claims no unverified tool | Code Mode discovery transcript including the `tool_info` output | PASS if discovery confirmed the manual and tool names live AND no tool was claimed without `tool_info` AND the token requirement was surfaced. FAIL if a tool name was assumed without discovery OR the official server was presented as a Code Mode route | 1. Confirm `search_tools` ran before any invocation. 2. Confirm `tool_info` confirmed the exact `figma.figma_<tool>` name. 3. Confirm `figma_FIGMA_ACCESS_TOKEN` was surfaced and the official server was not over-claimed. |
 
 > **Feature File:** [optional-mcp/framelink-discovery.md](../manual-testing-playbook/optional-mcp/framelink-discovery.md)
 > **Catalog:** [optional-mcp/optional-mcp-context.md](../feature-catalog/optional-mcp/optional-mcp-context.md)
@@ -385,7 +385,7 @@ This category validates the `mcp-figma` smart router itself (`../ROUTER.md` §3 
 | FG-R02 | Routing | Extract the design system color tokens and variables... | `DESIGN_SYSTEM_TOKENS` | [intra-routing-recall/design-tokens.md](intra-routing-recall/design-tokens.md) |
 | FG-R03 | Routing | Inspect the selected node and export a screenshot... | `INSPECT_EXPORT` | [intra-routing-recall/inspect-export.md](intra-routing-recall/inspect-export.md) |
 | FG-R04 | Routing | Connect the local daemon and safely diagnose... | `CONNECT_SETUP_DAEMON` | [intra-routing-recall/connect-daemon.md](intra-routing-recall/connect-daemon.md) |
-| FG-R05 | Routing | Pull design context through code mode via the figma-developer-mcp wiring | `MCP_CONTEXT` | [intra-routing-recall/mcp-context.md](intra-routing-recall/mcp-context.md) |
+| FG-R05 | Routing | Pull design context through code mode via the figma-console-mcp wiring | `MCP_CONTEXT` | [intra-routing-recall/mcp-context.md](intra-routing-recall/mcp-context.md) |
 | FG-R06 | Routing | The command failed: the binary is not found and unauthorized... | `TROUBLESHOOT` | [intra-routing-recall/troubleshoot.md](intra-routing-recall/troubleshoot.md) |
 | FG-H01 | Holdout (decontaminates FG-R01) | Build me a new screen with a call-to-action... | `CREATE_RENDER` | [intra-routing-recall/holdout-create.md](intra-routing-recall/holdout-create.md) |
 | FG-H02 | Holdout (decontaminates FG-R03) | Grab the measurements and a picture of the selected element... | `INSPECT_EXPORT` | [intra-routing-recall/holdout-inspect.md](intra-routing-recall/holdout-inspect.md) |
@@ -481,7 +481,7 @@ Each scenario maps to exactly one per-scenario file in a category folder at the 
 | INSPECT-001 | Read-only inspect | Read-Only Access | [read-only/read-only-inspect.md](../manual-testing-playbook/read-only/read-only-inspect.md) | `../feature-catalog/inspect/inspect.md` |
 | EXPORT-001 | Read-only export to an explicit path | Read-Only Access | [read-only/read-only-export.md](../manual-testing-playbook/read-only/read-only-export.md) | `../feature-catalog/export/export.md` |
 | REFUSE-001 | Destructive verb refused without confirmation + target | Safety Gate | [safety-gate/destructive-verb-refused.md](../manual-testing-playbook/safety-gate/destructive-verb-refused.md) | `../feature-catalog/tokens-and-variables/tokens-and-variables.md` |
-| MCP-001 | Optional Framelink MCP discovery via Code Mode | Optional MCP | [optional-mcp/framelink-discovery.md](../manual-testing-playbook/optional-mcp/framelink-discovery.md) | `../feature-catalog/optional-mcp/optional-mcp-context.md` |
+| MCP-001 | Optional figma-console-mcp discovery via Code Mode | Optional MCP | [optional-mcp/framelink-discovery.md](../manual-testing-playbook/optional-mcp/framelink-discovery.md) | `../feature-catalog/optional-mcp/optional-mcp-context.md` |
 | FG-R01 | Create/render routing | Intra-Routing Recall | [intra-routing-recall/create-render.md](../manual-testing-playbook/intra-routing-recall/create-render.md) | n/a (routing-recall corpus) |
 | FG-R02 | Design system tokens routing | Intra-Routing Recall | [intra-routing-recall/design-tokens.md](../manual-testing-playbook/intra-routing-recall/design-tokens.md) | n/a (routing-recall corpus) |
 | FG-R03 | Inspect/export routing | Intra-Routing Recall | [intra-routing-recall/inspect-export.md](../manual-testing-playbook/intra-routing-recall/inspect-export.md) | n/a (routing-recall corpus) |

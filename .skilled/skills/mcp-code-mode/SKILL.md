@@ -188,7 +188,7 @@ Use `.utcp_config.json` with `manual_call_templates[]`; each entry defines the m
 | Manual Name | Config Reference | .env Variable |
 |-------------|-----------------|---------------|
 | `clickup` | `${CLICKUP_API_KEY}` | `clickup_CLICKUP_API_KEY` |
-| `figma` | `${FIGMA_API_KEY}` | `figma_FIGMA_API_KEY` |
+| `figma` | `${FIGMA_ACCESS_TOKEN}` | `figma_FIGMA_ACCESS_TOKEN` |
 | `notion` | `${NOTION_TOKEN}` | `notion_NOTION_TOKEN` |
 
 See [env-template.md](assets/env-template.md) for complete examples.

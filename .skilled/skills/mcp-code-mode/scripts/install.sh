@@ -257,7 +257,7 @@ create_env_example() {
 
 # Figma - Design file access (optional)
 # Get your key: https://www.figma.com/developers/api#access-tokens
-FIGMA_API_KEY=
+FIGMA_ACCESS_TOKEN=
 
 # GitHub - Repository operations (optional)
 # Get your key: https://github.com/settings/tokens

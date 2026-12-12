@@ -1,7 +1,7 @@
 ---
 title: "MCP Code Mode Installation Guide"
 description: "Installation and configuration for the Code Mode MCP server, which orchestrates external MCP tools through TypeScript."
-version: 1.0.3.0
+version: 1.0.4.0
 ---
 
 # MCP Code Mode Installation Guide
@@ -72,12 +72,12 @@ Code Mode MCP is a TypeScript execution environment that provides unified access
 | Manual                | Tools   | Package                                 |
 | --------------------- | ------- | --------------------------------------- |
 | **github**            | 26      | `@modelcontextprotocol/server-github`   |
-| **figma**             | 18      | `figma-developer-mcp`                   |
+| **figma**             | 155     | `figma-console-mcp@latest`              |
 | **chrome_devtools_1** | 26      | `chrome-devtools-mcp@latest`            |
 | **chrome_devtools_2** | 26      | `chrome-devtools-mcp@latest` (parallel) |
 | **clickup**           | 21      | `@taazkareem/clickup-mcp-server`        |
 | **myservice**           | 42      | `mcp-remote` (SSE)                      |
-| **Total**             | **159** | **6 manuals**                           |
+| **Total**             | **296** | **6 manuals**                           |
 
 ### The "2-3 MCP Server Wall" Problem
 
@@ -264,7 +264,7 @@ cat > .env << 'EOF'
 # CLICKUP_TEAM_ID=your_team_id_here
 
 # Figma Configuration
-# FIGMA_API_KEY=figd_your_token_here
+# FIGMA_ACCESS_TOKEN=figd_your_token_here
 
 # GitHub Configuration
 # GITHUB_PERSONAL_ACCESS_TOKEN=ghp_your_token_here
@@ -277,7 +277,7 @@ cat > .env << 'EOF'
 
 # clickup_CLICKUP_API_KEY=pk_your_api_key_here
 # clickup_CLICKUP_TEAM_ID=your_team_id_here
-# figma_FIGMA_API_KEY=figd_your_token_here
+# figma_FIGMA_ACCESS_TOKEN=figd_your_token_here
 # github_GITHUB_PERSONAL_ACCESS_TOKEN=ghp_your_token_here
 EOF
 ```
@@ -455,14 +455,14 @@ When Code Mode loads a manual configuration, it looks for environment variables 
 
 | Manual Name | Config Variable | Required .env Variable |
 |-------------|-----------------|------------------------|
-| `figma` | `${FIGMA_API_KEY}` | `figma_FIGMA_API_KEY` |
+| `figma` | `${FIGMA_ACCESS_TOKEN}` | `figma_FIGMA_ACCESS_TOKEN` |
 | `github` | `${GITHUB_PERSONAL_ACCESS_TOKEN}` | `github_GITHUB_PERSONAL_ACCESS_TOKEN` |
 | `clickup` | `${CLICKUP_API_KEY}` | `clickup_CLICKUP_API_KEY` |
 | `clickup` | `${CLICKUP_TEAM_ID}` | `clickup_CLICKUP_TEAM_ID` |
 
 **Error you'll see without prefixed variables:**
 ```
-Error during batch registration for manual 'figma': Variable 'figma_FIGMA_API_KEY'
+Error during batch registration for manual 'figma': Variable 'figma_FIGMA_ACCESS_TOKEN'
 referenced in call template configuration not found.
 ```
 
@@ -470,13 +470,13 @@ referenced in call template configuration not found.
 
 ```bash
 # Standard variables (for other tools)
-FIGMA_API_KEY=figd_your-figma-key
+FIGMA_ACCESS_TOKEN=figd_your-figma-key
 GITHUB_PERSONAL_ACCESS_TOKEN=ghp_your-github-token
 CLICKUP_API_KEY=pk_your-clickup-key
 CLICKUP_TEAM_ID=your-team-id
 
 # Code Mode prefixed versions (REQUIRED for Code Mode)
-figma_FIGMA_API_KEY=figd_your-figma-key
+figma_FIGMA_ACCESS_TOKEN=figd_your-figma-key
 github_GITHUB_PERSONAL_ACCESS_TOKEN=ghp_your-github-token
 clickup_CLICKUP_API_KEY=pk_your-clickup-key
 clickup_CLICKUP_TEAM_ID=your-team-id
@@ -563,9 +563,10 @@ Add servers to `.utcp_config.json` in the `manual_call_templates` array:
       "figma": {
         "transport": "stdio",
         "command": "npx",
-        "args": ["-y", "figma-developer-mcp", "--stdio"],
+        "args": ["-y", "figma-console-mcp@latest"],
         "env": {
-          "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+          "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}",
+          "FIGMA_TOOLSETS": "all"
         }
       }
     }
@@ -664,9 +665,10 @@ Add servers to `.utcp_config.json` in the `manual_call_templates` array:
           "figma": {
             "transport": "stdio",
             "command": "npx",
-            "args": ["-y", "figma-developer-mcp", "--stdio"],
+            "args": ["-y", "figma-console-mcp@latest"],
             "env": {
-              "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+              "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}",
+              "FIGMA_TOOLSETS": "all"
             }
           }
         }
@@ -1268,8 +1270,8 @@ call_tool_chain({
 1. Identify the manual name from the error (e.g., `figma`, `clickup`, `github`)
 2. Add the prefixed variable to `.env`:
    ```bash
-   # For error: Variable 'figma_FIGMA_API_KEY' not found
-   figma_FIGMA_API_KEY=figd_your-figma-key
+   # For error: Variable 'figma_FIGMA_ACCESS_TOKEN' not found
+   figma_FIGMA_ACCESS_TOKEN=figd_your-figma-key
 
    # For error: Variable 'github_GITHUB_PERSONAL_ACCESS_TOKEN' not found
    github_GITHUB_PERSONAL_ACCESS_TOKEN=ghp_your-github-token
@@ -1432,7 +1434,7 @@ await myservice.myservice_sites_list({});
 | **GitHub**          | `@modelcontextprotocol/server-github`    | 26    | Personal Access Token |
 | **MyService**         | `mcp-remote https://mcp.myservice.com/sse` | 42    | OAuth (dashboard)     |
 | **ClickUp**         | `@taazkareem/clickup-mcp-server`         | 21    | API Key + Team ID     |
-| **Figma**           | `figma-developer-mcp`                    | 18    | Personal Access Token |
+| **Figma**           | `figma-console-mcp@latest`               | 155   | Personal Access Token |
 | **Chrome DevTools** | `chrome-devtools-mcp@latest`             | 26    | None                  |
 
 ### Configuration Paths

@@ -6,7 +6,7 @@ trigger_phrases:
   - "mcp-figma routing"
 importance_tier: normal
 contextType: general
-version: 1.0.2.0
+version: 1.0.3.0
 router_state: active
 skill_pointer: SKILL.md
 ---
@@ -42,7 +42,7 @@ loads before an intent selects it.
 - **DESIGN_SYSTEM_TOKENS** — "token / variable / var: / collection / shadcn / design system / theme / palette / tailwind" requests load `references/figma-cli-reference.md` and `references/tool-surface.md`. "style", "swatch", "typography", "spacing" and "primitive" join the same keyword set.
 - **INSPECT_EXPORT** — "inspect / extract / export / screenshot / DESIGN.md / a11y / audit / storybook" requests load `references/figma-cli-reference.md` and `references/tool-surface.md`. "accessibility", "contrast", "snapshot", "properties", "svg", "png", "jsx", "download" and "capture" join the same keyword set.
 - **CONNECT_SETUP_DAEMON** — "connect / safe / patch / unpatch / daemon / diagnose / reconnect / setup / set up / restart" requests load `references/figma-cli-reference.md` and `references/troubleshooting.md`. "install", "bridge", "plugin" and "health" join the same keyword set.
-- **MCP_CONTEXT** — "mcp / code mode / design context / figma-developer-mcp / framelink / utcp / get_design_context" requests load `references/mcp-wiring.md`, `assets/utcp-figma-manual.md`, `assets/env-template.md` and `references/figma-cli-reference.md`, the last one because every scored route keeps the CLI baseline. "pull" is also in that keyword set.
+- **MCP_CONTEXT** — "mcp / code mode / design context / figma-console-mcp / desktop bridge / utcp / get_design_context" requests load `references/mcp-wiring.md`, `assets/utcp-figma-manual.md`, `assets/env-template.md` and `references/figma-cli-reference.md`, the last one because every scored route keeps the CLI baseline. "pull" is also in that keyword set.
 - **TROUBLESHOOT** — "error / failed / not connected / binary not found / unauthorized / not working / won't connect" requests load `references/troubleshooting.md` and `references/figma-cli-reference.md`. "broken", "doesn't work", "not responding", "unresponsive", "crash", "timeout", "conflict", "stuck" and "permission denied" join the same keyword set.
 
 ---
@@ -60,7 +60,7 @@ Detect the workflow **direction** first. Almost everything is the CLI, and the o
 
 ```bash
 # Direction detection (pseudo)
-echo "$REQUEST" | grep -qiE 'mcp|code mode|design context|pull .*figma|get_design_context|figma-developer-mcp' && DIR="OPTIONAL_MCP"
+echo "$REQUEST" | grep -qiE 'mcp|code mode|design context|pull .*figma|get_design_context|figma-console-mcp|desktop bridge' && DIR="OPTIONAL_MCP"
 # default for create/modify/export/tokens/connect/inspect:
 : "${DIR:=CLI}"
 
@@ -79,7 +79,7 @@ TASK CONTEXT
     +- Phase 1: Connect / daemon (safe default; yolo only on consent)            [CONNECT_SETUP_DAEMON]
     +- Phase 2: Inspect / export (read-only; explicit output paths, no overwrite) [INSPECT_EXPORT]
     +- Phase 3: Author / modify / tokens (sk-design-md-generator measured-reference pairing FIRST; MUTATING -> gate; DESTRUCTIVE -> confirm+target+rollback) [CREATE_RENDER / DESIGN_SYSTEM_TOKENS]
-    +- Phase 4: Optional MCP context pull via Code Mode (Framelink figma)         [MCP_CONTEXT]
+    +- Phase 4: Optional MCP route (native official server or Code Mode figma-console-mcp) [MCP_CONTEXT]
     +- Phase 5: Verify (daemon healthy, output captured, no unconfirmed mutation)
 ```
 
@@ -90,10 +90,10 @@ The router discovers markdown resources recursively from `references/` and `asse
 ```text
 references/figma-cli-reference.md   # CLI/daemon/connect model + command examples
 references/tool-surface.md          # read-only / mutating / destructive taxonomy + gating
-references/mcp-wiring.md            # optional Figma MCP (Framelink) via Code Mode
+references/mcp-wiring.md            # three Figma routes: native official, Code Mode figma-console-mcp, CLI
 references/troubleshooting.md       # failure modes + fixes
-assets/utcp-figma-manual.md         # paste-ready Framelink figma .utcp_config.json manual + .env note
-assets/env-template.md              # the prefixed figma_FIGMA_API_KEY .env line
+assets/utcp-figma-manual.md         # paste-ready figma-console-mcp .utcp_config.json manual + .env note
+assets/env-template.md              # the prefixed figma_FIGMA_ACCESS_TOKEN .env line
 ```
 
 ### Resource Loading Levels
@@ -102,7 +102,7 @@ assets/env-template.md              # the prefixed figma_FIGMA_API_KEY .env line
 | ----- | ------------ | --------- |
 | ALWAYS (scored routes) | Every scored route (declared per intent in RESOURCE_MAP) | `references/figma-cli-reference.md` (binary/daemon/connect baseline) |
 | CONDITIONAL | Author/modify/tokens intent | `references/tool-surface.md` (gating taxonomy) |
-| CONDITIONAL | MCP_CONTEXT intent | `references/mcp-wiring.md` (Code Mode Framelink path) |
+| CONDITIONAL | MCP_CONTEXT intent | `references/mcp-wiring.md` (native and Code Mode routes) |
 | CONDITIONAL | Setup / error intent | `references/troubleshooting.md` |
 | FALLBACK | Zero-score routes only | `references/figma-cli-reference.md` suggested (never auto-loaded) |
 | ALWAYS (design work) | A read/export feeds a design decision, OR an author/modify/token path will create or change design artifacts (render, create, bind, variants, tokens) | `sk-design-md-generator` measured Style Reference (extracted design tokens), applied before deciding or authoring |
@@ -129,7 +129,7 @@ INTENT_MODEL = {
     "DESIGN_SYSTEM_TOKENS": {"keywords": [("token", 4), ("variable", 4), ("var:", 4), ("collection", 3), ("shadcn", 3), ("design system", 4), ("theme", 3), ("palette", 3), ("style", 2), ("swatch", 3), ("typography", 3), ("spacing", 3), ("tailwind", 3), ("primitive", 2)]},
     "INSPECT_EXPORT":       {"keywords": [("inspect", 3), ("extract", 4), ("export", 4), ("screenshot", 3), ("DESIGN.md", 4), ("a11y", 3), ("audit", 3), ("accessibility", 3), ("contrast", 2), ("snapshot", 3), ("properties", 2), ("svg", 2), ("png", 2), ("storybook", 3), ("jsx", 2), ("download", 3), ("capture", 2)]},
     "CONNECT_SETUP_DAEMON": {"keywords": [("connect", 4), ("safe", 3), ("patch", 4), ("unpatch", 4), ("daemon", 4), ("diagnose", 3), ("reconnect", 3), ("setup", 3), ("set up", 3), ("install", 2), ("bridge", 2), ("plugin", 2), ("restart", 3), ("health", 2)]},
-    "MCP_CONTEXT":          {"keywords": [("mcp", 4), ("code mode", 4), ("design context", 4), ("figma-developer-mcp", 4), ("pull", 2), ("framelink", 4), ("utcp", 3), ("get_design_context", 4)]},
+    "MCP_CONTEXT":          {"keywords": [("mcp", 4), ("code mode", 4), ("design context", 4), ("figma-console-mcp", 4), ("pull", 2), ("desktop bridge", 4), ("utcp", 3), ("get_design_context", 4)]},
     "TROUBLESHOOT":         {"keywords": [("error", 4), ("failed", 4), ("not connected", 4), ("binary not found", 4), ("unauthorized", 3), ("broken", 3), ("not working", 4), ("doesn't work", 4), ("won't connect", 4), ("not responding", 3), ("unresponsive", 3), ("crash", 3), ("timeout", 3), ("conflict", 3), ("stuck", 3), ("permission denied", 3)]},
 }
 
@@ -144,7 +144,7 @@ INTENT_SIGNALS = {
     "DESIGN_SYSTEM_TOKENS": {"weight": 4, "keywords": ["token", "variable", "var:", "collection", "shadcn", "design system", "theme", "palette", "style", "swatch", "typography", "spacing", "tailwind", "primitive"]},
     "INSPECT_EXPORT":       {"weight": 4, "keywords": ["inspect", "extract", "export", "screenshot", "DESIGN.md", "a11y", "audit", "accessibility", "contrast", "snapshot", "properties", "svg", "png", "storybook", "jsx", "download", "capture"]},
     "CONNECT_SETUP_DAEMON": {"weight": 4, "keywords": ["connect", "safe", "patch", "unpatch", "daemon", "diagnose", "reconnect", "setup", "set up", "install", "bridge", "plugin", "restart", "health"]},
-    "MCP_CONTEXT":          {"weight": 4, "keywords": ["mcp", "code mode", "design context", "figma-developer-mcp", "pull", "framelink", "utcp", "get_design_context"]},
+    "MCP_CONTEXT":          {"weight": 4, "keywords": ["mcp", "code mode", "design context", "figma-console-mcp", "pull", "desktop bridge", "utcp", "get_design_context"]},
     "TROUBLESHOOT":         {"weight": 4, "keywords": ["error", "failed", "not connected", "binary not found", "unauthorized", "broken", "not working", "doesn't work", "won't connect", "not responding", "unresponsive", "crash", "timeout", "conflict", "stuck", "permission denied"]},
 }
 

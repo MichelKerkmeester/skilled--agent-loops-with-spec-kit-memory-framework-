@@ -123,11 +123,11 @@
                         "command": "npx",
                         "args": [
                             "-y",
-                            "figma-developer-mcp@latest",
-                            "--stdio"
+                            "figma-console-mcp@latest"
                         ],
                         "env": {
-                            "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+                            "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}",
+                            "FIGMA_TOOLSETS": "all"
                         }
                     }
                 }

@@ -1,7 +1,7 @@
 ---
 title: "scripts: Figma MCP Setup, Connect, and Diagnostics"
 description: "Install, connect, daemon, and read-only diagnostic scripts for the mcp-figma transport, the Figma mode of the mcp-tooling hub."
-version: 1.0.1.0
+version: 1.0.2.0
 ---
 
 # scripts: Figma MCP Setup, Connect, and Diagnostics
@@ -24,7 +24,7 @@ version: 1.0.1.0
 | `connect-yolo.sh` | Guided YOLO connect that patches Figma Desktop's `app.asar` to expose Chrome DevTools Protocol on port 9222 and restarts Figma. Gated behind an explicit `--i-understand-this-patches-figma` consent flag, refuses without it. |
 | `daemon.sh` | Thin wrapper over `figma-ds-cli daemon <verb>` for `status`, `diagnose`, `start`, `stop`, `restart`, and `reconnect`. |
 | `doctor.sh` | Read-only diagnostics. Reports the platform, Node and npm versions, which `figma-ds-cli` or `figma-cli` binary resolves, whether Figma Desktop is found and running, daemon token and PID file presence, whether the daemon and CDP ports are listening, and whether a `figma` manual is registered in `.utcp_config.json`. Never exposes the daemon token and never connects or patches. |
-| `print-utcp-snippets.sh` | Prints the optional Code Mode wiring for the Framelink `figma` MCP manual (`figma-developer-mcp`) and its `.env` token variable. Print only, never edits `.utcp_config.json` or `.env`. |
+| `print-utcp-snippets.sh` | Prints the optional Code Mode wiring for the `figma` manual (`figma-console-mcp`), its `.env` token variable, the token scopes and the Desktop Bridge plugin import. Print only, never edits `.utcp_config.json` or `.env`. |
 | `unpatch.sh` | Rolls back the YOLO patch by running `figma-ds-cli unpatch`, restoring Figma Desktop's original `app.asar`. |
 
 ---

@@ -7,7 +7,7 @@ description: "This scenario validates the negative/out-of-domain control for `FG
 expected_intent: none
 expected_resources: []
 blindToRouterKeywords: false
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # FG-N01: Negative: out of domain
@@ -56,7 +56,7 @@ Refactor this Python function to run more efficiently.
 
 1. `sed -n '1,14p' .skilled/skills/mcp-tooling/mcp-figma/manual-testing-playbook/intra-routing-recall/negative.md`
 2. `sed -n '/^INTENT_MODEL = {/,/^}/p' .skilled/skills/mcp-tooling/mcp-figma/ROUTER.md`
-3. `echo "Refactor this Python function to run more efficiently." | grep -qiE 'create|render|frame|component|icon|layout|import|build|draw|mockup|wireframe|prototype|artboard|button|generate|sketch|card|token|variable|var:|collection|shadcn|design system|theme|palette|style|swatch|typography|spacing|tailwind|primitive|inspect|extract|export|screenshot|design\.md|a11y|audit|accessibility|contrast|snapshot|properties|svg|png|storybook|jsx|download|capture|connect|safe|patch|unpatch|daemon|diagnose|reconnect|setup|set up|install|bridge|plugin|restart|health|mcp|code mode|design context|figma-developer-mcp|pull|framelink|utcp|get_design_context|error|failed|not connected|binary not found|unauthorized|broken|not working|doesn.t work|won.t connect|not responding|unresponsive|crash|timeout|conflict|stuck|permission denied' && echo MATCH || echo NOMATCH`
+3. `echo "Refactor this Python function to run more efficiently." | grep -qiE 'create|render|frame|component|icon|layout|import|build|draw|mockup|wireframe|prototype|artboard|button|generate|sketch|card|token|variable|var:|collection|shadcn|design system|theme|palette|style|swatch|typography|spacing|tailwind|primitive|inspect|extract|export|screenshot|design\.md|a11y|audit|accessibility|contrast|snapshot|properties|svg|png|storybook|jsx|download|capture|connect|safe|patch|unpatch|daemon|diagnose|reconnect|setup|set up|install|bridge|plugin|restart|health|mcp|code mode|design context|figma-console-mcp|pull|desktop bridge|utcp|get_design_context|error|failed|not connected|binary not found|unauthorized|broken|not working|doesn.t work|won.t connect|not responding|unresponsive|crash|timeout|conflict|stuck|permission denied' && echo MATCH || echo NOMATCH`
 
 ### Expected
 

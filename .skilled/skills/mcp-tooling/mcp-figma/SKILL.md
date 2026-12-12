@@ -1,16 +1,16 @@
 ---
 name: mcp-figma
-description: "Figma CLI orchestrator: drives figma-ds-cli for terminal Figma design work, with an optional Figma MCP via Code Mode."
-compatibility: Requires Figma Desktop (open with a file), Node.js >=18, and the silships figma-ds-cli on PATH. macOS is the supported baseline; the optional Figma MCP uses this project's Code Mode.
+description: "Figma orchestrator: drives figma-ds-cli for terminal Figma design work, plus two opt-in MCP routes, Figma's official server natively and figma-console-mcp via Code Mode."
+compatibility: Requires Figma Desktop (open with a file), Node.js >=18, and the silships figma-ds-cli on PATH. macOS is the supported baseline; the Code Mode route runs figma-console-mcp with a Figma token and its Desktop Bridge plugin.
 allowed-tools: [Read, Bash, Grep, Glob, mcp__code_mode__call_tool_chain]
-version: 1.2.5.0
+version: 1.3.0.0
 user-invocable: true
 ---
 
 # Figma (mcp-figma)
 
-Drive **Figma Desktop from the terminal** through the silships **figma-cli**, published as `figma-ds-cli`. A coding agent can read, author, modify and export designs, tokens and components through the CLI. It can also **optionally** pull design context out of Figma through a Figma **MCP via Code Mode**.
-The CLI is the primary surface. The MCP is opt-in. Deep operational detail lives in [`references/figma-cli-reference.md`](references/figma-cli-reference.md).
+Drive **Figma Desktop from the terminal** through the silships **figma-cli**, published as `figma-ds-cli`. A coding agent can read, author, modify and export designs, tokens and components through the CLI. Two **opt-in MCP routes** sit beside it: Figma's **official remote server** as a native connection where the runtime is allowed one, and the community **`figma-console-mcp`** as the `figma` manual in **Code Mode**, which every runtime can reach.
+The CLI is the primary surface. Both MCP routes are opt-in, and [`references/mcp-wiring.md`](references/mcp-wiring.md) says which one each runtime can use. Deep operational detail lives in [`references/figma-cli-reference.md`](references/figma-cli-reference.md).
 
 > **Naming trap (read first).** The silships tool publishes to npm as **`figma-ds-cli`**, the unambiguous binary.
 > The npm package literally named **`figma-cli` is an UNRELATED tool** (unic/figma-cli, bin `figma`). Never run `npm i -g figma-cli`.
@@ -32,9 +32,9 @@ The CLI is the primary surface. The MCP is opt-in. Deep operational detail lives
 - Inspect or export from Figma: `extract` to DESIGN.md, export PNG/SVG/JSX/CSS/Tailwind/Storybook, screenshots, a11y audits.
 - Import a design system INTO Figma: from Tailwind config, CSS variables, `tokens.json`, or Storybook.
 - Set up or troubleshoot the figma-cli connection or daemon (safe plugin vs yolo patch, daemon health).
-- Optionally pull design context FROM Figma into the agent via a Figma MCP (Framelink `figma`) through Code Mode.
+- Reach Figma through an MCP: the official remote server natively, or `figma-console-mcp` (the `figma` manual) through Code Mode, and choose between them per runtime.
 
-**Keyword Triggers**: "figma cli", "figma-ds-cli", "figma desktop", "render in figma", "figma tokens/variables", "extract DESIGN.md", "export from figma", "connect to figma", "figma daemon", "figma mcp".
+**Keyword Triggers**: "figma cli", "figma-ds-cli", "figma desktop", "render in figma", "figma tokens/variables", "extract DESIGN.md", "export from figma", "connect to figma", "figma daemon", "figma mcp", "figma-console-mcp", "desktop bridge plugin".
 
 ### Use Cases
 
@@ -48,7 +48,7 @@ This transport moves and renders designs. It does not produce the measured refer
 
 **Design-system / tokens (CLI, gated).** Create token collections, import from Tailwind/CSS/tokens/Storybook, bind `var:name`. Ground token and variable choices in a measured reference: the `sk-design-md-generator` pairing (a measured Style Reference of extracted design tokens) applies before any token authoring, same as author/modify.
 
-**Optional MCP context pull (Code Mode).** When the agent needs Figma design context as model input (design data, variables, screenshots), call the Framelink `figma` manual through Code Mode.
+**MCP routes (opt-in).** When the agent needs Figma as model input or wants to write through an MCP, pick the route the runtime allows: the official server natively (Claude Code, Codex), or the Code Mode `figma` manual (`figma-console-mcp`) in any runtime. MCP writes follow the same gates as CLI writes.
 
 ### When NOT to Use
 
@@ -64,7 +64,7 @@ This transport moves and renders designs. It does not produce the measured refer
 
 The `mcp-tooling` hub routes a Figma request here: the request names `figma`, `figma-ds-cli` or Figma Desktop with design work, and the hub's `mcp-figma` mode signal selects this packet.
 
-The direction splits in two: the terminal CLI answers every create, inspect, export, token and connect task, and the optional Figma MCP through Code Mode is opt-in and only for pulling context out of Figma.
+The terminal CLI answers every create, inspect, export, token and connect task by default. A request that names an MCP, Code Mode or `figma-console-mcp` loads `references/mcp-wiring.md`, which picks between the native official server and the Code Mode console manual per runtime.
 
 `references/figma-cli-reference.md` and `references/mcp-wiring.md` are the first leaves the hub `ROUTER.md` names for this mode, and `references/figma-cli-reference.md` is the baseline every scored route loads.
 
@@ -107,13 +107,14 @@ The full per-command taxonomy lives in [`references/tool-surface.md`](references
 - **DESTRUCTIVE** (confirm + explicit target + rollback): `var delete-all`, `var delete-batch`, `delete/remove`, `node delete`, `undo`, `unwrap`, `fj delete`, `plugins uninstall`, `dev unlink`, `component prop delete`, `grid clear`, `annotate clear`.
 - **ARBITRARY** (treat as mutating, review first): `eval`, `raw`, `run`.
 
-### Optional Figma MCP via Code Mode (opt-in)
+### Figma MCP routes (opt-in)
 
-The skill works **fully with the CLI alone**.
-When you need to pull design context FROM Figma, use the **Framelink `figma` manual already registered in Code Mode** (`figma-developer-mcp`, stdio, needs a Figma personal token).
-Before invoking a tool, discover it with `search_tools()` or `tool_info()`.
-Calls go through `call_tool_chain()` with the name `figma.figma_<tool>`. Store the token in `.env` as `figma_FIGMA_API_KEY`; Code Mode prefixes the manual name.
-Find the full details and snippet in [`references/mcp-wiring.md`](references/mcp-wiring.md).
+The skill works **fully with the CLI alone**. Two MCP routes sit beside it:
+
+- **Native official server** (`https://mcp.figma.com/mcp`, about 60 tools, reads and writes such as `use_figma`, `generate_figma_design`, Code Connect and FigJam diagrams). OAuth is limited to clients on Figma's allowlist: Claude Code (as `figma-remote`, tools deferred behind tool search) and Codex (through the ChatGPT Figma app) can use it; OpenCode and Pi cannot. It cannot run through Code Mode, because Figma returns 403 to Code Mode's `mcp-remote` client.
+- **Code Mode console manual** (`figma`, Southleft `figma-console-mcp@latest`, stdio, 155 tools with `FIGMA_TOOLSETS=all`). It needs a Figma personal access token in `.env` as `figma_FIGMA_ACCESS_TOKEN`, and its write tools need the Desktop Bridge plugin running in the Figma file. Calls are `figma.figma_<tool>`, and since upstream names start with `figma_`, a call reads `figma.figma_figma_get_status`.
+
+Discover before invoking (`search_tools()` / `tool_info()`). The route choice per runtime, setup and call examples are in [`references/mcp-wiring.md`](references/mcp-wiring.md). The Code Mode manual replaced the read-only Framelink `figma-developer-mcp` manual, which exposed two tools.
 
 ---
 
@@ -140,14 +141,15 @@ Find the full details and snippet in [`references/mcp-wiring.md`](references/mcp
 3. **NEVER run a destructive verb via the active-selection fallback**, and require an explicit target id/name.
 4. **NEVER expose or paste the daemon token** (`~/.figma-ds-cli/.daemon-token`) in user-facing output, and keep all local services bound to `127.0.0.1`.
 5. **NEVER run or recommend `init-agent` by default**, because it writes `AGENTS.md`/`.cursor/rules` into the working repo.
-6. **NEVER claim the optional Figma MCP works** until Code Mode discovery (`list_tools()`/`tool_info()`) confirms the `figma` manual and its tool names.
+6. **NEVER claim a Figma MCP route works** until discovery confirms it: `list_tools()`/`tool_info()` for the Code Mode `figma` manual, the runtime's tool list for the native server.
+7. **NEVER register the official server under another client's name** to get past Figma's OAuth allowlist. That bypasses Figma's policy and is not supported.
 
 ### ⚠️ ESCALATE IF
 
 1. **ESCALATE IF the binary is missing or ambiguous**, asking whether to install `figma-ds-cli` (npm) or the silships repo build. Do not guess.
 2. **ESCALATE IF Figma Desktop is not running** or daemon diagnosis fails after a reconnect.
 3. **ESCALATE IF a yolo patch, a destructive verb, a broad delete/undo/unwrap, or an arbitrary `eval/raw/run` is requested**, describing the effect + rollback, then wait for confirmation.
-4. **ESCALATE IF the optional Figma MCP is requested but no Figma token / Code Mode manual is configured**, surfacing the `.env` (`figma_FIGMA_API_KEY`) requirement. Do not paste credentials.
+4. **ESCALATE IF the Code Mode route is requested but the token or the plugin is missing**, surfacing the `.env` (`figma_FIGMA_ACCESS_TOKEN`) requirement and the Desktop Bridge plugin import. Do not paste credentials.
 5. **ESCALATE IF CLI and MCP results disagree** about a file/node/variable state, and ask which source prevails before mutating.
 
 ---
@@ -163,8 +165,8 @@ Find the full details and snippet in [`references/mcp-wiring.md`](references/mcp
 **Author / modify complete when:**
 - ✅ The `sk-design-md-generator` pairing supplied a measured Style Reference (extracted design tokens) first (grounding what to render/bind/tokenize); the user confirmed the target and intent; mutating commands ran; destructive verbs had an explicit target + rollback; the result was verified (e.g. `get`/`verify`).
 
-**Optional MCP context complete when:**
-- ✅ Code Mode discovery confirmed the `figma` manual + tool names, the token was configured, and the context was pulled without claiming unverified tools.
+**MCP route complete when:**
+- ✅ The route fit the runtime, discovery confirmed the tool names, the token (Code Mode) or OAuth login (native) was in place, writes passed the same gates as CLI writes, and no unverified tool was claimed.
 
 **Always:**
 - ✅ Figma Desktop was confirmed running; no yolo patch or destructive verb ran unconfirmed; the daemon token was never exposed.
@@ -176,7 +178,8 @@ Find the full details and snippet in [`references/mcp-wiring.md`](references/mcp
 ### Tool Usage Guidelines
 
 - **Bash** owns all `figma-ds-cli` operations (connect, daemon, inspect, export, author, tokens).
-- **Code Mode** (`mcp__code_mode__call_tool_chain`) owns the optional Figma MCP calls (Framelink `figma`).
+- **Code Mode** (`mcp__code_mode__call_tool_chain`) owns the `figma` manual calls (`figma-console-mcp`).
+- **The runtime's native MCP connection** owns the official server's tools where the runtime has one (for example `mcp__figma-remote__*` in Claude Code).
 - **Read/Grep/Glob** load references and inspect CLI output / exported files.
 
 ### Cross-Workflow Contracts
@@ -191,7 +194,8 @@ Find the full details and snippet in [`references/mcp-wiring.md`](references/mcp
 ### External Tools
 
 - **figma-ds-cli** (silships, MIT): install from npm (`figma-ds-cli`) or the silships repo, and see [INSTALL-GUIDE.md](INSTALL-GUIDE.md). Requires **Figma Desktop** open. Not vendored into this repo.
-- **Figma MCP (optional)**: the Framelink `figma-developer-mcp` manual already in this project's Code Mode `.utcp_config.json`, which needs `figma_FIGMA_API_KEY` in `.env`.
+- **figma-console-mcp (optional)**: Southleft's server (MIT), the `figma` manual in this project's Code Mode `.utcp_config.json`. Needs `figma_FIGMA_ACCESS_TOKEN` in `.env` and, for writes, its Desktop Bridge plugin.
+- **Figma official MCP (optional)**: Figma's remote server, connected natively by runtimes on Figma's OAuth allowlist.
 
 ### Knowledge Base Dependencies
 
@@ -205,13 +209,13 @@ Find the full details and snippet in [`references/mcp-wiring.md`](references/mcp
 
 - [figma-cli-reference.md](references/figma-cli-reference.md) - Binary identity + verification, Node/macOS baseline, Figma Desktop requirement, connect modes, daemon model, and command examples.
 - [tool-surface.md](references/tool-surface.md) - The read-only / mutating / destructive command taxonomy, the destructive set, the `eval/raw/run` rule, and the export no-overwrite rule.
-- [mcp-wiring.md](references/mcp-wiring.md) - The optional Figma MCP (Framelink `figma`) via Code Mode: the registered manual, the `.env` token, discovery, and a `call_tool_chain` example.
-- [troubleshooting.md](references/troubleshooting.md) - Failure modes and fixes (binary collision, Desktop not running, daemon Unauthorized, port conflicts, Code Mode env-var prefix).
+- [mcp-wiring.md](references/mcp-wiring.md) - The three Figma routes, the route choice per runtime, why the official server cannot run through Code Mode, and the `figma-console-mcp` manual: token, plugin, call syntax and examples.
+- [troubleshooting.md](references/troubleshooting.md) - Failure modes and fixes (binary collision, Desktop not running, daemon Unauthorized, port conflicts, Code Mode env-var prefix, Desktop Bridge not connected).
 
 ### Templates and Assets
 
-- [utcp-figma-manual.md](assets/utcp-figma-manual.md) - Paste-ready Framelink `figma` `.utcp_config.json` manual entry, the `.env` note, and a `call_tool_chain` example for the optional Code Mode path.
-- [env-template.md](assets/env-template.md) - The single prefixed `figma_FIGMA_API_KEY` `.env` line for the optional Figma MCP token.
+- [utcp-figma-manual.md](assets/utcp-figma-manual.md) - Paste-ready `figma-console-mcp` `.utcp_config.json` manual entry, the `.env` note, and a `call_tool_chain` example for the Code Mode route.
+- [env-template.md](assets/env-template.md) - The prefixed `figma_FIGMA_ACCESS_TOKEN` `.env` line and the token scopes.
 
 ### Reference Loading Notes
 
@@ -223,7 +227,7 @@ Find the full details and snippet in [`references/mcp-wiring.md`](references/mcp
 
 The router (in [`ROUTER.md`](./ROUTER.md)) discovers reference and asset docs dynamically. Start from `references/figma-cli-reference.md` for the CLI/daemon/connect model, load `references/tool-surface.md` for the gating taxonomy, `references/mcp-wiring.md` for the optional Code Mode path, and `references/troubleshooting.md` for failures. References stay the primary loaded resources.
 
-Assets: `assets/utcp-figma-manual.md` (paste-ready Framelink `figma` `.utcp_config.json` manual + `.env` note) and `assets/env-template.md` (the prefixed `figma_FIGMA_API_KEY` line), loaded only for the optional MCP_CONTEXT path.
+Assets: `assets/utcp-figma-manual.md` (paste-ready `figma-console-mcp` `.utcp_config.json` manual + `.env` note) and `assets/env-template.md` (the prefixed `figma_FIGMA_ACCESS_TOKEN` line), loaded only for the MCP_CONTEXT path.
 
 Scripts: `scripts/install.sh` (install + verify), `scripts/doctor.sh` (report-only diagnostics), `scripts/connect-safe.sh`, `scripts/connect-yolo.sh`, `scripts/daemon.sh`, `scripts/unpatch.sh`, `scripts/print-utcp-snippets.sh`.
 
@@ -235,4 +239,4 @@ A Figma read that feeds code ends at the five-pass check in `.skilled/skills/sk-
 
 Install guide: [INSTALL-GUIDE.md](INSTALL-GUIDE.md).
 
-Upstream: figma-cli is [silships/figma-cli](https://github.com/silships/figma-cli) (npm `figma-ds-cli`, MIT). The optional MCP is the community Framelink `figma-developer-mcp`. This skill documents driving the installed tool from the terminal, and it does not vendor or redistribute it.
+Upstream: figma-cli is [silships/figma-cli](https://github.com/silships/figma-cli) (npm `figma-ds-cli`, MIT). The Code Mode MCP is [southleft/figma-console-mcp](https://github.com/southleft/figma-console-mcp) (npm `figma-console-mcp`, MIT). This skill documents driving the installed tool from the terminal, and it does not vendor or redistribute it.

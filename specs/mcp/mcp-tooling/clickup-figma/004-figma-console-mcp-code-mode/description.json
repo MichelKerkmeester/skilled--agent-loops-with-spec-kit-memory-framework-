@@ -1,0 +1,29 @@
+{
+  "specFolder": "mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode",
+  "description": "Replace the read-only Framelink Figma manual in Code Mode with figma-console-mcp and document the three Figma routes in mcp-figma.",
+  "keywords": [
+    "replace",
+    "read-only",
+    "framelink",
+    "figma",
+    "manual",
+    "code",
+    "mode",
+    "figma-console-mcp",
+    "document",
+    "three",
+    "routes",
+    "mcp-figma"
+  ],
+  "lastUpdated": "2026-12-12T11:22:07.842Z",
+  "specId": "004",
+  "folderSlug": "figma-console-mcp-code-mode",
+  "parentChain": [
+    "mcp",
+    "mcp-tooling",
+    "clickup-figma"
+  ],
+  "memorySequence": 0,
+  "memoryNameHistory": [],
+  "level": "2"
+}

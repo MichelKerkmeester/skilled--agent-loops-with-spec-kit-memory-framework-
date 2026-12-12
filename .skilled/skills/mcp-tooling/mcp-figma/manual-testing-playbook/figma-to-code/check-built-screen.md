@@ -1,7 +1,7 @@
 ---
 title: "F2C-003 -- Built screen checked against its frame"
 description: "This scenario validates the five-pass Figma check for `F2C-003`. It focuses on comparing a built web screen with its authored frame and preserving an honest `INCOMPLETE` verdict when a pass cannot run."
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # F2C-003 -- Built screen checked against its frame
@@ -44,7 +44,7 @@ Operators run the exact prompt and command sequence for `F2C-003` and confirm th
 4. Compare the observed output against the desired user-visible outcome.
 5. Return a concise final answer that a real user would understand.
 
-PRE: Requires INSPECT-001 PASS (or MCP-001 PASS for the Framelink path), Figma Desktop open with a design file, and the built web screen served in a `bdg` session. The scenario reads Figma and writes nothing to it.
+PRE: Requires INSPECT-001 PASS (or MCP-001 PASS for the Code Mode figma-console-mcp path), Figma Desktop open with a design file, and the built web screen served in a `bdg` session. The scenario reads Figma and writes nothing to it.
 
 1. Read the frame's file key, node id, authored width W, variants, states and variables  # -> W and the state list recorded, document unchanged
 2. Load `figma-to-code.md` and the web check recipes  # -> five passes and capture mechanics cited

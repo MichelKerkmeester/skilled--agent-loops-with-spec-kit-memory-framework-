@@ -1,12 +1,12 @@
 ---
 title: "mcp-figma Installation Guide"
 description: "Installation and verification of the silships figma-ds-cli binary that drives Figma Desktop from the terminal, plus the safe MCP setup."
-version: 1.0.4.0
+version: 1.1.0.0
 ---
 
 # mcp-figma Installation Guide
 
-Complete installation and configuration guide for the `mcp-figma` skill, which drives Figma Desktop from the terminal through the silships CLI. Installs and verifies the silships **`figma-ds-cli`** binary (the primary tool), sets up the safe-default plugin connection and local daemon, and optionally wires the community Framelink Figma MCP through this project's Code Mode for pulling design context the other way. The CLI works fully on its own and the MCP is opt-in. No Figma API key is needed for the CLI.
+Complete installation and configuration guide for the `mcp-figma` skill, which drives Figma Desktop from the terminal through the silships CLI. Installs and verifies the silships **`figma-ds-cli`** binary (the primary tool), sets up the safe-default plugin connection and local daemon, and optionally wires Southleft's `figma-console-mcp` as the Code Mode `figma` manual, the Figma MCP route every runtime can reach. The CLI works fully on its own and the MCP routes are opt-in. No Figma API key is needed for the CLI.
 
 > **Naming trap, read first.** Install **`figma-ds-cli`**, the unambiguous npm package for the silships tool. The npm package literally named **`figma-cli` is an UNRELATED tool** (unic/figma-cli, by Fredi Bach, which installs a bin named `figma`). **Never run `npm i -g figma-cli`.** A `figma-cli` command exists as a second name for the silships tool only when you build from the silships repo.
 > **Package:** `figma-ds-cli` (silships) | **Dependencies:** Node.js 18+, Figma Desktop, macOS baseline
@@ -27,7 +27,7 @@ Please help me:
 2. Run the skill's scripts/install.sh, which installs figma-ds-cli and auto-upgrades the stale npm 1.0.0 to the full repo 1.2.0
 3. Verify the binary identity with scripts/doctor.sh (confirm figma-ds-cli resolved, not the unrelated unic figma-cli)
 4. Open Figma Desktop with a file, then connect with the safe default (connect-safe.sh)
-5. (Optional) Wire the Code Mode Framelink figma manual by adding figma_FIGMA_API_KEY to .env
+5. (Optional) Set up the Code Mode figma manual (figma-console-mcp): add figma_FIGMA_ACCESS_TOKEN to .env and import its Desktop Bridge plugin in Figma
 
 My platform is: [macOS / Linux / Windows]
 
@@ -57,7 +57,7 @@ Not working? Go to [Troubleshooting](#9-troubleshooting).
 
 ## 1. OVERVIEW
 
-`mcp-figma` drives Figma Desktop from the terminal. Through `figma-ds-cli` you inspect, export, render, manage tokens, variables and components, and extract or import a design system, all against the live Figma Desktop session. Optionally, you pull Figma design data into the agent for codegen through the Code Mode `figma` manual, the community Framelink server.
+`mcp-figma` drives Figma Desktop from the terminal. Through `figma-ds-cli` you inspect, export, render, manage tokens, variables and components, and extract or import a design system, all against the live Figma Desktop session. Optionally, an agent reads and writes Figma through an MCP: Figma's official server where the runtime is allowed to connect natively, or the Code Mode `figma` manual, which runs `figma-console-mcp`.
 
 ### Core Principle
 
@@ -71,7 +71,7 @@ Not working? Go to [Troubleshooting](#9-troubleshooting).
 | **npm (CLI)**   | `figma-ds-cli`                                                              |
 | **npm (full)**  | `1.2.0` is repo `main` only. npm lists `1.0.0` and `2.1.1` to `2.4.0`, unverified here |
 | **npm (stale)** | `figma-ds-cli@1.0.0` is the only published build, minimal surface           |
-| **Optional MCP**| `figma-developer-mcp` (community Framelink, via Code Mode)                  |
+| **Optional MCP**| `figma-console-mcp` (Southleft, MIT, via Code Mode)                         |
 | **License**     | MIT                                                                          |
 
 ### Architecture
@@ -83,14 +83,14 @@ Not working? Go to [Troubleshooting](#9-troubleshooting).
                │ figma-ds-cli (primary)        │ Code Mode (optional)
                ▼                               ▼
 ┌─────────────────────────────┐   ┌─────────────────────────────┐
-│  figma-ds-cli local daemon  │   │  Framelink figma manual     │
-│  HTTP 127.0.0.1:3456        │   │  figma-developer-mcp, stdio │
-│  token-authenticated        │   │  reads figma_FIGMA_API_KEY  │
+│  figma-ds-cli local daemon  │   │  figma manual (Code Mode)   │
+│  HTTP 127.0.0.1:3456        │   │  figma-console-mcp, stdio   │
+│  token-authenticated        │   │  figma_FIGMA_ACCESS_TOKEN   │
 └──────────────┬──────────────┘   └──────────────┬──────────────┘
-               │ live Desktop session             │ Figma REST API
+               │ live Desktop session             │ REST API + Desktop Bridge
                ▼                                  ▼
 ┌─────────────────────────────┐   ┌─────────────────────────────┐
-│  Figma Desktop (open file)  │   │  Figma cloud (read context) │
+│  Figma Desktop (open file)  │   │  Figma cloud + plugin (r/w) │
 └─────────────────────────────┘   └─────────────────────────────┘
 ```
 
@@ -99,9 +99,10 @@ Not working? Go to [Troubleshooting](#9-troubleshooting).
 | Direction               | Tool                       | When to Use                                          | Required   |
 | ----------------------- | -------------------------- | ---------------------------------------------------- | ---------- |
 | **CLI (primary)**       | `figma-ds-cli`             | Author, modify and export in Figma Desktop           | Yes        |
-| **MCP (optional)**      | Framelink `figma` manual   | Pull Figma design data into the agent for codegen    | Opt-in     |
+| **MCP (optional)**      | Code Mode `figma` manual   | Read and write Figma through `figma-console-mcp`     | Opt-in     |
+| **MCP (optional)**      | Official server, native    | Design-to-code, `use_figma`, Code Connect (allowlisted runtimes) | Opt-in |
 
-Default to the CLI. The optional MCP runs the other direction and the CLI does not require it.
+Default to the CLI. The MCP routes are opt-in and the CLI does not require them. `references/mcp-wiring.md` gives the route choice per runtime.
 
 ---
 
@@ -311,7 +312,7 @@ figma-ds-cli render '<jsx>'          # render JSX into the file
 
 ## 7. OPTIONAL FIGMA MCP VIA CODE MODE
 
-The optional Figma MCP is opt-in and runs the other direction, pulling design data into the agent for codegen. It is not required for the CLI.
+The Code Mode `figma` manual runs Southleft's `figma-console-mcp` (MIT) in local mode. It reads Figma with a personal access token and writes through its Desktop Bridge plugin. It is not required for the CLI. Figma's official server cannot run through Code Mode, because Figma's OAuth allowlist rejects the `mcp-remote` client with 403.
 
 ### Step 1: Print the wiring snippet
 
@@ -319,17 +320,23 @@ The optional Figma MCP is opt-in and runs the other direction, pulling design da
 ./print-utcp-snippets.sh
 ```
 
-This prints the Framelink `figma` manual and the `.env` line. It edits nothing. The Code Mode manual `figma` (Framelink `figma-developer-mcp`, stdio) is already registered in `.utcp_config.json`.
+This prints the `figma` manual and the `.env` line. It edits nothing. The Code Mode manual `figma` (`npx -y figma-console-mcp@latest`, stdio, `FIGMA_TOOLSETS=all`) is already registered in `.utcp_config.json`.
 
 ### Step 2: Add the prefixed token to .env
 
+Create a Figma personal access token with these scopes, all Read unless noted: File content, File versions, Library content, Library assets, Comments (Read and write), Current user, and Variables (Enterprise only, optional). Then add it:
+
 ```bash
-figma_FIGMA_API_KEY=figd_your_token_here
+figma_FIGMA_ACCESS_TOKEN=figd_your_token_here
 ```
 
-Code Mode prefixes the manual name onto the environment variable, so a bare `FIGMA_API_KEY` fails. The variable must be `figma_FIGMA_API_KEY`.
+Code Mode prefixes the manual name onto the environment variable, so a bare `FIGMA_ACCESS_TOKEN` fails. The variable must be `figma_FIGMA_ACCESS_TOKEN`.
 
-### Step 3: Discover before calling
+### Step 3: Import the Desktop Bridge plugin
+
+In Figma Desktop with a file open, choose **Plugins > Development > Import plugin from manifest...** and select `~/.figma-console-mcp/plugin/manifest.json` (`npx figma-console-mcp --print-path` prints the path; press Cmd+Shift+G in the macOS dialog to reach the hidden folder). Run the plugin in the file whenever write tools are needed. Restart the runtime so Code Mode loads the manual.
+
+### Step 4: Discover before calling
 
 ```bash
 # In Code Mode context, discover the live tools first
@@ -338,9 +345,9 @@ search_tools("figma")
 tool_info("figma.figma_<tool>")
 ```
 
-Calls go through `call_tool_chain()` using the naming convention `figma.figma_<tool>`. Live-confirmed tools include `get_figma_data` and `download_figma_images`. Always discover the live tool set before invoking, rather than assuming a tool exists or is read-only.
+Calls go through `call_tool_chain()` using the naming convention `figma.figma_<tool>`. Upstream names already start with `figma_`, so the status check is `figma.figma_figma_get_status`. The manual lists 155 tools in 2.5.2. Always discover the live tool set before invoking, rather than assuming a tool exists or is read-only.
 
-The **official** Figma Dev Mode MCP is out of scope for this release and is not a documented or supported path here. See `references/mcp-wiring.md` for the future-option note.
+Figma's **official** server is a native route for Claude Code and Codex only. See `references/mcp-wiring.md` for the route choice per runtime.
 
 ---
 
@@ -372,7 +379,7 @@ Full taxonomy: `references/tool-surface.md`.
 | The yolo connect broke after a Figma update | Yolo mode patches `app.asar`, which a Figma update overwrites | Re-run `./connect-yolo.sh` only with consent, or prefer `./connect-safe.sh`. Roll back with `./unpatch.sh` |
 | Port `9222` already in use after yolo | Another process holds the CDP debug port | Run `lsof -i :9222` and free the port, or use `./connect-safe.sh`, which needs no debug port |
 | An export silently overwrote a file | An export ran without an explicit, unique output path | Always pass an explicit output path to `extract` and `export` verbs. The skill never silently overwrites |
-| A Code Mode `figma.figma_<tool>` call fails | The Framelink token is not configured, or the variable was not prefixed | Set `figma_FIGMA_API_KEY` in `.env` (the prefix is required), then run `list_tools()` or `search_tools("figma")` before relying on any tool |
+| A Code Mode `figma.figma_<tool>` call fails | The token is not configured, the variable was not prefixed, or the Desktop Bridge plugin is not running for a write | Set `figma_FIGMA_ACCESS_TOKEN` in `.env` (the prefix is required), run the plugin, then run `list_tools()` or `search_tools("figma")` before relying on any tool |
 
 See `references/troubleshooting.md` for the full symptom, cause and fix detail, including the binary collision, Figma not running, daemon `Unauthorized`, port conflicts, the Code Mode env-var prefix and tools-not-discovered.
 
@@ -403,18 +410,18 @@ See `references/troubleshooting.md` for the full symptom, cause and fix detail, 
 | ROUTER.md | `.skilled/skills/mcp-tooling/mcp-figma/ROUTER.md` | Machine router: intent map, resource map and loading levels |
 | CLI Reference | `.skilled/skills/mcp-tooling/mcp-figma/references/figma-cli-reference.md` | Binary identity, daemon, connect modes |
 | Tool Surface | `.skilled/skills/mcp-tooling/mcp-figma/references/tool-surface.md` | Read-only, mutating and destructive taxonomy |
-| MCP Wiring | `.skilled/skills/mcp-tooling/mcp-figma/references/mcp-wiring.md` | Optional Framelink MCP through Code Mode |
+| MCP Wiring | `.skilled/skills/mcp-tooling/mcp-figma/references/mcp-wiring.md` | The three Figma routes and the Code Mode `figma-console-mcp` setup |
 | Troubleshooting | `.skilled/skills/mcp-tooling/mcp-figma/references/troubleshooting.md` | Full failure-mode table |
 
 ### Licensing and Upstream
 
-The silships tool is **MIT** ([silships/figma-cli](https://github.com/silships/figma-cli), npm `figma-ds-cli`). This skill references upstream and installs from npm or an external clone. It does **not** vendor figma-cli source. The optional MCP is the community Framelink `figma-developer-mcp`.
+The silships tool is **MIT** ([silships/figma-cli](https://github.com/silships/figma-cli), npm `figma-ds-cli`). This skill references upstream and installs from npm or an external clone. It does **not** vendor figma-cli source. The Code Mode MCP is Southleft's `figma-console-mcp` (MIT, [southleft/figma-console-mcp](https://github.com/southleft/figma-console-mcp)).
 
 ### External Resources
 
 - **GitHub Repository**: [silships/figma-cli](https://github.com/silships/figma-cli)
 - **npm Package (CLI)**: `figma-ds-cli`
-- **Optional MCP**: `figma-developer-mcp` (community Framelink)
+- **Optional MCP**: `figma-console-mcp` (Southleft), docs at [docs.figma-console-mcp.southleft.com](https://docs.figma-console-mcp.southleft.com)
 
 ---
 
@@ -440,9 +447,9 @@ figma-ds-cli --version       # confirm 1.2.0 or higher
 ### Optional MCP
 
 ```bash
-./print-utcp-snippets.sh     # print Framelink wiring + .env line
+./print-utcp-snippets.sh     # print the figma-console-mcp wiring + .env line
 # Then add to .env:
-figma_FIGMA_API_KEY=figd_your_token_here
+figma_FIGMA_ACCESS_TOKEN=figd_your_token_here
 ```
 
 ### Validation Checkpoints Summary
@@ -461,6 +468,7 @@ figma_FIGMA_API_KEY=figd_your_token_here
 
 | Version | Date       | Changes                                                                    |
 | ------- | ---------- | -------------------------------------------------------------------------- |
+| 1.1.0.0 | 2026-12-12 | The Code Mode `figma` manual is now `figma-console-mcp`: new token name, scopes and the Desktop Bridge plugin step. |
 | 1.0.2.0 | 2026-10-25 | The common operations name the real `get`, `export node`, `create frame` and `render` forms, and export takes `-o` rather than a `--out` flag the CLI lacks. |
 | 1.0.1.0 | 2026-10-21 | The read-only export writes to a new path with a positional argument, as `extract` takes it, and names its 11 sections. |
 | 1.0.0.0 | 2026-06-15 | First stable release. Live verification against figma-ds-cli 1.2.0, embedded `mcp-servers/figma-cli` install scaffold, install and doctor parity with the other mcp skills, house-voice pass. |

@@ -9,7 +9,7 @@ trigger_phrases:
   - "tool search strategy config"
 importance_tier: normal
 contextType: implementation
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # Configuration Guide - .utcp_config.json and Environment Setup
@@ -97,9 +97,10 @@ Use it when setting up or changing either file.
           "figma": {
             "transport": "stdio",
             "command": "npx",
-            "args": ["-y", "figma-developer-mcp", "--stdio"],
+            "args": ["-y", "figma-console-mcp@latest"],
             "env": {
-              "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+              "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}",
+              "FIGMA_TOOLSETS": "all"
             }
           }
         }
@@ -268,9 +269,10 @@ Use it when setting up or changing either file.
    {
      "transport": "stdio",
      "command": "npx",
-     "args": ["-y", "figma-developer-mcp", "--stdio"],
+     "args": ["-y", "figma-console-mcp@latest"],
      "env": {
-       "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+       "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}",
+       "FIGMA_TOOLSETS": "all"
      }
    }
    ```
@@ -299,7 +301,7 @@ Use it when setting up or changing either file.
 "env": {
   "CLICKUP_API_KEY": "${CLICKUP_API_KEY}",
   "CLICKUP_TEAM_ID": "${CLICKUP_TEAM_ID}",
-  "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+  "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}"
 }
 ```
 
@@ -328,7 +330,7 @@ clickup_CLICKUP_API_KEY=pk_your_api_key_here
 clickup_CLICKUP_TEAM_ID=90000000000
 
 # Figma Configuration (prefix: figma)
-figma_FIGMA_API_KEY=figd_your_token_here
+figma_FIGMA_ACCESS_TOKEN=figd_your_token_here
 
 # Notion Configuration (prefix: notion)
 notion_NOTION_TOKEN=ntn_your_token_here
@@ -354,11 +356,11 @@ myservice_MYSERVICE_API_TOKEN=your_myservice_token_here
    ```bash
    # CORRECT (prefixed with manual name)
    clickup_CLICKUP_API_KEY=pk_123...
-   figma_FIGMA_API_KEY=figd_abc...
+   figma_FIGMA_ACCESS_TOKEN=figd_abc...
 
    # WRONG (non-prefixed - will cause errors)
    CLICKUP_API_KEY=pk_123...
-   FIGMA_API_KEY=figd_abc...
+   FIGMA_ACCESS_TOKEN=figd_abc...
    ```
 
 3. **Group by service with prefix**
@@ -368,7 +370,7 @@ myservice_MYSERVICE_API_TOKEN=your_myservice_token_here
    clickup_CLICKUP_TEAM_ID=...
 
    # Figma (manual name: figma)
-   figma_FIGMA_API_KEY=...
+   figma_FIGMA_ACCESS_TOKEN=...
    ```
 
 4. **Provide example file with prefixes**
@@ -377,7 +379,7 @@ myservice_MYSERVICE_API_TOKEN=your_myservice_token_here
    cat > .env.example <<EOF
    clickup_CLICKUP_API_KEY=your_api_key_here
    clickup_CLICKUP_TEAM_ID=your_team_id_here
-   figma_FIGMA_API_KEY=your_token_here
+   figma_FIGMA_ACCESS_TOKEN=your_token_here
    EOF
    ```
 
@@ -605,7 +607,7 @@ The prefix comes from the `"name"` field in your `.utcp_config.json`:
 | Manual Name | Config Reference | Required .env Variable |
 |-------------|-----------------|----------------------|
 | `clickup` | `${CLICKUP_API_KEY}` | `clickup_CLICKUP_API_KEY` |
-| `figma` | `${FIGMA_API_KEY}` | `figma_FIGMA_API_KEY` |
+| `figma` | `${FIGMA_ACCESS_TOKEN}` | `figma_FIGMA_ACCESS_TOKEN` |
 | `notion` | `${NOTION_TOKEN}` | `notion_NOTION_TOKEN` |
 | `github` | `${GITHUB_TOKEN}` | `github_GITHUB_TOKEN` |
 
@@ -642,7 +644,7 @@ Error: Failed to start MCP server: myservice
 1. Check `command` and `args` are correct
 2. Test command manually:
    ```bash
-   npx -y figma-developer-mcp --stdio
+   npx -y figma-console-mcp@latest
    ```
 3. Verify npm/npx is in PATH
 4. Check for missing dependencies

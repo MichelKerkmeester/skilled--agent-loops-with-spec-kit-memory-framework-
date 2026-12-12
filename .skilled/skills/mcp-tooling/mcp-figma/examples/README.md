@@ -6,7 +6,7 @@ trigger_phrases:
   - "figma-ds-cli example scripts"
   - "figma safe connect example"
   - "figma export walkthrough"
-version: 1.0.3.0
+version: 1.0.4.0
 ---
 
 # mcp-figma - Example Walkthroughs
@@ -55,7 +55,7 @@ figma-ds-cli --version   # expect >= 1.2.0
 - Figma Desktop OPEN with a file (the CLI drives the live session, no Figma API key).
 - Node.js >= 18. macOS is the supported baseline.
 - For the safe connect: the FigCli plugin manifest imported once, and Plugins -> Development -> FigCli open in Figma.
-- For the optional MCP walkthrough only: Code Mode configured and `figma_FIGMA_API_KEY` in `.env`.
+- For the optional MCP walkthrough only: Code Mode configured and `figma_FIGMA_ACCESS_TOKEN` in `.env`.
 
 ---
 
@@ -106,7 +106,7 @@ bash examples/inspect-export-readonly.sh /tmp/hero.svg
 
 ### 3.3 optional-mcp-context.md
 
-**Purpose:** Discovery-first walkthrough for the OPT-IN Framelink `figma` MCP via Code Mode: `list_tools()` / `tool_info()` before any call, the prefixed `figma_FIGMA_API_KEY` requirement, and a read-only `figma.figma_get_figma_data` pull. Mirrors MCP-001.
+**Purpose:** Discovery-first walkthrough for the OPT-IN Code Mode `figma` manual (`figma-console-mcp`): `search_tools()` / `tool_info()` before any call, the prefixed `figma_FIGMA_ACCESS_TOKEN` requirement, and read-only `figma.figma_figma_get_status` and `figma.figma_figma_get_variables` calls. Mirrors MCP-001.
 
 **Read it:** [`optional-mcp-context.md`](optional-mcp-context.md)
 

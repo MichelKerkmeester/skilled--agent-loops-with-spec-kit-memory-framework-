@@ -6,7 +6,8 @@
   "children_ids": [
     "mcp/mcp-tooling/clickup-figma/001-vendored-copy-review-fixes",
     "mcp/mcp-tooling/clickup-figma/002-figma-hosted-from-cli-children",
-    "mcp/mcp-tooling/clickup-figma/003-clickup-doc-divider-spacing"
+    "mcp/mcp-tooling/clickup-figma/003-clickup-doc-divider-spacing",
+    "mcp/mcp-tooling/clickup-figma/004-figma-console-mcp-code-mode"
   ],
   "manual": {
     "depends_on": [],

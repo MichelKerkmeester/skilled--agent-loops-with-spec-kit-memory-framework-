@@ -226,7 +226,7 @@
       "read-only / mutating / destructive command gating",
       "design-system extract (DESIGN.md) and import",
       "tokens, variables, var:name binding",
-      "optional Framelink figma MCP via Code Mode",
+      "figma-console-mcp via Code Mode and the official Figma server natively",
       "sk-design-md-generator handoff for a measured Style Reference",
       "refero",
       "design-reference",

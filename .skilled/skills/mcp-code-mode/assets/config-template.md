@@ -9,7 +9,7 @@ trigger_phrases:
   - "manual call templates array"
 importance_tier: normal
 contextType: implementation
-version: 1.0.3.0
+version: 1.0.4.0
 ---
 
 # Configuration Template
@@ -90,9 +90,10 @@ Use this template when creating or updating the project-root `.utcp_config.json`
           "figma": {
             "transport": "stdio",
             "command": "npx",
-            "args": ["-y", "figma-developer-mcp", "--stdio"],
+            "args": ["-y", "figma-console-mcp@latest"],
             "env": {
-              "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+              "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}",
+              "FIGMA_TOOLSETS": "all"
             }
           }
         }
@@ -279,9 +280,10 @@ Use this template when creating or updating the project-root `.utcp_config.json`
       "figma": {
         "transport": "stdio",
         "command": "npx",
-        "args": ["-y", "figma-developer-mcp", "--stdio"],
+        "args": ["-y", "figma-console-mcp@latest"],
         "env": {
-          "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+          "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}",
+          "FIGMA_TOOLSETS": "all"
         }
       }
     }
@@ -289,9 +291,9 @@ Use this template when creating or updating the project-root `.utcp_config.json`
 }
 ```
 
-- **Features**: 18 tools for files, comments, images, components, styles
-- **Authentication**: Requires `figma_FIGMA_API_KEY` in .env (prefixed with the manual name)
-- **Package**: `figma-developer-mcp` (Framelink third-party)
+- **Features**: 155 tools in 2.5.2 with `FIGMA_TOOLSETS=all` (the default core set is 30, and Code Mode does not refresh on `tools/list_changed`): file data, variables, components, styles, screenshots, token export and import, and writes; write tools need the Desktop Bridge plugin running in Figma
+- **Authentication**: Requires `figma_FIGMA_ACCESS_TOKEN` in .env (prefixed with the manual name)
+- **Package**: `figma-console-mcp` (Southleft, MIT). Calls read `figma.figma_<tool>`, for example `figma.figma_figma_get_status`
 
 ### Notion
 
@@ -356,7 +358,7 @@ clickup_CLICKUP_API_KEY=pk_your_api_key_here
 clickup_CLICKUP_TEAM_ID=your_team_id_here
 
 # Figma (prefixed with manual name "figma")
-figma_FIGMA_API_KEY=figd_your_token_here
+figma_FIGMA_ACCESS_TOKEN=figd_your_token_here
 
 # Notion (prefixed with manual name "notion")
 notion_NOTION_TOKEN=ntn_your_token_here

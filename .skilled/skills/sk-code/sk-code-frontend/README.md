@@ -4,7 +4,7 @@ description: "Stack-agnostic web frontend practice with a five-pass Figma check,
 trigger_phrases:
   - "web frontend practice"
   - "figma to code check"
-version: 1.0.11.0
+version: 1.0.12.0
 ---
 
 # sk-code-frontend
@@ -184,7 +184,7 @@ No. The packet declares `Read, Bash, Grep, Glob` and no write tool. The acting a
 
 ### Do I need a Figma connection to run the check?
 
-No. The tool ladder starts with the official Figma MCP when the runtime has one, then the Framelink manual through Code Mode when it is registered, then `figma-ds-cli` with Figma Desktop running, then a static export marked as possibly stale. A pass that the available transport cannot supply is `NOT RUN`, and the overall verdict is `INCOMPLETE`.
+No. The tool ladder starts with the official Figma MCP when the runtime has one, then the `figma-console-mcp` manual through Code Mode when it is registered, then `figma-ds-cli` with Figma Desktop running, then a static export marked as possibly stale. A pass that the available transport cannot supply is `NOT RUN`, and the overall verdict is `INCOMPLETE`.
 
 ### How is this different from sk-code-quality?
 

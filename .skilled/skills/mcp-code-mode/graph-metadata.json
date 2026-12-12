@@ -18,7 +18,7 @@
       {
         "target": "mcp-tooling",
         "weight": 0.7,
-        "context": "MCP fallback via Code Mode for the mcp-tooling modes, among them the official ClickUp MCP for advanced operations (mcp-click-up) and the optional Figma MCP (Framelink) when MCP context is needed (mcp-figma). This is a metadata-only edge; the code_mode registration and server are unchanged."
+        "context": "MCP fallback via Code Mode for the mcp-tooling modes, among them the official ClickUp MCP for advanced operations (mcp-click-up) and the figma-console-mcp manual for Figma reads and writes (mcp-figma). This is a metadata-only edge; the code_mode registration and server are unchanged."
       },
       {
         "target": "mcp-browser-use",

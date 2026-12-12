@@ -7,7 +7,7 @@ trigger_phrases:
   - "implement a figma design in code"
 importance_tier: important
 contextType: implementation
-version: 1.0.9.0
+version: 1.0.10.0
 ---
 
 # Figma to Code Translation
@@ -115,18 +115,18 @@ Use these read-only transports in order:
 1. The official Figma MCP when it is connected natively in the runtime. This route belongs to the frontend reference.
    - The tools exposed by this runtime are `get_design_context`, `get_screenshot`, `get_metadata` and `get_variable_defs`. Their return shapes belong to the runtime, not this reference.
    - The connected server's own instructions require `create_session` with the file key before any file tool, including read-only tools. They also require loading its `figma-design-to-code` skill before calling `get_design_context`.
-2. The Framelink figma manual through Code Mode, only after discovery confirms it is registered. It returns design data and can download referenced images. It does not return variable bindings, so Pass 4 cannot run from Framelink alone.
+2. The `figma` manual through Code Mode, which runs `figma-console-mcp`, only after discovery confirms it is registered. Calls read `figma.figma_<tool>`, for example `figma.figma_figma_take_screenshot`. Its read-only tools include `figma_take_screenshot`, `figma_get_file_data`, `figma_get_variables`, `figma_get_component_for_development_deep`, `figma_analyze_component_set`, `figma_lint_design` and `figma_audit_component_accessibility`. It also has write tools, which this check never calls.
 3. `figma-ds-cli`, which requires Figma Desktop and its daemon. For the Pass 1 frame image, the documented form is `figma-ds-cli export node <nodeId> -o ./out/frame.png -s 1`. Its read-only Pass 4 commands include `node bindings` and `var list`. Its read-only Pass 5 commands include `a11y contrast`, `a11y touch`, `a11y text`, `a11y focus` and `a11y audit`. Confirm exact group flags with the documented help before relying on them.
 4. A static export already in the packet, marked as possibly stale.
 
-The official Figma MCP is a native runtime connection. The `mcp-figma` skill documents its own CLI and the separate Framelink Code Mode manual. It does not route or wrap the official MCP.
+The official Figma MCP is a native runtime connection, and Figma's OAuth allowlist keeps it out of Code Mode. The `mcp-figma` skill documents all three routes and which runtime can reach each in its `references/mcp-wiring.md`.
 
 ### Passes by Figma Transport
 
 | Transport | Pass 1 | Pass 2 | Pass 3a | Pass 3b | Pass 4 | Pass 5 |
 |---|---|---|---|---|---|---|
 | Official Figma MCP (runtime) | `get_screenshot` provides a frame image | `get_design_context` and `get_metadata` identify design context; state capture coverage is `UNKNOWN` | App render check | Changed source check | `get_variable_defs` | `UNKNOWN`: the named runtime tools document no Figma-side accessibility check |
-| Framelink figma through Code Mode | `UNKNOWN`: referenced image downloads are documented, full-frame screenshot export is not | `UNKNOWN`: variant coverage is not specified | App render check | Changed source check | Not supported alone: Framelink returns no variable bindings | `UNKNOWN` |
+| `figma-console-mcp` through Code Mode | `figma_take_screenshot` exports a page or node image | `figma_analyze_component_set` reads a variant set as states; coverage of a single frame is `UNKNOWN` | App render check | Changed source check | `figma_get_variables` and `figma_get_component_for_development_deep` (resolved token names) | Partial: `figma_lint_design` (WCAG lint) and `figma_audit_component_accessibility` |
 | `figma-ds-cli` | export node supports a frame image | `UNKNOWN` | App render check | Changed source check | `node bindings` and `var list` | Partial: documented read-only a11y commands support contrast, touch, text, focus and audit checks |
 | Static packet export | Frame image can be compared, but may be stale | `UNKNOWN` | App render check | Changed source check | `UNKNOWN` | `UNKNOWN` |
 

@@ -10,7 +10,7 @@ trigger_phrases:
   - "figma code mode variable not found"
 importance_tier: "normal"
 contextType: "implementation"
-version: 1.0.5.0
+version: 1.1.0.0
 ---
 
 # Figma CLI Troubleshooting
@@ -387,35 +387,35 @@ lsof -nP -iTCP:9222 -sTCP:LISTEN 2>/dev/null   # identify the owner FIRST
 
 ---
 
-## 9. OPTIONAL MCP (CODE MODE) ISSUES
+## 9. MCP ROUTE ISSUES
 
-The optional Figma MCP is the community **Framelink `figma-developer-mcp`**, already registered in this repo's Code Mode as the manual **`figma`** (stdio). The CLI works fully without it, and the MCP is opt-in and only for pulling design context FROM Figma. The official Figma Dev Mode MCP is **out of scope for this release**, so do not document it as a supported path. (A future option only.)
+The Code Mode route is Southleft's **`figma-console-mcp`**, registered in this repo's Code Mode as the manual **`figma`** (stdio). Figma's official remote server is a native route for runtimes on Figma's OAuth allowlist and cannot run through Code Mode. The CLI works fully without either. Route choice per runtime: [mcp-wiring.md](mcp-wiring.md) Section 2.
 
 ### Issue: Code Mode "variable not found" for the Figma token
 
-**Symptoms**: Code Mode cannot resolve the Figma API key for the `figma` manual, even though the config references `${FIGMA_API_KEY}`.
+**Symptoms**: The `figma` manual does not register, and Code Mode reports `Variable 'figma_FIGMA_ACCESS_TOKEN' ... not found`, even though the config references `${FIGMA_ACCESS_TOKEN}`.
 
-**Cause**: Code Mode **prefixes each manual's env vars with the manual name**. The `figma` manual therefore needs the key as **`figma_FIGMA_API_KEY`**, not bare `FIGMA_API_KEY`.
+**Cause**: Code Mode **prefixes each manual's env vars with the manual name**. The `figma` manual therefore needs the key as **`figma_FIGMA_ACCESS_TOKEN`**, not bare `FIGMA_ACCESS_TOKEN`. A leftover `figma_FIGMA_API_KEY` line belongs to the replaced Framelink manual and is not read.
 
 **Fix**:
 
 ```bash
 # In .env (illustrative, do not paste the token into chat output):
-figma_FIGMA_API_KEY=figd_your_token_here
+figma_FIGMA_ACCESS_TOKEN=figd_your_token_here
 ```
 
-Set `figma_FIGMA_API_KEY` in `.env`, then restart Code Mode so the manual reloads. Never expose the token in user-facing output.
+Set `figma_FIGMA_ACCESS_TOKEN` in `.env`, then restart Code Mode so the manual reloads. Never expose the token in user-facing output.
 
 ---
 
-### Issue: Framelink `figma` tools missing in Code Mode
+### Issue: `figma` console tools missing in Code Mode
 
 **Symptoms**: `call_tool_chain()` cannot find any `figma.figma_<tool>` to call.
 
 **Diagnosis / Fix** (discover first, never guess names):
 
-1. Confirm the `figma` manual is registered in `.utcp_config.json` (`manual_call_templates`), stdio, `npx -y figma-developer-mcp@latest --stdio`.
-2. Ensure `figma_FIGMA_API_KEY` is set in `.env` (see the row above).
+1. Confirm the `figma` manual is registered in `.utcp_config.json` (`manual_call_templates`), stdio, `npx -y figma-console-mcp@latest`, with `FIGMA_TOOLSETS` set to `all`. Without that value Code Mode sees only the 30-tool core set, because it does not refresh on `tools/list_changed`.
+2. Ensure `figma_FIGMA_ACCESS_TOKEN` is set in `.env` (see the row above).
 3. **Restart Code Mode** so the manual loads.
 4. Discover the real surface before invoking:
    ```text
@@ -423,7 +423,31 @@ Set `figma_FIGMA_API_KEY` in `.env`, then restart Code Mode so the manual reload
    search_tools(...)   # find a tool by intent
    tool_info(...)      # confirm the exact name + params
    ```
-5. Call with the prefixed naming `figma.figma_<tool>`. Do not claim a tool works until discovery confirms it.
+5. Call with the prefixed naming `figma.figma_<tool>`, for example `figma.figma_figma_get_status`. Do not claim a tool works until discovery confirms it.
+
+---
+
+### Issue: console write tools fail or `figma_get_status` shows no transport
+
+**Symptoms**: `figma.figma_figma_get_status` returns `transport.active: "none"`, or a write tool such as `figma_execute` reports that the Desktop Bridge is not connected.
+
+**Cause**: The Desktop Bridge plugin is not running in the open Figma file, or Figma still runs an older cached copy of it.
+
+**Fix**:
+
+1. In Figma Desktop, run **Plugins > Development > Figma Desktop Bridge** in the file. If it is not listed, import `~/.figma-console-mcp/plugin/manifest.json` once (`npx figma-console-mcp --print-path` prints the path).
+2. After an upstream release that changes the plugin, re-import the manifest.
+3. Re-run `figma.figma_figma_get_status({ probe: true })` and confirm an active WebSocket transport before any write.
+
+---
+
+### Issue: the official server returns 403 through Code Mode
+
+**Symptoms**: A Code Mode manual that wraps `https://mcp.figma.com/mcp` with `mcp-remote` fails OAuth with 403 Forbidden at client registration.
+
+**Cause**: Figma admits only OAuth clients on its MCP catalog allowlist, and `mcp-remote` ("MCP CLI Proxy") is not on it.
+
+**Fix**: Use the official server natively in a runtime that is allowed (Claude Code, Codex), or use the `figma` console manual. Do not register under another client's name: that bypasses Figma's policy and is not supported.
 
 ---
 
@@ -443,7 +467,9 @@ Set `figma_FIGMA_API_KEY` in `.env`, then restart Code Mode so the manual reload
 | Daemon `Unauthorized` | `X-Daemon-Token` mismatch | `daemon diagnose` then `daemon restart` (never delete token) |
 | Daemon unreachable on 3456 | Idle timeout / crash / port owned | `daemon restart`/`reconnect`; identify 3456 owner before reuse |
 | CDP port 9222 conflict | Yolo uses fixed 9222; another tool holds it | Identify owner with `lsof`; free it or use `--safe` |
-| Code Mode "variable not found" | Missing `figma_` env prefix | Set `figma_FIGMA_API_KEY` in `.env`; restart Code Mode |
+| Code Mode "variable not found" | Missing `figma_` env prefix | Set `figma_FIGMA_ACCESS_TOKEN` in `.env`; restart Code Mode |
+| Console `transport.active: "none"` | Desktop Bridge plugin not running | Run the plugin in the file; re-import the manifest after plugin updates |
+| Official server 403 via Code Mode | OAuth client not on Figma's allowlist | Use the native route or the console manual |
 | `figma` tools missing in Code Mode | Manual not loaded / not discovered | Confirm config + `.env`, restart, `list_tools()`/`tool_info()` |
 
 ---
@@ -458,7 +484,7 @@ Before escalating, confirm:
 - [ ] A connect mode completed: safe plugin (default) imported and FigCli kept open, or yolo consented + patched.
 - [ ] `daemon status` is healthy (`diagnose` -> `restart` -> `reconnect` if not).
 - [ ] The daemon endpoint (`127.0.0.1:3456`) and token file exist, and the token was never printed.
-- [ ] For Code Mode: `figma_FIGMA_API_KEY` is set in `.env`, Code Mode was restarted, and tools were discovered before calling.
+- [ ] For Code Mode: `figma_FIGMA_ACCESS_TOKEN` is set in `.env`, Code Mode was restarted, the Desktop Bridge plugin runs for writes, and tools were discovered before calling.
 - [ ] No port conflict on 3456 or (yolo) 9222, with the owner identified before any kill.
 - [ ] Examples were verified against the live `--help` surface, not assumed.
 
@@ -482,7 +508,7 @@ When reporting a bug upstream, include: the binary in use and version (`figma-ds
 
 - [figma-cli-reference.md](figma-cli-reference.md) - binary identity, Node/macOS baseline, Figma Desktop requirement, connect modes, and the daemon model.
 - [tool-surface.md](tool-surface.md) - the read-only / mutating / destructive command taxonomy and the gating rules.
-- [mcp-wiring.md](mcp-wiring.md) - the optional Figma MCP (Framelink `figma`) via Code Mode: the registered manual, the `.env` token, and discovery.
+- [mcp-wiring.md](mcp-wiring.md) - the three Figma routes: the native official server, the Code Mode `figma-console-mcp` manual (token, plugin, call syntax) and the CLI.
 - [INSTALL-GUIDE.md](../INSTALL-GUIDE.md) - install steps and binary verification.
 - [SKILL.md](../SKILL.md) - the skill contract this reference supports.
 - Code Mode transport for the optional MCP: the `mcp-code-mode` skill, `mcp-code-mode/SKILL.md` in the skills library. Browser-debugging owner for port 9222 conflicts: the Chrome DevTools mode of the `mcp-browser-use` hub, `mcp-browser-use/mcp-chrome-devtools/SKILL.md` in the skills library.
