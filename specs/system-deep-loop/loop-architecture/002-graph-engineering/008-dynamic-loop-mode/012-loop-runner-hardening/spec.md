@@ -23,7 +23,7 @@ contextType: "implementation"
 |-------|-------|
 | **Level** | 2 |
 | **Priority** | P1 |
-| **Status** | Draft |
+| **Status** | In Progress |
 | **Created** | 2026-12-12 |
 | **Branch** | worktrees/673-dynamic-loop-mode |
 | **Parent Spec** | ../spec.md |

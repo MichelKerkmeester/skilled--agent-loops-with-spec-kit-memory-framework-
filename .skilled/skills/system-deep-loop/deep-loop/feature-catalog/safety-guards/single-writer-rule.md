@@ -6,7 +6,7 @@ trigger_phrases:
   - "one mutating writer"
   - "loop dispatch safety"
   - "worktree writer"
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # Single-writer rule
@@ -23,11 +23,11 @@ A loop can hold read-only inspection items and mutating repair items in the same
 
 ### Runner Side
 
-When a ready set contains a mutating item, `next` returns only the first such item in table order. Read-only ready items can still be returned together when no writer is ready. The runner never dispatches an executor and never runs a verify command. It only selects work.
+When a ready set contains a mutating item, `next` returns only the first such item in table order. Read-only ready items can still be returned together when no writer is ready. `record` applies the same rule from the write side: a mutating unit is refused while another ready mutating unit is still open, and the refusal names the open writer. The log holds no dispatch row, so a dispatched writer is a ready unit with no row, and readiness is the signal the writer guard reads. The runner never dispatches an executor. It runs an item's verify only when it records that item with `--run`.
 
 ### Workflow Side
 
-The dispatch step walks the ready list in the returned order. It dispatches each item's executor with the item's evidence bar, runs the item's verify command and captures the real exit code, then reads the resulting diff. A mutating item is finished through verification and a record before another mutating item is dispatched. A refusal from `record` stops the run as `BLOCKED`, because re-dispatching the same item would repeat the same failure.
+The dispatch step walks the ready list in the returned order. It dispatches each item's executor with the item's evidence bar and records the item with `loop.cjs record --run`, so the runner runs the declared verify itself and stores the exit code it observed. The step then reads the printed row and the resulting diff. A mutating item is finished through that record before another mutating item is dispatched. A refusal from `record` stops the run as `BLOCKED`, because the refused row left the item unfinished and re-dispatching it would repeat the same failure.
 
 ### Operating Rules
 
@@ -42,15 +42,15 @@ The mode skill states the rule three ways. Keep one mutating writer active per w
 | File | Layer | Role |
 |---|---|---|
 | `.skilled/skills/system-deep-loop/deep-loop/SKILL.md` | Skill contract | States the one-writer rule and the concurrent-dispatch prohibition. |
-| `.skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs` | Script | Filters the ready list to the first mutating item. |
+| `.skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs` | Script | Filters the ready list to the first mutating item and refuses a second open writer at record time. |
 | `.skilled/commands/deep/assets/deep-loop.yaml` | Workflow | Enforces one mutating dispatch at a time and a record before the next writer. |
 
 ### Validation And Tests
 
 | File | Type | Role |
 |---|---|---|
-| `.skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs` | Automated test | Covers the first-writer filter and the ready list order. |
-| `.skilled/skills/system-deep-loop/manual-testing-playbook/loop-mode/single-writer-next.md` | Manual playbook | Checks that two independent writers produce one ready item. |
+| `.skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs` | Automated test | Covers the first-writer filter, the ready list order and the record refusal for a second open writer. |
+| `.skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/dispatch-and-recording/next-single-writer.md` | Manual playbook | Checks that two independent writers produce one ready item. |
 
 ---
 

@@ -60,7 +60,7 @@ const HEAD_CASES: readonly HeadCase[] = [
       confidence: 0.82,
       uncertainty: 0.16,
     },
-    expectedHead: 'Advisor: live; use system-deep-loop → /deep:research (ask: A /deep:research:auto (Recommended), B /deep:research:confirm, C no loop) 0.82/0.16 pass.',
+    expectedHead: `Advisor: live; use system-deep-loop → /deep:research (ask: A /deep:research:auto (Recommended), B /deep:research:confirm, C no loop) 0.82/0.16 pass.\n${ASK_POLICY_LINE}`,
   },
   {
     name: 'a design request names the chart mode',
@@ -86,7 +86,7 @@ const HEAD_CASES: readonly HeadCase[] = [
       confidence: 0.82,
       uncertainty: 0.12,
     },
-    expectedHead: 'Advisor: live; use system-skilled-doctor → /doctor:git hooks (ask) 0.82/0.12 pass.',
+    expectedHead: `Advisor: live; use system-skilled-doctor → /doctor:git hooks (ask) 0.82/0.12 pass.\n${ASK_POLICY_LINE}`,
   },
   {
     name: 'a memory save names the spec workflow',
@@ -167,7 +167,7 @@ const HEAD_CASES: readonly HeadCase[] = [
       confidence: 0.82,
       uncertainty: 0.16,
     },
-    expectedHead: 'Advisor: live; use system-deep-loop → /deep:review (ask: A /deep:review:auto (Recommended), B /deep:review:confirm, C no loop) 0.82/0.16 pass.',
+    expectedHead: `Advisor: live; use system-deep-loop → /deep:review (ask: A /deep:review:auto (Recommended), B /deep:review:confirm, C no loop) 0.82/0.16 pass.\n${ASK_POLICY_LINE}`,
   },
   {
     name: 'a typed deep-loop command with a mode suffix prints no offer options',
@@ -181,7 +181,7 @@ const HEAD_CASES: readonly HeadCase[] = [
       confidence: 0.94,
       uncertainty: 0.12,
     },
-    expectedHead: 'Advisor: live; use system-deep-loop → /deep:review (ask) 0.94/0.12 pass.',
+    expectedHead: `Advisor: live; use system-deep-loop → /deep:review (ask) 0.94/0.12 pass.\n${ASK_POLICY_LINE}`,
   },
   {
     name: 'a typed research command prints no offer options',
@@ -195,7 +195,7 @@ const HEAD_CASES: readonly HeadCase[] = [
       confidence: 0.84,
       uncertainty: 0.12,
     },
-    expectedHead: 'Advisor: live; use system-deep-loop → /deep:research (ask) 0.84/0.12 pass.',
+    expectedHead: `Advisor: live; use system-deep-loop → /deep:research (ask) 0.84/0.12 pass.\n${ASK_POLICY_LINE}`,
   },
 ];
 
@@ -320,7 +320,7 @@ describe('command brief golden heads', () => {
       metrics: { tokenCap: 120 },
     }));
 
-    expect(head).toBe('Advisor: live; ambiguous: system-deep-loop → /deep:review (ask: A /deep:review:auto (Recommended), B /deep:review:confirm, C no loop) 0.95/0.16 vs sk-code 0.90/0.12 pass.');
+    expect(head).toBe(`Advisor: live; ambiguous: system-deep-loop → /deep:review (ask: A /deep:review:auto (Recommended), B /deep:review:confirm, C no loop) 0.95/0.16 vs sk-code 0.90/0.12 pass.\n${ASK_POLICY_LINE}`);
   });
 
   it('renders both command labels under an ambiguous head', () => {
@@ -396,9 +396,92 @@ describe('command brief golden heads', () => {
   });
 });
 
-// The producer is the path every hook hands to the model, so the ask policy is
-// pinned there and not on the renderer alone: the bare word ask was read as a
-// start signal by a live run, which then drafted work nobody had asked for.
+// Each hook resolves a brief and then renders it here, so the renderer is the
+// path most sessions read. The bare word ask was taken as a start signal by a
+// live run, which then drafted work nobody had asked for.
+describe('ask policy in the rendered brief', () => {
+  function renderedBrief(recommendation: RecommendationInput): string {
+    const rendered = renderAdvisorBrief(advisorResult(recommendation));
+    if (rendered === null) {
+      throw new Error('expected a rendered brief');
+    }
+    return rendered;
+  }
+
+  beforeEach(() => {
+    vi.stubEnv('AI_SESSION_CHILD', '');
+  });
+
+  afterEach(() => {
+    vi.unstubAllEnvs();
+  });
+
+  it('says what ask asks for under the head it prints', () => {
+    const brief = renderedBrief({
+      skill: 'system-deep-loop',
+      kind: 'command',
+      command: '/deep:loop',
+      policy: 'ask',
+      ownerSkillId: 'system-deep-loop',
+      confidence: 0.82,
+      uncertainty: 0.12,
+    });
+    const askIndex = brief.indexOf(ASK_POLICY_LINE);
+
+    expect(brief).toContain('system-deep-loop → /deep:loop (ask)');
+    expect(askIndex).toBeGreaterThan(brief.indexOf('(ask)'));
+    // The sentence sits beside the word it explains, ahead of the capsule, and
+    // the whole head with it stays inside the default budget.
+    expect(askIndex).toBeLessThan(brief.indexOf(DIRECTIVES_LABEL));
+    expect(brief.slice(askIndex + ASK_POLICY_LINE.length).startsWith(DIRECTIVES_LABEL)).toBe(true);
+    expect(headOf(brief).length).toBeLessThanOrEqual(HEAD_CHARACTER_CAP);
+  });
+
+  it('prints the sentence once', () => {
+    const brief = renderedBrief(HEAD_CASES[1].recommendation);
+
+    expect(brief.split(ASK_POLICY_LINE)).toHaveLength(2);
+  });
+
+  // A companion line prints the command's own policy word, so a companion that
+  // asks is an offer the sentence has to explain as well.
+  it('carries the sentence for a companion command that asks', () => {
+    const rendered = renderAdvisorBrief({
+      status: 'ok',
+      freshness: 'live',
+      recommendations: [
+        { skill: 'sk-git', kind: 'skill', confidence: 0.82, uncertainty: 0.2, passes_threshold: true },
+        { skill: 'command-doctor-update', kind: 'command', confidence: 0.82, uncertainty: 0.22, passes_threshold: true },
+      ],
+      metrics: { tokenCap: 80 },
+    }) ?? '';
+
+    expect(rendered).toContain('\nAlso: /doctor:update (ask)');
+    expect(rendered).toContain(ASK_POLICY_LINE);
+    expect(rendered.slice(rendered.indexOf(ASK_POLICY_LINE) + ASK_POLICY_LINE.length).startsWith(DIRECTIVES_LABEL)).toBe(true);
+  });
+
+  it('says nothing about ask for a command it may start', () => {
+    expect(renderedBrief(HEAD_CASES[0].recommendation)).not.toContain(ASK_POLICY_LINE);
+  });
+
+  it('says nothing when the hub withheld its mode', () => {
+    expect(renderedBrief(HEAD_CASES[9].recommendation)).not.toContain(ASK_POLICY_LINE);
+  });
+
+  it('says nothing in a child session that prints the parent-named marker', () => {
+    vi.stubEnv('AI_SESSION_CHILD', '1');
+
+    const brief = renderedBrief(HEAD_CASES[1].recommendation);
+
+    expect(brief).toContain('(parent-named only)');
+    expect(brief).not.toContain(ASK_POLICY_LINE);
+  });
+});
+
+// The producer is the path a consumer reads a finished brief from, so the ask
+// policy is pinned there as well as on the renderer. The same live run that
+// read ask as a start signal is the reason both paths carry the sentence.
 describe('ask policy in the produced brief', () => {
   const LIVE_FRESHNESS: AdvisorFreshnessResult = {
     state: 'live',
@@ -475,6 +558,14 @@ describe('ask policy in the produced brief', () => {
 
     expect(brief).toContain(ASK_POLICY_LINE);
     expect(headOf(brief).length).toBeLessThanOrEqual(HEAD_CHARACTER_CAP);
+  });
+
+  // The renderer already carries the sentence, so the producer must not add a
+  // second copy beside the label the first one explains.
+  it('carries one copy of the sentence the renderer also prints', () => {
+    const brief = producedBrief(HEAD_CASES[1].recommendation);
+
+    expect(brief.split(ASK_POLICY_LINE)).toHaveLength(2);
   });
 
   it('says nothing about ask for a command it may start', () => {

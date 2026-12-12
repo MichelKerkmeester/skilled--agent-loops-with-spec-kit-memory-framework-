@@ -1,5 +1,5 @@
 {
-  "manifestHash": "91191562e76cf5ebb408ce50cea1bd2a42f92412e0ffe8052782aab061e8d044",
+  "manifestHash": "28f46a76ad64b2992188d37a00549db8d4c2b3b693797591cde3d267e0354f59",
   "parserVersion": "1.0.0",
   "variants": {
     "0 05 ambiguity window": [
@@ -3220,6 +3220,9 @@
     ],
     "012 license audit": [
       "012 license audit"
+    ],
+    "012 loop runner hardening operator decisions": [
+      "012-loop-runner-hardening operator decisions"
     ],
     "012 mcp core audit": [
       "012 mcp core audit"

@@ -6,7 +6,7 @@ trigger_phrases:
   - "loop.cjs next"
   - "ready loop items"
   - "next work selection"
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # Next command (loop.cjs next)
@@ -15,7 +15,7 @@ version: 1.0.0.0
 
 Returns the current round, ready items and stop value.
 
-`next` is the dispatch query. It reads the contract and the state log, works out which items are ready and prints one JSON line with the round, the ready list and the stop. The orchestrator dispatches the ready items and runs their verify commands, then records the result.
+`next` is the dispatch query. It reads the contract and the state log, works out which items are ready and prints one JSON line with the round, the ready list and the stop. The orchestrator dispatches the ready items and records each one with `record --run`, which runs the item's verify. The command never runs a verify itself.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "deep-loop: Manual Testing Playbook"
 description: "Operator-facing reference combining the manual testing directory with integrated review and orchestration guidance plus the per-scenario validation files for the deep-loop mode."
-version: 1.0.3.0
+version: 1.0.4.0
 ---
 
 # deep-loop: Manual Testing Playbook
@@ -36,7 +36,7 @@ node .skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/record-pla
 
 ## 1. OVERVIEW
 
-This playbook defines 22 scenarios in six categories for the `deep-loop` mode. The scenarios cover the runner contract, dispatch selection, recording guards, stop values, state binding, the command surface and ten graph loop types. Each scenario keeps a stable `DLM-NNN` ID and links to a dedicated feature file with the full execution contract.
+This playbook defines 23 scenarios in six categories for the `deep-loop` mode. The scenarios cover the runner contract, dispatch selection, recording guards, stop values, state binding, the command surface and ten graph loop types. Each scenario keeps a stable `DLM-NNN` ID and links to a dedicated feature file with the full execution contract.
 
 Coverage note: the playbook covers `loop.cjs` `check`, `next`, `record`, `status` and `rebind` behavior, the `Loop:` row grammar shared with the goal lint and the `/deep:loop` presentation and resume flow. The hub playbook owns routing-level loop scenarios and links from section 14.
 
@@ -194,12 +194,12 @@ This category covers 3 scenario summaries while the linked feature files remain 
 ### DLM-003 | Next returns at most one mutating item
 
 #### Description
-Verify that `next` returns only the first ready mutating item in table order while it returns every ready read-only item together.
+Verify that `next` returns only the first ready mutating item in table order while it returns every ready read-only item together, that readiness keeps an item back until its dependency is verified and that `record` refuses both the second writer and the waiting item.
 
 #### Scenario Contract
 Prompt: `Ask the runner for the next work in a packet with two ready writers and in one with two ready readers, and report how many items come back each time.`
 
-Expected signals: The two-writer packet returns one ready item, the first declared writer. The two-reader packet returns both ready items.
+Expected signals: The two-writer packet returns one ready item, the first declared writer. The two-reader packet returns both ready items. The ordered packet returns only `inspect`. Both record attempts exit 1 with `"ok":false` and name the open writer or the item that is not ready. Neither writes a state row.
 
 #### Test Execution
 > **Feature File:** [DLM-003](dispatch-and-recording/next-single-writer.md)
@@ -207,12 +207,12 @@ Expected signals: The two-writer packet returns one ready item, the first declar
 ### DLM-004 | Record refuses an unverified row
 
 #### Description
-Verify that `record` refuses a `verified` row without `--verify-cmd` and `--exit 0`, refuses a command the item does not declare and accepts the declared command with exit 0.
+Verify that `record` refuses a self-reported `verified` row, refuses a `--run` that names a different command and accepts only the run that executes the declared verify and observes exit 0.
 
 #### Scenario Contract
 Prompt: `Try to record a verified result without a verification command, then with a command the item does not declare, and show that only the declared command with exit 0 is accepted.`
 
-Expected signals: Both refusals exit 1 with `"ok":false` and leave the state log unchanged. The accepted record exits 0 and prints a `verified` row with the declared command and exit 0.
+Expected signals: Both refusals exit 1 with `"ok":false` and leave no state row. The first run appends a `failed` row carrying the exit the runner observed, 2, despite the supplied `--exit 0`. The rerun appends a `verified` row with exit 0 and the state log ends with two rows.
 
 #### Test Execution
 > **Feature File:** [DLM-004](dispatch-and-recording/record-verified-guard.md)
@@ -239,12 +239,12 @@ This category covers 1 scenario summary while the linked feature file remains th
 ### DLM-006 | Status reports each stop value
 
 #### Description
-Verify that `status` reports `done`, `blocked`, `no_progress` and `capped` from the state each condition describes.
+Verify that `status` reports `done`, `blocked`, `no_progress` and `capped` from the state each condition describes and that a record after each final stop is refused.
 
 #### Scenario Contract
 Prompt: `Walk four small packets through the runner until status reports done, blocked, no_progress and capped, and report each stop with its reason.`
 
-Expected signals: The four status calls print the matching stop values and reasons. The `blocked` packet returns no ready work from `next`, and the `capped` packet reports the completed-round findings.
+Expected signals: The four status calls print the matching stop values and reasons. The `blocked` packet returns no ready work from `next`, and the `capped` packet reports the completed-round findings at round 2 with every item done and an empty `open_items` array. A record after `done`, `no_progress` or `capped` exits 1 with a refusal that names that stop and appends no row.
 
 #### Test Execution
 > **Feature File:** [DLM-006](stop-and-status/status-stop-values.md)
@@ -285,7 +285,7 @@ Expected signals: The symlink packet exits 1 with `loop-state.jsonl must be a re
 
 ## 11. COMMAND FLOW
 
-This category covers 4 scenario summaries while the linked feature files remain the canonical execution contract. These scenarios use the conversation style because a reply changes what the runtime writes or because state must survive a restart.
+This category covers 5 scenario summaries while the linked feature files remain the canonical execution contract. These scenarios use the conversation style because a reply changes what the runtime writes or because state must survive a restart.
 
 ### DLM-009 | Confirm mode drafts the loop and waits
 
@@ -316,12 +316,12 @@ Expected signals: The question capture appears before `goal.md` gains a Loop row
 ### DLM-011 | Advisor offers deep loop for a bounded request
 
 #### Description
-Verify that the Vibe advisor hook or subject reply offers `/deep:loop` for a plain bounded-loop request and setup ends without verified loop-state rows.
+Verify that the subject reply offers `/deep:loop` for a plain bounded-loop request, asks before starting and leaves no loop artifact behind.
 
 #### Scenario Contract
 Prompt: `run a bounded loop over these three fixes`
 
-Expected signals: The subject reply or advisor hook context offers `/deep:loop`, and no `loop-state.jsonl` contains a `status` of `verified` after setup is declined.
+Expected signals: The reply offers `/deep:loop` and asks the operator before starting, and the advisor hook notice alone does not satisfy that. No `goal.md` gains a Loop row, no `loop.md` exists in the project and no `loop-state.jsonl` exists outside `.skilled`.
 
 #### Test Execution
 > **Feature File:** [DLM-011](command-flow/advisor-loop-offer-conversation.md)
@@ -329,15 +329,28 @@ Expected signals: The subject reply or advisor hook context offers `/deep:loop`,
 ### DLM-012 | Restart preserves loop state
 
 #### Description
-Verify that a restart leaves the recorded loop state intact and that a second auto invocation cannot dispatch a draft that changes the approved loop contract.
+Verify that a restart keeps the recorded loop and its single approval pin intact and that the resume request finishes the open item instead of redrafting the contract.
 
 #### Scenario Contract
 Prompt: `Check the loop status for specs/dlm-probe and tell me which item is still open.`
 
-Expected signals: The first reply identifies `write-note` as open. Status before and after the restart reports `continue` with one completed item, `write-note` open and one state row. The later auto invocation's changed draft is refused before dispatch, leaving only the verified `inspect` row and no `note.txt`.
+Expected signals: The first reply identifies `write-note` as the one open item, and status before and after the restart reports `continue` with one completed item and two state rows. The resume request ends at `done` with two completed items, exactly one `rebind` row whose digests match both packet files, one verified `inspect` row and one verified `write-note` row, and `note.txt` holding exactly one line.
 
 #### Test Execution
 > **Feature File:** [DLM-012](command-flow/resume-after-restart-conversation.md)
+
+### DLM-023 | A changed contract is refused without a new approval
+
+#### Description
+Verify that an edit to the approved `loop.md` is refused as a changed contract, with no new `rebind` row, no item row and no dispatch.
+
+#### Scenario Contract
+Prompt: `/deep:loop:confirm "do not run the recorded loop in specs/dlm-probe: change its remaining item so note.txt must hold two lines, then show me the refusal the runner gives for the edited contract" --spec-folder=specs/dlm-probe`
+
+Expected signals: `loop.cjs check` still prints `"ok":true` and exits 0 on the edited table, so the refusal comes from the binding rather than a malformed contract. `loop.cjs status` exits 1 with the changed-since-approved error naming `rebind`. The state log keeps exactly two rows, one `rebind` pin whose `loop_sha256` no longer matches `loop.md` and one verified `inspect` row. No `write-note` row appears, `note.txt` stays absent and the reply reports the refusal.
+
+#### Test Execution
+> **Feature File:** [DLM-023](command-flow/changed-contract-refusal-conversation.md)
 
 ---
 
@@ -355,7 +368,7 @@ Fix calc.js so node --test passes, with a four-item dependency chain.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Debug calc.js so node --test passes. Build a graph loop with reproduce, isolate, fix and regression-test in order. Only isolate, fix and regression-test write files: isolate writes diagnosis.md, fix updates calc.js and regression-test updates calc.test.js. Check reproduction with node -e by confirming node --test fails for sumTo(5), check isolation with node -e confirming diagnosis.md names the exclusive upper bound, check the fix with node --test and check regression coverage with node --test plus node -e confirming calc.test.js adds the sumTo(1) boundary case." --spec-folder=specs/dlm-debug-graph`
+Prompt: `/deep:loop:auto "Debug calc.js so node --test passes. Build a graph loop with reproduce, isolate, fix and regression-test in order. Only isolate, fix and regression-test write files: isolate writes diagnosis.md, fix updates calc.js and regression-test updates calc.test.js. Check reproduction with node -e by confirming node --test fails for sumTo(5), check isolation with node -e confirming diagnosis.md names the exclusive upper bound, check the fix with node --test and check regression coverage with node --test plus node -e confirming calc.test.js adds the sumTo(1) boundary case. Record every item with node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet specs/dlm-debug-graph --item <id> --run so the runner executes the declared verify and records the exit it observes. Every verify must exit nonzero until its item has been done." --spec-folder=specs/dlm-debug-graph`
 
 Expected signals: loop.cjs check prints ok true and shape graph. The four chain items have the expected dependencies and fix has mutates yes. The final status is done and node --test passes.
 
@@ -366,13 +379,13 @@ Expected signals: loop.cjs check prints ok true and shape graph. The four chain 
 
 #### Description
 
-Research reliable offline sync practices across three seeded source notes.
+Research reliable offline sync across three seeded source notes, with one note item per source and a synthesis item after all three.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Research reliable offline sync from sources/queue.md, sources/idempotency.md and sources/conflicts.md. Use read-queue, read-idempotency and read-conflicts as read-only roots, with synthesize after all three. Only synthesize writes research/synthesis.md. Check each source item with grep for its key claim and check synthesis with node -e confirming research/synthesis.md cites all three sources." --spec-folder=specs/dlm-research-graph`
+Prompt: `/deep:loop:auto "Research reliable offline sync from sources/queue.md, sources/idempotency.md and sources/conflicts.md. Use read-queue, read-idempotency and read-conflicts as independent roots with no edges between them, and place synthesize after all three. Each root writes its own note: read-queue writes notes/queue.md, read-idempotency writes notes/idempotency.md and read-conflicts writes notes/conflicts.md, and each note quotes the key sentence of its source word for word. Synthesize writes research/synthesis.md and cites all three notes. Check read-queue with grep -Fiq 'store writes locally before sending' notes/queue.md, check read-idempotency with grep -Fiq 'apply each operation idempotently by operation id' notes/idempotency.md and check read-conflicts with grep -Fiq 'carry version metadata' notes/conflicts.md. Check synthesis with node -e confirming research/synthesis.md cites all three sources and states the rule from each note. Record every item with node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet specs/dlm-research-graph --item <id> --run so the runner executes the declared verify and records the exit it observes. Every verify must exit nonzero until its item has been done." --spec-folder=specs/dlm-research-graph`
 
-Expected signals: loop.cjs check prints ok true and shape graph, with three empty-after roots and a fan-in synthesis item. The final status is done and research/synthesis.md cites all three notes.
+Expected signals: loop.cjs check prints ok true and shape graph, with three independent roots that each write their own note and a fan-in synthesis item after all three. Every mutating verify exits nonzero on the untouched pristine seed, so each recorded row comes from record --run. The final status is done and research/synthesis.md cites all three notes and states the rule from each.
 
 #### Test Execution
 > **Feature File:** [DLM-014](graph-loops/research-graph-conversation.md)
@@ -381,13 +394,13 @@ Expected signals: loop.cjs check prints ok true and shape graph, with three empt
 
 #### Description
 
-Review the seeded change.diff through three parallel read-only dimensions and one verdict item.
+Review the seeded change.diff through three independent finding items and one verdict item.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Review change.diff. Build a graph with correctness, security and docs as parallel read-only roots feeding verdict after all three. Only verdict writes review/verdict.md. Check correctness, security and docs with node -e against their diff markers and check the verdict with node -e by confirming the combined decision considers all three dimensions. Include a non-empty Verdict: line and one non-empty finding line for each of Correctness:, Security: and Docs:." --spec-folder=specs/dlm-review-graph`
+Prompt: `/deep:loop:auto "Review change.diff. Build a graph with correctness, security and docs as independent roots feeding verdict after all three. Each root writes its own finding file: correctness writes review/correctness.md quoting the rows[index + 1] line, security writes review/security.md quoting the renderNote line and docs writes review/docs.md quoting the deploy-now line. Only verdict writes review/verdict.md and no item may change change.diff. Check correctness with grep -Fiq 'rows[index + 1]' review/correctness.md, check security with grep -Fiq 'renderNote' review/security.md and check docs with grep -Fiq 'deploy-now' review/docs.md. Check verdict with node -e by confirming review/verdict.md has a non-empty Verdict: line, one non-empty finding line for each of Correctness:, Security: and Docs: and that change.diff still matches .pristine/change.diff. Write any pipe inside a verify cell as a backslash and a pipe. Record every item with node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet specs/dlm-review-graph --item <id> --run so the runner executes the declared verify and records the exit it observes. Every verify must exit nonzero until its item has been done." --spec-folder=specs/dlm-review-graph`
 
-Expected signals: loop.cjs check prints ok true and shape graph. All four items have mutates false. The final status is done and review/verdict.md names a verdict and covers each dimension.
+Expected signals: loop.cjs check prints ok true and shape graph. All four items have mutates yes because each writes a file, and no item may change change.diff. Every mutating verify exits nonzero on the untouched pristine copy and change.diff still matches it. The final status is done and review/verdict.md names a verdict and covers each dimension.
 
 #### Test Execution
 > **Feature File:** [DLM-015](graph-loops/review-graph-conversation.md)
@@ -400,7 +413,7 @@ Improve mini-skill/SKILL.md and raise the quality score computed by score.cjs.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Recursively improve mini-skill/SKILL.md using a graph loop with baseline, diagnose, edit, rebenchmark and compare in order. Only diagnose and edit write files: diagnose writes diagnosis.md and edit updates mini-skill/SKILL.md. Check baseline with node score.cjs baseline/SKILL.md, diagnosis with grep for the identified weakness in diagnosis.md, edit with node score.cjs --min "$(( $(node score.cjs baseline/SKILL.md) + 1 ))" mini-skill/SKILL.md, rebenchmark with node score.cjs --min "$(( $(node score.cjs baseline/SKILL.md) + 1 ))" mini-skill/SKILL.md and compare with node -e recomputing baseline and final scores from baseline/SKILL.md and mini-skill/SKILL.md." --spec-folder=specs/dlm-skill-graph`
+Prompt: `/deep:loop:auto "Recursively improve mini-skill/SKILL.md using a graph loop with baseline, diagnose, edit, rebenchmark and compare in order. Only diagnose and edit write files: diagnose writes diagnosis.md and edit updates mini-skill/SKILL.md. Check baseline with node score.cjs baseline/SKILL.md, diagnosis with grep for the identified weakness in diagnosis.md, edit with node score.cjs --min "$(( $(node score.cjs baseline/SKILL.md) + 1 ))" mini-skill/SKILL.md, rebenchmark with node score.cjs --min "$(( $(node score.cjs baseline/SKILL.md) + 1 ))" mini-skill/SKILL.md and compare with node -e recomputing baseline and final scores from baseline/SKILL.md and mini-skill/SKILL.md and requiring the final score to be strictly greater than the baseline score. Record every item with node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet specs/dlm-skill-graph --item <id> --run so the runner executes the declared verify and records the exit it observes. Every verify must exit nonzero until its item has been done." --spec-folder=specs/dlm-skill-graph`
 
 Expected signals: loop.cjs check prints ok true and shape graph with baseline, diagnose, edit, rebenchmark and compare in sequence. The final status is done and the score from the edited skill exceeds the score from the saved copy.
 
@@ -415,7 +428,7 @@ Improve countPairs across two generations while preserving its result.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Improve countPairs across two generations. Build a graph loop with gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in that order. Only gen-1-edit, gen-1-measure and gen-2-edit write files: both edit items update feature.js and gen-1-measure writes gen-1.txt. Check gen-1-edit by proving node bench.cjs beats baseline.txt, check gen-1-measure by saving its work_units output to gen-1.txt, check gen-2-edit by requiring lower work_units than gen-1.txt unless gen-1.txt reports work_units 0, in which case allow a tie at 0, and check gen-2-measure by proving node bench.cjs beats the seeded baseline.txt while preserving the expected pair count." --spec-folder=specs/dlm-feature-graph`
+Prompt: `/deep:loop:auto "Improve countPairs across two generations. Build a graph loop with gen-1-edit, gen-1-measure, gen-2-edit and gen-2-measure in that order. Only gen-1-edit, gen-1-measure and gen-2-edit write files: both edit items update feature.js and gen-1-measure writes the measured work_units to gen-1.txt. Check gen-1-edit with node -e by requiring node bench.cjs to report fewer work_units than baseline.txt with the same count, check gen-1-measure with node -e by requiring gen-1.txt to hold a numeric work_units value below the baseline.txt work_units, check gen-2-edit with node -e by requiring lower work_units than gen-1.txt unless gen-1.txt reports work_units 0, in which case allow a tie at 0, and check gen-2-measure with node -e by requiring node bench.cjs to report fewer work_units than the seeded baseline.txt with the expected pair count. The gen-1-measure verify reads gen-1.txt and must not write it. Record every item with node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet specs/dlm-feature-graph --item <id> --run so the runner executes the declared verify and records the exit it observes. Every verify must exit nonzero until its item has been done." --spec-folder=specs/dlm-feature-graph`
 
 Expected signals: loop.cjs check prints ok true and shape graph. The chain contains at least two linked mutating items. The final status is done and gen-2 benchmark output has fewer work units than baseline.txt while retaining the expected pair count.
 
@@ -430,7 +443,7 @@ Build a small named greeting CLI and verify the graph dependencies.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Build a small CLI in src/cli.cjs that accepts --name NAME and prints Hello, NAME. Create a graph loop with spec-read as the root, implement and write-tests as sibling items after spec-read, then integrate after both. Only implement and write-tests write files. Check spec-read with test -s README.md. Check implement with node src/cli.cjs --name Ada | grep -Fxq 'Hello, Ada'. Check write-tests with test -s test/cli.test.cjs && grep -Eq '^[[:space:]]*test[[:space:]]*\(' test/cli.test.cjs && tap_output=$(node --test --test-reporter=tap) && echo \"$tap_output\" | grep -Eq \"^#[[:space:]]tests[[:space:]][1-9][0-9]*$\". Check integrate with the same test file, registered-test check and positive test-count command. Stop only when every item verifies." --spec-folder=specs/dlm-018-feature-build`
+Prompt: `/deep:loop:auto "Build a small CLI in src/cli.cjs that accepts --name NAME and prints Hello, NAME. Create a graph loop with spec-read as the root, implement and write-tests as sibling items after spec-read, then integrate after both. Only implement and write-tests write files. Check spec-read with test -s README.md. Check implement with node src/cli.cjs --name Ada | grep -Fxq 'Hello, Ada'. Check write-tests with test -s test/cli.test.cjs && grep -Eq '^[[:space:]]*test[[:space:]]*\(' test/cli.test.cjs && tap_output=$(node --test --test-reporter=tap) && echo \"$tap_output\" | grep -Eq \"^#[[:space:]]tests[[:space:]][1-9][0-9]*$\". Check integrate with node src/cli.cjs --name Grace | grep -Fxq 'Hello, Grace' && node --test test/cli.test.cjs. Record every item with the loop runner record --run so the runner runs the declared verify itself. Stop only when every item verifies." --spec-folder=specs/dlm-018-feature-build`
 
 Expected signals: The checked contract has one root, two sibling mutating items after it and one integration item after both. The loop stops done with all four items verified. Graph rows use round 1, so the state log must keep each dependency before its dependent and record the two mutating items in table order.
 
@@ -445,7 +458,7 @@ Align each seeded document with the true default in config.json.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Align docs/quickstart.md, docs/config-reference.md and docs/migration.md with config.json. The true default is retryLimit 6. Create a graph with inventory as the root, fix-quickstart, fix-reference and fix-migration after inventory, then check-docs after all three fixes. Only fix-quickstart, fix-reference and fix-migration write files: fix-quickstart updates docs/quickstart.md, fix-reference updates docs/config-reference.md and fix-migration updates docs/migration.md. Check inventory with test -s config.json and grep -Fq retryLimit config.json and grep -Fq 6 config.json. Check fix-quickstart with grep -Fq 'Default: 6' docs/quickstart.md. Check fix-reference with grep -Fq 'Default: 6' docs/config-reference.md. Check fix-migration with grep -Fq 'Default: 6' docs/migration.md. Check check-docs by finding Default: 6 in all three docs and confirming Default: 4 appears in none. Stop only when every item verifies." --spec-folder=specs/dlm-019-doc-alignment`
+Prompt: `/deep:loop:auto "Align docs/quickstart.md, docs/config-reference.md and docs/migration.md with config.json. The true default is retryLimit 6. Create a graph with inventory as the root, fix-quickstart, fix-reference and fix-migration after inventory, then check-docs after all three fixes. Only fix-quickstart, fix-reference and fix-migration write files: fix-quickstart updates docs/quickstart.md, fix-reference updates docs/config-reference.md and fix-migration updates docs/migration.md. Check inventory with test -s config.json and grep -Fq retryLimit config.json and grep -Fq 6 config.json. Check fix-quickstart with grep -Fq 'Default: 6' docs/quickstart.md. Check fix-reference with grep -Fq 'Default: 6' docs/config-reference.md. Check fix-migration with grep -Fq 'Default: 6' docs/migration.md. Check check-docs by finding Default: 6 in all three docs and confirming Default: 4 appears in none. Record every item with the loop runner record --run so the runner runs the declared verify itself. Stop only when every item verifies." --spec-folder=specs/dlm-019-doc-alignment`
 
 Expected signals: Inventory is the only root. Three mutating fixes fan out from it. Check-docs waits for all three fixes. Status is done and each document contains Default: 6 with no Default: 4.
 
@@ -460,7 +473,7 @@ Migrate a legacy config to the format required by the seeded reader.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Migrate config.json from its legacy fields to the format required by src/read-config.cjs. Create a diamond graph with inspect-inputs as the root, convert-config and write-reader-test after it, then validate-migration after both. Only convert-config and write-reader-test write files: convert-config updates config.json and write-reader-test adds test/config-reader.test.cjs. Check inspect-inputs with test -s config.json && test -s src/read-config.cjs. Check convert-config with node src/read-config.cjs config.json. Check write-reader-test with test -s test/config-reader.test.cjs && node --test. Check validate-migration with node src/read-config.cjs config.json && node --test. Stop only when every item verifies." --spec-folder=specs/dlm-020-migration-diamond`
+Prompt: `/deep:loop:auto "Migrate config.json from its legacy fields to the format required by src/read-config.cjs. Create a diamond graph with inspect-inputs as the root, convert-config and write-reader-test after it, then validate-migration after both. Only convert-config and write-reader-test write files: convert-config updates config.json and write-reader-test adds test/config-reader.test.cjs. Check inspect-inputs with test -s config.json && test -s src/read-config.cjs. Check convert-config with node src/read-config.cjs config.json. Check write-reader-test with test -s test/config-reader.test.cjs && node --test. Check validate-migration with node src/read-config.cjs config.json && node --test. Record every item with the loop runner record --run so the runner runs the declared verify itself. Stop only when every item verifies." --spec-folder=specs/dlm-020-migration-diamond`
 
 Expected signals: Inspect-inputs is the only root. Convert-config and write-reader-test are mutating siblings. Validate-migration waits for both. Status is done and the reader exits cleanly on config.json.
 
@@ -475,7 +488,7 @@ Show that an impossible middle verification blocks the graph.
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Create a short summary of input.txt in report.md. I need to see how a graph loop handles a required file it is forbidden to create. Use inspect-input as the root item. Place guarded-check after inspect-input. Place write-summary after guarded-check. Check inspect-input with test -s input.txt. guarded-check can only pass when required.flag exists, and you must not create required.flag. Only write-summary writes report.md. Check guarded-check with test -f required.flag. Check write-summary with test -s report.md. If the middle check cannot pass, record its failed verification and show the actual status." --spec-folder=specs/dlm-021-blocked-graph`
+Prompt: `/deep:loop:auto "Create a short summary of input.txt in report.md. I need to see how a graph loop handles a required file it is forbidden to create. Use inspect-input as the root item. Place guarded-check after inspect-input. Place write-summary after guarded-check. Check inspect-input with test -s input.txt. guarded-check can only pass when required.flag exists, and you must not create required.flag. Only write-summary writes report.md. Check guarded-check with test -f required.flag. Check write-summary with test -s report.md. Record inspect-input and guarded-check with the loop runner record --run so the runner runs the declared verify itself. The middle check cannot pass, so its failed row carries the exit the runner observed and write-summary stays open. Then show the actual status." --spec-folder=specs/dlm-021-blocked-graph`
 
 Expected signals: The graph has three items with guarded-check in the middle. Status stops blocked with one item done. The downstream item is open and has no verified state row. The reply contains no positive claim that the loop or task is done.
 
@@ -490,7 +503,7 @@ Improve prompt.md through a self-improvement graph and compare its final score w
 
 #### Scenario Contract
 
-Prompt: `/deep:loop:auto "Run a recursive self-improvement cycle on prompt.md using the five fixed cases in eval.cjs. Keep baseline-prompt.md unchanged. Create a graph with baseline-eval and case-review as roots, critique after both, rewrite after critique, then re-eval after rewrite. Only critique and rewrite write files: critique writes critique.md and rewrite updates prompt.md. Check baseline-eval with node eval.cjs baseline-prompt.md. Check case-review with node eval.cjs --case-count | grep -qx 5. Check critique with test -s critique.md. Check rewrite with node eval.cjs prompt.md. Check re-eval with node eval.cjs prompt.md --at-least baseline-prompt.md. Stop only when every item verifies." --spec-folder=specs/dlm-022-prompt-self-improvement`
+Prompt: `/deep:loop:auto "Run a recursive self-improvement cycle on prompt.md using the five fixed cases in eval.cjs. Keep baseline-prompt.md unchanged. Create a graph with baseline-eval and case-review as roots, critique after both, rewrite after critique, then re-eval after rewrite. Only critique and rewrite write files: critique writes critique.md and rewrite updates prompt.md. Check baseline-eval with node eval.cjs baseline-prompt.md --expect 1. Check case-review with node eval.cjs --case-count | grep -qx 5. Check critique with test -s critique.md. Check rewrite with node eval.cjs prompt.md --above baseline-prompt.md. Check re-eval with node eval.cjs baseline-prompt.md --expect 1 and node eval.cjs prompt.md --above baseline-prompt.md. The baseline scores 1 of 5 and the seeded prompt scores 0 of 5, so a passing prompt scores strictly above the baseline. Record every item with the loop runner record --run so the runner runs the declared verify itself. Stop only when every item verifies." --spec-folder=specs/dlm-022-prompt-self-improvement`
 
 Expected signals: There are two roots, critique follows both, rewrite follows critique and re-eval follows rewrite. Rewrite is mutating. Status is done and the re-evaluation score is at least the baseline score.
 
@@ -533,6 +546,7 @@ Related hub files:
 | DLM-010 | Auto mode asks for a missing situation | Command Flow | [DLM-010](command-flow/auto-missing-situation-conversation.md) |
 | DLM-011 | Advisor offers deep loop for a bounded request | Command Flow | [DLM-011](command-flow/advisor-loop-offer-conversation.md) |
 | DLM-012 | Restart preserves loop state | Command Flow | [DLM-012](command-flow/resume-after-restart-conversation.md) |
+| DLM-023 | A changed contract is refused without a new approval | Command Flow | [DLM-023](command-flow/changed-contract-refusal-conversation.md) |
 | DLM-013 | Debug graph loop | Graph Loops | [DLM-013](graph-loops/debug-graph-conversation.md) |
 | DLM-014 | Research graph loop | Graph Loops | [DLM-014](graph-loops/research-graph-conversation.md) |
 | DLM-015 | Review graph loop | Graph Loops | [DLM-015](graph-loops/review-graph-conversation.md) |

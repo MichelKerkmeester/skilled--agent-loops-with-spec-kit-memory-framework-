@@ -115,6 +115,12 @@ const PARENT_NAMED_POLICY = 'parent-named only';
 // options. A session that asks for the target before opening the command doc
 // never learns them, so the brief names them beside the policy word.
 const DEEP_LOOP_OFFER_COMMANDS: ReadonlySet<string> = new Set(['/deep:research', '/deep:review']);
+// Ask is the one policy word a reader can take as an instruction to begin the
+// work, and a live run took it that way. A hook renders the brief here rather
+// than through the producer, so this copy is the one most sessions read. The
+// text repeats the producer's literal instead of importing it, because this
+// module builds first and a value import back would close a module cycle.
+const ASK_POLICY_LINE = '\nAsk: offer the command, wait for the answer, never start it.';
 export const ROUTE_ONLY_ESTIMATED_BYTES = 43;
 const MAX_SHADOW_ROUTE_ONLY_LOG = 256;
 
@@ -220,11 +226,19 @@ function policyWord(
   return childSession && parentNamedOnly(policy, mutating) ? PARENT_NAMED_POLICY : word;
 }
 
+interface CommandLabelParts {
+  readonly label: string;
+  readonly policyPart: string | null;
+}
+
 // A recommendation that names a command renders as the skill that owns it, the
 // runnable command and the policy that governs the run. The recommendation's own
 // fields stay authoritative and the generated row fills only what they omit, so a
 // caller that already resolved the command is never second-guessed.
-function commandLabel(recommendation: RenderableRecommendation, childSession: boolean): string | null {
+function commandLabelParts(
+  recommendation: RenderableRecommendation,
+  childSession: boolean,
+): CommandLabelParts | null {
   // A hub that withheld its mode must not regress to the command its generated
   // row names, because that command is the mode the reader has not chosen yet.
   const row = recommendation.needsMode === true ? undefined : commandRowFor(recommendation.skill);
@@ -243,13 +257,33 @@ function commandLabel(recommendation: RenderableRecommendation, childSession: bo
     : Object.values(COMMAND_ROWS).find((candidate) => candidate.command === commandPart)?.mutating;
   const policyPart = policyWord(policy, mutating, childSession);
   if (policyPart === null) {
-    return `${ownerPart} → ${commandPart}`;
+    return { label: `${ownerPart} → ${commandPart}`, policyPart };
   }
   // A typed command, with or without a mode suffix, is the reader's own choice,
   // so the head prints it plainly instead of offering a choice already made.
-  return policyPart === 'ask' && DEEP_LOOP_OFFER_COMMANDS.has(commandPart) && recommendation.typed !== true
-    ? `${ownerPart} → ${commandPart} (ask: A ${commandPart}:auto (Recommended), B ${commandPart}:confirm, C no loop)`
-    : `${ownerPart} → ${commandPart} (${policyPart})`;
+  return {
+    label: policyPart === 'ask' && DEEP_LOOP_OFFER_COMMANDS.has(commandPart) && recommendation.typed !== true
+      ? `${ownerPart} → ${commandPart} (ask: A ${commandPart}:auto (Recommended), B ${commandPart}:confirm, C no loop)`
+      : `${ownerPart} → ${commandPart} (${policyPart})`,
+    policyPart,
+  };
+}
+
+function commandLabel(recommendation: RenderableRecommendation, childSession: boolean): string | null {
+  return commandLabelParts(recommendation, childSession)?.label ?? null;
+}
+
+// The ask sentence explains a word the reader can only see on a printed label,
+// so it follows the label's own resolution rather than the raw policy field. A
+// recommendation that prints no word, and a child session that prints the
+// parent-named marker, both leave nothing for the sentence to explain.
+function printsAskPolicy(
+  recommendations: readonly RenderableRecommendation[],
+  childSession: boolean,
+): boolean {
+  return recommendations.some(
+    (recommendation) => commandLabelParts(recommendation, childSession)?.policyPart === 'ask',
+  );
 }
 
 // A doctor bridge renders as its runnable command and never as its raw id; an
@@ -569,6 +603,11 @@ export function renderAdvisorBrief(
     ? `${topLabel} (needs a mode)`
     : topLabel;
 
+  // The sentence sits beside the label it explains, after the companion line and
+  // ahead of the directive capsule, so the reader meets it before acting on the
+  // word instead of after the capsule has been read.
+  const askPolicyLine = printsAskPolicy(recommendations, childSession) ? ASK_POLICY_LINE : '';
+
   // A command printed twice reads as two offers, so the companion line never
   // repeats the command the head already names.
   const headPrintedCommand = top.command
@@ -618,7 +657,7 @@ export function renderAdvisorBrief(
         head,
         companionLine(vs.skill, vs.command ?? commandRowFor(vs.skill)?.command),
         Math.min(tokenCap, AMBIGUOUS_TOKEN_CAP),
-      ) + DIRECTIVES_LABEL + HYGIENE_DIRECTIVE;
+      ) + askPolicyLine + DIRECTIVES_LABEL + HYGIENE_DIRECTIVE;
       observeAdvisorPolicy(rendered, options);
       return rendered;
     }
@@ -630,7 +669,7 @@ export function renderAdvisorBrief(
     head,
     companionLine(undefined),
     Math.min(tokenCap, DEFAULT_TOKEN_CAP),
-  ) + DIRECTIVES_LABEL + HYGIENE_DIRECTIVE;
+  ) + askPolicyLine + DIRECTIVES_LABEL + HYGIENE_DIRECTIVE;
   observeAdvisorPolicy(rendered, options);
   return rendered;
 }

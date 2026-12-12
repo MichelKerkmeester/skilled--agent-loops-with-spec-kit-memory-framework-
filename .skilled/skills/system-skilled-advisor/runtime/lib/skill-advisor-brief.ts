@@ -224,8 +224,12 @@ function offersAskPolicy(recommendations: readonly AdvisorRecommendation[]): boo
 
 // The sentence joins the route block ahead of the directives capsule, so it sits
 // beside the label it explains and survives the route-only render that drops the
-// capsule.
+// capsule. The renderer carries the same sentence for the paths that render a
+// brief themselves, so this step only fills in when that copy is absent.
 function withAskPolicyLine(rendered: string): string {
+  if (rendered.includes(ASK_POLICY_LINE)) {
+    return rendered;
+  }
   const labelIndex = rendered.indexOf(DIRECTIVES_LABEL);
   if (labelIndex === -1) {
     return `${rendered}${ASK_POLICY_LINE}`;

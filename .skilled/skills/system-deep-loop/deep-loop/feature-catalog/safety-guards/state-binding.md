@@ -6,7 +6,7 @@ trigger_phrases:
   - "loop state binding"
   - "loop-state.jsonl guard"
   - "regular file guard"
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # State binding and refusals
@@ -31,6 +31,8 @@ On each read, the runner starts at the latest rebind row. Rows from that point m
 
 Every record and rebind row carries the SHA-256 digest of `goal.md` and `loop.md` in a `contract` object. Before `next`, `record` or `status` reads state, it compares the stored digest with the current files. A changed contract is refused with the message that the goal or loop changed since the loop was approved. The repair is a rebind after the operator approves the edit.
 
+The workflow pins the approved contract with a `rebind` row straight after the operator approves the loop, or straight after an `:auto` check, and before the first record. Until a row carries a digest, the first record stamps whatever `goal.md` and `loop.md` hold at that moment, so an edit made between the check and the first record would become the approved contract. A packet whose rows still carry the current digest is also what the resume check reads to decide that a loop may continue at `next`.
+
 ### Regular-File Guard
 
 The runner accepts only a regular file at `loop-state.jsonl`. A symlink is refused with the message that the state file must be a regular file, not a symlink. A directory, FIFO, socket or device is refused as a non-regular file. The guard exists because a symlink could redirect reads and writes outside the packet, and a dangling link would be created as its target on append. A missing state file is allowed, because the first record creates it.
@@ -54,7 +56,7 @@ The runner refuses a state file whose line is not valid JSON and names the line.
 
 | File | Type | Role |
 |---|---|---|
-| `.skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs` | Automated test | Covers binding mismatch, edited contracts, symlink refusals, non-regular files, invalid JSON and non-Git real-path binding. |
+| `.skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs` | Automated test | Covers binding mismatch, edited contracts, the pin that refuses an edit made before the first record, symlink refusals, non-regular files, invalid JSON and non-Git real-path binding. |
 
 ---
 

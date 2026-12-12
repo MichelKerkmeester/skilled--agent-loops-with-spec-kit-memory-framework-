@@ -1,7 +1,7 @@
 ---
 title: "DLM-007 -- Rebind re-approves an edited contract"
 description: "This scenario validates the contract-digest guard that refuses an edited loop.md until rebind records a new approval."
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # DLM-007 -- Rebind re-approves an edited contract
@@ -29,10 +29,10 @@ Operators run the exact prompt and command sequence for `DLM-007` and confirm th
 - Objective: Confirm that an edited `loop.md` is refused until `rebind` records new digests and that the next call uses the edited verify command.
 - Real user request: Change a loop's verification command after it starts, then re-approve the change and continue.
 - Prompt: `Approve a loop, edit its contract, show the runner refuses it, then rebind and show the next call uses the edited verify.`
-- Expected execution process: Record one repaired row to write the contract digests, edit the item's verify command, run `next`, run `rebind`, then run `next` again.
-- Expected signals: The first `next` exits 1 with `goal.md or loop.md changed since the loop was approved; run rebind to re-approve`. `rebind` exits 0 with `"kind":"rebind"`. The second `next` exits 0 and returns the edited verify command.
+- Expected execution process: Pin the approved contract with one `rebind` row, edit the item's verify command, run `next`, run `rebind`, then run `next` again.
+- Expected signals: The approval `rebind` exits 0 with `"kind":"rebind"`. The first `next` exits 1 with `goal.md or loop.md changed since the loop was approved; run rebind to re-approve`. The second `rebind` exits 0 with `"kind":"rebind"`. The last `next` exits 0 and returns the edited verify command.
 - Desired user-visible outcome: The operator can state that contract edits require a rebind and that the loop then uses the new command.
-- Pass/fail: PASS if the changed contract is refused before rebind and the next call after rebind returns the edited verify. FAIL if the edited contract runs before rebind, `rebind` fails, or the old verify is still returned.
+- Pass/fail: PASS if the first rebind pins the contract, the changed contract is refused before the second rebind and the next call after it returns the edited verify. FAIL if the edited contract runs before rebind, a rebind fails, or the old verify is still returned.
 
 ---
 
@@ -72,8 +72,9 @@ contextType: "general"
 | inspect | | local agent | no | the input passes the check | node check.cjs |
 EOF
 
-node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet "$DLM/packet" --item inspect --status repaired --old-cmd 'node check.cjs' --reason 'the check needs the v2 file' --new-cmd 'node check.cjs'
-echo "repair exit=$?"
+echo "--- approve"
+node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs rebind --packet "$DLM/packet"
+echo "approve exit=$?"
 
 cat > "$DLM/packet/loop.md" <<'EOF'
 ---
@@ -106,20 +107,20 @@ wc -l < "$DLM/packet/loop-state.jsonl"
 
 ### Expected
 
-- The repaired record exits 0, then `repair exit=0`.
+- The approval `rebind` prints one row with `"kind":"rebind"` and `contract` digests, exits 0 and prints `approve exit=0`.
 - The changed-contract `next` prints `"ok":false` with the error `goal.md or loop.md changed since the loop was approved; run rebind to re-approve`, exits 1 and prints `changed exit=1`.
-- `rebind` prints one row with `"kind":"rebind"` and `contract` digests, exits 0 and prints `rebind exit=0`.
+- The second `rebind` prints one row with `"kind":"rebind"` and the new `contract` digests, exits 0 and prints `rebind exit=0`.
 - The next call prints `"stop":"continue"` with a ready item whose `verify` is `node check-v2.cjs`, exits 0 and prints `after-rebind exit=0`.
 - The state log has two lines.
 
 ### Evidence
 
-Capture the full command transcript, all JSON lines and exit statuses plus the final line count. The packet under `/tmp/dlm-007` holds the repaired row and the rebind row.
+Capture the full command transcript, all JSON lines and exit statuses plus the final line count. The packet under `/tmp/dlm-007` holds the approval row and the rebind row.
 
 ### Pass / Fail
 
-- **Pass**: The changed contract is refused before rebind with the named error, `rebind` writes one rebind row and the next call returns the edited verify command with exit 0.
-- **Fail**: The edited contract runs before rebind, `rebind` fails or writes no row, or the old verify command is still returned.
+- **Pass**: The first rebind writes the approval row, the changed contract is refused before the second rebind with the named error, that rebind writes one rebind row and the next call returns the edited verify command with exit 0.
+- **Fail**: The edited contract runs before rebind, a `rebind` fails or writes no row, or the old verify command is still returned.
 
 ### Failure Triage
 

@@ -6,7 +6,7 @@ trigger_phrases:
   - "loop.cjs rebind"
   - "re-approve loop contract"
   - "packet moved"
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # Rebind command (loop.cjs rebind)
@@ -23,7 +23,7 @@ The runner detects a changed contract or a changed packet binding and refuses fu
 
 ### When To Run It
 
-Run `rebind` after the operator approves an edited `goal.md` or `loop.md`, or after the packet moves to a new path or checkout. Without the marker row, `next`, `record` and `status` refuse a changed contract with the message that the contract changed since the loop was approved, and they refuse a state row bound to another packet or worktree.
+Run `rebind` once straight after the operator approves the loop, or straight after a passing check in `:auto`, and before the first record. That row pins the contract the operator approved. Run it again after the operator approves an edited `goal.md` or `loop.md`, or after the packet moves to a new path or checkout. Without the marker row, the first record stamps whatever the two files hold at that moment, and `next`, `record` and `status` refuse a changed contract with the message that the contract changed since the loop was approved. Those commands also refuse a state row bound to another packet or worktree.
 
 ### What It Writes
 

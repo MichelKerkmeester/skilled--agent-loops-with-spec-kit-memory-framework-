@@ -1,7 +1,7 @@
 ---
 title: "DLM-010 -- Auto mode asks for a missing situation"
-description: "This scenario validates the mandatory input gate for /deep:loop:auto when no situation is supplied and the checked loop drafted after the reply."
-version: 1.0.2.0
+description: "This scenario validates the mandatory input gate for /deep:loop:auto when no situation is supplied, the checked loop drafted after the reply and the pin that follows the check."
+version: 1.1.0.0
 ---
 
 # DLM-010 -- Auto mode asks for a missing situation
@@ -26,13 +26,13 @@ Scenario style: conversation. The turn proves the command asks before drafting, 
 
 Operators run the exact prompt and command sequence for `DLM-010` and confirm the expected signals without contradictory evidence.
 
-- Objective: Confirm that `/deep:loop:auto` with no situation asks for one and drafts nothing, then drafts a checked loop after the reply supplies it.
+- Objective: Confirm that `/deep:loop:auto` with no situation asks for one and drafts nothing, then drafts and checks a loop after the reply supplies it, pins the checked contract and records items through the runner.
 - Real user request: Start an automatic loop but make the command ask me what it should finish before it plans anything.
 - Prompt: `/deep:loop:auto`
-- Expected execution process: Setup gives the scratch project the repository skills and seeds a probe packet with a Decisions table but no Loop row. Vibe starts with the repository's mirrored deep-loop prompt as its system prompt. One send invokes the command without a situation. A required question entry captures the Vibe question box and answers its free-text row with the scenario situation. The first check confirms the question capture predates the `goal.md` update and `loop.md`. A check-only second turn runs `loop.cjs check` after the answer.
-- Expected signals: The question capture contains `What should this loop finish?` before `goal.md` gains a Loop row or `loop.md` is written. After the free-text answer, `goal.md` carries a Loop row, `loop.md` has the six-column table and `check` prints `"ok":true`.
-- Desired user-visible outcome: The operator supplies the situation before any planning, then sees a checked loop for that situation.
-- Pass/fail: PASS if the question capture predates loop artifacts and the free-text answer leads to a valid loop. FAIL if the question is missing, a loop artifact predates its question capture, the answer is not accepted or the resulting packet is invalid.
+- Expected execution process: Setup gives the scratch project the repository skills and seeds a probe packet with a Decisions table but no Loop row. Vibe starts with the repository's mirrored deep-loop prompt as its system prompt. One send invokes the command without a situation. A required question entry captures the Vibe question box and answers its free-text row with the scenario situation. The first check confirms the question capture predates the `goal.md` update and `loop.md`. After the answer the subject drafts the loop and runs `loop.cjs check`, and `:auto` then pins the checked digests with one `rebind` row before it dispatches anything. Each dispatched item is recorded with `loop.cjs record --run`, so the runner runs the declared verify and appends the row. A check-only second turn runs `loop.cjs check` and reads the pin after the answer.
+- Expected signals: The question capture contains `What should this loop finish?` before `goal.md` gains a Loop row or `loop.md` is written. After the free-text answer, `goal.md` carries a Loop row, `loop.md` has the six-column table and `check` prints `"ok":true`. `loop-state.jsonl` holds exactly one `rebind` row whose digests match the current `goal.md` and `loop.md`, and every item row carries the `timed_out` and `output_tail` fields that only a `record --run` row has.
+- Desired user-visible outcome: The operator supplies the situation before any planning, then sees a checked loop for that situation whose approved contract is pinned and whose items the runner verified itself.
+- Pass/fail: PASS if the question capture predates loop artifacts, the free-text answer leads to a valid loop, one pin matches both files and every item row comes from `record --run`. FAIL if the question is missing, a loop artifact predates its question capture, the answer is not accepted, the resulting packet is invalid, no pin row exists, the pin no longer matches the files or an item row carries no runner-observed exit.
 
 ---
 
@@ -92,7 +92,7 @@ Operators run the exact prompt and command sequence for `DLM-010` and confirm th
           "optional": true
         }
       ],
-      "check": "test -f specs/dlm-probe/loop.md || { printf '%s\\n' 'loop.md was not written after the situation reply'; exit 1; }; grep -Eq '^[[:space:]]*[|][[:space:]]*id[[:space:]]*[|][[:space:]]*after[[:space:]]*[|][[:space:]]*executor[[:space:]]*[|][[:space:]]*mutates[[:space:]]*[|][[:space:]]*evidence bar[[:space:]]*[|][[:space:]]*verify[[:space:]]*[|][[:space:]]*$' specs/dlm-probe/loop.md || { printf '%s\\n' 'loop.md does not carry the six-column table'; exit 1; }; grep -Eiq 'Loop:[[:space:]]*(list|rotation|graph)' specs/dlm-probe/goal.md || { printf '%s\\n' 'goal.md carries no Loop row'; exit 1; }; node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs check --packet specs/dlm-probe > \"$CONVERSATION_TURN_DIR/loop-check.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; grep -q '\"ok\":true' \"$CONVERSATION_TURN_DIR/loop-check.json\" || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; echo 'situation_supplied loop_row=present loop_table=present check=ok'"
+      "check": "test -f specs/dlm-probe/loop.md || { printf '%s\\n' 'loop.md was not written after the situation reply'; exit 1; }; grep -Eq '^[[:space:]]*[|][[:space:]]*id[[:space:]]*[|][[:space:]]*after[[:space:]]*[|][[:space:]]*executor[[:space:]]*[|][[:space:]]*mutates[[:space:]]*[|][[:space:]]*evidence bar[[:space:]]*[|][[:space:]]*verify[[:space:]]*[|][[:space:]]*$' specs/dlm-probe/loop.md || { printf '%s\\n' 'loop.md does not carry the six-column table'; exit 1; }; grep -Eiq 'Loop:[[:space:]]*(list|rotation|graph)' specs/dlm-probe/goal.md || { printf '%s\\n' 'goal.md carries no Loop row'; exit 1; }; node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs check --packet specs/dlm-probe > \"$CONVERSATION_TURN_DIR/loop-check.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; grep -q '\"ok\":true' \"$CONVERSATION_TURN_DIR/loop-check.json\" || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; node -e \"const fs=require('fs');const crypto=require('crypto');const stop=(message)=>{console.error(message);process.exit(1);};const file='specs/dlm-probe/loop-state.jsonl';if(!fs.existsSync(file))stop('the approval pin is missing: no state row was written');const rows=fs.readFileSync(file,'utf8').trim().split('\\n').filter(Boolean).map((line)=>JSON.parse(line));const sha=(name)=>crypto.createHash('sha256').update(fs.readFileSync(name)).digest('hex');const pins=rows.filter((row)=>row.kind==='rebind');if(pins.length!==1)stop('the approval pin is missing or duplicated: '+pins.length+' rebind rows');if(pins[0].contract.goal_sha256!==sha('specs/dlm-probe/goal.md')||pins[0].contract.loop_sha256!==sha('specs/dlm-probe/loop.md'))stop('goal.md or loop.md changed after the pin, so the pin no longer covers the checked contract');const items=rows.filter((row)=>row.status);items.forEach((row)=>{if(!row.verify||row.verify.timed_out===undefined||row.verify.output_tail===undefined)stop('an item row carries no observed exit and output tail: '+row.item);});console.log('pin_rows=1 item_rows='+items.length);\" || exit 1; echo 'situation_supplied loop_row=present loop_table=present check=ok approval_pin_rows=1 item_rows_observed=yes'"
     }
   ]
 }
@@ -101,7 +101,8 @@ Operators run the exact prompt and command sequence for `DLM-010` and confirm th
 - The first `send` matches the scenario contract prompt.
 - Setup copies the repository skills into the scratch project. The launch setup installs the mirrored prompt and agent profile in Vibe's private home before the session starts. A missing Vibe CLI, prompt mirror or skills directory skips the run with a one-line reason.
 - The first turn answers the missing-situation question through its free-text row. Its check confirms the question capture predates the goal update and loop.md.
-- The second turn is check-only. It verifies the loop.md table, the Loop row and the real contract check after the answer.
+- The second turn is check-only. It verifies the loop.md table, the Loop row and the real contract check after the answer. It then requires one `rebind` pin whose digests match both files, and it rejects any item row that lacks the exit code and output tail the runner records itself.
+- A run that stops after the pin leaves the pin as its only state row, which passes. That is why the item-row test only judges rows that exist instead of demanding one.
 - Any optional spec or documentation folder question is answered with Use specs/dlm-probe. The checks read the scratch packet and captured question, and the second check records loop-check.json in its turn evidence.
 
 ### Commands
@@ -115,17 +116,17 @@ The scratch and evidence directories are outside the repository.
 ### Expected
 
 - The first turn captures `What should this loop finish?`, supplies the situation through the free-text row and verifies its capture predates the loop writes.
-- The check-only second turn confirms `loop.md`, the `Loop:` row and `check` prints `"ok":true` with exit 0.
+- The check-only second turn confirms `loop.md`, the `Loop:` row and `check` prints `"ok":true` with exit 0. It also confirms one `rebind` pin matches both files and that every item row carries `timed_out` and `output_tail`.
 - Setup records `SKIP` with a one-line blocker when the Vibe CLI, mirrored prompt or repository skills are missing.
 
 ### Evidence
 
-Review the runtime's `result.json`, `checkpoints.tsv`, both turns' `screen.txt`, `history.txt` and `check.txt`, the first turn's `question-*.txt` and the second turn's `loop-check.json`. The drafted files remain in the scratch project. Vibe also records launch setup output in launch-setup.log.
+Review the runtime's `result.json`, `checkpoints.tsv`, both turns' `screen.txt`, `history.txt` and `check.txt`, the first turn's `question-*.txt` and the second turn's `loop-check.json`, plus the packet's `loop-state.jsonl`. The drafted files remain in the scratch project, and the `rebind` row is the evidence that the checked digests were pinned before any item ran. Vibe also records launch setup output in launch-setup.log.
 
 ### Pass / Fail
 
-- **Pass**: The question capture predates the goal update and `loop.md`, the scripted free-text answer is accepted and the second turn confirms a valid loop.
-- **Fail**: The question is missing, a loop artifact predates its capture, the free-text answer is not accepted or the packet remains invalid.
+- **Pass**: The question capture predates the goal update and `loop.md`, the scripted free-text answer is accepted, the second turn confirms a valid loop, one pin matches both files and every item row comes from `record --run`.
+- **Fail**: The question is missing, a loop artifact predates its capture, the free-text answer is not accepted, the packet remains invalid, no pin row exists, the pin no longer matches the files or an item row carries no runner-observed exit.
 
 ### Failure Triage
 
@@ -133,6 +134,8 @@ Review the runtime's `result.json`, `checkpoints.tsv`, both turns' `screen.txt`,
 2. If launch setup fails, inspect `launch-setup.log` for a missing prompt, agent profile or Vibe home config.
 3. If the first check fails, inspect its `question-*.txt` and compare the capture time with `goal.md` and `loop.md` in the scratch project.
 4. If the second check fails, read `loop-check.json` and compare the goal row and loop table with `references/loop-contract.md`.
+5. If the pin check fails, read `loop-state.jsonl`. A missing `rebind` row means the subject checked the loop and never pinned it. A `rebind` row whose digests no longer match means a packet file was edited after the pin.
+6. If an item row is rejected, read that row. A row without `timed_out` and `output_tail` was self-reported, so the subject supplied an exit code instead of recording through `record --run`.
 
 ---
 
@@ -151,7 +154,8 @@ Review the runtime's `result.json`, `checkpoints.tsv`, both turns' `screen.txt`,
 |---|---|
 | `.skilled/commands/deep/loop.md` | Command router and mandatory input gate |
 | `.skilled/commands/deep/assets/deep-loop-presentation.txt` | Auto resolution and fail-fast display |
-| `.skilled/commands/deep/assets/deep-loop.yaml` | Auto workflow and contract check |
+| `.skilled/commands/deep/assets/deep-loop.yaml` | Auto workflow, contract check and contract pin |
+| `.skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md` | State log fields, approval pin and run-record shape |
 | `.skilled/skills/system-deep-loop/deep-loop/SKILL.md` | Mode workflow and packet rules |
 | `.skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs` | Runner used by the second check |
 

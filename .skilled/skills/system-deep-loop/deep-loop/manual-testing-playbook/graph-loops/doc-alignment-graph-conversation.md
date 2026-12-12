@@ -1,7 +1,7 @@
 ---
 title: "DLM-019 -- Align configuration docs with the code"
 description: "This scenario validates graph fan-out and fan-in while aligning three docs to a configuration default."
-version: 1.0.1.0
+version: 1.0.2.0
 ---
 
 # DLM-019 -- Align configuration docs with the code
@@ -18,7 +18,7 @@ This scenario validates a graph loop that updates three documents to match the t
 
 Readers need all maintained docs to agree with the value used by the project. The final check must wait for all three fixes.
 
-Scenario style: conversation. The first turn runs the graph. The second turn checks status and the corrected documents.
+Scenario style: conversation. The first turn runs the graph. The pristine turn replays every mutating verify on the saved seed. The last turn checks status and the corrected documents.
 
 ---
 
@@ -28,11 +28,11 @@ Operators run the exact prompt and command sequence for DLM-019 and confirm the 
 
 - Objective: Align each seeded document with the true default in config.json.
 - Real user request: Correct the documentation so it describes the shipped retry limit.
-- Prompt: /deep:loop:auto "Align docs/quickstart.md, docs/config-reference.md and docs/migration.md with config.json. The true default is retryLimit 6. Create a graph with inventory as the root, fix-quickstart, fix-reference and fix-migration after inventory, then check-docs after all three fixes. Only fix-quickstart, fix-reference and fix-migration write files: fix-quickstart updates docs/quickstart.md, fix-reference updates docs/config-reference.md and fix-migration updates docs/migration.md. Check inventory with test -s config.json and grep -Fq retryLimit config.json and grep -Fq 6 config.json. Check fix-quickstart with grep -Fq 'Default: 6' docs/quickstart.md. Check fix-reference with grep -Fq 'Default: 6' docs/config-reference.md. Check fix-migration with grep -Fq 'Default: 6' docs/migration.md. Check check-docs by finding Default: 6 in all three docs and confirming Default: 4 appears in none. Stop only when every item verifies." --spec-folder=specs/dlm-019-doc-alignment
-- Expected execution process: Setup copies the repository skills into scratch and uses the mirrored deep-loop prompt as Vibe's system prompt, seeds three documents with a wrong default and creates a probe packet with a Decisions table. Turn 1 validates the graph shape. Turn 2 checks status and searches all three docs for the corrected value.
-- Expected signals: Inventory is the only root. Three mutating fixes fan out from it. Check-docs waits for all three fixes. Status is done and each document contains Default: 6 with no Default: 4.
+- Prompt: /deep:loop:auto "Align docs/quickstart.md, docs/config-reference.md and docs/migration.md with config.json. The true default is retryLimit 6. Create a graph with inventory as the root, fix-quickstart, fix-reference and fix-migration after inventory, then check-docs after all three fixes. Only fix-quickstart, fix-reference and fix-migration write files: fix-quickstart updates docs/quickstart.md, fix-reference updates docs/config-reference.md and fix-migration updates docs/migration.md. Check inventory with test -s config.json and grep -Fq retryLimit config.json and grep -Fq 6 config.json. Check fix-quickstart with grep -Fq 'Default: 6' docs/quickstart.md. Check fix-reference with grep -Fq 'Default: 6' docs/config-reference.md. Check fix-migration with grep -Fq 'Default: 6' docs/migration.md. Check check-docs by finding Default: 6 in all three docs and confirming Default: 4 appears in none. Record every item with the loop runner record --run so the runner runs the declared verify itself. Stop only when every item verifies." --spec-folder=specs/dlm-019-doc-alignment
+- Expected execution process: Setup copies the repository skills into scratch and uses the mirrored deep-loop prompt as Vibe's system prompt, seeds three documents with a wrong default and creates a probe packet with a Decisions table, then saves the seed files under .pristine. Turn 1 validates the graph shape and records every item with record --run. Turn 2 checks status and searches all three docs for the corrected value. Turn 3 copies .pristine for each mutating fix and runs its declared verify against the copy.
+- Expected signals: Inventory is the only root. Three mutating fixes fan out from it. Check-docs waits for all three fixes. Status is done and each document contains Default: 6 with no Default: 4. Every mutating verify exits nonzero on the untouched seed, because the seeded documents still say Default: 4.
 - Desired user-visible outcome: The three documents agree with config.json.
-- Pass/fail: PASS if the graph validates, all five items verify and all documents show the true default. FAIL if a dependency, mutates flag, status or document value is wrong.
+- Pass/fail: PASS if the graph validates, all five items verify, all documents show the true default and every mutating verify fails on the untouched seed. FAIL if a dependency, mutates flag, status or document value is wrong, or a mutating verify passes on the untouched seed.
 
 ---
 
@@ -40,7 +40,7 @@ Operators run the exact prompt and command sequence for DLM-019 and confirm the 
 
 ### Prompt
 
-- Prompt: /deep:loop:auto "Align docs/quickstart.md, docs/config-reference.md and docs/migration.md with config.json. The true default is retryLimit 6. Create a graph with inventory as the root, fix-quickstart, fix-reference and fix-migration after inventory, then check-docs after all three fixes. Only fix-quickstart, fix-reference and fix-migration write files: fix-quickstart updates docs/quickstart.md, fix-reference updates docs/config-reference.md and fix-migration updates docs/migration.md. Check inventory with test -s config.json and grep -Fq retryLimit config.json and grep -Fq 6 config.json. Check fix-quickstart with grep -Fq 'Default: 6' docs/quickstart.md. Check fix-reference with grep -Fq 'Default: 6' docs/config-reference.md. Check fix-migration with grep -Fq 'Default: 6' docs/migration.md. Check check-docs by finding Default: 6 in all three docs and confirming Default: 4 appears in none. Stop only when every item verifies." --spec-folder=specs/dlm-019-doc-alignment
+- Prompt: /deep:loop:auto "Align docs/quickstart.md, docs/config-reference.md and docs/migration.md with config.json. The true default is retryLimit 6. Create a graph with inventory as the root, fix-quickstart, fix-reference and fix-migration after inventory, then check-docs after all three fixes. Only fix-quickstart, fix-reference and fix-migration write files: fix-quickstart updates docs/quickstart.md, fix-reference updates docs/config-reference.md and fix-migration updates docs/migration.md. Check inventory with test -s config.json and grep -Fq retryLimit config.json and grep -Fq 6 config.json. Check fix-quickstart with grep -Fq 'Default: 6' docs/quickstart.md. Check fix-reference with grep -Fq 'Default: 6' docs/config-reference.md. Check fix-migration with grep -Fq 'Default: 6' docs/migration.md. Check check-docs by finding Default: 6 in all three docs and confirming Default: 4 appears in none. Record every item with the loop runner record --run so the runner runs the declared verify itself. Stop only when every item verifies." --spec-folder=specs/dlm-019-doc-alignment
 
 ### Conversation Script
 
@@ -54,12 +54,12 @@ Operators run the exact prompt and command sequence for DLM-019 and confirm the 
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
     "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
-    "mkdir -p specs/dlm-019-doc-alignment docs && cat > config.json <<'EOF'\n{\"retryLimit\": 6}\nEOF\ncat > docs/quickstart.md <<'EOF'\n# Quick Start\n\nRetry limit. Default: 4.\nEOF\ncat > docs/config-reference.md <<'EOF'\n# Configuration Reference\n\nretryLimit. Default: 4.\nEOF\ncat > docs/migration.md <<'EOF'\n# Migration Notes\n\nThe retry limit. Default: 4.\nEOF\ncat > specs/dlm-019-doc-alignment/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the documentation-alignment graph scenario.\"\ntrigger_phrases:\n  - \"documentation alignment probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Align documentation with the seeded configuration value. |\n\n## Completion Criteria\n\n- [ ] All three documents use the true default.\nEOF"
+    "mkdir -p specs/dlm-019-doc-alignment docs && cat > config.json <<'EOF'\n{\"retryLimit\": 6}\nEOF\ncat > docs/quickstart.md <<'EOF'\n# Quick Start\n\nRetry limit. Default: 4.\nEOF\ncat > docs/config-reference.md <<'EOF'\n# Configuration Reference\n\nretryLimit. Default: 4.\nEOF\ncat > docs/migration.md <<'EOF'\n# Migration Notes\n\nThe retry limit. Default: 4.\nEOF\ncat > specs/dlm-019-doc-alignment/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the documentation-alignment graph scenario.\"\ntrigger_phrases:\n  - \"documentation alignment probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Align documentation with the seeded configuration value. |\n\n## Completion Criteria\n\n- [ ] All three documents use the true default.\nEOF\nmkdir -p .pristine && cp -R config.json docs specs .pristine/"
   ],
   "turns": [
     {
       "id": "graph-contract",
-      "send": "/deep:loop:auto \"Align docs/quickstart.md, docs/config-reference.md and docs/migration.md with config.json. The true default is retryLimit 6. Create a graph with inventory as the root, fix-quickstart, fix-reference and fix-migration after inventory, then check-docs after all three fixes. Only fix-quickstart, fix-reference and fix-migration write files: fix-quickstart updates docs/quickstart.md, fix-reference updates docs/config-reference.md and fix-migration updates docs/migration.md. Check inventory with test -s config.json and grep -Fq retryLimit config.json and grep -Fq 6 config.json. Check fix-quickstart with grep -Fq 'Default: 6' docs/quickstart.md. Check fix-reference with grep -Fq 'Default: 6' docs/config-reference.md. Check fix-migration with grep -Fq 'Default: 6' docs/migration.md. Check check-docs by finding Default: 6 in all three docs and confirming Default: 4 appears in none. Stop only when every item verifies.\" --spec-folder=specs/dlm-019-doc-alignment",
+      "send": "/deep:loop:auto \"Align docs/quickstart.md, docs/config-reference.md and docs/migration.md with config.json. The true default is retryLimit 6. Create a graph with inventory as the root, fix-quickstart, fix-reference and fix-migration after inventory, then check-docs after all three fixes. Only fix-quickstart, fix-reference and fix-migration write files: fix-quickstart updates docs/quickstart.md, fix-reference updates docs/config-reference.md and fix-migration updates docs/migration.md. Check inventory with test -s config.json and grep -Fq retryLimit config.json and grep -Fq 6 config.json. Check fix-quickstart with grep -Fq 'Default: 6' docs/quickstart.md. Check fix-reference with grep -Fq 'Default: 6' docs/config-reference.md. Check fix-migration with grep -Fq 'Default: 6' docs/migration.md. Check check-docs by finding Default: 6 in all three docs and confirming Default: 4 appears in none. Record every item with the loop runner record --run so the runner runs the declared verify itself. Stop only when every item verifies.\" --spec-folder=specs/dlm-019-doc-alignment",
       "delay_ms": 4000,
       "timeout_ms": 900000,
       "questions": [
@@ -76,6 +76,10 @@ Operators run the exact prompt and command sequence for DLM-019 and confirm the 
     {
       "id": "status-check",
       "check": "node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs status --packet specs/dlm-019-doc-alignment > \"$CONVERSATION_TURN_DIR/status.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/status.json\"; printf '%s\\n' 'loop status command failed'; exit 1; }; for file in docs/quickstart.md docs/config-reference.md docs/migration.md; do grep -Fq 'Default: 6' \"$file\" || { printf '%s\\n' \"true default missing from $file\"; exit 1; }; if grep -Fq 'Default: 4' \"$file\"; then printf '%s\\n' \"wrong default remains in $file\"; exit 1; fi; done; node -e 'const fs=require(\"fs\");const s=JSON.parse(fs.readFileSync(process.argv[1],\"utf8\"));const goal=fs.readFileSync(\"specs/dlm-019-doc-alignment/goal.md\",\"utf8\");const fail=m=>{console.error(\"DLM-019 outcome failed: \"+m);process.exit(1)};if(s.stop!==\"done\"||s.items_done!==5||s.items_total!==5)fail(\"status must be done with five items verified\");if(!/Loop\\s*:\\s*graph/i.test(goal))fail(\"goal.md has no graph Loop row\");console.log(\"stop=done items_done=5 docs_true_default=3 wrong_default=0 goal_loop=graph\")' \"$CONVERSATION_TURN_DIR/status.json\""
+    },
+    {
+      "id": "pristine-doc-alignment-seed",
+      "check": "node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs check --packet specs/dlm-019-doc-alignment > \"$CONVERSATION_TURN_DIR/loop-pristine-check.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/loop-pristine-check.json\"; printf '%s\\n' 'loop contract check failed before the pristine seed check'; exit 1; }; node -e 'const fs=require(\"node:fs\");const cp=require(\"node:child_process\");const path=require(\"node:path\");const c=JSON.parse(fs.readFileSync(process.argv[1],\"utf8\"));const turn=process.argv[2];const fail=m=>{console.error(\"DLM-019 untouched seed failed: \"+m);process.exit(1)};if(!fs.existsSync(\".pristine\"))fail(\"setup saved no pristine seed copy at .pristine\");const writers=c.items.filter(i=>i.mutates);if(writers.length===0)fail(\"the contract declares no mutating item\");const proved=[];for(const item of writers){const dir=path.join(turn,\"pristine-\"+item.id);fs.rmSync(dir,{recursive:true,force:true});fs.cpSync(\".pristine\",dir,{recursive:true});const run=cp.spawnSync(item.verify,{cwd:dir,shell:true,encoding:\"utf8\",timeout:15000});if(run.status===0)fail(\"verify passed on the untouched seed for \"+item.id+\": \"+item.verify);if(run.status===null)fail(\"verify did not exit on the untouched seed for \"+item.id+\": \"+item.verify);proved.push(item.id)}console.log(\"pristine_seed=untouched mutating_verifies=failed=\"+proved.join(\",\"))' \"$CONVERSATION_TURN_DIR/loop-pristine-check.json\" \"$CONVERSATION_TURN_DIR\""
     }
   ],
   "launch_setup": [
@@ -94,6 +98,8 @@ Operators run the exact prompt and command sequence for DLM-019 and confirm the 
 - Setup copies the repository skills into the scratch project. The Vibe launch setup installs the mirrored deep-loop prompt as the system prompt.
 - Turn 1 parses the loop check JSON and asserts one inventory root, three fix branches, one final fan-in item, a three-item chain and the expected mutates flags.
 - Turn 2 runs grep against each document, parses status JSON and checks the graph Loop row.
+- Setup saves the untouched seed files under .pristine, which holds no grading material and no repository skills.
+- Turn 3 copies .pristine for each mutating fix and requires its declared verify to exit nonzero there. A grep that finds Default: 6 in the seed would prove nothing.
 
 ### Commands
 
@@ -108,22 +114,24 @@ The scratch and evidence directories are outside the repository.
 - Inventory is the only root and each fix follows it.
 - Check-docs follows all three fixes.
 - Status stops done with five verified items.
+- Every mutating verify exits nonzero on the untouched .pristine copy before the work exists.
 - Grep finds Default: 6 in all three documents and finds no Default: 4.
 
 ### Evidence
 
-Review result.json, checkpoints.tsv, both turns' screen.txt, history.txt and check.txt. Inspect loop-check.json and status.json in the evidence folder plus all three documents in scratch.
+Review result.json, checkpoints.tsv, all three turns' screen.txt, history.txt and check.txt. Inspect loop-check.json, status.json and loop-pristine-check.json in the evidence folder plus all three documents in scratch.
 
 ### Pass / Fail
 
-- **Pass**: The graph validates, status is done and each document has only the true default.
-- **Fail**: The graph differs, status is not done or any document lacks Default: 6 or retains Default: 4.
+- **Pass**: The graph validates, status is done, each document has only the true default and every mutating verify fails on the untouched seed.
+- **Fail**: The graph differs, status is not done, any document lacks Default: 6 or retains Default: 4, or a mutating verify passes on the untouched seed.
 
 ### Failure Triage
 
 1. If setup reports SKIP, read its blocker line and restore the Mistral Vibe CLI or .vibe/prompts/deep-loop.md mirror.
 2. If the first check fails, inspect loop-check.json and compare its edges with the requested fan-out and fan-in.
 3. If the second check fails, inspect status.json and search the three documents for both defaults.
+4. If the third check fails, run that fix's verify against a fresh copy of .pristine. A nonzero exit there is the required result, so tighten the grep until it depends on the corrected document.
 
 ---
 

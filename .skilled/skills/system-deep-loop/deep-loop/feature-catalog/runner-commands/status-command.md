@@ -6,7 +6,7 @@ trigger_phrases:
   - "loop.cjs status"
   - "loop progress"
   - "open loop items"
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # Status command (loop.cjs status)
@@ -23,7 +23,7 @@ Reports loop progress, open items, findings and the current stop.
 
 ### Reported Fields
 
-The output carries `shape`, `cap`, `round`, `items_done`, `items_total`, `open_items`, `findings`, `stop` and `reason`. `open_items` lists each unfinished unit as an `id` and an `area`. For a rotation, `findings` holds the last completed round's P0, P1 and fixed counts. For a list or graph, `findings` is `null`.
+The output carries `shape`, `cap`, `round`, `items_done`, `items_total`, `open_items`, `findings`, `stop` and `reason`. `open_items` lists each unfinished unit as an `id` and an `area`. For a rotation, `findings` holds the last completed round's P0, P1 and fixed counts and reads `null` before any round completes. For a list or graph, `findings` sums the counts on the latest row of every item, so a review verdict shows up in status. Only the latest row of an item counts, so a correcting record replaces the counts an earlier row carried. A row that carries no counts reads as zero.
 
 For a rotation, `round` is the completed round count plus one. For a list or graph, `round` is 1. Progress counts a non-repeat item once and a repeated item once per area.
 
@@ -55,8 +55,8 @@ A contract failure, an invalid state row or a state binding mismatch prints an `
 
 | File | Type | Role |
 |---|---|---|
-| `.skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs` | Automated test | Covers every stop value, round math, open items and findings rollups. |
-| `.skilled/skills/system-deep-loop/manual-testing-playbook/loop-mode/rotation-stop-status.md` | Manual playbook | Checks the done and no_progress stops for completed rotations. |
+| `.skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs` | Automated test | Covers every stop value, round math, open items, the list and graph finding sums and the rotation rollups. |
+| `.skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/stop-and-status/status-stop-values.md` | Manual playbook | Checks the done and no_progress stops for completed rotations. |
 
 ---
 

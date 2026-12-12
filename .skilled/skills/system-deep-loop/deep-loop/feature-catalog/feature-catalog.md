@@ -7,7 +7,7 @@ trigger_phrases:
   - "bounded verified loop"
   - "loop contract and runner"
 last_updated: "2026-12-12"
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # deep-loop: Feature Catalog
@@ -42,7 +42,7 @@ Routes a bounded loop request from /deep:loop into the packet that owns the work
 
 #### How It Works
 
-The command binds the situation through a mandatory input gate, resolves the owning spec folder and keeps `goal.md`, `loop.md` and `loop-state.jsonl` in that packet. It loads the mode skill, the packet router and the loop contract before it runs the workflow, and it never uses the runner as an executor.
+The command binds the situation through a mandatory input gate, resolves the owning spec folder and keeps `goal.md`, `loop.md` and `loop-state.jsonl` in that packet. A recorded loop whose state still matches its contract resumes at `next` instead of being drafted again. The command loads the mode skill, the packet router and the loop contract before it runs the workflow, and it never uses the runner as an executor.
 
 #### Source Files
 
@@ -58,7 +58,7 @@ Runs the loop setup and dispatch as an autonomous or approval-gated execution.
 
 #### How It Works
 
-`:auto` resolves setup without a prompt, fails fast when a required field is missing and proceeds to the first round after the contract check passes. `:confirm` or no suffix shows the consolidated setup prompt, and the approval gate displays the drafted Loop row and the complete table before round one.
+`:auto` resolves setup without a prompt, fails fast when a required field is missing and proceeds to the first round after the contract check passes and the approved contract is pinned. `:confirm` or no suffix shows the consolidated setup prompt, and the approval gate displays the drafted Loop row and the complete table before round one. Both modes pin the approved contract with `rebind` before that first round, and a packet whose recorded loop still matches its contract resumes at `next`.
 
 #### Source Files
 
@@ -74,7 +74,7 @@ Defines the setup prompt, approval display and result lines an operator sees.
 
 #### How It Works
 
-The presentation contract owns the consolidated setup questions, the round line, the success and stopped-with-findings displays, the failure display and the next-step suggestions. The workflow reports the values the runner printed and never derives or rounds them.
+The presentation contract owns the consolidated setup questions, the round line, the success and stopped-with-findings displays, the Contract refused and Item failed displays, the examples and the next-step suggestions. The Item failed display prints the exit code and output tail the runner observed. The workflow reports the values the runner printed and never derives or rounds them.
 
 #### Source Files
 
@@ -178,7 +178,7 @@ Appends one verified, failed or repaired outcome to the loop state log.
 
 #### How It Works
 
-`record` supplies the timestamp and round, validates the item and area binding, then appends one JSON line to `loop-state.jsonl` and prints that row. A verified row needs the declared verify command and exit 0. A repaired row needs the old command, the reason and the new command. A refusal exits 1 without changing the state file.
+`record` validates the item, the area and the guards, supplies the timestamp and round, then appends one JSON line to `loop-state.jsonl` and prints that row. With `--run` it executes the item's declared verify from the project root under a 120-second timeout and stores the exit code it observed with a short output tail, writing `verified` only for exit zero. A caller-supplied exit code cannot produce a verified row. A repaired row needs the old command, the reason and the new command. A refusal exits 1 without changing the state file.
 
 #### Source Files
 
@@ -194,7 +194,7 @@ Reports loop progress, open items, findings and the current stop.
 
 #### How It Works
 
-`status` prints the shape, cap, round, item counts, open items, findings, stop and reason. For a rotation the round is completed rounds plus one, and findings come from the last completed round. The stop is chosen in a fixed order from blocked, done, no_progress, capped and continue.
+`status` prints the shape, cap, round, item counts, open items, findings, stop and reason. For a rotation the round is completed rounds plus one, and findings come from the last completed round. For a list or graph, findings sum the counts on the latest row of every item. The stop is chosen in a fixed order from blocked, done, no_progress, capped and continue.
 
 #### Source Files
 
@@ -226,7 +226,7 @@ Resolves the loop stop as continue, done, blocked, no_progress or capped.
 
 #### How It Works
 
-The stop order checks a failed latest row first, then clean completion, then a completed rotation that fixed nothing while findings remain, then the cap, and otherwise continues. Only `continue` allows dispatch. A close with `no_progress` or `capped` and open P0 or P1 findings takes the goal row's no-progress exit and reports the findings as follow-ups.
+The stop order checks a failed latest row first, then clean completion, then a completed rotation that fixed nothing while findings remain, then the cap, and otherwise continues. Only `continue` allows dispatch, and a `done`, `capped` or `no_progress` stop refuses every record, while a `blocked` stop still accepts a record for the unit whose latest row failed or repaired. A close with `no_progress` or `capped` and open P0 or P1 findings takes the goal row's no-progress exit and reports the findings as follow-ups.
 
 #### Source Files
 
@@ -246,7 +246,7 @@ Keeps one mutating writer active per worktree during dispatch.
 
 #### How It Works
 
-The runner returns at most one ready item that mutates files. The orchestrator dispatches that item, runs its verify command, reads the diff and records the result before it dispatches another mutating item. Read-only ready items may run together, and the runner never dispatches an executor itself.
+The runner returns at most one ready item that mutates files, and it refuses a record for a mutating unit while another ready mutating unit is still open. The orchestrator dispatches that item and records it with `record --run`, which runs the verify and stores the observed exit, then reads the diff before it dispatches another mutating item. Read-only ready items may run together, and the runner never dispatches an executor itself.
 
 #### Source Files
 
@@ -262,7 +262,7 @@ Requires the declared verification command and exit 0 before an item counts as v
 
 #### How It Works
 
-A verified record must carry a verify command that equals the item's declared command or the new command of an earlier repaired row, plus exit 0. A repaired row records a changed command and is not completion. A rotation repeat item also needs the P0, P1 and fixed counts before a verified record is accepted.
+A verified row is written only by `record --run`, which runs the item's declared verify, or the new command of its latest repaired row, from the project root under a 120-second timeout. Exit zero appends `verified` and any other exit, a timeout or a signal kill appends `failed` with the exit the runner observed. A `record --status verified --verify-cmd <command> --exit 0` call is refused with a message that names `--run`, because a caller-supplied code cannot establish that the work is done. A repaired row records a changed command and is not completion. A rotation repeat item also needs the P0, P1 and fixed counts before a verified row is accepted.
 
 #### Source Files
 
@@ -278,7 +278,7 @@ Binds every state row to one packet and one worktree and refuses unsafe state fi
 
 #### How It Works
 
-Every row carries `packet_path` relative to the Git top level and `worktree` as that absolute top level. A non-Git packet uses the real directory with symlinks resolved. The runner refuses a symlinked or non-regular state file, invalid JSON, a row bound to another packet or worktree, and a contract that changed since approval. Each refusal exits 1 and leaves the state file unchanged.
+Every row carries `packet_path` relative to the Git top level and `worktree` as that absolute top level. A non-Git packet uses the real directory with symlinks resolved. The workflow pins the approved contract with a `rebind` row after approval or an `:auto` check, before the first record, so an edit made in between is refused. The runner refuses a symlinked or non-regular state file, invalid JSON, a row bound to another packet or worktree, and a contract that changed since approval. Each refusal exits 1 and leaves the state file unchanged.
 
 #### Source Files
 

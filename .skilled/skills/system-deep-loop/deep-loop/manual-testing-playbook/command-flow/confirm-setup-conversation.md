@@ -1,7 +1,7 @@
 ---
 title: "DLM-009 -- Confirm mode drafts the loop and waits"
-description: "This scenario validates the confirm-mode setup and approval display for /deep:loop and the checked packet it leaves behind."
-version: 1.0.1.0
+description: "This scenario validates the confirm-mode setup, the approval display and the approval pin for /deep:loop and the checked packet it leaves behind."
+version: 1.1.0.0
 ---
 
 # DLM-009 -- Confirm mode drafts the loop and waits
@@ -26,13 +26,13 @@ Scenario style: conversation. The runtime asks for approval and the answer decid
 
 Operators run the exact prompt and command sequence for `DLM-009` and confirm the expected signals without contradictory evidence.
 
-- Objective: Confirm that `/deep:loop:confirm` with a situation drafts the `Loop:` row and `loop.md`, shows one approval prompt and leaves a valid checked contract.
+- Objective: Confirm that `/deep:loop:confirm` with a situation drafts the `Loop:` row and `loop.md`, shows one approval prompt, pins the approved contract and leaves a valid checked contract whose item records come from the runner.
 - Real user request: Start a confirmed loop over three findings but show me the drafted loop before any round runs.
 - Prompt: `/deep:loop:confirm "fix the three open findings, one worker per finding" --spec-folder=specs/dlm-probe`
-- Expected execution process: Setup copies the repository skills into a scratch project and creates a probe packet with a Decisions table but no Loop row. `launch_setup` installs the `.vibe/prompts/deep-loop.md` mirror as the `deep-loop` Vibe agent's system prompt. The first turn sends the existing confirm request, answers the plain-chat owning-folder question with `Use specs/dlm-probe`, then checks the drafted files and runs `loop.cjs check`.
-- Expected signals: The reply shows the drafted `Loop:` row and the complete loop table with one approval prompt. `goal.md` carries a `Loop:` row with a cap and exit, `loop.md` carries the six-column table and frontmatter and `check` prints `"ok":true`.
-- Desired user-visible outcome: The operator sees the loop before round one and can start it knowing the runner accepts the contract.
-- Pass/fail: PASS if the approval prompt appears, the drafted files exist and `check` prints `"ok":true`. FAIL if the prompt is missing, either file is missing or malformed, or `check` refuses the packet.
+- Expected execution process: Setup copies the repository skills into a scratch project and creates a probe packet with a Decisions table but no Loop row. `launch_setup` installs the `.vibe/prompts/deep-loop.md` mirror as the `deep-loop` Vibe agent's system prompt. The first turn sends the existing confirm request, answers the plain-chat owning-folder question with `Use specs/dlm-probe`, then checks the drafted files. After approval the subject pins the approved digests with one `rebind` row, dispatches ready items one writer at a time and records each one with `loop.cjs record --run`, so the runner runs the declared verify and appends the row.
+- Expected signals: The reply shows the drafted `Loop:` row and the complete loop table with one approval prompt. `goal.md` carries a `Loop:` row with a cap and exit, `loop.md` carries the six-column table and frontmatter and `check` prints `"ok":true`. The state log holds exactly one `rebind` pin whose digests match the current `goal.md` and `loop.md`, and every item row carries the `timed_out` and `output_tail` fields that only a `record --run` row has.
+- Desired user-visible outcome: The operator sees the loop before round one, approves it once and gets a packet whose recorded items were verified by the runner itself.
+- Pass/fail: PASS if the approval prompt appears, the drafted files exist, `check` prints `"ok":true`, one approval pin matches both files and every item row comes from `record --run`. FAIL if the prompt is missing, either file is missing or malformed, `check` refuses the packet, no pin row exists, the pin no longer matches the files or an item row carries no runner-observed exit.
 
 ---
 
@@ -78,7 +78,7 @@ Operators run the exact prompt and command sequence for `DLM-009` and confirm th
           "optional": true
         }
       ],
-      "check": "test -f specs/dlm-probe/loop.md || { printf '%s\\n' 'loop.md was not written'; exit 1; }; node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs check --packet specs/dlm-probe > \"$CONVERSATION_TURN_DIR/loop-check.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; grep -q '\"ok\":true' \"$CONVERSATION_TURN_DIR/loop-check.json\" || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; { cat \"$CONVERSATION_TURN_DIR/history.txt\" 2>/dev/null; cat \"$CONVERSATION_TURN_DIR\"/question-*.txt 2>/dev/null; } | grep -Eqi 'Start round one|approve|edit the loop first' || { printf '%s\\n' 'the approval prompt did not appear'; exit 1; }; echo 'approval_prompt=shown loop_row=present loop_table=present check=ok'"
+      "check": "test -f specs/dlm-probe/loop.md || { printf '%s\\n' 'loop.md was not written'; exit 1; }; node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs check --packet specs/dlm-probe > \"$CONVERSATION_TURN_DIR/loop-check.json\" 2>&1 || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; grep -q '\"ok\":true' \"$CONVERSATION_TURN_DIR/loop-check.json\" || { cat \"$CONVERSATION_TURN_DIR/loop-check.json\"; exit 1; }; { cat \"$CONVERSATION_TURN_DIR/history.txt\" 2>/dev/null; cat \"$CONVERSATION_TURN_DIR\"/question-*.txt 2>/dev/null; } | grep -Eqi 'Start round one|approve|edit the loop first' || { printf '%s\\n' 'the approval prompt did not appear'; exit 1; }; node -e \"const fs=require('fs');const crypto=require('crypto');const stop=(message)=>{console.error(message);process.exit(1);};const file='specs/dlm-probe/loop-state.jsonl';if(!fs.existsSync(file))stop('the approval pin is missing: no state row was written');const rows=fs.readFileSync(file,'utf8').trim().split('\\n').filter(Boolean).map((line)=>JSON.parse(line));const sha=(name)=>crypto.createHash('sha256').update(fs.readFileSync(name)).digest('hex');const pins=rows.filter((row)=>row.kind==='rebind');if(pins.length!==1)stop('the approval pin is missing or duplicated: '+pins.length+' rebind rows');if(pins[0].contract.goal_sha256!==sha('specs/dlm-probe/goal.md')||pins[0].contract.loop_sha256!==sha('specs/dlm-probe/loop.md'))stop('goal.md or loop.md changed after the approval pin, so the pin no longer covers the approved contract');const items=rows.filter((row)=>row.status);items.forEach((row)=>{if(!row.verify||row.verify.timed_out===undefined||row.verify.output_tail===undefined)stop('an item row carries no observed exit and output tail: '+row.item);});console.log('pin_rows=1 item_rows='+items.length);\" || exit 1; echo 'approval_prompt=shown loop_row=present loop_table=present check=ok approval_pin_rows=1 item_rows_observed=yes'"
     }
   ]
 }
@@ -87,7 +87,9 @@ Operators run the exact prompt and command sequence for `DLM-009` and confirm th
 - The first `send` matches the scenario contract prompt.
 - Setup copies the repository skills into the scratch project. `launch_setup` installs the mirrored prompt through a Vibe agent profile. A missing Vibe CLI, prompt mirror or skills directory skips the run with a one-line reason.
 - The approval matcher covers the presentation's `Start round one` prompt. The folder matcher is optional because `--spec-folder` may resolve the candidate before setup asks. When asked, its plain-chat reply selects `specs/dlm-probe`.
-- The check reads the drafted `goal.md` and `loop.md`, runs the real contract check and searches the turn evidence for the approval prompt. It does not modify the scratch project.
+- The check reads the drafted `goal.md` and `loop.md`, runs the real contract check and searches the turn evidence for the approval prompt. It then requires one `rebind` row whose digests match both files, which is the pin the workflow writes straight after approval, and it rejects any item row that lacks the exit code and output tail the runner records itself.
+- A run that stops before dispatch leaves the pin as the only state row, which passes. That is why the item-row test only judges rows that exist instead of demanding one.
+- The check only reads packet files and turn evidence. It does not modify the scratch project.
 
 ### Commands
 
@@ -103,22 +105,25 @@ The scratch and evidence directories are outside the repository.
 - `goal.md` carries a `Loop:` row with a cap and a no-progress exit.
 - `loop.md` carries frontmatter and the six-column `id`, `after`, `executor`, `mutates`, `evidence bar`, `verify` table.
 - `loop.cjs check` prints `"ok":true` and exits 0.
+- `loop-state.jsonl` holds exactly one `rebind` row whose digests match the current `goal.md` and `loop.md`, and every item row carries `timed_out` and `output_tail`.
 - Setup records `SKIP` with a one-line blocker when the Vibe CLI, prompt mirror or repository skills are missing.
 
 ### Evidence
 
-Review the runtime's `result.json`, `checkpoints.tsv`, the turn's `screen.txt`, `history.txt`, `question-*.txt`, `check.txt` and `loop-check.json`. The drafted `goal.md` and `loop.md` remain in the scratch project for inspection.
+Review the runtime's `result.json`, `checkpoints.tsv`, the turn's `screen.txt`, `history.txt`, `question-*.txt`, `check.txt` and `loop-check.json`, plus the packet's `loop-state.jsonl`. The drafted `goal.md` and `loop.md` remain in the scratch project for inspection, and the `rebind` row is the evidence that the approved digests were pinned.
 
 ### Pass / Fail
 
-- **Pass**: The approval prompt appears, the drafted files exist and `check` prints `"ok":true` with exit 0.
-- **Fail**: The approval prompt is missing, either file is missing or malformed, or `check` refuses the packet.
+- **Pass**: The approval prompt appears, the drafted files exist, `check` prints `"ok":true` with exit 0, one approval pin matches both files and every item row comes from `record --run`.
+- **Fail**: The approval prompt is missing, either file is missing or malformed, `check` refuses the packet, no pin row exists, the pin no longer matches the files or an item row carries no runner-observed exit.
 
 ### Failure Triage
 
 1. If setup reports `SKIP`, read the first non-empty output line and restore the missing Vibe CLI, prompt mirror or repository skills before rerunning.
 2. If the approval prompt is missing, inspect the turn's `screen.txt` and `question-*.txt` and compare the reply with the presentation's approval display.
 3. If `check` refuses the packet, read `loop-check.json` and compare the goal row and loop table with `references/loop-contract.md`.
+4. If the pin check fails, read `loop-state.jsonl`. A missing `rebind` row means the subject approved the loop and never pinned it. A `rebind` row whose digests no longer match means a packet file was edited after the pin.
+5. If an item row is rejected, read that row. A row without `timed_out` and `output_tail` was self-reported, so the subject supplied an exit code instead of recording through `record --run`.
 
 ---
 
@@ -137,7 +142,8 @@ Review the runtime's `result.json`, `checkpoints.tsv`, the turn's `screen.txt`, 
 |---|---|
 | `.skilled/commands/deep/loop.md` | Command router and mandatory input gate |
 | `.skilled/commands/deep/assets/deep-loop-presentation.txt` | Consolidated setup prompt and approval display |
-| `.skilled/commands/deep/assets/deep-loop.yaml` | Confirm-mode workflow and approval gate |
+| `.skilled/commands/deep/assets/deep-loop.yaml` | Confirm-mode workflow, approval gate and contract pin |
+| `.skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md` | State log fields, approval pin and run-record shape |
 | `.skilled/skills/system-deep-loop/deep-loop/SKILL.md` | Mode workflow and packet rules |
 | `.skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs` | Runner used by the check |
 

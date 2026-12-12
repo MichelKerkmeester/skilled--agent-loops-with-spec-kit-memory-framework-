@@ -1,7 +1,7 @@
 ---
 title: "DLM-005 -- Record refuses an unknown flag"
 description: "This scenario validates that record rejects the unknown --diff-read option as a usage error before it writes any state."
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # DLM-005 -- Record refuses an unknown flag
@@ -29,7 +29,7 @@ Operators run the exact prompt and command sequence for `DLM-005` and confirm th
 - Objective: Confirm that `record` exits 2 for `--diff-read`, prints a usage error naming `record` and writes no state row.
 - Real user request: Try recording a verified item with a flag the runner may not support and report the result.
 - Prompt: `Try recording a verified item with a --diff-read flag and report what the runner does with the unknown option.`
-- Expected execution process: Build one list packet, then run one `record` command that carries every valid verified flag plus `--diff-read`.
+- Expected execution process: Build one list packet, then run one `record --run` command that adds `--diff-read`.
 - Expected signals: The command exits 2, prints `"ok":false` with a `usage: record` line and leaves `loop-state.jsonl` absent.
 - Desired user-facing outcome: The operator can state that unknown options are usage errors, not ignored extras.
 - Pass/fail: PASS if the command exits 2 with the usage error and creates no state row. FAIL if the option is accepted, a row is written, or the exit status differs.
@@ -72,14 +72,14 @@ contextType: "general"
 | inspect | | local agent | no | the input passes the check | node check.cjs |
 EOF
 
-node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet "$DLM/packet" --item inspect --status verified --verify-cmd 'node check.cjs' --exit 0 --diff-read
+node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet "$DLM/packet" --item inspect --run --diff-read
 echo "diff-read exit=$?"
 test ! -e "$DLM/packet/loop-state.jsonl" && echo "state=absent"
 ```
 
 ### Expected
 
-- The command prints one JSON line with `"ok":false` and an error that begins `usage: record --packet <dir> --item <id> --status <verified|failed|repaired> [options]`.
+- The command prints one JSON line with `"ok":false` and an error that begins `usage: record --packet <dir> --item <id> (--run | --status <failed|repaired>) [options]`.
 - The command exits 2 and prints `diff-read exit=2`.
 - `loop-state.jsonl` does not exist, so the script prints `state=absent`.
 

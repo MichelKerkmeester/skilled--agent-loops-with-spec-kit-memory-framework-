@@ -37,6 +37,7 @@ _memory:
 | Q001 | The run 2 review rotation resumed with DeepSeek V4.1 Flash max as the fixer after the cli-codex fixer hit its usage limit. | Not stated. | None | 006-live-trials/ |
 | Q002 | A fresh Opus medium orchestrates a DeepSeek V4.1 Flash max deep research run that mines the past graph-engineering research and context repositories for improvements to the loop mode. | Not stated. Evidence: yes_no, option false, overlap 1, imperative true, shift false. | None | 007-graph-teachings-research/ |
 | Q003 | Revert the four generated trigger-index files in worktree 673 and amend parent criterion 6 to name the /deep:loop advisor wiring and the files the work generates. | Not stated. | None | goal.md, 009-review-remediation/spec.md |
+| Q004 | Recorded automatically: Build phase 012 (Recommended) | Two reviews of the live /deep:loop runs found runner gaps in verify trust, resume and ask policy, so the operator built phase 012 from review recommendations 1 to 7. | None | 012-loop-runner-hardening/ |
 <!-- /ANCHOR:operator-decisions -->
 
 ---
@@ -99,6 +100,26 @@ Untick criterion 6
 Answer:
 ```text
 Revert (a), amend criterion (Recommended)
+```
+
+### Q004
+<!-- source: claude:9306a0c4-793b-4b0d-b90e-d278fee28587:toolu_01ECbmgaKy1RpWo3dBS17cXt:0 -->
+
+Question:
+```text
+Two reviews of the live /deep:loop runs found runner gaps: the runner trusts a self-reported verify exit, has no resume path, and the ask policy isn't honored. Four scenario fixes are ready but uncommitted. How should I proceed?
+```
+
+Options:
+```text
+Build phase 012 (Recommended)
+Commit fixes only
+Commit, then rerun live
+```
+
+Answer:
+```text
+Build phase 012 (Recommended)
 ```
 
 <!-- /ANCHOR:operator-answers-verbatim -->

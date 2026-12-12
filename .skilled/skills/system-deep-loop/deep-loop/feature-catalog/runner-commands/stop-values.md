@@ -6,7 +6,7 @@ trigger_phrases:
   - "loop stop condition"
   - "no_progress stop"
   - "capped loop"
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # Stop values
@@ -39,6 +39,10 @@ Each stop carries a reason. The blocked reason names the failed item. The rotati
 
 When the stop is not `continue`, `next` returns an empty ready array. The orchestrator does not dispatch after any close value.
 
+### Records At A Stop
+
+The stop also decides whether a write lands. Every record is refused while the stop is `done`, `capped` or `no_progress`, including a `failed` or `repaired` row, and that refusal names the stop and its reason. A `blocked` stop still accepts records, because the unit whose latest row is `failed` or `repaired` has to stay recordable for the loop to recover. A cap and a no-progress exit therefore hold at the write, not only at the dispatch.
+
 ### Close Reporting
 
 At the close, the workflow reports the values `status` printed and never derives or rounds them. When the stop is `no_progress` or `capped` and the findings show open P0 or P1, the workflow carries out the no-progress exit the goal row declares and reports the open findings as follow-ups instead of reporting the loop as finished. A `blocked` stop prints the refusal and the repair path.
@@ -59,8 +63,8 @@ At the close, the workflow reports the values `status` printed and never derives
 
 | File | Type | Role |
 |---|---|---|
-| `.skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs` | Automated test | Covers every stop value, the zero cap and the empty ready list after a stop. |
-| `.skilled/skills/system-deep-loop/manual-testing-playbook/loop-mode/rotation-stop-status.md` | Manual playbook | Checks the done and no_progress stops for completed rotations. |
+| `.skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs` | Automated test | Covers every stop value, the zero cap, the empty ready list after a stop and the record refusal at every terminal stop. |
+| `.skilled/skills/system-deep-loop/deep-loop/manual-testing-playbook/stop-and-status/status-stop-values.md` | Manual playbook | Checks the done and no_progress stops for completed rotations. |
 
 ---
 

@@ -38,14 +38,29 @@
       "validation",
       "plan"
     ],
-    "importance_tier": "important",
-    "status": "draft",
+    "importance_tier": "normal",
+    "status": "in_progress",
     "key_files": [
       "spec.md",
       "plan.md",
       "tasks.md",
       "acceptance-criteria.md",
-      "implementation-summary.md"
+      "decision-record.md",
+      "implementation-summary.md",
+      ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs",
+      ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs",
+      ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md",
+      ".skilled/skills/system-deep-loop/deep-loop/SKILL.md",
+      ".skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/run-conversation-scenario.cjs",
+      ".skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/tests/run-conversation-scenario.test.cjs",
+      ".skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/tests/fixtures/question-screens/vibe-release-dialog.txt",
+      ".skilled/skills/sk-doc/sk-create-manual-testing-playbook/references/conversation-scenarios.md",
+      ".skilled/commands/deep/loop.md",
+      ".skilled/commands/deep/assets/deep-loop.yaml",
+      ".skilled/commands/deep/assets/deep-loop-presentation.txt",
+      ".skilled/skills/system-skilled-advisor/runtime/lib/skill-advisor-brief.ts",
+      ".skilled/skills/system-skilled-advisor/runtime/lib/render.ts",
+      ".skilled/skills/system-skilled-advisor/runtime/tests/command-brief-golden.vitest.ts"
     ],
     "entities": [
       {
@@ -73,9 +88,99 @@
         "source": "derived"
       },
       {
+        "name": "decision-record.md",
+        "kind": "doc",
+        "path": "decision-record.md",
+        "source": "derived"
+      },
+      {
         "name": "implementation-summary.md",
         "kind": "doc",
         "path": "implementation-summary.md",
+        "source": "derived"
+      },
+      {
+        "name": "loop.cjs",
+        "kind": "file",
+        "path": ".skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs",
+        "source": "derived"
+      },
+      {
+        "name": "loop.test.cjs",
+        "kind": "file",
+        "path": ".skilled/skills/system-deep-loop/deep-loop/scripts/tests/loop.test.cjs",
+        "source": "derived"
+      },
+      {
+        "name": "loop-contract.md",
+        "kind": "doc",
+        "path": ".skilled/skills/system-deep-loop/deep-loop/references/loop-contract.md",
+        "source": "derived"
+      },
+      {
+        "name": "SKILL.md",
+        "kind": "doc",
+        "path": ".skilled/skills/system-deep-loop/deep-loop/SKILL.md",
+        "source": "derived"
+      },
+      {
+        "name": "run-conversation-scenario.cjs",
+        "kind": "file",
+        "path": ".skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/run-conversation-scenario.cjs",
+        "source": "derived"
+      },
+      {
+        "name": "run-conversation-scenario.test.cjs",
+        "kind": "file",
+        "path": ".skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/tests/run-conversation-scenario.test.cjs",
+        "source": "derived"
+      },
+      {
+        "name": "vibe-release-dialog.txt",
+        "kind": "file",
+        "path": ".skilled/skills/sk-doc/sk-create-manual-testing-playbook/scripts/tests/fixtures/question-screens/vibe-release-dialog.txt",
+        "source": "derived"
+      },
+      {
+        "name": "conversation-scenarios.md",
+        "kind": "doc",
+        "path": ".skilled/skills/sk-doc/sk-create-manual-testing-playbook/references/conversation-scenarios.md",
+        "source": "derived"
+      },
+      {
+        "name": "loop.md",
+        "kind": "doc",
+        "path": ".skilled/commands/deep/loop.md",
+        "source": "derived"
+      },
+      {
+        "name": "deep-loop.yaml",
+        "kind": "config",
+        "path": ".skilled/commands/deep/assets/deep-loop.yaml",
+        "source": "derived"
+      },
+      {
+        "name": "deep-loop-presentation.txt",
+        "kind": "file",
+        "path": ".skilled/commands/deep/assets/deep-loop-presentation.txt",
+        "source": "derived"
+      },
+      {
+        "name": "skill-advisor-brief.ts",
+        "kind": "code",
+        "path": ".skilled/skills/system-skilled-advisor/runtime/lib/skill-advisor-brief.ts",
+        "source": "derived"
+      },
+      {
+        "name": "render.ts",
+        "kind": "code",
+        "path": ".skilled/skills/system-skilled-advisor/runtime/lib/render.ts",
+        "source": "derived"
+      },
+      {
+        "name": "command-brief-golden.vitest.ts",
+        "kind": "test",
+        "path": ".skilled/skills/system-skilled-advisor/runtime/tests/command-brief-golden.vitest.ts",
         "source": "derived"
       },
       {
@@ -97,105 +202,15 @@
         "source": "derived"
       },
       {
-        "name": "Parent Spec",
+        "name": "In Progress",
         "kind": "proper_noun",
         "path": "spec.md",
-        "source": "derived"
-      },
-      {
-        "name": "Handoff Criteria",
-        "kind": "proper_noun",
-        "path": "spec.md",
-        "source": "derived"
-      },
-      {
-        "name": "Phase Context This",
-        "kind": "proper_noun",
-        "path": "spec.md",
-        "source": "derived"
-      },
-      {
-        "name": "Implementation Plan",
-        "kind": "proper_noun",
-        "path": "plan.md",
-        "source": "derived"
-      },
-      {
-        "name": "Technical Context",
-        "kind": "proper_noun",
-        "path": "plan.md",
-        "source": "derived"
-      },
-      {
-        "name": "Overview The",
-        "kind": "proper_noun",
-        "path": "plan.md",
-        "source": "derived"
-      },
-      {
-        "name": "Pattern Contract",
-        "kind": "proper_noun",
-        "path": "plan.md",
-        "source": "derived"
-      },
-      {
-        "name": "Key Components",
-        "kind": "proper_noun",
-        "path": "plan.md",
-        "source": "derived"
-      },
-      {
-        "name": "Task Notation",
-        "kind": "proper_noun",
-        "path": "tasks.md",
-        "source": "derived"
-      },
-      {
-        "name": "Task Format",
-        "kind": "proper_noun",
-        "path": "tasks.md",
-        "source": "derived"
-      },
-      {
-        "name": "Top Ten Recommendations",
-        "kind": "proper_noun",
-        "path": "tasks.md",
-        "source": "derived"
-      },
-      {
-        "name": "Split Contract",
-        "kind": "proper_noun",
-        "path": "tasks.md",
-        "source": "derived"
-      },
-      {
-        "name": "Completion Criteria",
-        "kind": "proper_noun",
-        "path": "tasks.md",
-        "source": "derived"
-      },
-      {
-        "name": "Acceptance Criteria",
-        "kind": "proper_noun",
-        "path": "acceptance-criteria.md",
-        "source": "derived"
-      },
-      {
-        "name": "The Verification",
-        "kind": "proper_noun",
-        "path": "acceptance-criteria.md",
-        "source": "derived"
-      },
-      {
-        "name": "No Implementation",
-        "kind": "proper_noun",
-        "path": "acceptance-criteria.md",
         "source": "derived"
       }
     ],
     "causal_summary": "The live review found that a verified record can contain a caller-supplied success code and can bypass item readiness or another open writer",
     "created_at": "2026-12-12T16:08:43Z",
-    "last_save_at": "2026-12-12T16:27:20.503Z",
+    "last_save_at": "2026-12-12T17:50:02.732Z",
     "save_lineage": "graph_only",
     "last_accessed_at": null,
     "source_docs": [
@@ -203,15 +218,17 @@
       "plan.md",
       "tasks.md",
       "acceptance-criteria.md",
+      "decision-record.md",
       "implementation-summary.md"
     ],
-    "source_fingerprint": "sha256:6f2639b867f4d46676ceb3cf92c94a5bcd21063c6b4f3980b690623736b920ec",
+    "source_fingerprint": "sha256:1cd20fd04c327bdcb848cb33f02a9519793aab54da2a2e0f4b0a718c8a36a4a1",
     "source_fingerprint_docset": 3,
     "source_doc_hashes": {
-      "spec.md": "41f8b1f5fd4ed571b5956afb259236ad0ea79e7bb3929e57324dd691f47f83d1",
+      "spec.md": "342a08de8f8d99596ede39d9a7d4bbcefcf89be54de3de5beae1523ac8c05415",
       "plan.md": "418ba6a37a61e936a16205c0220e8363b503c9f3d6115392cc6f9d3aa04de017",
-      "tasks.md": "5b9758c4bfc8020efd5d9d766a5173076202f4cd4f4ab55a51f11084a1ffaa4c",
-      "implementation-summary.md": "ed9bc74f004c429b893a27b7b29771138deb590a31d040f78c435f6506d34ed4"
+      "tasks.md": "d133b935da38da598c0e920930be5e1feed0919f98c370bb1536e6733e805806",
+      "decision-record.md": "a9a49b770dad6b1c170bf8d6183aadddd0165928e70037bfd97b7a5fd12c5f30",
+      "implementation-summary.md": "502919f9b9da7181d8175a6dafc3ff58743d017d96b155d5fa2d5db31ebc7b4b"
     },
     "last_active_at": null
   }

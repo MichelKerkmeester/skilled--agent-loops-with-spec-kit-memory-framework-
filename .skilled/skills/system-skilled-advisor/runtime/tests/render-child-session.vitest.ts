@@ -20,6 +20,10 @@ import { isChildSession } from '../../../system-spec-kit/runtime/hooks/lib/spec-
 
 type AdvisorBriefResult = Parameters<typeof renderAdvisorBrief>[0];
 
+// The renderer prints this beside an ask label in a parent session, so the one
+// parent expectation below carries it and every child expectation does not.
+const ASK_POLICY_LINE = 'Ask: offer the command, wait for the answer, never start it.';
+
 function expectedBrief(summary: string): string {
   return `${summary}${DIRECTIVES_LABEL}${HYGIENE_DIRECTIVE}`;
 }
@@ -127,7 +131,7 @@ describe('child session command brief', () => {
 
     expect(rendered).toBe(baseline);
     expect(rendered).toBe(expectedBrief(
-      'Advisor: live; use system-deep-loop → /deep:research (ask: A /deep:research:auto (Recommended), B /deep:research:confirm, C no loop) 0.85/0.20 pass.',
+      `Advisor: live; use system-deep-loop → /deep:research (ask: A /deep:research:auto (Recommended), B /deep:research:confirm, C no loop) 0.85/0.20 pass.\n${ASK_POLICY_LINE}`,
     ));
   });
 
