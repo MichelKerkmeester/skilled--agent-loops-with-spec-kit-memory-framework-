@@ -20,16 +20,22 @@
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.71;
+  --tracking-body: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.56;
+  --tracking-heading-sm: 0px;
   --text-heading: 20px;
   --leading-heading: 1.4;
+  --tracking-heading: 0px;
   --text-heading-lg: 24px;
   --leading-heading-lg: 1.33;
+  --tracking-heading-lg: 0px;
   --text-display: 32px;
   --leading-display: 1.25;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;

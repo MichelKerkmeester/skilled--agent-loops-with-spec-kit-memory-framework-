@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Parallel operates as a warm editorial atelier: a cream-paper canvas (#e4dfd9) hosts product surfaces in white, photography is presented in full-bleed cinematic crops with deep blacks and amber-warm lighting, and the only chromatic punctuation is a small ember-orange dot that marks emphasis. Typography carries a dual-register system — a weight-500 editorial display face (Rules Font) for headlines and a neutral system sans-serif for everything functional — letting headings feel hand-set while the UI stays quiet and utility-driven. Components are physically restrained: 20px card radii, 8-12px button radii, hairline #c7c7c7 dividers, a single soft shadow for elevation, and pill-shaped toggles. The design vocabulary is closer to a magazine layout than a SaaS dashboard — generous breathing room, aligned text blocks, and photography treated as the hero, not the accent.
 
 ## Tokens — Colors
@@ -40,14 +42,14 @@ Parallel operates as a warm editorial atelier: a cream-paper canvas (#e4dfd9) ho
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | -0.28px | `--text-caption` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 19px | 1.4 | -0.38px | `--text-subheading` |
-| heading-sm | 23px | 1.4 | -0.46px | `--text-heading-sm` |
-| heading | 28px | 1.4 | -0.56px | `--text-heading` |
-| display | 69px | 1.1 | -1.38px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | -0.28px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 19px | 1.4 | -0.38px | `--text-subheading` |
+| heading-sm | — | — | 23px | 1.4 | -0.46px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.4 | -0.56px | `--text-heading` |
+| display | — | — | 69px | 1.1 | -1.38px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

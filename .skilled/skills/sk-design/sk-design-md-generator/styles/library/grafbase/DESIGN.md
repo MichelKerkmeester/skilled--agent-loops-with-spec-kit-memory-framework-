@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Grafbase operates as a clinical, near-monochrome developer tool: a white canvas with charcoal text, a single gray surface tier, and zero chromatic noise in the interface itself. The system derives all its warmth and signaling from one place — the mint-to-teal gradient announcement bar — and from muted mint/teal tints inside product screenshots. Typography is a single family (Inter) stretched to extremes: a 90px display weight of 600 with -0.05em tracking, a 40px heading at 500, and a calm 16px body. Components feel like graph paper: 6px button radii, 20px card radii, hairline 1px borders, almost no shadows. The result reads as engineered, not decorated — an API console that happens to be a website.
 
 ## Tokens — Colors
@@ -38,14 +40,14 @@ Grafbase operates as a clinical, near-monochrome developer tool: a white canvas 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.43 | — | `--text-heading-sm` |
-| heading | 40px | 1.1 | -1px | `--text-heading` |
-| display | 90px | 1 | -4.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.5 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.43 | 0px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.1 | -1px | `--text-heading` |
+| display | — | — | 90px | 1 | -4.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -255,12 +257,16 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.43;
+  --tracking-heading-sm: 0px;
   --text-heading: 40px;
   --leading-heading: 1.1;
   --tracking-heading: -1px;
@@ -344,12 +350,16 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.43;
+  --tracking-heading-sm: 0px;
   --text-heading: 40px;
   --leading-heading: 1.1;
   --tracking-heading: -1px;

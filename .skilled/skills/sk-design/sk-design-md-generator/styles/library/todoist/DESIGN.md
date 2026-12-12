@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Todoist reads as a sunlit workspace with a paper planner: a warm off-white canvas, near-black ink text, and a single vivid red-orange accent that punctuates actions without dominating the frame. Typography is humanist and quiet — Graphik carries display sizes with tight negative tracking while Inter handles UI chrome with slightly positive tracking — so hierarchy comes from size and weight rather than color volume. Product screenshots and phone mockups float above cream-tinted decorative waves, creating atmosphere that never crosses into illustration noise. Color is rationed as functional punctuation: brand orange for one action per view, blue for links, green for status, with the rest of the screen holding still in warm neutrals. Elevation stays whisper-quiet — a single 1px hairline shadow on cards, no heavy panels or decorative gradients.
 
 ## Tokens — Colors
@@ -66,16 +68,16 @@ Todoist reads as a sunlit workspace with a paper planner: a warm off-white canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.14px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.07px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.16px | `--text-body` |
-| body-lg | 18px | 1.5 | 0.18px | `--text-body-lg` |
-| subheading | 21px | 1.5 | 0.21px | `--text-subheading` |
-| heading | 38px | 1.28 | -0.19px | `--text-heading` |
-| heading-lg | 44px | 1.15 | -0.22px | `--text-heading-lg` |
-| display | 55px | 1 | -0.55px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.14px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.07px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | 0.18px | `--text-body-lg` |
+| subheading | — | — | 21px | 1.5 | 0.21px | `--text-subheading` |
+| heading | — | — | 38px | 1.28 | -0.19px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.15 | -0.22px | `--text-heading-lg` |
+| display | — | — | 55px | 1 | -0.55px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

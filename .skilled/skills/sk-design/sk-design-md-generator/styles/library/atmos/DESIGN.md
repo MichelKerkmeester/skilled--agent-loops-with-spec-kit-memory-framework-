@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Atmos is a single-screen meditation: one deep violet sky fading to lavender above an expanse of white silence. The entire interface lives in the first viewport — a colossal serif wordmark, a ring of small caps text orbiting it, and a single pill button — then dissolves into negative space. Typography does the heavy lifting: a custom display serif at 200px whispers rather than shouts, paired with DM Sans for micro-labels. There is no product UI, no navigation bar, no cards, no shadows. The only chromatic note is the violet gradient; everything else is paper-white and ink-black.
 
 ## Tokens — Colors
@@ -38,14 +40,14 @@ Atmos is a single-screen meditation: one deep violet sky fading to lavender abov
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.15 | — | `--text-caption` |
-| body | 20px | 1.5 | — | `--text-body` |
-| body-lg | 25px | 1.5 | — | `--text-body-lg` |
-| subheading | 30px | 1.15 | — | `--text-subheading` |
-| heading | 50px | 1.15 | — | `--text-heading` |
-| display | 200px | 1.15 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.15 | — | `--text-caption` |
+| body | — | — | 20px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 25px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 30px | 1.15 | — | `--text-subheading` |
+| heading | — | — | 50px | 1.15 | — | `--text-heading` |
+| display | — | — | 200px | 1.15 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

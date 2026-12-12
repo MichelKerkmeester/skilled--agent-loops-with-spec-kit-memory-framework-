@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Faire reads like a printed wholesale catalog digitized — warm cream paper (#fbf8f6) as the canvas, a whisper-thin geometric sans (Graphik 100) for body and a high-contrast serif (Nantes) for editorial headlines, almost zero chromatic noise, and one pale buttery yellow (#f1f29f) used as a decorative underline accent rather than a functional call-to-action. The whole interface is achromatic: the brand 'Sign up to buy' button is matte black, the secondary 'Sign in' is ghost, category nav pills use a generous 40px radius, and the 4px button radius keeps control elements grounded and rectangular against the otherwise pill-shaped navigation. Imagery carries all the warmth — full-bleed lifestyle photography of boutiques, shelves, and product stills — while the UI stays quiet, editorial, and whitespace-driven, letting merchants' products feel curated rather than marketed.
 
 ## Tokens — Colors
@@ -52,15 +54,15 @@ Faire reads like a printed wholesale catalog digitized — warm cream paper (#fb
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | 0.154px | `--text-caption` |
-| body | 16px | 1.5 | 0.144px | `--text-body` |
-| subheading | 18px | 1.44 | 0.09px | `--text-subheading` |
-| heading-sm | 22px | 1.45 | 0.11px | `--text-heading-sm` |
-| heading | 28px | 1.43 | 0.14px | `--text-heading` |
-| heading-lg | 30px | 1.27 | 0.24px | `--text-heading-lg` |
-| display | 52px | 1.23 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 0.154px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0.144px | `--text-body` |
+| subheading | — | — | 18px | 1.44 | 0.09px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.45 | 0.11px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.43 | 0.14px | `--text-heading` |
+| heading-lg | — | — | 30px | 1.27 | 0.24px | `--text-heading-lg` |
+| display | — | — | 52px | 1.23 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

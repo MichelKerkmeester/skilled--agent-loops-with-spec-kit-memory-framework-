@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Oura speaks in a warm, tactile language of skin and ceramic: a cream-oatmeal canvas (#f7f1e8), deep charcoal text, and photography that fills every viewport with human-scale detail. The type system pairs a precise grotesque (AkkuratLL) for everything functional with an editorial high-contrast serif (Editorial New) for emotional headlines — italic flourishes in the serif whisper rather than shout. Color is nearly absent by design: the entire palette lives in warm neutrals, with a single muted olive (#5b6550) used as the only chromatic accent. Components are quiet and rounded — pill buttons, 8px-radius cards, 12px-radius inputs, hairline 1px borders in #ececec. The feeling is luxury wellness: less technology product, more considered object you wear on your body.
 
 ## Tokens — Colors
@@ -43,17 +45,17 @@ Oura speaks in a warm, tactile language of skin and ceramic: a cream-oatmeal can
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.5px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.35px | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.38 | — | `--text-heading-sm` |
-| heading | 40px | 1.25 | -1px | `--text-heading` |
-| heading-lg | 48px | 1.25 | -1.2px | `--text-heading-lg` |
-| display | 80px | 1 | -2px | `--text-display` |
-| display-xl | 96px | 1 | -4.8px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.5px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.38 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1.25 | -1px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.25 | -1.2px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -2px | `--text-display` |
+| display-xl | — | — | 96px | 1 | -4.8px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

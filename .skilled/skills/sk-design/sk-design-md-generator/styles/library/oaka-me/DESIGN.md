@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Oakâme operates as a sun-soaked Provençal atelier: a near-monochromatic warm-stone canvas (#f6f1eb) carrying deep walnut-brown ink (#403a34) and anchored by monumental display typography from the custom BwGradual face. The interface is deliberately quiet — no shadows, no gradients, no decorative color — letting reclaimed-oak furniture photography carry the entire visual weight. The signature rhythm comes from extreme type scale jumps: tiny tracked-out uppercase labels (10–12px) and ear-shattering display words (120–250px) share a page with almost no intermediate steps, producing a gallery-catalog tension between whisper and shout. Components stay architectural: hairline borders, pill-shaped controls, 8–20px padding, and a single 20px grid gutter. The system reads as a luxury furniture editorial — every screen is a spread.
 
 ## Tokens — Colors
@@ -27,18 +29,18 @@ Oakâme operates as a sun-soaked Provençal atelier: a near-monochromatic warm-s
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| label | 10px | 1.3 | 1px | `--text-label` |
-| caption | 12px | 1.3 | 0.83px | `--text-caption` |
-| body-sm | 18px | 1.5 | -0.07px | `--text-body-sm` |
-| body | 20px | 1.4 | -0.08px | `--text-body` |
-| heading-sm | 40px | 1.25 | -2.24px | `--text-heading-sm` |
-| heading | 50px | 1.24 | -2.8px | `--text-heading` |
-| heading-lg | 60px | 1.2 | -3.36px | `--text-heading-lg` |
-| display | 120px | 1.1 | -6.72px | `--text-display` |
-| display-xl | 180px | 1.1 | -10.08px | `--text-display-xl` |
-| display-hero | 250px | 1.1 | -14px | `--text-display-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| label | — | — | 10px | 1.3 | 1px | `--text-label` |
+| caption | — | — | 12px | 1.3 | 0.83px | `--text-caption` |
+| body-sm | — | — | 18px | 1.5 | -0.07px | `--text-body-sm` |
+| body | — | — | 20px | 1.4 | -0.08px | `--text-body` |
+| heading-sm | — | — | 40px | 1.25 | -2.24px | `--text-heading-sm` |
+| heading | — | — | 50px | 1.24 | -2.8px | `--text-heading` |
+| heading-lg | — | — | 60px | 1.2 | -3.36px | `--text-heading-lg` |
+| display | — | — | 120px | 1.1 | -6.72px | `--text-display` |
+| display-xl | — | — | 180px | 1.1 | -10.08px | `--text-display-xl` |
+| display-hero | — | — | 250px | 1.1 | -14px | `--text-display-hero` |
 
 ## Tokens — Spacing & Shapes
 

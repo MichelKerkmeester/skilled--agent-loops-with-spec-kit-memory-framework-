@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Portal uses a twilight-editorial visual language: a dramatic sunset gradient hero (sky-blue fading through violet to warm coral) gives way to a clean, paper-white editorial canvas below. Display headlines are set in Perfectly Nineties — a confident retro serif that signals craft over typical startup sans. Body and UI copy stay in Inter at restrained sizes, with one vivid iOS-blue accent (#007aff) punctuating an otherwise achromatic system. Surfaces are flat and generously rounded: cards at 22-30px, buttons as full pills at 50px, and the floating nav as a soft white capsule. Elevation is whispered rather than dropped — the system prefers 1px outlines and pale #f7f7f7 glow rings over heavy shadows.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ Portal uses a twilight-editorial visual language: a dramatic sunset gradient her
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.2 | -0.2px | `--text-micro` |
-| caption | 12px | 1.2 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.3 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.35 | -0.32px | `--text-body` |
-| heading-sm | 18px | 1.35 | -0.36px | `--text-heading-sm` |
-| heading | 36px | 1 | — | `--text-heading` |
-| display | 48px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.2 | -0.2px | `--text-micro` |
+| caption | — | — | 12px | 1.2 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.3 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.35 | -0.32px | `--text-body` |
+| heading-sm | — | — | 18px | 1.35 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 36px | 1 | 0px | `--text-heading` |
+| display | — | — | 48px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -293,8 +295,10 @@ What makes this system visually distinctive from the sea of generic SaaS landing
   --tracking-heading-sm: -0.36px;
   --text-heading: 36px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-display: 48px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -393,8 +397,10 @@ What makes this system visually distinctive from the sea of generic SaaS landing
   --tracking-heading-sm: -0.36px;
   --text-heading: 36px;
   --leading-heading: 1;
+  --tracking-heading: 0px;
   --text-display: 48px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

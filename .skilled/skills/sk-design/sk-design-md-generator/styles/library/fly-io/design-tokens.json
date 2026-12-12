@@ -79,7 +79,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -89,7 +90,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "12px",
         "fontWeight": 575,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -99,7 +101,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "12px",
         "fontWeight": 325,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -109,7 +112,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "15px",
         "fontWeight": 450,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -119,7 +123,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -129,7 +134,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "15px",
         "fontWeight": 575,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -139,7 +145,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "15px",
         "fontWeight": 325,
-        "lineHeight": 1.66
+        "lineHeight": 1.66,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 15px"
@@ -149,7 +156,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "15px",
         "fontWeight": 450,
-        "lineHeight": 1.66
+        "lineHeight": 1.66,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 15px"
@@ -159,7 +167,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "16px",
         "fontWeight": 325,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -169,7 +178,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "16px",
         "fontWeight": 450,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -179,7 +189,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "17px",
         "fontWeight": 325,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -189,7 +200,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "18px",
         "fontWeight": 325,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -199,7 +211,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "19px",
         "fontWeight": 325,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -209,7 +222,8 @@
         "fontFamily": "Fricolage Grotesque",
         "fontSize": "19px",
         "fontWeight": 450,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 19px"
@@ -219,7 +233,8 @@
         "fontFamily": "Mackinac",
         "fontSize": "22px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -229,7 +244,8 @@
         "fontFamily": "Mackinac",
         "fontSize": "36px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -239,7 +255,8 @@
         "fontFamily": "Mackinac",
         "fontSize": "64px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.045em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 64px"

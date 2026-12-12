@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Warm editorial atelier. Cream paper, charcoal ink, and one ember-orange period of emphasis — a job platform that feels like an art-book spread photographed under amber light."*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/9a68d9ac-b795-47fa-bbf4-365caa1bee24.jpg)
 - **Style UUID:** `2230ba53-445e-411d-b483-16410a072639`
-- **Captured:** 2026-07-18T10:05:48.378Z
+- **Captured:** 2026-12-12T12:38:51.988Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `home-2230ba53-canonical.json`

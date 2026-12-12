@@ -31,6 +31,7 @@
   --leading-heading: 1;
   --text-display: 80px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

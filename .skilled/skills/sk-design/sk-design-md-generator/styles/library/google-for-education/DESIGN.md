@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Google for Education operates as a restrained utility surface: a near-white canvas anchored by two type families (Google Sans Text for body and UI, Google Sans Display for headlines) and a single brand blue that functions as the system's only chromatic voice. Hierarchy comes from scale jumps and tracking — the 80px display headline is tightly tracked, while 12–16px body text opens up with positive letter-spacing for small-size legibility. Surfaces avoid decorative gradients and heavy shadows, relying on generous whitespace, 24–28px card radii, and pill-shaped controls to feel approachable rather than corporate. Color is functional punctuation, not atmosphere: green identifies the Classroom brand mark, blue marks links and active states, and everything else stays in a narrow gray scale (#202124 → #3c4043 → #5f6368 → #dadce0).
 
 ## Tokens — Colors
@@ -39,16 +41,16 @@ Google for Education operates as a restrained utility surface: a near-white canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.432px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.238px | `--text-body-sm` |
-| body | 16px | 1.56 | 0.272px | `--text-body` |
-| subheading | 18px | 1.67 | 0.108px | `--text-subheading` |
-| heading-sm | 22px | 1.29 | -0.132px | `--text-heading-sm` |
-| heading | 28px | 1.2 | -0.168px | `--text-heading` |
-| heading-lg | 48px | 1.15 | -0.288px | `--text-heading-lg` |
-| display | 80px | 1.09 | -0.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.432px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.238px | `--text-body-sm` |
+| body | — | — | 16px | 1.56 | 0.272px | `--text-body` |
+| subheading | — | — | 18px | 1.67 | 0.108px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.29 | -0.132px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.2 | -0.168px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.15 | -0.288px | `--text-heading-lg` |
+| display | — | — | 80px | 1.09 | -0.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

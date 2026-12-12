@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 monday.com runs a white-canvas productivity language with violet as its singular brand voice. The page breathes through generous whitespace, near-black typography, and pastel-colored card surfaces that borrow from a crayon-box palette — soft green, powder blue, peach, lavender, mint — creating a playful, human feeling that contrasts the serious SaaS market. Violet (#6161ff) owns the primary action and brand surfaces, while gradient text (pink→orange, cyan→violet) carries the hero's emotional charge. Components are pill-shaped and generously rounded: 160px buttons, 24px cards, 6px tags. The visual rhythm alternates between flat text-heavy sections and elevated product/board mockups that peek above the page edge, blurring the boundary between marketing and product.
 
 ## Tokens — Colors
@@ -46,16 +48,16 @@ monday.com runs a white-canvas productivity language with violet as its singular
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.45 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.4 | -0.22px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.36px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.54px | `--text-heading` |
-| heading-lg | 48px | 1.15 | -0.96px | `--text-heading-lg` |
-| display | 64px | 1.15 | -2.56px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.45 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.22px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.54px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.15 | -0.96px | `--text-heading-lg` |
+| display | — | — | 64px | 1.15 | -2.56px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

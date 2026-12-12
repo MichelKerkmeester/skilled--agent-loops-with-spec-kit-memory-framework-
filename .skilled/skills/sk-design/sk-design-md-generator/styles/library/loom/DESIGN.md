@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Loom uses a sunlit, airy communication-workspace language — a clean white canvas with generous breathing room, fully pill-shaped controls, and a single saturated blue (#1868db) that threads through navigation, links, and buttons to create one consistent interactive color. The design relies on soft pastel surface tints — pale blue #e9f2fe, buttery cream, mint, and lavender — to differentiate content zones without breaking the bright, welcoming atmosphere. Typography is restrained and editorial: Charlie Display at weight 700 anchors headlines in compact, tight-leading forms while Charlie Text handles body and UI at 15–19px, giving the product a confident voice that never feels heavy. Cards use large rounded corners (~42–69px) and layered ambient shadows to feel like physical surfaces, and the 9999px pill shape carries the entire interactive vocabulary — every clickable element is a capsule.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Loom uses a sunlit, airy communication-workspace language — a clean white canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.45 | — | `--text-caption` |
-| body-sm | 15px | 1.5 | — | `--text-body-sm` |
-| subheading | 19px | 1.5 | — | `--text-subheading` |
-| heading-sm | 25px | 1.27 | — | `--text-heading-sm` |
-| heading | 27px | 1.45 | — | `--text-heading` |
-| heading-lg | 33px | 1.14 | — | `--text-heading-lg` |
-| display | 44px | 1.14 | — | `--text-display` |
-| display-lg | 63px | 1.03 | — | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.45 | — | `--text-caption` |
+| body-sm | — | — | 15px | 1.5 | — | `--text-body-sm` |
+| subheading | — | — | 19px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.27 | — | `--text-heading-sm` |
+| heading | — | — | 27px | 1.45 | — | `--text-heading` |
+| heading-lg | — | — | 33px | 1.14 | — | `--text-heading-lg` |
+| display | — | — | 44px | 1.14 | — | `--text-display` |
+| display-lg | — | — | 63px | 1.03 | — | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

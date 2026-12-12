@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A two-color broadsheet: warm cream canvas (#fffcf0), near-black ink (#000310) with a faint blue undertone, and zero decoration. Drama is generated entirely by scale — a custom 135px display face (LDD) with dot-matrix character treatments fights against a tiny neo-grotesque body face (NeueMontreal at 12–16px, line-height 1.0) for the screen's attention. The interface behaves less like a website and more like a printed zine: horizontal rules divide the page, oversized section numbers (01, 04) punctuate the rhythm, and a labeled scroll-progress bar (Scroll / To / Discover) replaces all conventional CTAs. 200px margins between sections create gallery-hung breathing room. No shadows, no gradients, no rounded corners, no color punctuation — every accent a designer might be tempted to add has been removed on purpose.
 
 ## Tokens — Colors
@@ -32,11 +34,11 @@ A two-color broadsheet: warm cream canvas (#fffcf0), near-black ink (#000310) wi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1 | — | `--text-caption` |
-| body | 16px | 1 | — | `--text-body` |
-| display | 135px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1 | 0px | `--text-caption` |
+| body | — | — | 16px | 1 | 0px | `--text-body` |
+| display | — | — | 135px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -205,10 +207,13 @@ Full-bleed editorial — no max-width constraint, content lives at the edges. Th
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1;
+  --tracking-body: 0px;
   --text-display: 135px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -253,10 +258,13 @@ Full-bleed editorial — no max-width constraint, content lives at the edges. Th
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1;
+  --tracking-body: 0px;
   --text-display: 135px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-15: 15px;

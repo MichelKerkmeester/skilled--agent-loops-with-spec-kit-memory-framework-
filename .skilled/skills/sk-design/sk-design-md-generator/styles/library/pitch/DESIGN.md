@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pitch is a stage-lit productivity platform: the hero floods with a vivid violet gradient like theatrical lighting, then the rest of the page settles into a clean slate-and-white workspace where color is rationed to functional punctuation. Typography pairs a wide-tracked geometric sans (Eina01) for UI with a heavy, tightly-tracked display sans (Mark Pro) for headlines — the two voices create a clear hierarchy between product surface and marketing voice. Surfaces are flat white with soft, low-opacity shadows; the violet (#6b53ff) carries every action and brand mark, a single warm yellow (#ffd02c) injects energy accents, and a near-black charcoal (#2b2a35) does the heavy lifting for text. Components are compact and confident — pill buttons, small radii (6–20px), tight 20px padding, and a deliberate absence of decoration. The page rhythm alternates between immersive dark-violet full-bleed bands and bright content sections, producing a theatrical pacing from spectacle to substance.
 
 ## Tokens — Colors
@@ -51,16 +53,16 @@ Pitch is a stage-lit productivity platform: the hero floods with a vivid violet 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.6 | 1.3px | `--text-caption` |
-| body | 16px | 1.6 | 1.6px | `--text-body` |
-| body-lg | 18px | 1.6 | 1.8px | `--text-body-lg` |
-| subheading | 22px | 1.4 | 2.2px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | 2.4px | `--text-heading-sm` |
-| heading | 28px | 1.2 | 2.8px | `--text-heading` |
-| heading-lg | 42px | 1.1 | -0.42px | `--text-heading-lg` |
-| display | 72px | 1 | -1.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.6 | 1.3px | `--text-caption` |
+| body | — | — | 16px | 1.6 | 1.6px | `--text-body` |
+| body-lg | — | — | 18px | 1.6 | 1.8px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.4 | 2.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | 2.4px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.2 | 2.8px | `--text-heading` |
+| heading-lg | — | — | 42px | 1.1 | -0.42px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -1.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

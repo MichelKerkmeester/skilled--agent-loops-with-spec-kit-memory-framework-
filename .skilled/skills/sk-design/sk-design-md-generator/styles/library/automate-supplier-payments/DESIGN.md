@@ -5,6 +5,8 @@ A cream-colored, sun-warmed workspace where thick slab type, pill buttons, and a
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apron wears a warm bakery-counter aesthetic: buttercream canvas, thick slab-serif display type, pill-shaped CTAs in vivid school-bus yellow, and bone-black text that snaps against the cream. The visual logic is "honest ledger on butcher paper" — confident, slightly retro, unapologetically saturated. Surfaces stack in warm cream tones (not cool grays), borders are hairline black rather than soft shadows, and the only chromatic accent is a single yellow that means "act now." Components feel handmade rather than enterprise — rounded cards, chunky buttons, and a custom display face (Champ) that signals brand voice before any copy is read.
 
 ## Tokens — Colors
@@ -59,15 +61,15 @@ Apron wears a warm bakery-counter aesthetic: buttercream canvas, thick slab-seri
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.16px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | -0.4px | `--text-subheading` |
-| heading-sm | 26px | 1.2 | — | `--text-heading-sm` |
-| heading | 38px | 1.16 | — | `--text-heading` |
-| heading-lg | 54px | 1.01 | — | `--text-heading-lg` |
-| display | 72px | 1.01 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.16px | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 38px | 1.16 | — | `--text-heading` |
+| heading-lg | — | — | 54px | 1.01 | — | `--text-heading-lg` |
+| display | — | — | 72px | 1.01 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

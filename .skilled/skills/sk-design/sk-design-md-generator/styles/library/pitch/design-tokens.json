@@ -99,7 +99,8 @@
         "fontFamily": "Eina01",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -109,7 +110,8 @@
         "fontFamily": "Eina01",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -119,7 +121,8 @@
         "fontFamily": "Eina01",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -129,7 +132,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -139,7 +143,8 @@
         "fontFamily": "Mark Pro",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 1.85
+        "lineHeight": 1.85,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 13px"
@@ -149,7 +154,8 @@
         "fontFamily": "Eina01",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -159,7 +165,8 @@
         "fontFamily": "Eina01",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -169,7 +176,8 @@
         "fontFamily": "Eina01",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -179,7 +187,8 @@
         "fontFamily": "Eina01",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -189,7 +198,8 @@
         "fontFamily": "Eina01",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.69
+        "lineHeight": 1.69,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -199,7 +209,8 @@
         "fontFamily": "Eina01",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 2.25
+        "lineHeight": 2.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -209,7 +220,8 @@
         "fontFamily": "Eina01",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -219,7 +231,8 @@
         "fontFamily": "Eina01",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -229,7 +242,8 @@
         "fontFamily": "Eina01",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -239,7 +253,8 @@
         "fontFamily": "Eina01",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -249,7 +264,8 @@
         "fontFamily": "Eina01",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -259,7 +275,8 @@
         "fontFamily": "Eina01",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -269,7 +286,8 @@
         "fontFamily": "Eina01",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -279,7 +297,8 @@
         "fontFamily": "Eina01",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -289,7 +308,8 @@
         "fontFamily": "Eina01",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -299,7 +319,8 @@
         "fontFamily": "Eina01",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -309,7 +330,8 @@
         "fontFamily": "Mark Pro",
         "fontSize": "27px",
         "fontWeight": 800,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 27px"
@@ -319,7 +341,8 @@
         "fontFamily": "Mark Pro",
         "fontSize": "28px",
         "fontWeight": 800,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 28px"
@@ -329,7 +352,8 @@
         "fontFamily": "Eina01",
         "fontSize": "28px",
         "fontWeight": 800,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 28px"
@@ -339,7 +363,8 @@
         "fontFamily": "Mark Pro",
         "fontSize": "42px",
         "fontWeight": 800,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 42px"
@@ -349,7 +374,8 @@
         "fontFamily": "Mark Pro",
         "fontSize": "60px",
         "fontWeight": 800,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 60px"
@@ -359,7 +385,8 @@
         "fontFamily": "Mark Pro",
         "fontSize": "80px",
         "fontWeight": 800,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 80px"
@@ -369,7 +396,8 @@
         "fontFamily": "Mark Pro",
         "fontSize": "80px",
         "fontWeight": 800,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 80px"

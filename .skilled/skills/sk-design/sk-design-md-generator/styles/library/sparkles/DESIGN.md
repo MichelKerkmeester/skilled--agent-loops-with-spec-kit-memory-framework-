@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sparkles runs on a near-total monochrome palette interrupted only by a single block of footer green — a deliberate, almost editorial restraint that makes the playful hand-drawn character illustrations do all the chromatic heavy lifting. Gelica (a chunky display serif) carries every headline at weight 600 with near-zero line-height, creating tight, assertive editorial moments that contrast with Articulat CF's wide-tracked sans-serif body and UI text. The interface is flat, border-driven, and uses #18181b as the universal 'ink' — for headings, nav text, icons, and the only filled button — so the eye reads the page like a printed broadsheet. Cards and inputs sit on white (#ffffff) with #e5e5e5 hairlines and 10px corners; elevation is essentially absent. The visual signature is the collision of austere typesetting with crayon-colored cartoon mascots tucked into the margins.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ Sparkles runs on a near-total monochrome palette interrupted only by a single bl
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 3.36px | `--text-caption` |
-| body-sm | 14px | 1.56 | 3.92px | `--text-body-sm` |
-| body | 16px | 1.6 | 4.48px | `--text-body` |
-| subheading | 18px | 1.5 | 5.04px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | 5.6px | `--text-heading-sm` |
-| heading | 36px | 1.11 | — | `--text-heading` |
-| heading-lg | 48px | 1.11 | — | `--text-heading-lg` |
-| display | 60px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 3.36px | `--text-caption` |
+| body-sm | — | — | 14px | 1.56 | 3.92px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | 4.48px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 5.04px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | 5.6px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.11 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.11 | — | `--text-heading-lg` |
+| display | — | — | 60px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Coda's visual language is a confident, almost architectural marketplace identity built on a warm cream canvas (#f8f9eb) rather than stark white. The defining signature is monumental display type — a custom geometric grotesque (Monument Grotesk) set extremely tight (line-height 0.90) at sizes up to 134px, making headlines feel like carved signage rather than web copy. Every surface is bordered, not shadowed: hairline charcoal outlines on cream create a blueprint-like precision that pairs with pill-shaped tags, small rounded buttons (~13px radius), and one deep forest-green section that breaks the monochrome rhythm with organic blob shapes. Color is used as deliberate, sparse punctuation — a mint card here, a lilac or rose card there — while the structural palette stays earthy and achromatic. The effect is half editorial brutalism, half boutique storefront: warm, tactile, and emphatically physical rather than digital-glass.
 
 ## Tokens — Colors
@@ -58,17 +60,17 @@ Coda's visual language is a confident, almost architectural marketplace identity
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.37 | -0.01px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.01px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.01px | `--text-body` |
-| subheading | 21px | 1.3 | -0.01px | `--text-subheading` |
-| heading-sm | 25px | 1.3 | -0.01px | `--text-heading-sm` |
-| heading | 34px | 1.13 | -0.01px | `--text-heading` |
-| heading-lg | 45px | 1.02 | -0.01px | `--text-heading-lg` |
-| display | 72px | 0.9 | -0.01px | `--text-display` |
-| display-xl | 134px | 0.9 | -0.01px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.37 | -0.01px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.01px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.01px | `--text-body` |
+| subheading | — | — | 21px | 1.3 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.3 | -0.01px | `--text-heading-sm` |
+| heading | — | — | 34px | 1.13 | -0.01px | `--text-heading` |
+| heading-lg | — | — | 45px | 1.02 | -0.01px | `--text-heading-lg` |
+| display | — | — | 72px | 0.9 | -0.01px | `--text-display` |
+| display-xl | — | — | 134px | 0.9 | -0.01px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

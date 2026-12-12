@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Umbrel reads as a premium consumer-hardware brand rendered in near-total darkness: a black canvas, white sans-serif type, and a single warm peach accent that glows like an ember in the void. The floating glass-pill navigation, oversized product photography on dark stone, and pill-shaped ghost buttons all signal a hardware-first identity that borrows from the language of high-end consumer electronics. Color is rationed: ninety-eight percent of the interface is monochrome, with the warm accent used only for emotionally loaded words like 'home' and a cool violet reserved for purchase actions. Cards float on near-black surfaces with large, soft radii; gradients appear only as atmospheric backdrops or as vibrant app-store tiles, never as interface chrome.
 
 ## Tokens — Colors
@@ -94,15 +96,15 @@ Umbrel reads as a premium consumer-hardware brand rendered in near-total darknes
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 18px | 1.3 | -0.54px | `--text-subheading` |
-| heading-sm | 20px | 1.3 | -0.6px | `--text-heading-sm` |
-| heading | 27px | 1.24 | -0.81px | `--text-heading` |
-| heading-lg | 36px | 1.2 | -1.08px | `--text-heading-lg` |
-| display | 48px | 1.1 | -1.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | -0.54px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.3 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 27px | 1.24 | -0.81px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.2 | -1.08px | `--text-heading-lg` |
+| display | — | — | 48px | 1.1 | -1.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -339,8 +341,10 @@ Never apply gradients to buttons, text, borders, or default card surfaces.
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.54px;
@@ -456,8 +460,10 @@ Never apply gradients to buttons, text, borders, or default card surfaces.
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.54px;

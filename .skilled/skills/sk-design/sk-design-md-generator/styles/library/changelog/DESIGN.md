@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Linear operates in a deep-space monochrome: a near-black canvas (#08090a) layered with whisper-quiet neutral surfaces, hairline borders at 4–5px radius, and almost no chromatic presence. The entire interface reads as machined precision — Inter Variable at custom weights (400, 500, 510, 590) with negative tracking, and Berkeley Mono reserved for inline code references. Elevation is implied by stacked grays and 1px strokes, never by drop shadows. Buttons are pill-shaped (9999px) outlined in white, never filled with brand color — confidence comes from contrast and restraint, not from accents. The result feels like an engineering control surface: dense, calm, and information-first.
 
 ## Tokens — Colors
@@ -45,13 +47,13 @@ Linear operates in a deep-space monochrome: a near-black canvas (#08090a) layere
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | -0.12px | `--text-caption` |
-| body | 15px | 1.5 | -0.15px | `--text-body` |
-| heading-sm | 24px | 1.33 | -0.288px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.416px | `--text-heading` |
-| display | 48px | 1.13 | -1.056px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | -0.12px | `--text-caption` |
+| body | — | — | 15px | 1.5 | -0.15px | `--text-body` |
+| heading-sm | — | — | 24px | 1.33 | -0.288px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.416px | `--text-heading` |
+| display | — | — | 48px | 1.13 | -1.056px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Shopify's design language reads as a midnight marketplace lit by mint-green signals: a near-black canvas with a faint forest tint, white typography at whisper-light weights (330) that lets generous letter-spacing carry the voice, and a single vivid mint accent that functions as functional punctuation rather than decoration. Surfaces stack in subtle dark-green tints (#02090a → #041e18 → #072720) so that cards feel like panels lifted from the same material, separated by hairline borders rather than heavy shadows. The primary action is a high-contrast white pill button — the green never fills an action — which keeps the brand hue available for inline highlights, key phrases, and iconography where it reads as confidence rather than urgency. Layout alternates between cinematic full-bleed photography and dark content bands with rounded media cards (12px radius), creating a rhythm of spectacle and catalog.
 
 ## Tokens — Colors
@@ -47,17 +49,17 @@ Shopify's design language reads as a midnight marketplace lit by mint-green sign
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.72px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.56px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.64px | `--text-body` |
-| subheading | 20px | 1.4 | 0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.4 | 0.48px | `--text-heading-sm` |
-| heading | 28px | 1.4 | 0.56px | `--text-heading` |
-| heading-lg | 48px | 1.25 | 0.96px | `--text-heading-lg` |
-| display | 70px | 1.14 | 1.05px | `--text-display` |
-| display-lg | 96px | 1 | 1.44px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.72px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.56px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.64px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | 0.48px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.4 | 0.56px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.25 | 0.96px | `--text-heading-lg` |
+| display | — | — | 70px | 1.14 | 1.05px | `--text-display` |
+| display-lg | — | — | 96px | 1 | 1.44px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

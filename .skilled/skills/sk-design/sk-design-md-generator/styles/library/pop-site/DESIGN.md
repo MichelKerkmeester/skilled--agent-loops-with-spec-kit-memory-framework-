@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pop Site is a stark typographic gallery: an almost exclusively white canvas where oversized Satoshi display headlines — often 93–120px — carry the entire visual weight. A single vivid blue (#3b82f6) is the only chromatic note in the system, reserved exclusively for primary CTAs, active links, and subtle surface washes; everything else is monochrome grays and blacks at near-maximum contrast. Components are quiet and confident: pill-shaped buttons, hairline borders, softly rounded cards, and phone mockups as hero subjects. The density is airy and editorial, with comfortable spacing between sections and text that breathes. This is a builder site that wants to feel like a product page for the product it helps you build — Apple-adjacent restraint, Linear-grade precision, Carrd-grade simplicity.
 
 ## Tokens — Colors
@@ -51,14 +53,14 @@ Pop Site is a stark typographic gallery: an almost exclusively white canvas wher
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 15px | 1.4 | — | `--text-body` |
-| subheading | 21px | 1.3 | -0.63px | `--text-subheading` |
-| heading | 53px | 1.2 | -2.44px | `--text-heading` |
-| display | 93px | 1 | -4.65px | `--text-display` |
-| display-xl | 120px | 0.9 | -7.08px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 15px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 21px | 1.3 | -0.63px | `--text-subheading` |
+| heading | — | — | 53px | 1.2 | -2.44px | `--text-heading` |
+| display | — | — | 93px | 1 | -4.65px | `--text-display` |
+| display-xl | — | — | 120px | 0.9 | -7.08px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -253,8 +255,10 @@ The visual language is product-led and almost entirely photographic-mockup-drive
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.63px;
@@ -341,8 +345,10 @@ The visual language is product-led and almost entirely photographic-mockup-drive
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 21px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.63px;

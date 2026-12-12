@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 A monochromatic fintech interface on near-white surfaces, where one vivid violet does all the talking. The visual language is sparse and confident: no decorative gradients, no chromatic ornamentation, no shadow theatrics. Everything sits on flat porcelain with dark charcoal text, and the only color that earns attention is Signal Violet (#594ff4), reserved strictly for action — filled buttons, active links, brand marks. Components lean on geometry rather than depth: pill-shaped controls (99px radius), generously rounded cards (36px), and soft 1px gray dividers instead of elevation. Typography is geometric and tightly tracked, with large headlines at compressed line-heights (1.05–1.15) that feel architectural rather than editorial. Product mockups float in layered, slightly overlapping arrangements — phone + dashboard + code panel — anchored by a single brand color.
 
 ## Tokens — Colors
@@ -40,14 +42,14 @@ A monochromatic fintech interface on near-white surfaces, where one vivid violet
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | 1.05px | `--text-caption` |
-| heading-sm | 20px | 1.33 | 1.5px | `--text-heading-sm` |
-| heading | 26px | 1.2 | 1.95px | `--text-heading` |
-| heading-lg | 36px | 1.15 | 2.7px | `--text-heading-lg` |
-| display | 56px | 1.1 | 4.2px | `--text-display` |
-| display-lg | 72px | 1.05 | 5.4px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 1.05px | `--text-caption` |
+| heading-sm | — | — | 20px | 1.33 | 1.5px | `--text-heading-sm` |
+| heading | — | — | 26px | 1.2 | 1.95px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.15 | 2.7px | `--text-heading-lg` |
+| display | — | — | 56px | 1.1 | 4.2px | `--text-display` |
+| display-lg | — | — | 72px | 1.05 | 5.4px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

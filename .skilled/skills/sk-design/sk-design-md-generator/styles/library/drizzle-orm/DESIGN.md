@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Drizzle ORM presents as a quiet code workshop: a near-monochrome canvas where dark slate text sits on warm-white surfaces, with electric blue appearing only where intention demands it — in handwritten annotations sketched over the page, in performance graphs, and in the occasional code link. The visual language is deliberately restrained but not sterile: raindrop mascots and hand-drawn notes inject personality into an otherwise terminal-like layout, giving the interface a workbench feel rather than a polished marketing surface. Components stay compact and information-dense — thin borders at 8px radius, code blocks that look pasted from a real terminal, and cards that hold metrics rather than decoration. Color is rationed: two near-grays for text layers, one border gray, one bright blue, and the rest is whitespace and charts.
 
 ## Tokens — Colors
@@ -69,14 +71,14 @@ Drizzle ORM presents as a quiet code workshop: a near-monochrome canvas where da
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body | 14px | 1.42 | — | `--text-body` |
-| heading-sm | 18px | 1.5 | — | `--text-heading-sm` |
-| heading | 20px | 1.5 | — | `--text-heading` |
-| heading-lg | 32px | 1.2 | — | `--text-heading-lg` |
-| display | 40px | 1.17 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.42 | — | `--text-body` |
+| heading-sm | — | — | 18px | 1.5 | — | `--text-heading-sm` |
+| heading | — | — | 20px | 1.5 | — | `--text-heading` |
+| heading-lg | — | — | 32px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 40px | 1.17 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -301,6 +303,7 @@ Example Component Prompts:
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.42;
   --text-heading-sm: 18px;
@@ -397,6 +400,7 @@ Example Component Prompts:
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.42;
   --text-heading-sm: 18px;

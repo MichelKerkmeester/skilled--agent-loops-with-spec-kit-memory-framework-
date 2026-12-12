@@ -5,6 +5,8 @@ A dark suite where a single blue spotlight does all the work and the UI recedes 
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Frame.io is a midnight projection room for creative teams: a near-black canvas layered with deep cosmic gradients, where large confident display type floats above product surfaces like film titles above a reel. The palette is almost entirely achromatic — only one vivid blue (#6199f6) and a muted violet border tone (#4f4f80) break the monochrome, used sparingly for icons, eyebrow labels, and card edges. Typography is the loudest voice: a single geometric sans (FrameGothic) carries everything from 80px display headlines to 14px body copy, with custom inktrap letterforms reserved for tiny all-caps section labels. Components stay thin and editorial: pill-shaped nav buttons, ghost CTAs, 10px-radius cards with violet-tinted borders, and zero decorative ornament — every element exists to frame the work, not compete with it.
 
 ## Tokens — Colors
@@ -56,16 +58,16 @@ Frame.io is a midnight projection room for creative teams: a near-black canvas l
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.45 | 0.72px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.45 | 0.16px | `--text-body` |
-| subheading | 18px | 1.3 | — | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.72px | `--text-heading-sm` |
-| heading | 38px | 1.04 | -1.33px | `--text-heading` |
-| heading-lg | 48px | 1.02 | -1.92px | `--text-heading-lg` |
-| display | 80px | 0.96 | -3.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.45 | 0.72px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.45 | 0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.04 | -1.33px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.02 | -1.92px | `--text-heading-lg` |
+| display | — | — | 80px | 0.96 | -3.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Upstash presents a developer-first data platform with a bright, airy workshop aesthetic: white canvas, hairline borders, and a single emerald green accent that does the work of a dozen colors. The brand uses deep forest green (#022c22) for all text — not black — which gives every screen a subtle organic warmth while keeping the identity unmistakably technical. Headlines are massive (up to 180px) and use a compressed custom display cut of Inter Tight with tight tracking, creating a sense of confident engineering scale. Components are deliberately lightweight: pill-shaped controls dominate, borders are 1px and barely visible, shadows are reduced to a whisper (0 1px 2px at 5% opacity). The result is a surface that recedes so code, logos, and product chrome can do the talking.
 
 ## Tokens — Colors
@@ -53,14 +55,14 @@ Upstash presents a developer-first data platform with a bright, airy workshop ae
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| heading-sm | 20px | 1.4 | -0.5px | `--text-heading-sm` |
-| heading | 30px | 1.25 | -0.75px | `--text-heading` |
-| heading-lg | 48px | 1.2 | -1.2px | `--text-heading-lg` |
-| display | 128px | 1 | -3.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0px | `--text-body` |
+| heading-sm | — | — | 20px | 1.4 | -0.5px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.25 | -0.75px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -1.2px | `--text-heading-lg` |
+| display | — | — | 128px | 1 | -3.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -270,8 +272,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.4;
   --tracking-heading-sm: -0.5px;
@@ -367,8 +371,10 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.4;
   --tracking-heading-sm: -0.5px;

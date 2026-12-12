@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Lightship is a photography-first editorial system built on a warm cream canvas (#faf6ef) with full-bleed cinematic imagery doing all the storytelling. The UI is deliberately invisible: a single custom geometric sans (F37Bolton) with tight negative tracking, hairline borders, 20px rounded photo cards, and pill-shaped navigation chips. The entire palette is near-monochrome with one warm orange (#fa5c40) reserved as a rare surface accent. Density is generous — large breathing room around elements, 100px section gaps — letting landscape photography and short editorial headlines command attention. No shadows, no gradients, no decorative chrome: the product and the places it goes are the interface.
 
 ## Tokens — Colors
@@ -29,17 +31,17 @@ Lightship is a photography-first editorial system built on a warm cream canvas (
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.36px | `--text-caption` |
-| body-sm | 14px | 1.2 | -0.42px | `--text-body-sm` |
-| body | 16px | 1.25 | -0.48px | `--text-body` |
-| body-lg | 20px | 1.25 | -0.6px | `--text-body-lg` |
-| subheading | 22px | 1.2 | -0.66px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.72px | `--text-heading-sm` |
-| heading | 34px | 1.2 | -1.02px | `--text-heading` |
-| heading-lg | 48px | 1 | -2.4px | `--text-heading-lg` |
-| display | 72px | 1 | -3.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.36px | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | -0.42px | `--text-body-sm` |
+| body | — | — | 16px | 1.25 | -0.48px | `--text-body` |
+| body-lg | — | — | 20px | 1.25 | -0.6px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.2 | -0.66px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 34px | 1.2 | -1.02px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | -2.4px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -3.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

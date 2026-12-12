@@ -20,10 +20,13 @@
   --tracking-subheading: -0.36px;
   --text-heading: 45px;
   --leading-heading: 1.13;
+  --tracking-heading: 0px;
   --text-heading-lg: 52px;
   --leading-heading-lg: 1.13;
+  --tracking-heading-lg: 0px;
   --text-display: 72px;
   --leading-display: 1.13;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

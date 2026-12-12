@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Midday reads like an editorial broadsheet translated to software: a warm parchment canvas, a spaced sans-serif body voice, and a serif display face that announces sections like magazine pull-quotes. The system is monochrome to the point of austerity — surfaces stack in warm off-whites, borders are hairline-thin, and chromatic color appears only as functional punctuation for financial data (a single moss green) and the dark filled CTA. Every interactive element is pill-shaped; nothing is squared off. The design is completely flat — no shadows, no gradients, no decorative depth. Spacing is compact and rhythmic on a 4px grid, keeping dense ledger data legible without breathing room.
 
 ## Tokens — Colors
@@ -37,14 +39,14 @@ Midday reads like an editorial broadsheet translated to software: a warm parchme
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.56 | 0.5px | `--text-caption` |
-| body | 14px | 1.43 | 0.7px | `--text-body` |
-| heading-sm | 20px | 1.4 | 0.5px | `--text-heading-sm` |
-| heading | 24px | 1.33 | -0.6px | `--text-heading` |
-| heading-lg | 48px | 1 | 1.2px | `--text-heading-lg` |
-| display | 72px | 1 | -1.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.56 | 0.5px | `--text-caption` |
+| body | — | — | 14px | 1.43 | 0.7px | `--text-body` |
+| heading-sm | — | — | 20px | 1.4 | 0.5px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.33 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 48px | 1 | 1.2px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -1.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

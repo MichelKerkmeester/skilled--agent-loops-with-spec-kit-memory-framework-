@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 OLIPOP is a sun-faded apothecary meets soda fountain: warm cream canvases, one authoritative forest-teal that anchors every header, button, and brand mark, and a carousel of pastel-flavored product cards that read like candy shelf labels from a 1950s general store. Typography does most of the storytelling — a high-contrast retro display serif (WindsorEF) at weight 800 shouts from headlines, while a clean modern sans (Ano) handles everything else with workmanlike quietness. The system lives in the gap between vintage warmth and modern e-commerce utility: pill-shaped buttons, soft 16px-radius cards, and zero shadows except a single faint glow on the primary call-to-action. Color is rationed carefully — most of the page is cream and forest teal, with chromatic energy reserved for product cards, a single wine-red accent, and a bright teal secondary action.
 
 ## Tokens — Colors
@@ -52,18 +54,18 @@ OLIPOP is a sun-faded apothecary meets soda fountain: warm cream canvases, one a
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 2.33 | — | `--text-micro` |
-| caption | 14px | 1.8 | — | `--text-caption` |
-| body-sm | 16px | 1.67 | — | `--text-body-sm` |
-| body-lg | 20px | 1.5 | — | `--text-body-lg` |
-| subheading-sm | 22px | 1.48 | — | `--text-subheading-sm` |
-| subheading | 24px | 1.4 | — | `--text-subheading` |
-| heading-sm | 32px | 1 | — | `--text-heading-sm` |
-| heading-lg | 52px | 1 | — | `--text-heading-lg` |
-| display-sm | 72px | 1 | — | `--text-display-sm` |
-| display | 80px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 2.33 | — | `--text-micro` |
+| caption | — | — | 14px | 1.8 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.67 | — | `--text-body-sm` |
+| body-lg | — | — | 20px | 1.5 | — | `--text-body-lg` |
+| subheading-sm | — | — | 22px | 1.48 | — | `--text-subheading-sm` |
+| subheading | — | — | 24px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 1 | — | `--text-heading-sm` |
+| heading-lg | — | — | 52px | 1 | — | `--text-heading-lg` |
+| display-sm | — | — | 72px | 1 | — | `--text-display-sm` |
+| display | — | — | 80px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

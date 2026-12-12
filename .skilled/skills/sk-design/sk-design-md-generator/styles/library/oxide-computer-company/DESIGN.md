@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Oxide uses a terminal-grade infrastructure language: near-black canvas, razor-thin 1px hairlines, monospace labels that read like CLI output, and a single vivid green that behaves like an LED status indicator rather than a marketing accent. The site treats its own interface the way it treats its racks — exposed, functional, and free of decoration. Everything technical (tabs, badges, nav items, code, system labels) renders in GT America Mono at small sizes with wide tracking; everything human (headlines, body, marketing copy) uses SuisseIntl at comfortable sizes with tight tracking. Color is rationed: green only signals active/initialized/selected states, while magenta-tinted status lines (like 'STATUS ERROR') hint at secondary diagnostics. Surfaces are nearly flat — inset 1px strokes instead of drop shadows, no rounded corners on structural elements, and a surface stack that moves from true black through charcoal to deep teal rather than the usual gray ramp.
 
 ## Tokens — Colors
@@ -48,14 +50,14 @@ Oxide uses a terminal-grade infrastructure language: near-black canvas, razor-th
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.6 | 0.64px | `--text-caption` |
-| body | 14px | 1.38 | — | `--text-body` |
-| subheading | 20px | 1.3 | 0.28px | `--text-subheading` |
-| heading-sm | 25px | 1.28 | 0.5px | `--text-heading-sm` |
-| heading | 36px | 1.17 | — | `--text-heading` |
-| display | 65px | 1.1 | -0.33px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.6 | 0.64px | `--text-caption` |
+| body | — | — | 14px | 1.38 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | 0.28px | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.28 | 0.5px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.17 | 0px | `--text-heading` |
+| display | — | — | 65px | 1.1 | -0.33px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -295,6 +297,7 @@ SuisseIntl handles everything a human reads. GT America Mono handles everything 
   --tracking-caption: 0.64px;
   --text-body: 14px;
   --leading-body: 1.38;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: 0.28px;
@@ -303,6 +306,7 @@ SuisseIntl handles everything a human reads. GT America Mono handles everything 
   --tracking-heading-sm: 0.5px;
   --text-heading: 36px;
   --leading-heading: 1.17;
+  --tracking-heading: 0px;
   --text-display: 65px;
   --leading-display: 1.1;
   --tracking-display: -0.33px;
@@ -390,6 +394,7 @@ SuisseIntl handles everything a human reads. GT America Mono handles everything 
   --tracking-caption: 0.64px;
   --text-body: 14px;
   --leading-body: 1.38;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: 0.28px;
@@ -398,6 +403,7 @@ SuisseIntl handles everything a human reads. GT America Mono handles everything 
   --tracking-heading-sm: 0.5px;
   --text-heading: 36px;
   --leading-heading: 1.17;
+  --tracking-heading: 0px;
   --text-display: 65px;
   --leading-display: 1.1;
   --tracking-display: -0.33px;

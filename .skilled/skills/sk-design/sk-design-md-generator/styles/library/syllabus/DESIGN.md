@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Syllabus operates as a warm, editorial-tech environment: a cream paper-like canvas with deep violet as the near-black structural color, punctuated by buttery yellow interactive surfaces and teal section blocks. The aesthetic reads like a premium print magazine reinterpreted as a product — flat illustrations with selective color fills, generous vertical breathing room, and confident oversized headlines. Typography is restrained to one custom geometric sans (Roobert) that carries personality through scale jumps rather than weight contrast. The single signature trick: yellow CTA buttons with a hard offset shadow, turning every action into a physical, pressable artifact against the cream.
 
 ## Tokens — Colors
@@ -35,15 +37,15 @@ Syllabus operates as a warm, editorial-tech environment: a cream paper-like canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.6 | — | `--text-body-sm` |
-| body | 20px | 1.6 | — | `--text-body` |
-| subheading | 24px | 1.4 | — | `--text-subheading` |
-| heading-sm | 40px | 1.27 | — | `--text-heading-sm` |
-| heading | 48px | 1.25 | — | `--text-heading` |
-| heading-lg | 56px | 1.25 | — | `--text-heading-lg` |
-| display | 64px | 1.25 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.6 | — | `--text-body-sm` |
+| body | — | — | 20px | 1.6 | — | `--text-body` |
+| subheading | — | — | 24px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 40px | 1.27 | — | `--text-heading-sm` |
+| heading | — | — | 48px | 1.25 | — | `--text-heading` |
+| heading-lg | — | — | 56px | 1.25 | — | `--text-heading-lg` |
+| display | — | — | 64px | 1.25 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

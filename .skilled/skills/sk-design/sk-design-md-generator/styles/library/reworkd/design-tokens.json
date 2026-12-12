@@ -94,7 +94,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "6px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 6px"
@@ -104,7 +105,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 8px"
@@ -114,7 +116,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 8px"
@@ -124,7 +127,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "8px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 8px"
@@ -134,7 +138,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "8px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 8px"
@@ -144,7 +149,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.15em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 8px"
@@ -154,7 +160,8 @@
         "fontFamily": "Geist Sans",
         "fontSize": "8px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 8px"
@@ -164,7 +171,8 @@
         "fontFamily": "Geist Sans",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 8px"
@@ -174,7 +182,8 @@
         "fontFamily": "Geist Sans",
         "fontSize": "8px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 8px"
@@ -184,7 +193,8 @@
         "fontFamily": "Geist Sans",
         "fontSize": "8px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 8px"
@@ -194,7 +204,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-11 at 9px"
@@ -204,7 +215,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "9px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-12 at 9px"
@@ -214,7 +226,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "9px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-13 at 9px"
@@ -224,7 +237,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "9px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-14 at 9px"
@@ -234,7 +248,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-15 at 10px"
@@ -244,7 +259,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-16 at 10px"
@@ -254,7 +270,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-17 at 10px"
@@ -264,7 +281,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-18 at 10px"
@@ -274,7 +292,8 @@
         "fontFamily": "Geist Sans",
         "fontSize": "11px",
         "fontWeight": 600,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-19 at 11px"
@@ -284,7 +303,8 @@
         "fontFamily": "Geist Sans",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 2.18
+        "lineHeight": 2.18,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-20 at 11px"
@@ -294,7 +314,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-21 at 11px"
@@ -304,7 +325,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "11px",
         "fontWeight": 500,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-22 at 11px"
@@ -314,7 +336,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "11px",
         "fontWeight": 450,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-23 at 11px"
@@ -324,7 +347,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-24 at 11px"
@@ -334,7 +358,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-25 at 12px"
@@ -344,7 +369,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "12px",
         "fontWeight": 450,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-26 at 12px"
@@ -354,7 +380,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-27 at 12px"
@@ -364,7 +391,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-28 at 12px"
@@ -374,7 +402,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "12px",
         "fontWeight": 450,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-29 at 12px"
@@ -384,7 +413,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-30 at 12px"
@@ -394,7 +424,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "12px",
         "fontWeight": 450,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-31 at 12px"
@@ -404,7 +435,8 @@
         "fontFamily": "Geist Sans",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xs-32 at 12px"
@@ -414,7 +446,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-33 at 12px"
@@ -424,7 +457,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-34 at 12px"
@@ -434,7 +468,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.013em"
       },
       "$type": "typography",
       "$description": "Typography step xs-35 at 12px"
@@ -444,7 +479,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "12px",
         "fontWeight": 450,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-36 at 12px"
@@ -454,7 +490,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step xs-37 at 12px"
@@ -464,7 +501,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -474,7 +512,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -484,7 +523,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -494,7 +534,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -504,7 +545,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -514,7 +556,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -524,7 +567,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -534,7 +578,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "16px",
         "fontWeight": 450,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -544,7 +589,8 @@
         "fontFamily": "Geist Mono",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -554,7 +600,8 @@
         "fontFamily": "Selecta",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -564,7 +611,8 @@
         "fontFamily": "Selecta",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -574,7 +622,8 @@
         "fontFamily": "Selecta",
         "fontSize": "40px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -584,7 +633,8 @@
         "fontFamily": "Selecta",
         "fontSize": "40px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -594,7 +644,8 @@
         "fontFamily": "Selecta",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 40px"
@@ -604,7 +655,8 @@
         "fontFamily": "Selecta",
         "fontSize": "56px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.015em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"
@@ -614,7 +666,8 @@
         "fontFamily": "Selecta",
         "fontSize": "80px",
         "fontWeight": 500,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 80px"
@@ -624,7 +677,8 @@
         "fontFamily": "Selecta",
         "fontSize": "86px",
         "fontWeight": 500,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 86px"

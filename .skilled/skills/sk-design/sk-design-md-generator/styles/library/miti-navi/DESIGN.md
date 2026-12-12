@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Miti Navi operates as a warm, paper-toned editorial canvas — think a luxury yachting magazine spread printed on unbleached craft stock. The entire interface is built on a sand-beige field (#e6dece) with deep ink-black typography, giving the site a tactile, hand-printed quality. Monospaced type (GT Pressura Mono) carries all functional UI — nav, buttons, body — lending technical precision that contrasts with the swooping, romantic serif (Voyage) reserved for editorial display lines. A single warm peach underline (#ffdead) is the only chromatic accent, used sparingly to mark interactive moments. The hero photograph is masked by a dramatic arch, the navigation splits into three balanced clusters around a centered wordmark, and a vertical sticky side tab interrupts the right edge with rotated text — all choices that read more like an art book than a product page.
 
 ## Tokens — Colors
@@ -50,16 +52,16 @@ Miti Navi operates as a warm, paper-toned editorial canvas — think a luxury ya
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 0.71px | `--text-caption` |
-| eyebrow | 14px | 1.4 | 4px | `--text-eyebrow` |
-| body-lg | 16px | 1.4 | 1.6px | `--text-body-lg` |
-| subheading | 26px | 1.2 | — | `--text-subheading` |
-| heading | 46px | 0.94 | — | `--text-heading` |
-| heading-lg | 72px | 0.92 | — | `--text-heading-lg` |
-| display | 130px | 0.9 | — | `--text-display` |
-| display-xl | 180px | 0.9 | — | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 0.71px | `--text-caption` |
+| eyebrow | — | — | 14px | 1.4 | 4px | `--text-eyebrow` |
+| body-lg | — | — | 16px | 1.4 | 1.6px | `--text-body-lg` |
+| subheading | — | — | 26px | 1.2 | 0px | `--text-subheading` |
+| heading | — | — | 46px | 0.94 | 0px | `--text-heading` |
+| heading-lg | — | — | 72px | 0.92 | 0px | `--text-heading-lg` |
+| display | — | — | 130px | 0.9 | 0px | `--text-display` |
+| display-xl | — | — | 180px | 0.9 | 0px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -257,14 +259,19 @@ Full-bleed page model with the linen #e6dece canvas extending to all edges. Cont
   --tracking-body-lg: 1.6px;
   --text-subheading: 26px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading: 46px;
   --leading-heading: 0.94;
+  --tracking-heading: 0px;
   --text-heading-lg: 72px;
   --leading-heading-lg: 0.92;
+  --tracking-heading-lg: 0px;
   --text-display: 130px;
   --leading-display: 0.9;
+  --tracking-display: 0px;
   --text-display-xl: 180px;
   --leading-display-xl: 0.9;
+  --tracking-display-xl: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -327,14 +334,19 @@ Full-bleed page model with the linen #e6dece canvas extending to all edges. Cont
   --tracking-body-lg: 1.6px;
   --text-subheading: 26px;
   --leading-subheading: 1.2;
+  --tracking-subheading: 0px;
   --text-heading: 46px;
   --leading-heading: 0.94;
+  --tracking-heading: 0px;
   --text-heading-lg: 72px;
   --leading-heading-lg: 0.92;
+  --tracking-heading-lg: 0px;
   --text-display: 130px;
   --leading-display: 0.9;
+  --tracking-display: 0px;
   --text-display-xl: 180px;
   --leading-display-xl: 0.9;
+  --tracking-display-xl: 0px;
 
   /* Spacing */
   --spacing-12: 12px;

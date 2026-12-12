@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fly.io reads like a hand-drawn storybook for infrastructure: a near-white canvas washed in the faintest lavender, populated by surreal watercolor creatures and floating landscapes. The voice is two-part — a confident display serif (Mackinac) sets an editorial tone for headlines with aggressive negative tracking, while a humanist grotesque (Fricolage Grotesque) handles body and UI with subtle positive tracking that keeps the prose unhurried. Interactions live in a single vivid violet pill button that pops against the muted canvas, and a deep-violet ink carries all heading weight. Sections breathe between soft sky-to-pink gradient bands, trusting illustration to carry emotion while text and UI stay restrained.
 
 ## Tokens — Colors
@@ -43,14 +45,14 @@ Fly.io reads like a hand-drawn storybook for infrastructure: a near-white canvas
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 18 | 0.6px | `--text-caption` |
-| body-sm | 15px | 25 | 0.38px | `--text-body-sm` |
-| body-lg | 18px | 30 | — | `--text-body-lg` |
-| subheading | 22px | 25 | -0.55px | `--text-subheading` |
-| heading | 36px | 48 | -0.9px | `--text-heading` |
-| display | 64px | 74 | -2.88px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 18 | 0.6px | `--text-caption` |
+| body-sm | — | — | 15px | 25 | 0.38px | `--text-body-sm` |
+| body-lg | — | — | 18px | 30 | 0px | `--text-body-lg` |
+| subheading | — | — | 22px | 25 | -0.55px | `--text-subheading` |
+| heading | — | — | 36px | 48 | -0.9px | `--text-heading` |
+| display | — | — | 64px | 74 | -2.88px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -287,6 +289,7 @@ Two distinct gradient families:
   --tracking-body-sm: 0.38px;
   --text-body-lg: 18px;
   --leading-body-lg: 30;
+  --tracking-body-lg: 0px;
   --text-subheading: 22px;
   --leading-subheading: 25;
   --tracking-subheading: -0.55px;
@@ -385,6 +388,7 @@ Two distinct gradient families:
   --tracking-body-sm: 0.38px;
   --text-body-lg: 18px;
   --leading-body-lg: 30;
+  --tracking-body-lg: 0px;
   --text-subheading: 22px;
   --leading-subheading: 25;
   --tracking-subheading: -0.55px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 14islands operates as a gallery space for digital work: pure white canvas, near-black text, and a single mid-gray for quiet secondary information. The visual hierarchy is built entirely through scale — display type swells to 180px while body text stays at a disciplined 16px, creating a 10× relationship that feels editorial rather than digital. Components are barely there: hairline borders, 4px corners, no shadows, no chromatic color anywhere in the interface. Photography and full-bleed dark media blocks carry the visual weight that color would in a more conventional system. The single design device that breaks the monochrome discipline is the lighter-gray ampersand or category label — a whisper of contrast that structures typographic relationships without adding hue.
 
 ## Tokens — Colors
@@ -35,14 +37,14 @@
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 27px | 1.3 | -1.08px | `--text-subheading` |
-| heading | 75px | 1 | -3px | `--text-heading` |
-| heading-lg | 100px | 0.8 | -4px | `--text-heading-lg` |
-| display | 180px | 0.8 | -7.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 16px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 27px | 1.3 | -1.08px | `--text-subheading` |
+| heading | — | — | 75px | 1 | -3px | `--text-heading` |
+| heading-lg | — | — | 100px | 0.8 | -4px | `--text-heading-lg` |
+| display | — | — | 180px | 0.8 | -7.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -209,8 +211,10 @@ Full-bleed page canvas with no persistent side margins on the outermost sections
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 27px;
   --leading-subheading: 1.3;
   --tracking-subheading: -1.08px;
@@ -275,8 +279,10 @@ Full-bleed page canvas with no persistent side margins on the outermost sections
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 27px;
   --leading-subheading: 1.3;
   --tracking-subheading: -1.08px;

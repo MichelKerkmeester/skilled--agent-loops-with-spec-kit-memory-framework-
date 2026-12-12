@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Superpower wraps a serious clinical promise in cinematic, atmospheric UI: full-bleed dark photography heroes transition into crisp white content surfaces, with one vivid sunrise-orange accent pulsing through the system. Typography carries the brand — a proprietary geometric sans at whisper-tight negative tracking, scaling from 11px metadata to 66px display with line-heights that compress as sizes grow (1.00 at display, 1.40–1.50 at body). A floating dark pill navigation bar hovers over imagery, and pill-shaped CTAs create a tension between clinical precision and warm vitality. Surfaces are mostly flat — the system relies on generous white space, hairline zinc dividers, and a single faint shadow pattern rather than heavy elevation. Color is rationed: nearly everything is black, white, or zinc-gray, and the orange appears only as functional punctuation on actions and brand marks.
 
 ## Tokens — Colors
@@ -39,16 +41,16 @@ Superpower wraps a serious clinical promise in cinematic, atmospheric UI: full-b
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | -0.005px | `--text-caption` |
-| body | 15px | 1.5 | -0.005px | `--text-body` |
-| body-lg | 17px | 1.4 | -0.009px | `--text-body-lg` |
-| subheading | 19px | 1.4 | -0.009px | `--text-subheading` |
-| heading-sm | 22px | 1.25 | -0.012px | `--text-heading-sm` |
-| heading | 30px | 1.2 | -0.013px | `--text-heading` |
-| heading-lg | 45px | 1.13 | -0.015px | `--text-heading-lg` |
-| display | 66px | 1 | -0.025px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | -0.005px | `--text-caption` |
+| body | — | — | 15px | 1.5 | -0.005px | `--text-body` |
+| body-lg | — | — | 17px | 1.4 | -0.009px | `--text-body-lg` |
+| subheading | — | — | 19px | 1.4 | -0.009px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.25 | -0.012px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | -0.013px | `--text-heading` |
+| heading-lg | — | — | 45px | 1.13 | -0.015px | `--text-heading-lg` |
+| display | — | — | 66px | 1 | -0.025px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

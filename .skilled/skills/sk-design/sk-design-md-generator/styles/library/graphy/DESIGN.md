@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Graphy is a luminous, blueprint-clean SaaS surface that treats data visualization as a calm craft rather than a loud spectacle. The canvas is a whisper-soft lavender-gray (#f2f4f8), and card surfaces sit one level brighter in pure white, creating a quiet two-tier depth that lets vivid cobalt-blue actions glow as the only chromatic punctuation. Typography leans on Aeonik's geometric warmth with aggressively tightened tracking (negative up to -0.05em on display sizes), making even the 82px hero feel engineered rather than decorative. The signature gesture is the floating 3D chart illustrations that orbit the hero — translucent, glassy, impossibly light — paired with hairline borders, generous breathing room, and a single saturated CTA color that never competes with the data on screen.
 
 ## Tokens — Colors
@@ -49,18 +51,18 @@ Graphy is a luminous, blueprint-clean SaaS surface that treats data visualizatio
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.6 | -0.32px | `--text-body` |
-| body-lg | 18px | 1.83 | -0.36px | `--text-body-lg` |
-| subheading | 22px | 1.35 | -0.44px | `--text-subheading` |
-| heading | 32px | 1.15 | -1.06px | `--text-heading` |
-| heading-lg | 40px | 1.13 | -1.32px | `--text-heading-lg` |
-| display | 56px | 1.05 | -2.46px | `--text-display` |
-| display-lg | 68px | 1.05 | -2.99px | `--text-display-lg` |
-| hero | 82px | 0.85 | -4.1px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | -0.32px | `--text-body` |
+| body-lg | — | — | 18px | 1.83 | -0.36px | `--text-body-lg` |
+| subheading | — | — | 22px | 1.35 | -0.44px | `--text-subheading` |
+| heading | — | — | 32px | 1.15 | -1.06px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.13 | -1.32px | `--text-heading-lg` |
+| display | — | — | 56px | 1.05 | -2.46px | `--text-display` |
+| display-lg | — | — | 68px | 1.05 | -2.99px | `--text-display-lg` |
+| hero | — | — | 82px | 0.85 | -4.1px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -269,6 +271,7 @@ The signature is aggressively tight tracking at large sizes. At 82px the letter-
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
   --tracking-body-sm: -0.28px;
@@ -377,6 +380,7 @@ The signature is aggressively tight tracking at large sizes. At 82px the letter-
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
   --tracking-body-sm: -0.28px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cord uses a maritime-monochrome language: an almost white canvas flooded with generous air, a near-black midnight navy (#0b3658) carrying every word of weight, and a single bright harbor-blue accent (#4e9ad9) reserved for the logo, the primary button, and active states. The type system rides one family (Figtree) from weight 400 body up to weight 800 display, producing headlines that feel stamped rather than set. Surfaces are soft and rounded — cards float on tinted-blue shadows rather than hard borders, with corner radii between 20px and 32px that make the product feel approachable despite the serious navy palette. Rhythm is calm and centered: one dominant headline, one subtitle, one search field, no chrome — the UI reads like a job board stripped to its essentials and then lightly polished. The only chromatic deviation outside the navy/blue axis is a green presence indicator (#42b3b1) and a single dark CTA banner that flips to the navy ground color, creating the page's one moment of contrast.
 
 ## Tokens — Colors
@@ -31,17 +33,17 @@ Cord uses a maritime-monochrome language: an almost white canvas flooded with ge
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.1px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.07px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.08px | `--text-body` |
-| subheading | 18px | 1.4 | -0.09px | `--text-subheading` |
-| heading-sm | 20px | 1.3 | -0.1px | `--text-heading-sm` |
-| heading | 24px | 1.3 | -0.12px | `--text-heading` |
-| heading-lg | 32px | 1.25 | -0.16px | `--text-heading-lg` |
-| display | 48px | 1.2 | -0.24px | `--text-display` |
-| hero | 100px | 1 | -0.5px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.1px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.07px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.08px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.09px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.3 | -0.1px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.3 | -0.12px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.25 | -0.16px | `--text-heading-lg` |
+| display | — | — | 48px | 1.2 | -0.24px | `--text-display` |
+| hero | — | — | 100px | 1 | -0.5px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dopper's visual language reads as a sunlit eco-counter: a warm cream canvas (#f6ecc8 hero, #fcfaf2 page body) carries generous whitespace and a single saturated blue (#0067e5) that snaps every interactive element into focus. The brand voice is confident but friendly — oversized display headlines in a custom 'Dopper' face, rounded 20px corners on every card and button, and solution blocks painted in candy-bright full fills (teal, yellow, sky, navy) that turn the product grid into a poster. Typography is dual-personality: a quirky custom display face for hero punch and a clean grotesque (Gilroy) for everything structural. The system avoids heavy shadows and decoration, instead using color blocks, generous 20px gaps, and large product imagery to create rhythm.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ Dopper's visual language reads as a sunlit eco-counter: a warm cream canvas (#f6
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.3 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.5 | — | `--text-body` |
-| subheading | 24px | 1.3 | — | `--text-subheading` |
-| heading-sm | 27px | 1.2 | — | `--text-heading-sm` |
-| heading | 43px | 1.2 | — | `--text-heading` |
-| heading-lg | 48px | 1.1 | — | `--text-heading-lg` |
-| display | 72px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.3 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | — | `--text-body` |
+| subheading | — | — | 24px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 27px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 43px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | — | `--text-heading-lg` |
+| display | — | — | 72px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

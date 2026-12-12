@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 WHOOP operates on a high-contrast split-canvas system: full-bleed black theatrical heroes alternate with clinical white content sections, creating a rhythm that mimics the alternation between effort and recovery. Typography is the dominant voice — oversized Proxima Nova display type at 120px with aggressive negative tracking carries the brand, while body copy stays compact and neutral. A single vivid violet (#4a53ff) acts as the lone chromatic accent against an otherwise achromatic palette, appearing only on primary actions and the announcement bar. Components are large, confident, and rounded: 24px-radius cards, fully pill-shaped buttons, and photographic overlays with heavy text treatment replace the typical SaaS card grid. The result feels less like a product page and more like a premium performance lab at night — scientific, dramatic, and focused on data over decoration.
 
 ## Tokens — Colors
@@ -30,16 +32,16 @@ WHOOP operates on a high-contrast split-canvas system: full-bleed black theatric
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.59 | — | `--text-caption` |
-| body-sm | 16px | 1.33 | -0.48px | `--text-body-sm` |
-| body-lg | 20px | 1.29 | -0.6px | `--text-body-lg` |
-| subheading | 24px | 1.13 | -0.72px | `--text-subheading` |
-| heading-sm | 32px | 1.09 | -0.96px | `--text-heading-sm` |
-| heading | 35px | 1 | -1.05px | `--text-heading` |
-| heading-lg | 50px | 0.8 | -2px | `--text-heading-lg` |
-| display | 120px | 0.71 | -4.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.59 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.33 | -0.48px | `--text-body-sm` |
+| body-lg | — | — | 20px | 1.29 | -0.6px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.13 | -0.72px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.09 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 35px | 1 | -1.05px | `--text-heading` |
+| heading-lg | — | — | 50px | 0.8 | -2px | `--text-heading-lg` |
+| display | — | — | 120px | 0.71 | -4.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -241,6 +243,7 @@ WHOOP avoids drop shadows almost entirely. The single detected shadow (rgba(199,
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.59;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.33;
   --tracking-body-sm: -0.48px;
@@ -342,6 +345,7 @@ WHOOP avoids drop shadows almost entirely. The single detected shadow (rgba(199,
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.59;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.33;
   --tracking-body-sm: -0.48px;

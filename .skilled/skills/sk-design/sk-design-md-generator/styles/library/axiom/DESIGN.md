@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Axiom is a terminal-grade dark interface where every glyph is monospaced, every surface is near-black, and one warm orange does all the chromatic work. The design language borrows from code editors and CLI tools — no gradients, almost no shadows, no rounded softness — instead layering information through subtle shifts in dark neutrals (from #000000 canvas to #191919 cards to #202020 borders) so the UI reads like a well-formatted log file. BerkeleyMono carries the entire voice, from hero headlines to nav labels, giving the product an engineering-native feel that signals audience before it signals brand. Orange appears as a precise tool: the primary CTA fill, the log-bar visualization, and a 2px left border that marks editorial case-study cards — never decorative, always functional.
 
 ## Tokens — Colors
@@ -41,14 +43,14 @@ Axiom is a terminal-grade dark interface where every glyph is monospaced, every 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body | 14px | 1.71 | — | `--text-body` |
-| heading-sm | 18px | 1.56 | — | `--text-heading-sm` |
-| heading | 20px | 1.4 | — | `--text-heading` |
-| heading-lg | 24px | 1.33 | — | `--text-heading-lg` |
-| display | 32px | 1.25 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.71 | 0px | `--text-body` |
+| heading-sm | — | — | 18px | 1.56 | 0px | `--text-heading-sm` |
+| heading | — | — | 20px | 1.4 | 0px | `--text-heading` |
+| heading-lg | — | — | 24px | 1.33 | 0px | `--text-heading-lg` |
+| display | — | — | 32px | 1.25 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -246,16 +248,22 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.71;
+  --tracking-body: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.56;
+  --tracking-heading-sm: 0px;
   --text-heading: 20px;
   --leading-heading: 1.4;
+  --tracking-heading: 0px;
   --text-heading-lg: 24px;
   --leading-heading-lg: 1.33;
+  --tracking-heading-lg: 0px;
   --text-display: 32px;
   --leading-display: 1.25;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -326,16 +334,22 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.71;
+  --tracking-body: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.56;
+  --tracking-heading-sm: 0px;
   --text-heading: 20px;
   --leading-heading: 1.4;
+  --tracking-heading: 0px;
   --text-heading-lg: 24px;
   --leading-heading-lg: 1.33;
+  --tracking-heading-lg: 0px;
   --text-display: 32px;
   --leading-display: 1.25;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

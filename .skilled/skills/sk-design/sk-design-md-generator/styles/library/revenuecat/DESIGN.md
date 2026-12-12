@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 RevenueCat speaks in a calm, developer-trusted visual register: cloud-white canvases, deep-navy ink, and a single periwinkle accent that carries every interactive moment. The headline voice is generous and oversized (up to 80px) but whispers through ultra-light weights and tight negative tracking, letting the typographic mass do the work that color and decoration normally would. Surfaces are flat and airy — soft cards on a near-white field with violet-tinted ambient shadows — and the whole system leans on shape (16px corners, 9999px pill buttons) rather than chrome to define hierarchy. Warm coral red and mint green appear as quiet decorative punctuation for category icons and chart highlights, never competing with the periwinkle for interactive priority.
 
 ## Tokens — Colors
@@ -47,17 +49,17 @@ RevenueCat speaks in a calm, developer-trusted visual register: cloud-white canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 18 | — | `--text-caption` |
-| body | 16px | 24 | — | `--text-body` |
-| body-lg | 18px | 27 | — | `--text-body-lg` |
-| subheading | 20px | 28 | — | `--text-subheading` |
-| heading-sm | 24px | 30 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 40 | -0.64px | `--text-heading` |
-| heading-lg | 48px | 54 | -1.44px | `--text-heading-lg` |
-| display | 64px | 64 | -2.56px | `--text-display` |
-| display-xl | 80px | 80 | -5.6px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 18 | 0px | `--text-caption` |
+| body | — | — | 16px | 24 | 0px | `--text-body` |
+| body-lg | — | — | 18px | 27 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 28 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 30 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 40 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 48px | 54 | -1.44px | `--text-heading-lg` |
+| display | — | — | 64px | 64 | -2.56px | `--text-display` |
+| display-xl | — | — | 80px | 80 | -5.6px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -276,12 +278,16 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 18;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 24;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 27;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 28;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 30;
   --tracking-heading-sm: -0.48px;
@@ -387,12 +393,16 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 13px;
   --leading-caption: 18;
+  --tracking-caption: 0px;
   --text-body: 16px;
   --leading-body: 24;
+  --tracking-body: 0px;
   --text-body-lg: 18px;
   --leading-body-lg: 27;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 28;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 30;
   --tracking-heading-sm: -0.48px;

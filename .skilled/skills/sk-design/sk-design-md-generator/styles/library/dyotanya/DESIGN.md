@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dyotanya is an editorial sketchbook brought to life: a warm off-white paper canvas scattered with hand-drawn thin black lines, oversized serif headlines that mix roman and italic for emotional rhythm, and dusty blue accents that feel like risograph ink. The interface avoids conventional elevation in favor of offset hard-shadow borders (5px down-and-left solid #333333) that make every card and button feel pasted onto the page like a collage element. Typography does the heavy lifting — Simeiz serif at 80px whispers and shouts in the same paragraph, while Manrope handles everything functional at a much smaller scale. The single coral-orange link color and dusty-blue borders provide the only chromatic punctuation in an otherwise achromatic world.
 
 ## Tokens — Colors
@@ -50,16 +52,16 @@ Dyotanya is an editorial sketchbook brought to life: a warm off-white paper canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body-sm | 14px | 1.2 | — | `--text-body-sm` |
-| body | 16px | 1.56 | — | `--text-body` |
-| body-lg | 18px | 1.55 | — | `--text-body-lg` |
-| subheading | 24px | 1.35 | — | `--text-subheading` |
-| heading-sm | 30px | 1.33 | — | `--text-heading-sm` |
-| heading | 48px | 1 | — | `--text-heading` |
-| display | 80px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.2 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.56 | — | `--text-body` |
+| body-lg | — | — | 18px | 1.55 | — | `--text-body-lg` |
+| subheading | — | — | 24px | 1.35 | — | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 48px | 1 | — | `--text-heading` |
+| display | — | — | 80px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -268,6 +270,7 @@ Headlines in Simeiz are not simply large text — they are conversations. The sy
   --leading-heading: 1;
   --text-display: 80px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-light: 300;
@@ -358,6 +361,7 @@ Headlines in Simeiz are not simply large text — they are conversations. The sy
   --leading-heading: 1;
   --text-display: 80px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-5: 5px;

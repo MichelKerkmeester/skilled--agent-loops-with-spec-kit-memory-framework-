@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Reworkd presents a quiet, AI-tool aesthetic built on a soft lavender-to-white canvas with a single vivid blue accent that powers CTAs, gradient text fills, and the product's blue-violet glow. The defining typographic move is pairing a custom high-contrast display serif (Selecta) at near-black against Suisse Intl for the entire UI chrome — the serif headline is the only decorative gesture on an otherwise utilitarian surface, creating a calm-product contrast. Layout is compact, centered, max-width contained, with thin 6px-radius cards floating on layered soft shadows and hairline 1px borders. Color discipline is strict: 95% achromatic plus one electric blue family, with green reserved for status badges and gradients used sparingly for atmosphere (hero glow) and emphasis (gradient headline text).
 
 ## Tokens — Colors
@@ -59,14 +61,14 @@ Reworkd presents a quiet, AI-tool aesthetic built on a soft lavender-to-white ca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.4px | `--text-caption` |
-| body | 14px | 1.43 | 0.14px | `--text-body` |
-| heading-sm | 18px | 1.33 | 0.36px | `--text-heading-sm` |
-| heading | 40px | 1.1 | -0.6px | `--text-heading` |
-| heading-lg | 56px | 1 | -1.12px | `--text-heading-lg` |
-| display | 80px | 0.95 | -2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.4px | `--text-caption` |
+| body | — | — | 14px | 1.43 | 0.14px | `--text-body` |
+| heading-sm | — | — | 18px | 1.33 | 0.36px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.1 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 56px | 1 | -1.12px | `--text-heading-lg` |
+| display | — | — | 80px | 0.95 | -2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

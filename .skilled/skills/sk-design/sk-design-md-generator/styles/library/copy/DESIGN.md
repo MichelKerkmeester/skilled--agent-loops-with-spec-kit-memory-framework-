@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Copy.ai operates as a sunlit enterprise platform: white canvas, crisp black text, and a single vivid violet that acts as electric punctuation across an otherwise quiet monochrome interface. The design language is assertive but restrained — heavy display weights in a custom grotesque deliver headlines with presence, while a universal 4px radius keeps every surface sharp and architectural rather than soft. Depth comes from a violet gradient hero band and inset hairline shadows on buttons, not from drop shadows or skeuomorphism. Components are flat, dense with information, and grid-aligned, with cards sitting on white rather than tinted surfaces to maintain contrast discipline.
 
 ## Tokens — Colors
@@ -61,17 +63,17 @@ Copy.ai operates as a sunlit enterprise platform: white canvas, crisp black text
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.57 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.08px | `--text-body` |
-| subheading | 24px | 1.31 | 0.12px | `--text-subheading` |
-| heading-sm | 28px | 1.31 | -0.56px | `--text-heading-sm` |
-| heading | 32px | 1.4 | -0.64px | `--text-heading` |
-| heading-lg | 48px | 1.18 | -0.96px | `--text-heading-lg` |
-| display | 56px | 1 | -1.12px | `--text-display` |
-| display-lg | 88px | 1 | -1.76px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.08px | `--text-body` |
+| subheading | — | — | 24px | 1.31 | 0.12px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.31 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.4 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.18 | -0.96px | `--text-heading-lg` |
+| display | — | — | 56px | 1 | -1.12px | `--text-display` |
+| display-lg | — | — | 88px | 1 | -1.76px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

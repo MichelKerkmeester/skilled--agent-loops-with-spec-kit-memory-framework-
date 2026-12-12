@@ -114,7 +114,8 @@
         "fontFamily": "haffer",
         "fontSize": "6px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 6px"
@@ -124,7 +125,8 @@
         "fontFamily": "haffer",
         "fontSize": "7px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 7px"
@@ -134,7 +136,8 @@
         "fontFamily": "haffer",
         "fontSize": "7px",
         "fontWeight": 700,
-        "lineHeight": 3.43
+        "lineHeight": 3.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 7px"
@@ -144,7 +147,8 @@
         "fontFamily": "haffer",
         "fontSize": "8px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 8px"
@@ -154,7 +158,8 @@
         "fontFamily": "haffer",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 8px"
@@ -164,7 +169,8 @@
         "fontFamily": "ui-monospace",
         "fontSize": "8px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 8px"
@@ -174,7 +180,8 @@
         "fontFamily": "haffer",
         "fontSize": "9px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 9px"
@@ -184,7 +191,8 @@
         "fontFamily": "haffer",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-8 at 10px"
@@ -194,7 +202,8 @@
         "fontFamily": "haffer",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-9 at 10px"
@@ -204,7 +213,8 @@
         "fontFamily": "haffer",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-10 at 10px"
@@ -214,7 +224,8 @@
         "fontFamily": "haffer",
         "fontSize": "10px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-11 at 10px"
@@ -224,7 +235,8 @@
         "fontFamily": "haffer",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-12 at 10px"
@@ -234,7 +246,8 @@
         "fontFamily": "haffer",
         "fontSize": "11px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-13 at 11px"
@@ -244,7 +257,8 @@
         "fontFamily": "haffer",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-14 at 12px"
@@ -254,7 +268,8 @@
         "fontFamily": "haffer",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-15 at 12px"
@@ -264,7 +279,8 @@
         "fontFamily": "haffer",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-16 at 12px"
@@ -274,7 +290,8 @@
         "fontFamily": "haffer",
         "fontSize": "12px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-17 at 12px"
@@ -284,7 +301,8 @@
         "fontFamily": "haffer",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-18 at 12px"
@@ -294,7 +312,8 @@
         "fontFamily": "haffer",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-19 at 12px"
@@ -304,7 +323,8 @@
         "fontFamily": "haffer",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-20 at 12px"
@@ -314,7 +334,8 @@
         "fontFamily": "haffer",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -324,7 +345,8 @@
         "fontFamily": "haffer",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -334,7 +356,8 @@
         "fontFamily": "haffer",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -344,7 +367,8 @@
         "fontFamily": "haffer",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -354,7 +378,8 @@
         "fontFamily": "haffer",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.63
+        "lineHeight": 1.63,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -364,7 +389,8 @@
         "fontFamily": "haffer",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -374,7 +400,8 @@
         "fontFamily": "ui-monospace",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -384,7 +411,8 @@
         "fontFamily": "ui-monospace",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -394,7 +422,8 @@
         "fontFamily": "perfectlyNineties",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -404,7 +433,8 @@
         "fontFamily": "haffer",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-10 at 14px"
@@ -414,7 +444,8 @@
         "fontFamily": "haffer",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -424,7 +455,8 @@
         "fontFamily": "haffer",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -434,7 +466,8 @@
         "fontFamily": "haffer",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -444,7 +477,8 @@
         "fontFamily": "ui-monospace",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -454,7 +488,8 @@
         "fontFamily": "haffer",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -464,7 +499,8 @@
         "fontFamily": "haffer",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -474,7 +510,8 @@
         "fontFamily": "haffer",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -484,7 +521,8 @@
         "fontFamily": "haffer",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -494,7 +532,8 @@
         "fontFamily": "haffer",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -504,7 +543,8 @@
         "fontFamily": "haffer",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -514,7 +554,8 @@
         "fontFamily": "haffer",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -524,7 +565,8 @@
         "fontFamily": "perfectlyNineties",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -534,7 +576,8 @@
         "fontFamily": "perfectlyNineties",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -544,7 +587,8 @@
         "fontFamily": "perfectlyNineties",
         "fontSize": "36px",
         "fontWeight": 800,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -554,7 +598,8 @@
         "fontFamily": "perfectlyNineties",
         "fontSize": "48px",
         "fontWeight": 800,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -564,7 +609,8 @@
         "fontFamily": "perfectlyNineties",
         "fontSize": "72px",
         "fontWeight": 900,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"
@@ -574,7 +620,8 @@
         "fontFamily": "haffer",
         "fontSize": "96px",
         "fontWeight": 900,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 96px"

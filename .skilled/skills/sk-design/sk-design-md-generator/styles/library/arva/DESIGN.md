@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Arva uses a pastoral editorial language: warm cream canvas replaces pure white, deep forest green anchors the brand, and quilted pastel surfaces (sky blue, peach, sage, bone) tile across content sections like fields seen from altitude. Typography pairs a refined editorial serif (Reckless) with a neutral sans (Inter), giving the site a printed-magazine feel over a typical SaaS chrome. Buttons are dramatically pill-shaped (100–110px radius), photography dominates above the fold at full-bleed, and the only saturated color besides the brand green appears as a vivid lime marquee strip — a single high-energy accent against an otherwise quiet, earth-toned system.
 
 ## Tokens — Colors
@@ -68,16 +70,16 @@ Arva uses a pastoral editorial language: warm cream canvas replaces pure white, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.025px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.025px | `--text-body-sm` |
-| body | 16px | 1.52 | -0.022px | `--text-body` |
-| subheading | 24px | 1.24 | -0.012px | `--text-subheading` |
-| heading-sm | 37px | 1.22 | -0.012px | `--text-heading-sm` |
-| heading | 45px | 1.06 | -0.012px | `--text-heading` |
-| heading-lg | 57px | 1.06 | -0.022px | `--text-heading-lg` |
-| display | 80px | 1 | -2.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.025px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.025px | `--text-body-sm` |
+| body | — | — | 16px | 1.52 | -0.022px | `--text-body` |
+| subheading | — | — | 24px | 1.24 | -0.012px | `--text-subheading` |
+| heading-sm | — | — | 37px | 1.22 | -0.012px | `--text-heading-sm` |
+| heading | — | — | 45px | 1.06 | -0.012px | `--text-heading` |
+| heading-lg | — | — | 57px | 1.06 | -0.022px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -2.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

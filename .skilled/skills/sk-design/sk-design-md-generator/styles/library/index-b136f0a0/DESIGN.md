@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Index operates as a twilight alpine command center: a near-black canvas tinted with deep indigo and violet, overlaid with high-density product UI and crowned by a single dramatic peak-against-dusk landscape. The system stays nocturnal — backgrounds are violet-shifted blacks (#0c0a2b, #13151f), borders are muted violet hairlines (#292a4d), and text is bone-white (#ffffff) with a graphite secondary (#9b9ba4). The lone warm signal is a coral-to-red gradient (#ff8a76 → #ff3a63) reserved exclusively for the primary CTA — it reads as sunrise breaking the ridge, demanding attention against the cold palette. Inside product surfaces, color is functional punctuation: small saturated dots (electric blue #0067ff, violet #665eff, vivid red #ff3a63, chartreuse #ffff00) mark status, priority, and category. Cards float on the dark canvas with 1px violet borders, no shadows — the surface system relies on luminance steps and border weight, not elevation. Typography is compact, geometric, and slightly tracked-out at small sizes, with a custom 'Index' display face (sizes up to 72px) and Inter for the dense table/UI layer.
 
 ## Tokens — Colors
@@ -54,15 +56,15 @@ Index operates as a twilight alpine command center: a near-black canvas tinted w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | 0.165px | `--text-caption` |
-| body | 15px | 1.6 | 0.225px | `--text-body` |
-| subheading | 18px | 1.5 | 0.234px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | 0.216px | `--text-heading-sm` |
-| heading | 32px | 1.2 | 0.192px | `--text-heading` |
-| heading-lg | 42px | 1.2 | 0.21px | `--text-heading-lg` |
-| display | 72px | 1.2 | 0.216px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 0.165px | `--text-caption` |
+| body | — | — | 15px | 1.6 | 0.225px | `--text-body` |
+| subheading | — | — | 18px | 1.5 | 0.234px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | 0.216px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | 0.192px | `--text-heading` |
+| heading-lg | — | — | 42px | 1.2 | 0.21px | `--text-heading-lg` |
+| display | — | — | 72px | 1.2 | 0.216px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

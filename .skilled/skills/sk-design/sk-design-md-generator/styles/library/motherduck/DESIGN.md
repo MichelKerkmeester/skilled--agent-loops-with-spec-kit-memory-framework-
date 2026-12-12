@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 MotherDuck operates in a neo-brutalist technical-playful register: a warm cream canvas hosts monospace-first typography (Aeonik Mono) that treats every UI surface as if it were a terminal readout, and then subverts that seriousness with hand-drawn duck mascots, clouds, and crayon-bright accents. The interaction language is flat and offset — hard 2px corners, zero-blur drop shadows pushed -6px right and +6px down in #383838, and chromatic button borders that cycle through a full rainbow palette like colored pencils in a cup. Color is sparse and intentional: a sky-blue (#6fc2ff) carries all primary action weight, while saturated yellow and orange belong to illustration and marquee rhythm. The effect is a developer tool that refuses to dress like one — data infrastructure rendered as a children's notebook sketch.
 
 ## Tokens — Colors
@@ -52,16 +54,16 @@ MotherDuck operates in a neo-brutalist technical-playful register: a warm cream 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.4 | 0.22px | `--text-caption` |
-| body | 14px | 1.6 | 0.28px | `--text-body` |
-| body-lg | 16px | 1.6 | 0.32px | `--text-body-lg` |
-| subheading | 18px | 1.4 | 0.36px | `--text-subheading` |
-| heading-sm | 24px | 1.3 | 0.48px | `--text-heading-sm` |
-| heading | 32px | 1.2 | 0.64px | `--text-heading` |
-| heading-lg | 40px | 1.2 | 0.8px | `--text-heading-lg` |
-| display | 56px | 1 | 1.12px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.4 | 0.22px | `--text-caption` |
+| body | — | — | 14px | 1.6 | 0.28px | `--text-body` |
+| body-lg | — | — | 16px | 1.6 | 0.32px | `--text-body-lg` |
+| subheading | — | — | 18px | 1.4 | 0.36px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | 0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | 0.64px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | 0.8px | `--text-heading-lg` |
+| display | — | — | 56px | 1 | 1.12px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

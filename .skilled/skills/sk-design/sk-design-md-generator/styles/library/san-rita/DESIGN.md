@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 San Rita reads like a field journal for an outdoor boot brand: expansive landscape photography, a single pale mint accent that pops like highlighter on topo paper, and a custom condensed display face that turns section openers into landscape-blocking statements. The visual rhythm alternates between bright, full-bleed imagery and near-black (#161b13) dark bands where tilted Polaroid-style photos scatter across the canvas like a fly-fishing logbook. Typography is utilitarian and small for everything except the display moments — mono caps handle UI chrome while a single massive 300px+ display line carries each section's identity. Components stay flat and unembellished: thin outlined buttons, no shadows, no rounded corners to soften the edges. The whole system feels like topographic map meets adventure zine — confident, outdoorsy, and deliberately raw rather than polished SaaS.
 
 ## Tokens — Colors
@@ -44,13 +46,13 @@ San Rita reads like a field journal for an outdoor boot brand: expansive landsca
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | -0.01px | `--text-caption` |
-| body | 16px | 1.2 | -0.01px | `--text-body` |
-| subheading | 40px | 0.9 | — | `--text-subheading` |
-| heading | 48px | 0.9 | — | `--text-heading` |
-| display | 366px | 0.9 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | -0.01px | `--text-caption` |
+| body | — | — | 16px | 1.2 | -0.01px | `--text-body` |
+| subheading | — | — | 40px | 0.9 | — | `--text-subheading` |
+| heading | — | — | 48px | 0.9 | — | `--text-heading` |
+| display | — | — | 366px | 0.9 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

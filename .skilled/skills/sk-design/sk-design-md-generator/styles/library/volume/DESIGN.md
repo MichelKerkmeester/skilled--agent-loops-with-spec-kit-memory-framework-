@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Volume reads as an editorial gallery for design publications: full-bleed photographic campaigns with whisper-light Messina Sans headlines floating over image backgrounds. The chrome itself is nearly invisible — paper-white canvas, charcoal type, hairline borders, and a small set of pill-shaped status tags that carry the only chromatic punctuation. The extreme light weights (300/350) and tight negative tracking create a refined, magazine-page atmosphere where negative space and imagery do the heavy lifting. Every surface favors restraint and breathing room, letting the projects — not the interface — command attention.
 
 ## Tokens — Colors
@@ -31,14 +33,14 @@ Volume reads as an editorial gallery for design publications: full-bleed photogr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.4 | 0.98px | `--text-caption` |
-| body | 18px | 1.4 | -0.36px | `--text-body` |
-| subheading | 20px | 1.4 | -0.4px | `--text-subheading` |
-| heading-sm | 32px | 1.18 | -0.64px | `--text-heading-sm` |
-| heading | 50px | 1.18 | -1px | `--text-heading` |
-| display | 80px | 1 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.4 | 0.98px | `--text-caption` |
+| body | — | — | 18px | 1.4 | -0.36px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.18 | -0.64px | `--text-heading-sm` |
+| heading | — | — | 50px | 1.18 | -1px | `--text-heading` |
+| display | — | — | 80px | 1 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 DNA Capital is a midnight observatory for healthcare capital: a near-black canvas hosts a serif display voice that whispers at weight 300, a geometric sans for everything utilitarian, and a single electric blue that draws arcs and traces particle constellations. The page is overwhelmingly achromatic — white type and hairline borders float on #070708 — with blue appearing as small functional punctuation, never as decoration. Vertical rhythm is generous (59px section gaps, 23–32px element breathing room), and the layout pairs a left-aligned editorial column with a persistent right-side particle field that bleeds between sections. The signature typographic tension: a high-contrast serif (Darius) at 45–72px against a narrow geometric sans (Graphik) at 13–18px creates a Vogue-meets-quantum-lab feel that most financial sites cannot reach.
 
 ## Tokens — Colors
@@ -42,13 +44,13 @@ DNA Capital is a midnight observatory for healthcare capital: a near-black canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 4px | `--text-caption` |
-| subheading | 18px | 1.4 | -0.36px | `--text-subheading` |
-| heading | 45px | 1.13 | — | `--text-heading` |
-| heading-lg | 52px | 1.13 | — | `--text-heading-lg` |
-| display | 72px | 1.13 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 4px | `--text-caption` |
+| subheading | — | — | 18px | 1.4 | -0.36px | `--text-subheading` |
+| heading | — | — | 45px | 1.13 | 0px | `--text-heading` |
+| heading-lg | — | — | 52px | 1.13 | 0px | `--text-heading-lg` |
+| display | — | — | 72px | 1.13 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -239,10 +241,13 @@ Full-bleed dark sections with no max-width container — content sits on the can
   --tracking-subheading: -0.36px;
   --text-heading: 45px;
   --leading-heading: 1.13;
+  --tracking-heading: 0px;
   --text-heading-lg: 52px;
   --leading-heading-lg: 1.13;
+  --tracking-heading-lg: 0px;
   --text-display: 72px;
   --leading-display: 1.13;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-extralight: 200;
@@ -313,10 +318,13 @@ Full-bleed dark sections with no max-width container — content sits on the can
   --tracking-subheading: -0.36px;
   --text-heading: 45px;
   --leading-heading: 1.13;
+  --tracking-heading: 0px;
   --text-heading-lg: 52px;
   --leading-heading-lg: 1.13;
+  --tracking-heading-lg: 0px;
   --text-display: 72px;
   --leading-display: 1.13;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

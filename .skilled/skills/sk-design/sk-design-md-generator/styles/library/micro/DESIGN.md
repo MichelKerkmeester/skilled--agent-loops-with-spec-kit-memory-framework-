@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Micro is a sunrise productivity workspace: a chromatic blue-to-teal gradient sky opens the page, then drops into a quiet, neutral canvas of warm off-white with a near-black ink text color. The signature typographic move pairs a chunky editorial display face (perfectlyNineties) for oversized headlines with a neutral workhorse (haffer) for the dense product UI — giving marketing pages a magazine-cover gravity and product screens a calm, readable density. Color is used as functional punctuation: one azure blue (#518bdb) for actions, plus a pastel accent system (mint, peach, lavender, teal-mist) for soft surface washes and a small multicolor icon palette (teal, pink, red, orange, green) that signals connectivity and categories. Components are flat-first, bordered and gently shadowed rather than heavily elevated; radii cluster at 8px and 14px, with 18px for the larger product cards. The overall feel is a software product that has been allowed to breathe — open, friendly, slightly nostalgic in its display type, but precise in its data-rich product surfaces.
 
 ## Tokens — Colors
@@ -55,18 +57,18 @@ Micro is a sunrise productivity workspace: a chromatic blue-to-teal gradient sky
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 10px | 1.4 | 1px | `--text-eyebrow` |
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.4 | -0.6px | `--text-heading-sm` |
-| heading | 30px | 1.25 | 0.6px | `--text-heading` |
-| heading-lg | 48px | 1.2 | 0.96px | `--text-heading-lg` |
-| display | 72px | 1 | 1.44px | `--text-display` |
-| hero-mark | 96px | 1 | -2.4px | `--text-hero-mark` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 10px | 1.4 | 1px | `--text-eyebrow` |
+| caption | — | — | 12px | 1.4 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.25 | 0.6px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | 0.96px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | 1.44px | `--text-display` |
+| hero-mark | — | — | 96px | 1 | -2.4px | `--text-hero-mark` |
 
 ## Tokens — Spacing & Shapes
 

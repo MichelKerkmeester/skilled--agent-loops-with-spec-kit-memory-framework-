@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 New Genre operates in a cinematic dawn-to-dusk register: near-white surfaces, a near-black text color, and one monumental gradient that arcs from charred brown through steel blue to warm cream — that gradient IS the brand. Typography is a two-voice conversation between a condensed display serif (Serrif Condensed) that fills the top of every page with editorial gravity, and a low-weight geometric sans (Saans Variable) that handles everything else with quiet precision. The system is deliberately monochromatic at the interface level — no accent buttons, no chromatic badges — letting photographic work, gradient washes, and typographic contrast carry all the emotion. Components are architectural: pill-shaped controls at 50-90px radius, 16px-radius cards, hairline dividers, and barely-there elevation. Space is compact and functional, never decorative.
 
 ## Tokens — Colors
@@ -64,16 +66,16 @@ New Genre operates in a cinematic dawn-to-dusk register: near-white surfaces, a 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.4 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.3 | -0.16px | `--text-body` |
-| subheading | 20px | 1.2 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.15 | -0.24px | `--text-heading-sm` |
-| heading | 32px | 1.1 | -0.32px | `--text-heading` |
-| display | 64px | 1.05 | -1.28px | `--text-display` |
-| display-lg | 72px | 1.05 | -1.44px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.3 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.15 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -0.32px | `--text-heading` |
+| display | — | — | 64px | 1.05 | -1.28px | `--text-display` |
+| display-lg | — | — | 72px | 1.05 | -1.44px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Playdate reads like a sunlit toy-store catalog: saturated yellow bands alternate with cool gray and white sections, each one a stage for the bright handheld itself. A single violet accent does all the talking — buttons, links, the nav buy-pill — while the rest of the UI stays quiet on warm charcoal text and bone-white cards. Roobert carries the tone: an oversized lowercase wordmark in sunflower yellow is the brand's signature, body copy sits at a confident 22px in a humanist geometric, and line-height is generous enough to feel handmade. Components are intentionally weightless: 2.85px corners on game cards, no decorative borders, and CTAs that float as purple pills with soft drop-shadows. The rhythm is full-bleed sections stacked vertically, each one swapping palette so the page reads like a printed product brochure rather than a typical SaaS landing.
 
 ## Tokens — Colors
@@ -30,17 +32,17 @@ Playdate reads like a sunlit toy-store catalog: saturated yellow bands alternate
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 19px | 25 | -0.13px | `--text-caption` |
-| body-sm | 21px | 27 | -0.15px | `--text-body-sm` |
-| subheading | 24px | 29 | -0.17px | `--text-subheading` |
-| heading-sm | 29px | 35 | -0.2px | `--text-heading-sm` |
-| heading | 34px | 41 | -0.24px | `--text-heading` |
-| heading-lg | 40px | 44 | -0.28px | `--text-heading-lg` |
-| display | 51px | 56 | -0.36px | `--text-display` |
-| display-lg | 57px | 63 | -0.4px | `--text-display-lg` |
-| hero | 68px | 68 | -0.48px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 19px | 25 | -0.13px | `--text-caption` |
+| body-sm | — | — | 21px | 27 | -0.15px | `--text-body-sm` |
+| subheading | — | — | 24px | 29 | -0.17px | `--text-subheading` |
+| heading-sm | — | — | 29px | 35 | -0.2px | `--text-heading-sm` |
+| heading | — | — | 34px | 41 | -0.24px | `--text-heading` |
+| heading-lg | — | — | 40px | 44 | -0.28px | `--text-heading-lg` |
+| display | — | — | 51px | 56 | -0.36px | `--text-display` |
+| display-lg | — | — | 57px | 63 | -0.4px | `--text-display-lg` |
+| hero | — | — | 68px | 68 | -0.48px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 

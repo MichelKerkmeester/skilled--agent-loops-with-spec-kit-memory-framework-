@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Vanta presents a trust-forward enterprise language built on a deep violet palette and an editorial type system. Reckless serif headlines (weight 400, sizes 42–90px) carry warmth and authority, while Inter Variable at 400–700 handles every UI surface, keeping components functional and quiet. The visual identity hinges on a lavender hero wash (#ddd6ff), fully pill-shaped controls (999px radius), and a single deep-violet CTA color (#5e05c4) that never shouts — it punctuates. Cards float on white with 16px radii and hairline #181822 borders rather than shadows, producing a flat, architectural feel closer to a printed compliance report than a typical SaaS dashboard.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ Vanta presents a trust-forward enterprise language built on a deep violet palett
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.02px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.02px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.02px | `--text-body` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.35 | — | `--text-heading-sm` |
-| heading | 32px | 1.3 | — | `--text-heading` |
-| heading-lg | 42px | 1.2 | -0.84px | `--text-heading-lg` |
-| display | 90px | 1.1 | -1.62px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.02px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.02px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.02px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.35 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.3 | — | `--text-heading` |
+| heading-lg | — | — | 42px | 1.2 | -0.84px | `--text-heading-lg` |
+| display | — | — | 90px | 1.1 | -1.62px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

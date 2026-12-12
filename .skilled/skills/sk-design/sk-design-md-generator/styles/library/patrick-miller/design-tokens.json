@@ -64,7 +64,8 @@
         "fontFamily": "MlrStandard",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -74,7 +75,8 @@
         "fontFamily": "MlrStandard",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -84,7 +86,8 @@
         "fontFamily": "MlrStandard",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -94,7 +97,8 @@
         "fontFamily": "MlrStandard",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -104,7 +108,8 @@
         "fontFamily": "-apple-system",
         "fontSize": "32px",
         "fontWeight": 200,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -114,7 +119,8 @@
         "fontFamily": "MlrStandard",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -124,7 +130,8 @@
         "fontFamily": "MlrStandard",
         "fontSize": "331px",
         "fontWeight": 400,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 331px"

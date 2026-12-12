@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Krepling's design system is a near-monochrome canvas where black text and white surfaces carry the interface, and a single vivid violet (Bolt Violet) provides the only chromatic voice for actions, links, and interactive states. The layout breathes: generous whitespace, a comfortable density, and section rhythm built from large typographic jumps (16px → 80px) rather than colored bands. Surfaces are flat — borders and subtle background tints (#f1f1f1) define elevation; shadows are essentially absent. Rounded geometry is consistent (8px for cards/buttons, 14px for larger containers), reinforcing a soft, approachable feel. The system is counterweighted by playful 3D-rendered decorative objects in saturated hues — these are pure atmosphere, never UI tokens.
 
 ## Tokens — Colors
@@ -36,15 +38,15 @@ Krepling's design system is a near-monochrome canvas where black text and white 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.3 | 0.01px | `--text-caption` |
-| body | 18px | 1.3 | 0.01px | `--text-body` |
-| subheading | 24px | 1.2 | 0.01px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | — | `--text-heading-sm` |
-| heading | 48px | 1.2 | -0.01px | `--text-heading` |
-| heading-lg | 64px | 1.1 | -0.01px | `--text-heading-lg` |
-| display | 80px | 1.1 | -0.01px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.3 | 0.01px | `--text-caption` |
+| body | — | — | 18px | 1.3 | 0.01px | `--text-body` |
+| subheading | — | — | 24px | 1.2 | 0.01px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | 0px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.2 | -0.01px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.1 | -0.01px | `--text-heading-lg` |
+| display | — | — | 80px | 1.1 | -0.01px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -246,6 +248,7 @@ Gradients are not used on UI surfaces. They exist only inside the 3D decorative 
   --tracking-subheading: 0.01px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.2;
+  --tracking-heading-sm: 0px;
   --text-heading: 48px;
   --leading-heading: 1.2;
   --tracking-heading: -0.01px;
@@ -326,6 +329,7 @@ Gradients are not used on UI surfaces. They exist only inside the 3D decorative 
   --tracking-subheading: 0.01px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.2;
+  --tracking-heading-sm: 0px;
   --text-heading: 48px;
   --leading-heading: 1.2;
   --tracking-heading: -0.01px;

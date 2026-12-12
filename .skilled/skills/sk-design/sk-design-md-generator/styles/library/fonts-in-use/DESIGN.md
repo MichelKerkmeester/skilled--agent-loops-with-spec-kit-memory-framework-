@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fonts In Use operates as a typographic museum: an editorial archive where the interface is deliberately invisible so the letterforms being catalogued can speak. Every surface is white or near-white, every stroke is black, and the only typographic personality comes from the custom BentonSansRE UI sans and RelayCond display — never from decoration. The 5-column thumbnail grid functions as the page's primary content unit, each card pairing a photographic evidence image with a live sample of the typeface it documents (Baste, Proxima Nova, Zilla Slab…). Density is compact and newspaper-like rather than spacious-SaaS: tight vertical rhythm, 5px gaps, hairline 2px radii on controls, no shadows, no gradients, no accent color. The whole system reads as a printed specimen sheet rendered for the screen — restrained, factual, anti-decoration.
 
 ## Tokens — Colors
@@ -33,12 +35,12 @@ Fonts In Use operates as a typographic museum: an editorial archive where the in
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body-sm | 12px | 1.2 | — | `--text-body-sm` |
-| body | 14px | 1.2 | — | `--text-body` |
-| body-lg | 16px | 1.2 | — | `--text-body-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | — | `--text-caption` |
+| body-sm | — | — | 12px | 1.2 | — | `--text-body-sm` |
+| body | — | — | 14px | 1.2 | — | `--text-body` |
+| body-lg | — | — | 16px | 1.2 | — | `--text-body-lg` |
 
 ## Tokens — Spacing & Shapes
 

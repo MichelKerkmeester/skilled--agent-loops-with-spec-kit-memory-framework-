@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"oversized masthead on chalky color fields — a portfolio that behaves like a printed poster"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/055c3800-9b73-4bc7-943d-45d6763f9058.jpg)
 - **Style UUID:** `bb63a015-b018-4bd9-be66-0973ac6be753`
-- **Captured:** 2026-07-18T09:54:51.851Z
+- **Captured:** 2026-12-12T12:26:29.466Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `patrick-miller-canonical.json`

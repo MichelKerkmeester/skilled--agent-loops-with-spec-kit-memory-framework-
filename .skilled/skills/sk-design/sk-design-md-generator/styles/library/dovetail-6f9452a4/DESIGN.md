@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dovetail's design language is a dark command center: near-black canvas, subtle grid wireframes, and cool gray type that recedes so charts and data can lead. A single vivid cornflower blue (#6798ff) acts as the system's only chromatic accent — it appears on the announcement bar, feature icons, and active highlights, never as decorative noise. Typography is Inter at every layer with progressively tighter tracking as sizes grow (from -0.012em at 14px to -0.036em at 64px), giving headlines a compressed, engineered quality rather than a marketing gloss. Components are weightless: 8px radii, hairline borders at #1e1e1 or #313131, zero shadows, and flat surfaces that stack through tone rather than elevation. The overall rhythm is compact, technical, and instrument-like — a tool room, not a pitch deck.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ Dovetail's design language is a dark command center: near-black canvas, subtle g
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 0.85px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.17px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.19px | `--text-body` |
-| subheading | 20px | 1.4 | -0.42px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.5px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -0.84px | `--text-heading` |
-| heading-lg | 56px | 1.14 | -2.02px | `--text-heading-lg` |
-| display | 64px | 1.13 | -2.3px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0.85px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.17px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.19px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.42px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.5px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -0.84px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.14 | -2.02px | `--text-heading-lg` |
+| display | — | — | 64px | 1.13 | -2.3px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

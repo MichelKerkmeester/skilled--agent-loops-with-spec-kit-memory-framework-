@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Campsite is a sunlit editorial workspace — warm cream canvas, near-black Inter typography, and a single vivid orange that marks brand moments. The interface reads like a thoughtfully arranged bulletin board: compact rows, pill-shaped controls, soft 5%-black shadows, and generous breathing room between sections. Color is rationed — chromatic notes appear only in the logo, the paint-splash decorative motifs, a few tags, and semantic states. The density is compact but the layout feels open because of wide gutters and generous section padding; everything important sits on pure white cards floating just above the cream paper beneath them.
 
 ## Tokens — Colors
@@ -50,14 +52,14 @@ Campsite is a sunlit editorial workspace — warm cream canvas, near-black Inter
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.3px | `--text-caption` |
-| body | 15px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.56 | — | `--text-subheading` |
-| heading-sm | 22px | 1.4 | -0.37px | `--text-heading-sm` |
-| heading | 29px | 1.2 | -0.52px | `--text-heading` |
-| display | 58px | 1 | -1.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.3px | `--text-caption` |
+| body | — | — | 15px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.56 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.4 | -0.37px | `--text-heading-sm` |
+| heading | — | — | 29px | 1.2 | -0.52px | `--text-heading` |
+| display | — | — | 58px | 1 | -1.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

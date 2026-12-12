@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Terminal window at midnight — flat black canvas, monospaced text, and one orange cursor blinking"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/1b5c27c9-e0be-475f-a9be-70850759dd8a.jpg)
 - **Style UUID:** `c809190a-035c-458d-87ed-4758807dd84e`
-- **Captured:** 2026-07-18T09:53:45.682Z
+- **Captured:** 2026-12-12T12:25:29.766Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `axiom-canonical.json`

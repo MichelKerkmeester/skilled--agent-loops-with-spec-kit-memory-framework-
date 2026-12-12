@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Frontify operates as an editorial brand-management workspace: a warm cream canvas (#f0f0eb) holds white card surfaces and dark teal hero moments, with a single vivid orange (#ff3b00) acting as functional punctuation rather than decorative color. Typography carries the identity — a high-contrast serif display face (Cranny) sets an editorial, near-print tone at 40–96px, while a clean grotesque (ABC Diatype) handles all interface text at 14–18px with positive tracking. The system avoids heavy shadows and gradients, relying on warm neutrals, hairline borders, and comfortable 8px-base spacing to create a calm, considered density. Components feel lightweight: 8px card radii, pill buttons at 24–40px, ghost controls, and image-forward compositions where brand assets become the hero content.
 
 ## Tokens — Colors
@@ -57,16 +59,16 @@ Frontify operates as an editorial brand-management workspace: a warm cream canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.3 | 0.14px | `--text-caption` |
-| body | 18px | 1.35 | 0.18px | `--text-body` |
-| subheading | 24px | 1.3 | 0.24px | `--text-subheading` |
-| heading-sm | 32px | 1.2 | 0.32px | `--text-heading-sm` |
-| heading | 40px | 1.1 | 0.4px | `--text-heading` |
-| heading-lg | 61px | 1 | -0.43px | `--text-heading-lg` |
-| display | 80px | 0.95 | -0.56px | `--text-display` |
-| display-xl | 96px | 0.91 | -0.67px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.3 | 0.14px | `--text-caption` |
+| body | — | — | 18px | 1.35 | 0.18px | `--text-body` |
+| subheading | — | — | 24px | 1.3 | 0.24px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.2 | 0.32px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.1 | 0.4px | `--text-heading` |
+| heading-lg | — | — | 61px | 1 | -0.43px | `--text-heading-lg` |
+| display | — | — | 80px | 0.95 | -0.56px | `--text-display` |
+| display-xl | — | — | 96px | 0.91 | -0.67px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

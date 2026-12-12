@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Huly projects a cosmic-workspace atmosphere: near-black canvas with a single violet-to-amber aurora slicing through the hero, then a quieter productivity grid below. The system lives in a narrow chromatic band — one electric iris blue and one ember coral do all the brand work against layered graphite surfaces, so the dark mode never feels neutral. Typography is Inter for everything functional, with a custom display face (Esbuild) reserved for hero moments at 80–84px with aggressive negative tracking. Components lean pill-shaped: 9999px radii on controls, 12px on cards, minimal shadow, and glowing gradient strokes as the primary decoration. The page alternates between full-bleed dark spectacle and calm light sections, so any new screen must decide which mode it's in before picking colors.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Huly projects a cosmic-workspace atmosphere: near-black canvas with a single vio
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.38 | -0.1px | `--text-caption` |
-| body | 14px | 1.5 | -0.14px | `--text-body` |
-| body-lg | 16px | 1.5 | -0.16px | `--text-body-lg` |
-| subheading | 18px | 1.5 | -0.36px | `--text-subheading` |
-| heading-sm | 22px | 1.25 | — | `--text-heading-sm` |
-| heading | 24px | 1.25 | -0.48px | `--text-heading` |
-| display-sm | 32px | 1 | -1.6px | `--text-display-sm` |
-| display | 80px | 0.9 | -4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.38 | -0.1px | `--text-caption` |
+| body | — | — | 14px | 1.5 | -0.14px | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | -0.16px | `--text-body-lg` |
+| subheading | — | — | 18px | 1.5 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.25 | -0.48px | `--text-heading` |
+| display-sm | — | — | 32px | 1 | -1.6px | `--text-display-sm` |
+| display | — | — | 80px | 0.9 | -4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

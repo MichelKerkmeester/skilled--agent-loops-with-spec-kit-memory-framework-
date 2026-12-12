@@ -74,7 +74,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -84,7 +85,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -94,7 +96,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -104,7 +107,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -114,7 +118,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -124,7 +129,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -134,7 +140,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -144,7 +151,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -154,7 +162,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -164,7 +173,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -174,7 +184,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -184,7 +195,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -194,7 +206,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -204,7 +217,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.05em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -214,7 +228,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -224,7 +239,8 @@
         "fontFamily": "Editorial New",
         "fontSize": "30px",
         "fontWeight": 100,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -234,7 +250,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "40px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -244,7 +261,8 @@
         "fontFamily": "Editorial New",
         "fontSize": "40px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 40px"
@@ -254,7 +272,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.05em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 40px"
@@ -264,7 +283,8 @@
         "fontFamily": "Editorial New",
         "fontSize": "40px",
         "fontWeight": 300,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 40px"
@@ -274,7 +294,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "48px",
         "fontWeight": 200,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -284,7 +305,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "80px",
         "fontWeight": 300,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 80px"
@@ -294,7 +316,8 @@
         "fontFamily": "Editorial New",
         "fontSize": "80px",
         "fontWeight": 300,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 80px"
@@ -304,7 +327,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "80px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 80px"
@@ -314,7 +338,8 @@
         "fontFamily": "Editorial New",
         "fontSize": "80px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 80px"
@@ -324,7 +349,8 @@
         "fontFamily": "AkkuratLL",
         "fontSize": "96px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 96px"
@@ -334,7 +360,8 @@
         "fontFamily": "Editorial New",
         "fontSize": "96px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 96px"

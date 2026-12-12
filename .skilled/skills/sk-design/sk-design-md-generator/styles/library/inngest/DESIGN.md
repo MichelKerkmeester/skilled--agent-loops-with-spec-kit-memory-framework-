@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Inngest operates in a dim, warm-toned command-center idiom: near-black canvas with a faint umber undertone, hairline borders instead of shadows, and geometry scattered like circuit-board fragments across negative space. Type does the heavy lifting — a humanist sans (CircularXX) at 300/400 weight keeps the UI conversational while a display cut (Whyte) at 300 weight with extreme negative tracking whispers rather than shouts headlines. A single muted gold (#cab16a) is the only chromatic accent reserved for primary actions; green, red, and gold appear as decorative punctuation in floating geometric shapes, never on functional UI. Surfaces stack through four warm-tinted grays (#0c0a09 → #1c1917 → #292524 → #44403c) so cards and elevated panels read as luminance shifts, not color shifts.
 
 ## Tokens — Colors
@@ -60,16 +62,16 @@ Inngest operates in a dim, warm-toned command-center idiom: near-black canvas wi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.019px | `--text-caption` |
-| body-sm | 14px | 1.56 | -0.019px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.019px | `--text-body` |
-| subheading | 20px | 1.4 | -0.025px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.025px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.056px | `--text-heading` |
-| heading-lg | 48px | 1.11 | -0.056px | `--text-heading-lg` |
-| display | 72px | 1 | -0.056px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.019px | `--text-caption` |
+| body-sm | — | — | 14px | 1.56 | -0.019px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.019px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.025px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.025px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.056px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.11 | -0.056px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -0.056px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

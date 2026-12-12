@@ -94,7 +94,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "13px",
         "fontWeight": 700,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -104,7 +105,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -114,7 +116,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -124,7 +127,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -134,7 +138,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -144,7 +149,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -154,7 +160,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -164,7 +171,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -174,7 +182,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -184,7 +193,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -194,7 +204,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -204,7 +215,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -214,7 +226,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -224,7 +237,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "19px",
         "fontWeight": 400,
-        "lineHeight": 1.65
+        "lineHeight": 1.65,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 19px"
@@ -234,7 +248,8 @@
         "fontFamily": "Charlie Display",
         "fontSize": "25px",
         "fontWeight": 700,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 25px"
@@ -244,7 +259,8 @@
         "fontFamily": "Charlie Text",
         "fontSize": "27px",
         "fontWeight": 400,
-        "lineHeight": 1.52
+        "lineHeight": 1.52,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 27px"
@@ -254,7 +270,8 @@
         "fontFamily": "Charlie Display",
         "fontSize": "33px",
         "fontWeight": 700,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 33px"
@@ -264,7 +281,8 @@
         "fontFamily": "Charlie Display",
         "fontSize": "44px",
         "fontWeight": 700,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 44px"
@@ -274,7 +292,8 @@
         "fontFamily": "Charlie Display",
         "fontSize": "63px",
         "fontWeight": 700,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 63px"

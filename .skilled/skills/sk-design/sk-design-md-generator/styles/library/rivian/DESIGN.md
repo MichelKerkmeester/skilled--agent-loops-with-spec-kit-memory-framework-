@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Rivian presents its vehicles as monumental objects in a clean architectural gallery: white concrete canvases, full-bleed cinematic photography, and one signature Solar Yellow accent that electrifies the otherwise monochrome system. Typography does the heavy lifting — a custom Adventure typeface at near-black weights paired with Liga at 360px for product monograms makes each vehicle feel branded and indivisible. Components are minimal and confident: pill-shaped controls, hairline borders, flat surfaces, and generous negative space that lets photography breathe. Color is rationed to the single yellow CTA and a few paint-swatch accents; everything else is graphite, concrete, and white. The system rejects decoration in favor of scale, restraint, and theatrical product presentation.
 
 ## Tokens — Colors
@@ -59,18 +61,18 @@ Rivian presents its vehicles as monumental objects in a clean architectural gall
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.43 | — | `--text-caption` |
-| body | 14px | 1.55 | -0.14px | `--text-body` |
-| body-lg | 16px | 1.5 | -0.16px | `--text-body-lg` |
-| subheading | 20px | 1.33 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | -0.48px | `--text-heading-sm` |
-| heading-lg | 44px | 1.14 | -1.364px | `--text-heading-lg` |
-| heading-xl | 56px | 1.13 | -2.016px | `--text-heading-xl` |
-| display | 72px | 1.09 | -3.024px | `--text-display` |
-| display-lg | 120px | 1 | -5.4px | `--text-display-lg` |
-| hero | 360px | 1 | -7.92px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.43 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.55 | -0.14px | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | -0.16px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.33 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | -0.48px | `--text-heading-sm` |
+| heading-lg | — | — | 44px | 1.14 | -1.364px | `--text-heading-lg` |
+| heading-xl | — | — | 56px | 1.13 | -2.016px | `--text-heading-xl` |
+| display | — | — | 72px | 1.09 | -3.024px | `--text-display` |
+| display-lg | — | — | 120px | 1 | -5.4px | `--text-display-lg` |
+| hero | — | — | 360px | 1 | -7.92px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -278,6 +280,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.55;
   --tracking-body: -0.14px;
@@ -389,6 +392,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.43;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.55;
   --tracking-body: -0.14px;

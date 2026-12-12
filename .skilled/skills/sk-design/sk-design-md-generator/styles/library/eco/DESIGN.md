@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Eco operates as a financial cathedral rendered in near-total monochrome: a white-and-bone canvas interrupted by near-black voids, with the entire brand voice carried by type rather than color. Display sizes stretch to 90–96px with aggressive negative tracking, making headlines feel architectural and authoritative without chromatic support. Surfaces transition sharply between light (#ffffff/#efefef) and deep ink (#0f111a/#141414/#000000), creating a vault-like rhythm where every dark band reads as a chamber of gravity. A single blue gradient (deep cobalt to electric sky) surfaces sparingly on small UI marks, never as a CTA fill — actions are ghost-bordered on dark, ghost-bordered on light, or monochrome text links. Components are flat, minimal-elevation, and rely on hairline contrast and generous whitespace rather than shadow or color to separate. The system feels less like a product UI and more like a bank lobby translated into the screen — restrained, confident, almost ceremonial in its avoidance of decoration.
 
 ## Tokens — Colors
@@ -65,15 +67,15 @@ Eco operates as a financial cathedral rendered in near-total monochrome: a white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | -0.14px | `--text-caption` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 22px | 1.2 | -0.44px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.48px | `--text-heading-sm` |
-| heading | 40px | 1.06 | -1.2px | `--text-heading` |
-| heading-lg | 48px | 1.06 | -1.44px | `--text-heading-lg` |
-| display | 84px | 0.95 | -3.36px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | -0.14px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 22px | 1.2 | -0.44px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.06 | -1.2px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.06 | -1.44px | `--text-heading-lg` |
+| display | — | — | 84px | 0.95 | -3.36px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -99,7 +99,8 @@
         "fontFamily": "Adventure",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -109,7 +110,8 @@
         "fontFamily": "Adventure",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 11px"
@@ -119,7 +121,8 @@
         "fontFamily": "Adventure",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -129,7 +132,8 @@
         "fontFamily": "Adventure",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -139,7 +143,8 @@
         "fontFamily": "Sohne",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -149,7 +154,8 @@
         "fontFamily": "Adventure",
         "fontSize": "14px",
         "fontWeight": 600,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -159,7 +165,8 @@
         "fontFamily": "Adventure",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -169,7 +176,8 @@
         "fontFamily": "Adventure",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -179,7 +187,8 @@
         "fontFamily": "Adventure",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -189,7 +198,8 @@
         "fontFamily": "Adventure",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -199,7 +209,8 @@
         "fontFamily": "Adventure",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -209,7 +220,8 @@
         "fontFamily": "Adventure",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -219,7 +231,8 @@
         "fontFamily": "Adventure",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -229,7 +242,8 @@
         "fontFamily": "Adventure",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.031em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -239,7 +253,8 @@
         "fontFamily": "Adventure",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -249,7 +264,8 @@
         "fontFamily": "Adventure",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -259,7 +275,8 @@
         "fontFamily": "Adventure",
         "fontSize": "20px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -269,7 +286,8 @@
         "fontFamily": "Adventure",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -279,7 +297,8 @@
         "fontFamily": "Adventure",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 20px"
@@ -289,7 +308,8 @@
         "fontFamily": "Adventure",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 20px"
@@ -299,7 +319,8 @@
         "fontFamily": "Adventure",
         "fontSize": "24px",
         "fontWeight": 600,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -309,7 +330,8 @@
         "fontFamily": "Adventure",
         "fontSize": "32px",
         "fontWeight": 600,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -319,7 +341,8 @@
         "fontFamily": "Adventure",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.13
+        "lineHeight": 1.13,
+        "letterSpacing": "-0.021em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 32px"
@@ -329,7 +352,8 @@
         "fontFamily": "Adventure",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 32px"
@@ -339,7 +363,8 @@
         "fontFamily": "Adventure",
         "fontSize": "36px",
         "fontWeight": 600,
-        "lineHeight": 1.11
+        "lineHeight": 1.11,
+        "letterSpacing": "-0.042em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -349,7 +374,8 @@
         "fontFamily": "Adventure",
         "fontSize": "44px",
         "fontWeight": 600,
-        "lineHeight": 1.09
+        "lineHeight": 1.09,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 44px"
@@ -359,7 +385,8 @@
         "fontFamily": "Adventure",
         "fontSize": "56px",
         "fontWeight": 600,
-        "lineHeight": 1.07
+        "lineHeight": 1.07,
+        "letterSpacing": "-0.045em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"
@@ -369,7 +396,8 @@
         "fontFamily": "Adventure",
         "fontSize": "72px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"
@@ -379,7 +407,8 @@
         "fontFamily": "Adventure",
         "fontSize": "120px",
         "fontWeight": 600,
-        "lineHeight": 0.93
+        "lineHeight": 0.93,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 120px"
@@ -389,7 +418,8 @@
         "fontFamily": "Liga",
         "fontSize": "360px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 360px"

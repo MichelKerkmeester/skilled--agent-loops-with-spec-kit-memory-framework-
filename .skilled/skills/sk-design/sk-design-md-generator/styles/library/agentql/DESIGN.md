@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 AgentQL operates in a deep-space command-center register: near-black canvas, tightly letter-spaced Figtree display headlines, and a single pair of violet aurora glows (purple + pink radial gradients) that bleed from the hero into the background. The interface is overwhelmingly achromatic — white type, cool-gray secondary text, hairline borders in dark navy — with color reserved for two specific jobs: product surface highlights (a few cards lift into a slightly violet-tinted dark) and accent CTAs (a single blue→violet gradient pill). Components sit on flat dark surfaces with generous padding, rounded to 12px, and rely on heavy dark drop shadows rather than glow for depth. The overall feel is closer to a dark IDE theme than a marketing site — Inter carries the UI, IBM Plex Mono owns code blocks, and Figtree whispers the headlines at weight 500 with tight tracking.
 
 ## Tokens — Colors
@@ -53,14 +55,14 @@ AgentQL operates in a deep-space command-center register: near-black canvas, tig
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 20px | 1.38 | -0.54px | `--text-subheading` |
-| heading-sm | 28px | 1.25 | -0.56px | `--text-heading-sm` |
-| heading | 36px | 1.13 | -0.72px | `--text-heading` |
-| heading-lg | 48px | 1.13 | -0.96px | `--text-heading-lg` |
-| display | 64px | 1 | -1.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 20px | 1.38 | -0.54px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.25 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.13 | -0.72px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.13 | -0.96px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -1.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Supahub is a sunlit feedback platform rendered in soft white space punctuated by violet confidence. The system favors a quiet, mostly achromatic canvas where a single vivid violet (#862fe7) carries all primary action weight, then lets decorative lavender, pink, and amber gradient orbs burst through hero and feature sections to dramatize product surfaces. Typography is a Bricolage Grotesque / Inter pairing: the geometric variable display face does the emotional heavy lifting at 48–56px with tight -0.025em tracking, while Inter handles dense UI, captions, and supporting copy in compact 14–16px weights. Components sit on a generous spacing rhythm with two dominant radii — 12px for buttons and small surfaces, and 9999px (pill) for avatars, tags, and decorative badges — producing a friendly, rounded, approachable product surface rather than an enterprise grid. The overall feeling is a modern SaaS product page that borrows energy from the consumer-app playbook: floating product mockups, gradient atmospheres, and testimonial walls treated as content wallpaper, never as filler.
 
 ## Tokens — Colors
@@ -45,15 +47,15 @@ Supahub is a sunlit feedback platform rendered in soft white space punctuated by
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 1.2px | `--text-caption` |
-| body-sm | 14px | 1.6 | — | `--text-body-sm` |
-| body | 16px | 1.75 | — | `--text-body` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.3 | -0.6px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.8px | `--text-heading` |
-| display | 56px | 1 | -1.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 1.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.6 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.75 | — | `--text-body` |
+| subheading | — | — | 20px | 1.5 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.8px | `--text-heading` |
+| display | — | — | 56px | 1 | -1.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -10030,279 +10030,279 @@
     "url": "https://styles.refero.design/style/8f42603d-7ff9-446e-99a3-6bdd1f388ae5",
     "lastmod": "2026-06-03T17:43:54.075Z",
     "slug": "frontify",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:52:47.651Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:24:38.086Z",
+    "error": null
   },
   {
     "uuid": "7f9eabb2-3f76-477d-849f-e868e698f421",
     "url": "https://styles.refero.design/style/7f9eabb2-3f76-477d-849f-e868e698f421",
     "lastmod": "2026-06-03T17:40:51.776Z",
     "slug": "graphy",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:52:57.204Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:24:46.273Z",
+    "error": null
   },
   {
     "uuid": "1b13360a-cdca-4798-969d-57ebb20a3b30",
     "url": "https://styles.refero.design/style/1b13360a-cdca-4798-969d-57ebb20a3b30",
     "lastmod": "2026-06-03T17:38:38.587Z",
     "slug": "dyotanya",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:53:07.300Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:24:55.015Z",
+    "error": null
   },
   {
     "uuid": "eefc0305-818c-4f57-80ce-a4bc1f7aac92",
     "url": "https://styles.refero.design/style/eefc0305-818c-4f57-80ce-a4bc1f7aac92",
     "lastmod": "2026-06-03T17:38:33.608Z",
     "slug": "sparkles",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:53:16.698Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:25:04.327Z",
+    "error": null
   },
   {
     "uuid": "348c83bc-bed3-4562-841a-26a30ee19a9b",
     "url": "https://styles.refero.design/style/348c83bc-bed3-4562-841a-26a30ee19a9b",
     "lastmod": "2026-06-03T17:37:55.647Z",
     "slug": "fonts-in-use",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:53:26.674Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:25:12.866Z",
+    "error": null
   },
   {
     "uuid": "c57ba3f8-1d76-4660-8ba4-48ddce26e759",
     "url": "https://styles.refero.design/style/c57ba3f8-1d76-4660-8ba4-48ddce26e759",
     "lastmod": "2026-06-03T17:37:16.474Z",
     "slug": "google-for-education",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:53:35.876Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:25:21.600Z",
+    "error": null
   },
   {
     "uuid": "c809190a-035c-458d-87ed-4758807dd84e",
     "url": "https://styles.refero.design/style/c809190a-035c-458d-87ed-4758807dd84e",
     "lastmod": "2026-06-03T17:36:40.265Z",
     "slug": "axiom",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:53:45.683Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:25:29.768Z",
+    "error": null
   },
   {
     "uuid": "f71e92b0-d7a5-4203-b975-394f185218c2",
     "url": "https://styles.refero.design/style/f71e92b0-d7a5-4203-b975-394f185218c2",
     "lastmod": "2026-06-03T17:34:57.367Z",
     "slug": "convex",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:53:54.818Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:25:38.815Z",
+    "error": null
   },
   {
     "uuid": "e8589e7c-5ba9-4923-aa7f-0f1bf0d679be",
     "url": "https://styles.refero.design/style/e8589e7c-5ba9-4923-aa7f-0f1bf0d679be",
     "lastmod": "2026-06-03T17:34:49.769Z",
     "slug": "campsite-e8589e7c",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:54:04.370Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:25:47.297Z",
+    "error": null
   },
   {
     "uuid": "485ae5fb-8f25-4aa3-a4e4-1deb1590d7d6",
     "url": "https://styles.refero.design/style/485ae5fb-8f25-4aa3-a4e4-1deb1590d7d6",
     "lastmod": "2026-06-03T17:34:11.490Z",
     "slug": "cord-com",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:54:13.961Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:25:56.118Z",
+    "error": null
   },
   {
     "uuid": "972925c4-0caa-4dc2-9c00-798b5be0ad70",
     "url": "https://styles.refero.design/style/972925c4-0caa-4dc2-9c00-798b5be0ad70",
     "lastmod": "2026-06-03T17:32:50.888Z",
     "slug": "drizzle-orm",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:54:23.442Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:26:04.733Z",
+    "error": null
   },
   {
     "uuid": "f4ebfdf4-c79c-4d95-8221-9330254fb1f9",
     "url": "https://styles.refero.design/style/f4ebfdf4-c79c-4d95-8221-9330254fb1f9",
     "lastmod": "2026-06-03T17:32:35.740Z",
     "slug": "employment-hero",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:54:33.101Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:26:13.084Z",
+    "error": null
   },
   {
     "uuid": "350b1557-56f0-4361-8c8b-b7a88081982b",
     "url": "https://styles.refero.design/style/350b1557-56f0-4361-8c8b-b7a88081982b",
     "lastmod": "2026-06-03T17:32:00.031Z",
     "slug": "beehiiv",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:54:42.240Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:26:21.266Z",
+    "error": null
   },
   {
     "uuid": "bb63a015-b018-4bd9-be66-0973ac6be753",
     "url": "https://styles.refero.design/style/bb63a015-b018-4bd9-be66-0973ac6be753",
     "lastmod": "2026-06-03T17:31:27.279Z",
     "slug": "patrick-miller",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:54:51.852Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:26:29.467Z",
+    "error": null
   },
   {
     "uuid": "15846be3-8df8-42e4-a05c-d9395dcec369",
     "url": "https://styles.refero.design/style/15846be3-8df8-42e4-a05c-d9395dcec369",
     "lastmod": "2026-06-03T17:31:24.025Z",
     "slug": "arva",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:55:01.388Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:26:37.810Z",
+    "error": null
   },
   {
     "uuid": "6b4c8ca5-476e-442b-b713-d5fc58cf04ac",
     "url": "https://styles.refero.design/style/6b4c8ca5-476e-442b-b713-d5fc58cf04ac",
     "lastmod": "2026-06-03T17:29:52.188Z",
     "slug": "vanta",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:55:10.690Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:26:46.839Z",
+    "error": null
   },
   {
     "uuid": "a6791bc8-c49d-4e7a-a09d-877afcd04c25",
     "url": "https://styles.refero.design/style/a6791bc8-c49d-4e7a-a09d-877afcd04c25",
     "lastmod": "2026-06-03T17:29:32.944Z",
     "slug": "oaka-me",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:55:19.988Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:26:55.035Z",
+    "error": null
   },
   {
     "uuid": "371df039-a090-402b-b2e4-21ab38e07625",
     "url": "https://styles.refero.design/style/371df039-a090-402b-b2e4-21ab38e07625",
     "lastmod": "2026-06-03T17:28:13.427Z",
     "slug": "ameba",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:55:29.134Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:27:03.196Z",
+    "error": null
   },
   {
     "uuid": "e7d4a7de-aeaf-4d49-8c0c-0dedd05a8992",
     "url": "https://styles.refero.design/style/e7d4a7de-aeaf-4d49-8c0c-0dedd05a8992",
     "lastmod": "2026-06-03T17:27:29.610Z",
     "slug": "pop-site",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:55:38.357Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:27:11.463Z",
+    "error": null
   },
   {
     "uuid": "b9aeb945-2f6e-4557-9115-e3ff3a8f8dc8",
     "url": "https://styles.refero.design/style/b9aeb945-2f6e-4557-9115-e3ff3a8f8dc8",
     "lastmod": "2026-06-03T17:26:39.406Z",
     "slug": "portal-b9aeb945",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:55:47.594Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:27:19.646Z",
+    "error": null
   },
   {
     "uuid": "fdcd4cbb-4db6-4138-9cfd-964795f1e1d6",
     "url": "https://styles.refero.design/style/fdcd4cbb-4db6-4138-9cfd-964795f1e1d6",
     "lastmod": "2026-06-03T17:26:28.091Z",
     "slug": "lightship",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:55:56.840Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:27:27.817Z",
+    "error": null
   },
   {
     "uuid": "36cba9c4-9852-4f59-a52d-17be741f6ed8",
     "url": "https://styles.refero.design/style/36cba9c4-9852-4f59-a52d-17be741f6ed8",
     "lastmod": "2026-06-03T17:25:33.603Z",
     "slug": "atmos",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:56:06.078Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:27:36.751Z",
+    "error": null
   },
   {
     "uuid": "30c3aa18-4323-4448-8ddd-3ca933fe5780",
     "url": "https://styles.refero.design/style/30c3aa18-4323-4448-8ddd-3ca933fe5780",
     "lastmod": "2026-06-03T17:25:20.908Z",
     "slug": "frame-io",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:56:15.778Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:27:44.772Z",
+    "error": null
   },
   {
     "uuid": "47c9e353-bed3-4d6c-8316-63a2db5cc377",
     "url": "https://styles.refero.design/style/47c9e353-bed3-4d6c-8316-63a2db5cc377",
     "lastmod": "2026-06-03T17:24:32.159Z",
     "slug": "craftwork",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:56:25.795Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:27:53.042Z",
+    "error": null
   },
   {
     "uuid": "edc0c03e-8c20-4e22-badd-2735fcb9f4a8",
     "url": "https://styles.refero.design/style/edc0c03e-8c20-4e22-badd-2735fcb9f4a8",
     "lastmod": "2026-06-03T17:20:14.129Z",
     "slug": "volume",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:56:35.158Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:28:01.771Z",
+    "error": null
   },
   {
     "uuid": "f6b396e6-0ad6-402e-9ab9-0034df0d204d",
     "url": "https://styles.refero.design/style/f6b396e6-0ad6-402e-9ab9-0034df0d204d",
     "lastmod": "2026-06-03T17:19:53.820Z",
     "slug": "san-rita",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:56:44.415Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:28:09.950Z",
+    "error": null
   },
   {
     "uuid": "81bd6ad6-b02b-4fb3-a600-91ecf8324171",
     "url": "https://styles.refero.design/style/81bd6ad6-b02b-4fb3-a600-91ecf8324171",
     "lastmod": "2026-06-03T17:18:13.440Z",
     "slug": "august-health-ehr",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:56:54.178Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:28:18.092Z",
+    "error": null
   },
   {
     "uuid": "a6d39bad-6e32-462e-afce-67c9cb76cf40",
     "url": "https://styles.refero.design/style/a6d39bad-6e32-462e-afce-67c9cb76cf40",
     "lastmod": "2026-06-03T17:17:57.289Z",
     "slug": "supahub",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:57:03.451Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:28:26.660Z",
+    "error": null
   },
   {
     "uuid": "8cf4a580-bfb6-4090-a899-f734ffe62370",
     "url": "https://styles.refero.design/style/8cf4a580-bfb6-4090-a899-f734ffe62370",
     "lastmod": "2026-06-03T17:17:21.471Z",
     "slug": "duna",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:57:13.209Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:28:35.968Z",
+    "error": null
   },
   {
     "uuid": "72da35d5-1cfd-41a3-94f6-cb6b8c07a670",
     "url": "https://styles.refero.design/style/72da35d5-1cfd-41a3-94f6-cb6b8c07a670",
     "lastmod": "2026-06-03T17:17:12.571Z",
     "slug": "cluely",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:57:23.072Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:28:49.054Z",
+    "error": null
   },
   {
     "uuid": "a5dc5626-1103-42e3-9edb-a6d52fb9a210",
     "url": "https://styles.refero.design/style/a5dc5626-1103-42e3-9edb-a6d52fb9a210",
     "lastmod": "2026-06-03T17:16:58.023Z",
     "slug": "rivian",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:57:33.051Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:29:23.513Z",
+    "error": null
   },
   {
     "uuid": "32845f27-6b24-48be-af25-8e664f826b30",
@@ -10311,511 +10311,511 @@
     "slug": "parallel-web-systems",
     "status": "error",
     "capturedAt": "2026-07-18T09:57:42.283Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "error": "read ETIMEDOUT"
   },
   {
     "uuid": "734ab03c-a326-43e3-a463-c5f90247404f",
     "url": "https://styles.refero.design/style/734ab03c-a326-43e3-a463-c5f90247404f",
     "lastmod": "2026-06-03T17:16:10.085Z",
     "slug": "dopper",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:57:51.657Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:30:13.184Z",
+    "error": null
   },
   {
     "uuid": "95913740-3ff7-45ec-a05b-4acf040850a0",
     "url": "https://styles.refero.design/style/95913740-3ff7-45ec-a05b-4acf040850a0",
     "lastmod": "2026-06-03T17:15:28.965Z",
     "slug": "reworkd",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:58:01.498Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:30:21.598Z",
+    "error": null
   },
   {
     "uuid": "bd96c1a6-32ba-42e0-bd5c-23c70a23142c",
     "url": "https://styles.refero.design/style/bd96c1a6-32ba-42e0-bd5c-23c70a23142c",
     "lastmod": "2026-06-03T17:14:18.756Z",
     "slug": "clickhouse",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:58:10.887Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:30:29.927Z",
+    "error": null
   },
   {
     "uuid": "dfbcffc2-79a3-4349-b5c6-1aa9fae4fcf4",
     "url": "https://styles.refero.design/style/dfbcffc2-79a3-4349-b5c6-1aa9fae4fcf4",
     "lastmod": "2026-06-03T17:14:05.624Z",
     "slug": "automate-supplier-payments",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:58:19.852Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:30:39.393Z",
+    "error": null
   },
   {
     "uuid": "c6ec55c7-0bd9-47c5-a4d2-669b7790c9cc",
     "url": "https://styles.refero.design/style/c6ec55c7-0bd9-47c5-a4d2-669b7790c9cc",
     "lastmod": "2026-06-03T17:12:16.298Z",
     "slug": "olipop",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:58:29.218Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:30:55.469Z",
+    "error": null
   },
   {
     "uuid": "1b2aaf14-43b0-4c23-bd25-1d49924fe85e",
     "url": "https://styles.refero.design/style/1b2aaf14-43b0-4c23-bd25-1d49924fe85e",
     "lastmod": "2026-06-03T17:11:22.132Z",
     "slug": "buymeacoffee",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:58:38.738Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:31:14.710Z",
+    "error": null
   },
   {
     "uuid": "0c77bb2a-c7cd-499b-b5cd-90268eefe906",
     "url": "https://styles.refero.design/style/0c77bb2a-c7cd-499b-b5cd-90268eefe906",
     "lastmod": "2026-06-03T17:10:23.758Z",
     "slug": "fly-io",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:58:47.728Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:31:42.099Z",
+    "error": null
   },
   {
     "uuid": "2175034b-96d7-417e-886f-ff5a4d8551ae",
     "url": "https://styles.refero.design/style/2175034b-96d7-417e-886f-ff5a4d8551ae",
     "lastmod": "2026-06-03T17:10:18.602Z",
     "slug": "playdate",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:58:57.148Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:31:52.314Z",
+    "error": null
   },
   {
     "uuid": "cc43cfe3-195b-4081-b586-c42db054a466",
     "url": "https://styles.refero.design/style/cc43cfe3-195b-4081-b586-c42db054a466",
     "lastmod": "2026-06-03T17:10:00.488Z",
     "slug": "micro",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:59:07.286Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:32:00.794Z",
+    "error": null
   },
   {
     "uuid": "9decde51-2a8b-4212-bba5-be9457efc62e",
     "url": "https://styles.refero.design/style/9decde51-2a8b-4212-bba5-be9457efc62e",
     "lastmod": "2026-06-03T17:08:52.909Z",
     "slug": "oura-ring",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:59:17.163Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:32:09.720Z",
+    "error": null
   },
   {
     "uuid": "707a9081-3d1d-4a0b-b1aa-b58b3fab09af",
     "url": "https://styles.refero.design/style/707a9081-3d1d-4a0b-b1aa-b58b3fab09af",
     "lastmod": "2026-06-03T17:05:38.566Z",
     "slug": "sequence-707a9081",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:59:27.567Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:32:18.535Z",
+    "error": null
   },
   {
     "uuid": "05053a60-1964-4154-9d58-ebdf6352ed3a",
     "url": "https://styles.refero.design/style/05053a60-1964-4154-9d58-ebdf6352ed3a",
     "lastmod": "2026-06-03T17:01:52.669Z",
     "slug": "whoop",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:59:36.904Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:32:31.097Z",
+    "error": null
   },
   {
     "uuid": "3f2b79c1-d980-4380-a903-29856975fc37",
     "url": "https://styles.refero.design/style/3f2b79c1-d980-4380-a903-29856975fc37",
     "lastmod": "2026-06-03T17:01:00.415Z",
     "slug": "midday",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:59:46.263Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:32:52.924Z",
+    "error": null
   },
   {
     "uuid": "6f9452a4-3b64-4c6f-a05e-528d7a586f24",
     "url": "https://styles.refero.design/style/6f9452a4-3b64-4c6f-a05e-528d7a586f24",
     "lastmod": "2026-06-03T16:59:46.677Z",
     "slug": "dovetail-6f9452a4",
-    "status": "error",
-    "capturedAt": "2026-07-18T09:59:55.420Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:33:05.604Z",
+    "error": null
   },
   {
     "uuid": "e0ad1a25-5609-45e6-a355-9bdeec86c5ae",
     "url": "https://styles.refero.design/style/e0ad1a25-5609-45e6-a355-9bdeec86c5ae",
     "lastmod": "2026-06-03T16:57:55.781Z",
     "slug": "coda-e0ad1a25",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:00:04.688Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:33:13.864Z",
+    "error": null
   },
   {
     "uuid": "cd293b92-71a3-4cc2-a56b-0fa60425b42a",
     "url": "https://styles.refero.design/style/cd293b92-71a3-4cc2-a56b-0fa60425b42a",
     "lastmod": "2026-06-03T16:55:41.491Z",
     "slug": "shares",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:00:14.109Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:33:24.246Z",
+    "error": null
   },
   {
     "uuid": "e186e08f-e7ce-4b48-bd65-68bc300d2193",
     "url": "https://styles.refero.design/style/e186e08f-e7ce-4b48-bd65-68bc300d2193",
     "lastmod": "2026-06-03T16:54:51.133Z",
     "slug": "ldd",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:00:23.321Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:33:33.154Z",
+    "error": null
   },
   {
     "uuid": "b78edcaa-6754-41d7-ac00-0119b41ad88a",
     "url": "https://styles.refero.design/style/b78edcaa-6754-41d7-ac00-0119b41ad88a",
     "lastmod": "2026-06-03T16:53:22.262Z",
     "slug": "syllabus",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:00:32.799Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:33:42.853Z",
+    "error": null
   },
   {
     "uuid": "bd9fdad0-ebe6-4546-a5c0-ed132ed0a471",
     "url": "https://styles.refero.design/style/bd9fdad0-ebe6-4546-a5c0-ed132ed0a471",
     "lastmod": "2026-06-03T16:51:51.513Z",
     "slug": "dna",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:00:42.011Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:33:51.563Z",
+    "error": null
   },
   {
     "uuid": "c955d25a-b32a-441d-9f07-a260d1df897b",
     "url": "https://styles.refero.design/style/c955d25a-b32a-441d-9f07-a260d1df897b",
     "lastmod": "2026-06-03T16:51:33.480Z",
     "slug": "boords-com",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:00:51.188Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:34:00.147Z",
+    "error": null
   },
   {
     "uuid": "b5fdba21-fd4d-427e-b551-1e22c51e42db",
     "url": "https://styles.refero.design/style/b5fdba21-fd4d-427e-b551-1e22c51e42db",
     "lastmod": "2026-06-03T16:50:09.520Z",
     "slug": "revenuecat",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:01:00.842Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:34:23.951Z",
+    "error": null
   },
   {
     "uuid": "2bd7363d-7aae-4b1f-9d5a-1edeb17ca567",
     "url": "https://styles.refero.design/style/2bd7363d-7aae-4b1f-9d5a-1edeb17ca567",
     "lastmod": "2026-06-03T16:48:03.865Z",
     "slug": "motherduck",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:01:10.414Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:34:33.137Z",
+    "error": null
   },
   {
     "uuid": "77ee57e9-9f8e-4ec1-93f7-cc1c4b84307a",
     "url": "https://styles.refero.design/style/77ee57e9-9f8e-4ec1-93f7-cc1c4b84307a",
     "lastmod": "2026-06-03T16:47:38.624Z",
     "slug": "monday-com",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:01:19.648Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:34:41.469Z",
+    "error": null
   },
   {
     "uuid": "729ba7a8-35d5-44f3-abc0-1078ff6a3467",
     "url": "https://styles.refero.design/style/729ba7a8-35d5-44f3-abc0-1078ff6a3467",
     "lastmod": "2026-06-03T16:45:48.414Z",
     "slug": "todoist",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:01:29.242Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:34:49.980Z",
+    "error": null
   },
   {
     "uuid": "303ca7ea-e6fa-4e95-8acb-8008c4d3c068",
     "url": "https://styles.refero.design/style/303ca7ea-e6fa-4e95-8acb-8008c4d3c068",
     "lastmod": "2026-06-03T16:43:18.394Z",
     "slug": "svelte",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:01:38.889Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:34:58.186Z",
+    "error": null
   },
   {
     "uuid": "d95a35c2-d3f7-49e7-9ba7-282d52d3211d",
     "url": "https://styles.refero.design/style/d95a35c2-d3f7-49e7-9ba7-282d52d3211d",
     "lastmod": "2026-06-03T16:41:38.497Z",
     "slug": "orderful",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:01:48.164Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:35:07.339Z",
+    "error": null
   },
   {
     "uuid": "b136f0a0-8064-4978-a18e-db54b9362c24",
     "url": "https://styles.refero.design/style/b136f0a0-8064-4978-a18e-db54b9362c24",
     "lastmod": "2026-06-03T16:41:33.848Z",
     "slug": "index-b136f0a0",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:01:57.581Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:35:15.681Z",
+    "error": null
   },
   {
     "uuid": "1ae4bcfe-c613-42fc-aab7-f9583381e7cc",
     "url": "https://styles.refero.design/style/1ae4bcfe-c613-42fc-aab7-f9583381e7cc",
     "lastmod": "2026-06-03T16:40:12.638Z",
     "slug": "copy",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:02:07.815Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:35:24.446Z",
+    "error": null
   },
   {
     "uuid": "d018e81d-6bb6-4445-86d7-39fd6be7e74d",
     "url": "https://styles.refero.design/style/d018e81d-6bb6-4445-86d7-39fd6be7e74d",
     "lastmod": "2026-06-03T16:38:51.203Z",
     "slug": "huly",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:02:17.152Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:35:33.044Z",
+    "error": null
   },
   {
     "uuid": "e050061c-346d-44cc-92ba-6b22beb4a91f",
     "url": "https://styles.refero.design/style/e050061c-346d-44cc-92ba-6b22beb4a91f",
     "lastmod": "2026-06-03T16:36:46.389Z",
     "slug": "upstash",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:02:26.917Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:35:41.412Z",
+    "error": null
   },
   {
     "uuid": "6fb648be-cc69-4a84-a798-9f0f006922a0",
     "url": "https://styles.refero.design/style/6fb648be-cc69-4a84-a798-9f0f006922a0",
     "lastmod": "2026-06-03T16:34:36.815Z",
     "slug": "faire-es",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:02:37.246Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:35:49.719Z",
+    "error": null
   },
   {
     "uuid": "1329b661-39d8-4f0b-a12a-11ed13671ccb",
     "url": "https://styles.refero.design/style/1329b661-39d8-4f0b-a12a-11ed13671ccb",
     "lastmod": "2026-06-03T16:32:49.726Z",
     "slug": "buddy",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:02:47.178Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:35:58.774Z",
+    "error": null
   },
   {
     "uuid": "a5cc9b0f-d274-458a-b990-d18482b70838",
     "url": "https://styles.refero.design/style/a5cc9b0f-d274-458a-b990-d18482b70838",
     "lastmod": "2026-06-03T16:29:16.342Z",
     "slug": "changelog",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:02:56.615Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:36:07.532Z",
+    "error": null
   },
   {
     "uuid": "5d34568d-4bdc-445d-a527-c6f5249fa8fb",
     "url": "https://styles.refero.design/style/5d34568d-4bdc-445d-a527-c6f5249fa8fb",
     "lastmod": "2026-06-03T16:19:25.520Z",
     "slug": "superpower",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:03:06.362Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:36:15.938Z",
+    "error": null
   },
   {
     "uuid": "62e8e59e-17a5-4eba-a6c6-1c7f67ded518",
     "url": "https://styles.refero.design/style/62e8e59e-17a5-4eba-a6c6-1c7f67ded518",
     "lastmod": "2026-06-03T16:18:24.055Z",
     "slug": "inngest",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:03:15.857Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:36:24.208Z",
+    "error": null
   },
   {
     "uuid": "da332394-784c-4df2-9e66-c3f7b1d28f28",
     "url": "https://styles.refero.design/style/da332394-784c-4df2-9e66-c3f7b1d28f28",
     "lastmod": "2026-06-03T16:17:03.031Z",
     "slug": "pitch",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:03:25.444Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:36:33.018Z",
+    "error": null
   },
   {
     "uuid": "bc2c6ecc-7a0d-4693-86e5-9fa93b165601",
     "url": "https://styles.refero.design/style/bc2c6ecc-7a0d-4693-86e5-9fa93b165601",
     "lastmod": "2026-06-03T16:16:05.864Z",
     "slug": "loom",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:03:34.974Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:36:42.577Z",
+    "error": null
   },
   {
     "uuid": "9cc537fc-97d8-4632-8703-f9aa296c2206",
     "url": "https://styles.refero.design/style/9cc537fc-97d8-4632-8703-f9aa296c2206",
     "lastmod": "2026-06-03T16:14:59.844Z",
     "slug": "eco",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:03:44.345Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:36:52.415Z",
+    "error": null
   },
   {
     "uuid": "caf8d2ef-4173-4431-9d26-05be0272e9f8",
     "url": "https://styles.refero.design/style/caf8d2ef-4173-4431-9d26-05be0272e9f8",
     "lastmod": "2026-06-03T16:14:29.451Z",
     "slug": "uber",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:03:53.898Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:37:04.057Z",
+    "error": null
   },
   {
     "uuid": "3677bc04-7461-4aa4-aec7-5291bac41b0b",
     "url": "https://styles.refero.design/style/3677bc04-7461-4aa4-aec7-5291bac41b0b",
     "lastmod": "2026-06-03T16:13:43.021Z",
     "slug": "cycle",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:04:03.341Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:37:12.810Z",
+    "error": null
   },
   {
     "uuid": "b8a8976c-52d9-4ebb-95ea-4c40f4a9acab",
     "url": "https://styles.refero.design/style/b8a8976c-52d9-4ebb-95ea-4c40f4a9acab",
     "lastmod": "2026-06-03T16:11:03.742Z",
     "slug": "superwhisper",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:04:12.763Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:37:21.126Z",
+    "error": null
   },
   {
     "uuid": "2318d650-b229-4be0-9adc-9f17cecfd253",
     "url": "https://styles.refero.design/style/2318d650-b229-4be0-9adc-9f17cecfd253",
     "lastmod": "2026-06-03T16:09:05.664Z",
     "slug": "new-genre",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:04:21.920Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:37:29.386Z",
+    "error": null
   },
   {
     "uuid": "1a8ba699-24cb-4b35-8db1-c595c578199c",
     "url": "https://styles.refero.design/style/1a8ba699-24cb-4b35-8db1-c595c578199c",
     "lastmod": "2026-06-03T16:08:11.799Z",
     "slug": "shopify-1a8ba699",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:04:31.591Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:37:37.724Z",
+    "error": null
   },
   {
     "uuid": "139c4bee-396d-494c-baf0-fe211bf4928d",
     "url": "https://styles.refero.design/style/139c4bee-396d-494c-baf0-fe211bf4928d",
     "lastmod": "2026-06-03T16:07:43.020Z",
     "slug": "14islands",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:04:40.880Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:37:46.003Z",
+    "error": null
   },
   {
     "uuid": "1c1d3939-8d82-4907-aa3c-c9b2fcfbab4f",
     "url": "https://styles.refero.design/style/1c1d3939-8d82-4907-aa3c-c9b2fcfbab4f",
     "lastmod": "2026-06-03T16:06:30.187Z",
     "slug": "grafbase",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:04:50.154Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:37:54.562Z",
+    "error": null
   },
   {
     "uuid": "408a149c-702f-4442-99df-bea49d9c0d9b",
     "url": "https://styles.refero.design/style/408a149c-702f-4442-99df-bea49d9c0d9b",
     "lastmod": "2026-06-03T16:04:21.552Z",
     "slug": "bun",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:05:00.121Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:38:03.757Z",
+    "error": null
   },
   {
     "uuid": "859d51e6-fc3f-45e0-a4c4-fe280c400ca7",
     "url": "https://styles.refero.design/style/859d51e6-fc3f-45e0-a4c4-fe280c400ca7",
     "lastmod": "2026-06-03T15:59:10.220Z",
     "slug": "outseta",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:05:10.167Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:38:16.889Z",
+    "error": null
   },
   {
     "uuid": "887f0c74-c696-4589-82ae-85705ecda919",
     "url": "https://styles.refero.design/style/887f0c74-c696-4589-82ae-85705ecda919",
     "lastmod": "2026-06-03T15:56:53.544Z",
     "slug": "miti-navi",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:05:19.675Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:38:26.097Z",
+    "error": null
   },
   {
     "uuid": "055f12af-b7b9-46af-81b7-93e0ed6d5ce2",
     "url": "https://styles.refero.design/style/055f12af-b7b9-46af-81b7-93e0ed6d5ce2",
     "lastmod": "2026-06-03T15:55:05.950Z",
     "slug": "krepling",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:05:29.223Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:38:34.447Z",
+    "error": null
   },
   {
     "uuid": "850ee61c-4ecd-4558-9c0c-fab99721b34c",
     "url": "https://styles.refero.design/style/850ee61c-4ecd-4558-9c0c-fab99721b34c",
     "lastmod": "2026-06-03T15:53:42.550Z",
     "slug": "11x-digital-workers",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:05:38.998Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:38:42.543Z",
+    "error": null
   },
   {
     "uuid": "2230ba53-445e-411d-b483-16410a072639",
     "url": "https://styles.refero.design/style/2230ba53-445e-411d-b483-16410a072639",
     "lastmod": "2026-06-03T15:53:28.462Z",
     "slug": "home-2230ba53",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:05:48.379Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:38:52.016Z",
+    "error": null
   },
   {
     "uuid": "78558b01-c101-4b8e-8401-db91269b1150",
     "url": "https://styles.refero.design/style/78558b01-c101-4b8e-8401-db91269b1150",
     "lastmod": "2026-06-03T15:52:38.934Z",
     "slug": "checkly",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:05:57.765Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:39:00.381Z",
+    "error": null
   },
   {
     "uuid": "d5307f56-76de-4d13-9741-f969c42e9aa5",
     "url": "https://styles.refero.design/style/d5307f56-76de-4d13-9741-f969c42e9aa5",
     "lastmod": "2026-06-03T15:49:51.641Z",
     "slug": "agentql",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:06:07.507Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:39:08.958Z",
+    "error": null
   },
   {
     "uuid": "b721fa94-72e6-49ad-a9bc-bab3d075f19c",
     "url": "https://styles.refero.design/style/b721fa94-72e6-49ad-a9bc-bab3d075f19c",
     "lastmod": "2026-06-03T15:49:13.616Z",
     "slug": "oxide-computer-company",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:06:16.773Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:39:17.924Z",
+    "error": null
   },
   {
     "uuid": "9e5bd4b1-0ba8-4592-a5ec-a935bd4ea9c6",
     "url": "https://styles.refero.design/style/9e5bd4b1-0ba8-4592-a5ec-a935bd4ea9c6",
     "lastmod": "2026-06-03T15:48:44.048Z",
     "slug": "umbrel",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:06:26.766Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:39:27.177Z",
+    "error": null
   },
   {
     "uuid": "3f6ef3c1-f98f-4cd9-bdf0-545059758705",
     "url": "https://styles.refero.design/style/3f6ef3c1-f98f-4cd9-bdf0-545059758705",
     "lastmod": "2026-06-03T15:45:55.601Z",
     "slug": "atlas-card",
-    "status": "error",
-    "capturedAt": "2026-07-18T10:06:35.989Z",
-    "error": "getaddrinfo ENOTFOUND styles.refero.design"
+    "status": "captured",
+    "capturedAt": "2026-12-12T12:39:35.541Z",
+    "error": null
   },
   {
     "uuid": "478c8660-f1a0-4339-ac8c-4cf7ca4cf738",

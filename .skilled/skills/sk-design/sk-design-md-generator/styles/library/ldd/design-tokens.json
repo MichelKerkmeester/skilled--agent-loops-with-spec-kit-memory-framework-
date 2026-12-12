@@ -34,7 +34,8 @@
         "fontFamily": "NeueMontreal-Regular",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -44,7 +45,8 @@
         "fontFamily": "NeueMontreal-Regular",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -54,7 +56,8 @@
         "fontFamily": "NeueMontreal-Regular",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -64,7 +67,8 @@
         "fontFamily": "LDD",
         "fontSize": "135px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 135px"
@@ -74,7 +78,8 @@
         "fontFamily": "LDD",
         "fontSize": "135px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 135px"
@@ -84,7 +89,8 @@
         "fontFamily": "LDD",
         "fontSize": "135px",
         "fontWeight": 400,
-        "lineHeight": 2.22
+        "lineHeight": 2.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 135px"

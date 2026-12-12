@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 August Health uses a warm-clinical visual language: a soft cream canvas (#f8f3eb) replaces the cold white typical of healthcare SaaS, and shadows are tinted with warm brown rgba(75,68,57,0.1) rather than cool gray. The pairing of an editorial serif (Reckless Neue) with a geometric sans (Saans) gives the product an approachable, humanist feel appropriate for senior care, while a vivid indigo (#4865ff) anchors all primary actions. Color appears in concentrated bursts — circular portrait frames, tinted feature cards, and pill buttons — against an otherwise restrained neutral palette, creating rhythm and warmth without overwhelming the interface.
 
 ## Tokens — Colors
@@ -42,16 +44,16 @@ August Health uses a warm-clinical visual language: a soft cream canvas (#f8f3eb
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.6 | — | `--text-body` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading-sm | 24px | 1.3 | — | `--text-heading-sm` |
-| heading | 32px | 1.1 | — | `--text-heading` |
-| heading-lg | 48px | 1.1 | — | `--text-heading-lg` |
-| display | 64px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.6 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.6 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | 0px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | 0px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | 0px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -288,20 +290,28 @@ Reckless Neue (serif) and Saans (sans) form a deliberate editorial-meets-functio
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.6;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.3;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.1;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.1;
+  --tracking-heading-lg: 0px;
   --text-display: 64px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -383,20 +393,28 @@ Reckless Neue (serif) and Saans (sans) form a deliberate editorial-meets-functio
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.6;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.6;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.3;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.1;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.1;
+  --tracking-heading-lg: 0px;
   --text-display: 64px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

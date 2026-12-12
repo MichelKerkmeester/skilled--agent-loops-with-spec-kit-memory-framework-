@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Duna is a monochromatic editorial canvas warmed by a single illustrated sunset landscape — the interface stays nearly 99% achromatic, with a deep aubergine-black as both text and primary action color, replacing the blue/green convention of fintech. Components are soft and pillowy: heavily rounded corners (24px on cards and images, 999px on buttons), generous breathing room, and almost no shadow — elevation is built from hairline borders and contrast alone. The hero watercolor is the only moment of color saturation in the system, a deliberate artistic peak that frames an otherwise quiet, confident, document-like surface. Typography is GT America at restrained weights with aggressive negative tracking on display sizes, giving headlines a compressed, editorial feel rather than the wide, friendly SaaS look.
 
 ## Tokens — Colors
@@ -69,17 +71,17 @@ Duna is a monochromatic editorial canvas warmed by a single illustrated sunset l
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 1.2 | — | `--text-micro` |
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.6 | — | `--text-body-sm` |
-| body | 18px | 1.5 | — | `--text-body` |
-| body-lg | 20px | 1.4 | -0.2px | `--text-body-lg` |
-| subheading | 24px | 1.3 | -0.48px | `--text-subheading` |
-| heading | 32px | 1.2 | -0.96px | `--text-heading` |
-| heading-lg | 44px | 1.1 | -2.2px | `--text-heading-lg` |
-| display | 72px | 1 | -4.32px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 1.2 | — | `--text-micro` |
+| caption | — | — | 14px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.6 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 20px | 1.4 | -0.2px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.3 | -0.48px | `--text-subheading` |
+| heading | — | — | 32px | 1.2 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 44px | 1.1 | -2.2px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -4.32px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

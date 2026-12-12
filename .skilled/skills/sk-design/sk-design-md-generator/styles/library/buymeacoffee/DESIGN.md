@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Buy Me a Coffee operates on a warm, generous canvas — a cream paper background (#faf8f0) that softens the entire experience like sunlight through a café window. The interface is overwhelmingly monochromatic with black text at heroic sizes (96px display), reserving color for two highly intentional roles: a bright marigold yellow (#ffdd00) for creator-facing signup actions, and a burnt terracotta (#d8573f) for supporter-facing payment actions. Cards float with generous 24-40px radii and soft layered shadows that feel like paper resting on a table. The Circular font family gives everything a friendly, geometric warmth — bold weights carry massive headlines with tight tracking while lighter weights handle conversational body copy. The system breathes: wide margins, floating creator cards, pill-shaped buttons, and small-caps section labels that whisper rather than shout.
 
 ## Tokens — Colors
@@ -61,17 +63,17 @@ Buy Me a Coffee operates on a warm, generous canvas — a cream paper background
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| body-lg | 16px | 1.5 | -0.34px | `--text-body-lg` |
-| subheading | 20px | 1.2 | -0.6px | `--text-subheading` |
-| heading-sm | 24px | 1.17 | -0.5px | `--text-heading-sm` |
-| heading | 30px | 1.25 | -0.63px | `--text-heading` |
-| heading-lg | 40px | 1.2 | -1.24px | `--text-heading-lg` |
-| display | 64px | 1 | -2.7px | `--text-display` |
-| hero | 96px | 0.99 | -4px | `--text-hero` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | -0.34px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.2 | -0.6px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.17 | -0.5px | `--text-heading-sm` |
+| heading | — | — | 30px | 1.25 | -0.63px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | -1.24px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -2.7px | `--text-display` |
+| hero | — | — | 96px | 0.99 | -4px | `--text-hero` |
 
 ## Tokens — Spacing & Shapes
 
@@ -284,8 +286,10 @@ The system uses exactly one shadow recipe — a three-layer black-alpha stack th
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
   --tracking-body-lg: -0.34px;
@@ -392,8 +396,10 @@ The system uses exactly one shadow recipe — a three-layer black-alpha stack th
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
   --tracking-body-lg: -0.34px;

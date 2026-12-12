@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Craftwork is a clean, light-canvas marketplace language built on near-monochrome neutrals — white cards on #f9f9f9 paper, deep black text, hairline gray borders — with one acid-green (#cafc00) accent that acts as a visual highlighter for premium and brand moments. A geometric humanist sans (Euclid Circular A) carries the typography, running from whisper-tight 72px display headlines (ls ≈ -0.069em) down to compact 14–16px body text, creating a density that feels editorial rather than spacious. Components sit lightly on the surface: 10px rounded cards, 9999px pill nav buttons, and shadows so subtle they read as paper texture rather than elevation. The remaining two accents — vermillion #f54911 and magenta #c42df9 — appear only as decorative punctuation in icons, tags, and illustration, never competing with the green for attention. The overall rhythm is compact and content-forward, prioritizing catalog density over generous white space.
 
 ## Tokens — Colors
@@ -37,16 +39,16 @@ Craftwork is a clean, light-canvas marketplace language built on near-monochrome
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.11px | `--text-body` |
-| subheading | 20px | 1.3 | -0.32px | `--text-subheading` |
-| heading-sm | 24px | 1.22 | -0.48px | `--text-heading-sm` |
-| heading | 36px | 1.13 | -1.08px | `--text-heading` |
-| heading-lg | 42px | 1.14 | -1.68px | `--text-heading-lg` |
-| display | 72px | 1 | -4.97px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.11px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.32px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.22 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.13 | -1.08px | `--text-heading` |
+| heading-lg | — | — | 42px | 1.14 | -1.68px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -4.97px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -284,8 +286,10 @@ These washes sit on the Paper canvas and should never appear on card surfaces or
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.11px;
@@ -396,8 +400,10 @@ These washes sit on the Paper canvas and should never appear on card surfaces or
   /* Typography — Scale */
   --text-caption: 11px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.11px;

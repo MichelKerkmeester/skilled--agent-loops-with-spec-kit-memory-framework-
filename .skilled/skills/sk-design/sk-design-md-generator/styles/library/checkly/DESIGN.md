@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Checkly lives in deep midnight-navy — a near-black cosmic canvas where white type floats like HUD readouts and one vivid electric blue acts as the signal accent. The system is deliberately sparse: hairline light-gray borders define structure instead of heavy shadows, product UI is shown as floating light-themed cards suspended on the dark void, and code blocks are treated as first-class content in JetBrains Mono. Inter at weight 300 gives headlines a whisper-quiet authority that lets the technical subject matter do the talking, while weight 500–600 carries operational UI. The overall feel is mission control at altitude — minimal chrome, maximal legibility, one accent doing all the semantic work.
 
 ## Tokens — Colors
@@ -57,15 +59,15 @@ Checkly lives in deep midnight-navy — a near-black cosmic canvas where white t
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.5px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 32px | 1.25 | — | `--text-heading` |
-| heading-lg | 48px | 1.2 | -1.2px | `--text-heading-lg` |
-| display | 60px | 1 | -2.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.5px | `--text-caption` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | 0px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | 0px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | -1.2px | `--text-heading-lg` |
+| display | — | — | 60px | 1 | -2.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -292,12 +294,16 @@ The system uses exactly one gradient: a subtle white-to-blue wash (linear-gradie
   --tracking-caption: 0.5px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.25;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.2;
   --tracking-heading-lg: -1.2px;
@@ -398,12 +404,16 @@ The system uses exactly one gradient: a subtle white-to-blue wash (linear-gradie
   --tracking-caption: 0.5px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.33;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.25;
+  --tracking-heading: 0px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.2;
   --tracking-heading-lg: -1.2px;

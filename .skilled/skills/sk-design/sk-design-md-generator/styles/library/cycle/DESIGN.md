@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Cycle's visual language reads as a warm, analog workspace — slightly off-white canvas, ink-black type, and a palette of deep jewel tones that feel more like vintage inkpots than SaaS accents. Headlines use Eudoxus Sans at heavy weights with tight tracking, giving every title physical weight; body and UI default to Inter at comfortable 14–16px. Components sit on a very soft shadow system (low-opacity warm gray) rather than hard borders, and large 20px corner radii make cards feel like ceramic tiles. Color is functional and categorical — each product agent or feature cluster gets its own deep hue (teal, violet, amber, maroon) and its own tinted background wash, never decorative gradients.
 
 ## Tokens — Colors
@@ -62,15 +64,15 @@ Cycle's visual language reads as a warm, analog workspace — slightly off-white
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body | 15px | 1.62 | -0.1px | `--text-body` |
-| subheading | 21px | 1.4 | -0.23px | `--text-subheading` |
-| heading-sm | 27px | 1.18 | -0.3px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.93px | `--text-heading` |
-| heading-lg | 48px | 1.05 | -1.68px | `--text-heading-lg` |
-| display | 58px | 1 | -2.03px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 0px | `--text-caption` |
+| body | — | — | 15px | 1.62 | -0.1px | `--text-body` |
+| subheading | — | — | 21px | 1.4 | -0.23px | `--text-subheading` |
+| heading-sm | — | — | 27px | 1.18 | -0.3px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.93px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.05 | -1.68px | `--text-heading-lg` |
+| display | — | — | 58px | 1 | -2.03px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -332,6 +334,7 @@ Rules for the pair:
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.62;
   --tracking-body: -0.1px;
@@ -456,6 +459,7 @@ Rules for the pair:
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-body: 15px;
   --leading-body: 1.62;
   --tracking-body: -0.1px;

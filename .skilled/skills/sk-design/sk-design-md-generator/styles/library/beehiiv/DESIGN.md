@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 beehiiv uses a midnight-canvas language: near-black surfaces with subtle violet undertones, tight geometric display type in Clash Grotesk, and a signature electric-indigo-to-hot-magenta gradient that injects energy into an otherwise restrained layout. The page behaves like a product launch site — dark always, with content cards floating on the dark canvas using thin violet borders and faint glows rather than heavy shadows. Satoshi carries all interface text with comfortable spacing, while Clash Grotesk delivers the headline voice at 60-72px with zero letter-spacing for confident geometric authority. Accent color appears sparingly: as a gradient on hero text, as a full-bleed highlight on one testimonial card, and as small chromatic icons — never as large filled buttons. Components are flat and precise, relying on border-weight and inner glow rather than elevation.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ beehiiv uses a midnight-canvas language: near-black surfaces with subtle violet 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.54px | `--text-caption` |
-| body-sm | 14px | 1.43 | 0.63px | `--text-body-sm` |
-| body | 16px | 1.5 | 0.72px | `--text-body` |
-| subheading | 18px | 1.56 | 0.81px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | 0.9px | `--text-heading-sm` |
-| heading | 24px | 1.33 | 1.08px | `--text-heading` |
-| heading-lg | 48px | 1.2 | — | `--text-heading-lg` |
-| display | 72px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.54px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0.63px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0.72px | `--text-body` |
+| subheading | — | — | 18px | 1.56 | 0.81px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | 0.9px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.33 | 1.08px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.2 | 0px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -285,8 +287,10 @@ Max-width 1200px centered with generous padding (24px sides on mobile, wider on 
   --tracking-heading: 1.08px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 72px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -379,8 +383,10 @@ Max-width 1200px centered with generous padding (24px sides on mobile, wider on 
   --tracking-heading: 1.08px;
   --text-heading-lg: 48px;
   --leading-heading-lg: 1.2;
+  --tracking-heading-lg: 0px;
   --text-display: 72px;
   --leading-display: 1;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-8: 8px;

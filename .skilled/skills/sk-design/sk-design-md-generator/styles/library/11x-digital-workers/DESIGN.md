@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 11x.ai operates as a cinematic editorial platform: dramatic full-bleed landscape photography meets oversized custom serif typography, creating the feel of a luxury magazine spread repurposed for enterprise software. The interface is almost entirely monochrome — black on white surfaces, white on deep teal sections — with color appearing only as muted, sun-bleached pastels on feature cards (dusty blue, mint, lavender, peach). The single recurring accent on dark sections is a muted slate-teal used for feature tag pills. Components are deliberately minimal: pill-shaped buttons with 999px radius, soft-bordered portrait cards, and small status badges — nothing competes with the photography or the serif headlines. The rhythm alternates between white editorial spreads and full-bleed dark narrative bands, giving the entire site the cadence of a print campaign rather than a typical SaaS landing page.
 
 ## Tokens — Colors
@@ -38,16 +40,16 @@
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.2 | -0.28px | `--text-caption` |
-| body-sm | 16px | 1.4 | -0.32px | `--text-body-sm` |
-| subheading | 19px | 1.2 | -0.38px | `--text-subheading` |
-| heading-sm | 28px | 1.2 | -0.56px | `--text-heading-sm` |
-| heading | 46px | 1.1 | -1.84px | `--text-heading` |
-| heading-lg | 64px | 1.1 | -2.56px | `--text-heading-lg` |
-| display | 74px | 1 | -3.33px | `--text-display` |
-| display-xl | 152px | 0.85 | -6.84px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.2 | -0.28px | `--text-caption` |
+| body-sm | — | — | 16px | 1.4 | -0.32px | `--text-body-sm` |
+| subheading | — | — | 19px | 1.2 | -0.38px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.2 | -0.56px | `--text-heading-sm` |
+| heading | — | — | 46px | 1.1 | -1.84px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.1 | -2.56px | `--text-heading-lg` |
+| display | — | — | 74px | 1 | -3.33px | `--text-display` |
+| display-xl | — | — | 152px | 0.85 | -6.84px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

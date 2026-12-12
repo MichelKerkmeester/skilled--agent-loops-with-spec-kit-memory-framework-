@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Outseta uses a warm sunset-marketplace language: a golden-hour gradient hero (pink to cream to yellow) anchors the page, paired with deep eggplant text (#240029) that gives the interface a grounded, premium feel. The brand color story is purple-forward — nearly all borders, body text, and icon strokes carry the #240029 tint rather than neutral black, which makes even functional chrome feel on-brand. The singular hot pink (#df37a7) does the heavy lifting as the sole action color, keeping commerce moments tight and unambiguous. A mono-spaced eyebrow font (JetBrains Mono at wide tracking) introduces every section, and free-form Permanent Marker annotations float over the hero, giving the marketing surface a hand-built, studio-notebook personality. Components are soft-cornered (6-14px), low-shadow, and sit on white with purple-tinted shadows rather than gray.
 
 ## Tokens — Colors
@@ -127,17 +129,17 @@ Outseta uses a warm sunset-marketplace language: a golden-hour gradient hero (pi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.4 | -0.2px | `--text-micro` |
-| caption | 12px | 1.5 | -0.16px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.4 | -0.16px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.1px | `--text-heading-sm` |
-| heading | 36px | 1.2 | -0.14px | `--text-heading` |
-| heading-lg | 56px | 1.1 | -1.12px | `--text-heading-lg` |
-| display | 80px | 1 | -1.6px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.4 | -0.2px | `--text-micro` |
+| caption | — | — | 12px | 1.5 | -0.16px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.16px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.1px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.2 | -0.14px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.1 | -1.12px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -1.6px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

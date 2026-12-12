@@ -64,7 +64,8 @@
         "fontFamily": "Manrope",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -74,7 +75,8 @@
         "fontFamily": "Manrope",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.42
+        "lineHeight": 1.42,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -84,7 +86,8 @@
         "fontFamily": "Manrope",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.58
+        "lineHeight": 1.58,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -94,7 +97,8 @@
         "fontFamily": "Manrope",
         "fontSize": "13px",
         "fontWeight": 500,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -104,7 +108,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -114,7 +119,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -124,7 +130,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -134,7 +141,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -144,7 +152,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "-0.036em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -154,7 +163,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -164,7 +174,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-8 at 14px"
@@ -174,7 +185,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-9 at 14px"
@@ -184,7 +196,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-10 at 14px"
@@ -194,7 +207,8 @@
         "fontFamily": "Suisse Intl",
         "fontSize": "14px",
         "fontWeight": 450,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-11 at 14px"
@@ -204,7 +218,8 @@
         "fontFamily": "Manrope",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-12 at 14px"
@@ -214,7 +229,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -224,7 +240,8 @@
         "fontFamily": "Manrope",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -234,7 +251,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -244,7 +262,8 @@
         "fontFamily": "Manrope",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -254,7 +273,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -264,7 +284,8 @@
         "fontFamily": "Manrope",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -274,7 +295,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "18px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -284,7 +306,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "24px",
         "fontWeight": 300,
-        "lineHeight": 1.54
+        "lineHeight": 1.54,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -294,7 +317,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "30px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -304,7 +328,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "46px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 46px"
@@ -314,7 +339,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "46px",
         "fontWeight": 300,
-        "lineHeight": 1.54
+        "lineHeight": 1.54,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 46px"
@@ -324,7 +350,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "46px",
         "fontWeight": 300,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 46px"
@@ -334,7 +361,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "46px",
         "fontWeight": 300,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 46px"
@@ -344,7 +372,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "48px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -354,7 +383,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "48px",
         "fontWeight": 300,
-        "lineHeight": 1.54
+        "lineHeight": 1.54,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 48px"
@@ -364,7 +394,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "80px",
         "fontWeight": 300,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 80px"
@@ -374,7 +405,8 @@
         "fontFamily": "Simeiz",
         "fontSize": "80px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 80px"

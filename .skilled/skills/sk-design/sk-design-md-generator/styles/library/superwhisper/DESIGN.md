@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Superwhisper is a cinematic dark-mode product that earns its name through a hero aurora — a vertical gradient that bleeds from near-black through deep navy and violet into a dusty lavender-pink horizon, with only a shadowed silhouette of lips and a laptop edge to ground the abstraction. The whole page sits on a near-black canvas (#000000) with the hero card floating as a single rounded surface (24px radius), and every other surface is either a charcoal step up or a translucent black overlay. Inter is the only voice; display sizes use aggressive negative tracking (-3.4px at 60px) so large headlines feel compressed and confident rather than airy. Color is rationed: one electric blue (#0088ff) does the work of a traditional accent for icons, links, and small functional highlights, while white — not a chromatic color — is the primary action fill. The system is intentionally restrained, atmospheric, and product-focused, with most screens staying near-monochrome and letting the gradient hero do the emotional work.
 
 ## Tokens — Colors
@@ -70,17 +72,17 @@ Superwhisper is a cinematic dark-mode product that earns its name through a hero
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 1.6 | 0.25px | `--text-micro` |
-| caption | 12px | 1.56 | 0.3px | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.5 | -0.18px | `--text-body-lg` |
-| subheading | 24px | 1.25 | -0.6px | `--text-subheading` |
-| heading | 30px | 1.2 | -1.2px | `--text-heading` |
-| heading-lg | 48px | 1.07 | -2.4px | `--text-heading-lg` |
-| display | 60px | 1.06 | -3.42px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 1.6 | 0.25px | `--text-micro` |
+| caption | — | — | 12px | 1.56 | 0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.5 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.25 | -0.6px | `--text-subheading` |
+| heading | — | — | 30px | 1.2 | -1.2px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.07 | -2.4px | `--text-heading-lg` |
+| display | — | — | 60px | 1.06 | -3.42px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -325,6 +327,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.3px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;
@@ -465,6 +468,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-caption: 0.3px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;

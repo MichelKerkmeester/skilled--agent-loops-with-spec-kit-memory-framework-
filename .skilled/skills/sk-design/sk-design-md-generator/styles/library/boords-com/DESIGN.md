@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Boords operates in a warm, paper-like visual register: a cream canvas (#fafaf5) sits beneath pure white surfaces, with a single amber accent that feels more like a pencil highlight than a digital CTA. The custom 'matter' typeface carries a geometric, friendly character at every scale, with positive tracking on small-caps eyebrows and tight, confident headlines at 32–60px. The interface is deliberately flat — 6px corners are the default radius, shadows are nearly absent, and one dark section (the developer/API area) breaks the cream monotony without disrupting the calm. The aesthetic borrows from the storyboard world it serves: warm neutrals, soft radii, amber-warm action colors, and a hand-drawn quality in the product imagery that makes the UI feel like a creative tool rather than a productivity app.
 
 ## Tokens — Colors
@@ -42,15 +44,15 @@ Boords operates in a warm, paper-like visual register: a cream canvas (#fafaf5) 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.25px | `--text-caption` |
-| body-lg | 17px | 1.5 | — | `--text-body-lg` |
-| subheading | 20px | 1.45 | 1.2px | `--text-subheading` |
-| heading-sm | 24px | 1.45 | — | `--text-heading-sm` |
-| heading | 32px | 1.25 | — | `--text-heading` |
-| heading-lg | 40px | 1.2 | — | `--text-heading-lg` |
-| display | 60px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.25px | `--text-caption` |
+| body-lg | — | — | 17px | 1.5 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.45 | 1.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.45 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.2 | — | `--text-heading-lg` |
+| display | — | — | 60px | 1.1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

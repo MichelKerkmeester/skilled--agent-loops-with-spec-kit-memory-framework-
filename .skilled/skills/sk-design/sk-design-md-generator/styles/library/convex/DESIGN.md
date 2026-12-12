@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Convex presents a warm cream-paper technical workspace: a desaturated beige canvas (#f6f6f6 to #f7f1ff) hosts both product UI and product screenshots, while dark code surfaces (#141414, #292929) carry TypeScript and dashboard previews with syntax-highlight punctuation in pink, violet, green, and yellow. GT America grotesque at whisper-weights creates a calm, editorial engineering voice — tight negative tracking on 40-56px headlines compresses the wordmark into confident, compact blocks. Components are squared and compact: 8-12px radii, thin charcoal borders, and minimal padding produce a blueprint-like density that reads more like a developer's notebook than a marketing site.
 
 ## Tokens — Colors
@@ -54,15 +56,15 @@ Convex presents a warm cream-paper technical workspace: a desaturated beige canv
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.25 | 0.5px | `--text-caption` |
-| body | 14px | 1.5 | — | `--text-body` |
-| body-lg | 16px | 1.5 | — | `--text-body-lg` |
-| subheading | 20px | 1.38 | — | `--text-subheading` |
-| heading | 36px | 1.25 | -0.9px | `--text-heading` |
-| heading-lg | 40px | 1.25 | -1px | `--text-heading-lg` |
-| display | 56px | 1 | -2.8px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.25 | 0.5px | `--text-caption` |
+| body | — | — | 14px | 1.5 | 0px | `--text-body` |
+| body-lg | — | — | 16px | 1.5 | 0px | `--text-body-lg` |
+| subheading | — | — | 20px | 1.38 | 0px | `--text-subheading` |
+| heading | — | — | 36px | 1.25 | -0.9px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.25 | -1px | `--text-heading-lg` |
+| display | — | — | 56px | 1 | -2.8px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -289,10 +291,13 @@ Inside code blocks, Convex uses a deliberate four-color syntax palette that make
   --tracking-caption: 0.5px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.38;
+  --tracking-subheading: 0px;
   --text-heading: 36px;
   --leading-heading: 1.25;
   --tracking-heading: -0.9px;
@@ -387,10 +392,13 @@ Inside code blocks, Convex uses a deliberate four-color syntax palette that make
   --tracking-caption: 0.5px;
   --text-body: 14px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.5;
+  --tracking-body-lg: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.38;
+  --tracking-subheading: 0px;
   --text-heading: 36px;
   --leading-heading: 1.25;
   --tracking-heading: -0.9px;

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Orderful reads as an industrial command deck: a near-pure achromatic surface where black-and-white typography and 8px radii meet a single surgical vermillion accent that punctuates actions rather than decorates. The typographic voice belongs to telegraf, a custom grotesk spanning weights 100–700 and sizes 12–72px, tightened with −0.025em to −0.03em tracking on display and expanded 0.025em on uppercase eyebrows, with modernGothic at 14px/300 handling a specific small-text register via the ss02 alternate. Geometry is disciplined — one universal 8px radius, one two-layer shadow stack used sparingly, and a base 8px spacing scale that breathes at 40–64px section gaps. The result is a calm, information-rich B2B surface that treats color as a scarce commodity: most screens stay monochrome, letting the single red-orange mark function as the only signal that something is actionable.
 
 ## Tokens — Colors
@@ -44,18 +46,18 @@ Orderful reads as an industrial command deck: a near-pure achromatic surface whe
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 1.5 | 0.3px | `--text-micro` |
-| caption | 14px | 1.43 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.5 | — | `--text-body` |
-| body-lg | 20px | 1.43 | — | `--text-body-lg` |
-| subheading | 24px | 1.38 | — | `--text-subheading` |
-| heading-sm | 30px | 1.33 | — | `--text-heading-sm` |
-| heading | 48px | 1.2 | -1.2px | `--text-heading` |
-| heading-lg | 60px | 1 | -1.5px | `--text-heading-lg` |
-| display | 72px | 1 | -2.16px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 1.5 | 0.3px | `--text-micro` |
+| caption | — | — | 14px | 1.43 | — | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | — | `--text-body` |
+| body-lg | — | — | 20px | 1.43 | — | `--text-body-lg` |
+| subheading | — | — | 24px | 1.38 | — | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 48px | 1.2 | -1.2px | `--text-heading` |
+| heading-lg | — | — | 60px | 1 | -1.5px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -2.16px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
