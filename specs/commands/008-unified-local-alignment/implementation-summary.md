@@ -106,6 +106,7 @@ The baseline of the existing alignment suites came first: 110 tests, 107 passing
 | Live `/local-alignment HEAD :auto --no-lanes` | Wrote `scope.json`, `battery.json`, `findings.json`, `fix-plan.md` and `report.md` |
 | sk-create-command `validate_document.py --type command` on the router and both aliases | VALID, 0 issues each, after the router took the canonical six sections and the aliases a PURPOSE and INSTRUCTIONS section |
 | `generate-command-routers.cjs --check` | routers=43 clean=43, no drift |
+| Fresh Opus review, read-only | Six findings, all reproduced and fixed: a custom `--config` preset was rejected (P1), and five P2 edge cases: Object prototype words, empty flag values, a suffix on `--flag=value`, a missing `scope.json` crashing `topics-for-scope`, and arguments glued into one word. The resolver now also reports `scope_source`. Resolver tests 15 of 15 |
 <!-- /ANCHOR:verification -->
 
 ---
