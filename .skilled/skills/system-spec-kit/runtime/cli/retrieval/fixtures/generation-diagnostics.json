@@ -2,10 +2,10 @@
   "counts": {
     "duplicate-phrase": 50,
     "missing-frontmatter": 7836,
-    "ok": 21428,
+    "ok": 21434,
     "valid-empty-list": 1582
   },
-  "documentsScanned": 30896,
+  "documentsScanned": 30902,
   "ignoredMalformedDocuments": 0,
   "ignoredPaths": [
     {
@@ -17,7 +17,7 @@
     "specs/sk-doc/016-create-diff-mode/014-skill-readme-standardization/012-mcp-chrome-devtools-readme/context/seats/iter-002/deepseek.extracted.md"
   ],
   "malformedDocuments": 0,
-  "manifestHash": "d1682f34c1defb675f6434dbe6406fab0acec90e811b05db2ed7c691b04374c0",
+  "manifestHash": "b300d9f0cd9407519e7586c6ba010515cdee862b446bc86489cd6df3b2279462",
   "parserVersion": "1.0.0",
   "phraseQuality": {
     "documents": {
@@ -35,7 +35,7 @@
       "folder-token-fallback": 31,
       "generic-workflow-word": 3,
       "numeric-only": 27,
-      "ok": 47477,
+      "ok": 47491,
       "prose-sentence": 23,
       "single-token": 154,
       "stop-word-only": 1,
@@ -61467,6 +61467,10 @@
     },
     {
       "path": "specs/hooks-plugins-extensions/skill-advisor/z_archive",
+      "reason": "excluded directory"
+    },
+    {
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/scratch",
       "reason": "excluded directory"
     },
     {

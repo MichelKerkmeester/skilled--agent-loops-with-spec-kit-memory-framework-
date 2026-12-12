@@ -1,5 +1,5 @@
 {
-  "manifestHash": "d1682f34c1defb675f6434dbe6406fab0acec90e811b05db2ed7c691b04374c0",
+  "manifestHash": "b300d9f0cd9407519e7586c6ba010515cdee862b446bc86489cd6df3b2279462",
   "parserVersion": "1.0.0",
   "variants": {
     "0 05 ambiguity window": [
@@ -7792,6 +7792,9 @@
     ],
     "092 epic review on main": [
       "092 epic review on main"
+    ],
+    "1 341 refero styles": [
+      "1,341 Refero styles"
     ],
     "10 adherence angles": [
       "10 adherence angles"
@@ -55219,6 +55222,9 @@
     "flat references and assets folders": [
       "flat references and assets folders"
     ],
+    "flat styles library folder": [
+      "flat styles library folder"
+    ],
     "flattened specs tree pointer": [
       "flattened specs tree pointer"
     ],
@@ -57288,6 +57294,9 @@
     ],
     "gate 3 asks once": [
       "Gate 3 asks once"
+    ],
+    "gate 3 asks too often": [
+      "gate 3 asks too often"
     ],
     "gate 3 choice consistency plan": [
       "gate 3 choice consistency plan"
@@ -62492,6 +62501,9 @@
     ],
     "hook and workflow unit tasks": [
       "hook and workflow unit tasks"
+    ],
+    "hook as sole gate 3 asker": [
+      "hook as sole gate 3 asker"
     ],
     "hook bridge landing bracket": [
       "hook bridge landing bracket"
@@ -124861,6 +124873,9 @@
     "spec folder question noise": [
       "spec folder question noise"
     ],
+    "spec folder question noise gpt": [
+      "spec folder question noise gpt"
+    ],
     "spec folder state classification": [
       "spec folder state classification"
     ],
@@ -124922,6 +124937,24 @@
     ],
     "spec gate archive": [
       "spec gate archive"
+    ],
+    "spec gate ask reduction": [
+      "spec gate ask reduction"
+    ],
+    "spec gate ask reduction acceptance criteria": [
+      "spec gate ask reduction acceptance criteria"
+    ],
+    "spec gate ask reduction decisions": [
+      "spec gate ask reduction decisions"
+    ],
+    "spec gate ask reduction implementation summary": [
+      "spec gate ask reduction implementation summary"
+    ],
+    "spec gate ask reduction plan": [
+      "spec gate ask reduction plan"
+    ],
+    "spec gate ask reduction tasks": [
+      "spec gate ask reduction tasks"
     ],
     "spec gate claude hook": [
       "spec gate claude hook"
@@ -136384,6 +136417,9 @@
     "trim targeted verdict": [
       "trim-targeted verdict"
     ],
+    "trivial edit gate skip": [
+      "trivial edit gate skip"
+    ],
     "troubleshoot api errors": [
       "troubleshoot api errors"
     ],
@@ -142559,6 +142595,9 @@
     "worktree base relocation": [
       "worktree base relocation"
     ],
+    "worktree binding decision": [
+      "worktree binding decision"
+    ],
     "worktree branch naming overhaul decision record": [
       "worktree branch naming overhaul decision record"
     ],
@@ -142816,6 +142855,9 @@
     ],
     "worktree session wrapper reaper built": [
       "worktree session wrapper reaper built"
+    ],
+    "worktree spec folder binding": [
+      "worktree spec folder binding"
     ],
     "worktree status report": [
       "worktree status report"

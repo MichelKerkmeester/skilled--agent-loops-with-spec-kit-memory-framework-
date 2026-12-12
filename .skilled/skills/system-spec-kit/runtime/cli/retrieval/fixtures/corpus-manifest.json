@@ -1,5 +1,5 @@
 {
-  "corpusHash": "d08d64c0a3c8a79a9685a46d82be8c20ea9ecf30ddf4d5170defbcd2c968f16c",
+  "corpusHash": "63ba5f274a8af96d3082f8dc0c1e38f483663885c7c29b25805402cc5aa05b49",
   "corpusHashRecipe": "sha256 over, for each included path in code-unit order: utf8(path) + 0x00 + file bytes + 0x0a",
   "exclusions": [
     "**/z_archive/**",
@@ -20,7 +20,7 @@
       "reason": "captured model transcript whose leading rule pair is not frontmatter"
     }
   ],
-  "includedPathCount": 30896,
+  "includedPathCount": 30902,
   "includedPaths": [
     ".skilled/changelog/skilled/README.md",
     ".skilled/changelog/skilled/v1+/v1.0.0.0.md",
@@ -12409,6 +12409,12 @@
     "specs/hooks-plugins-extensions/spec-gate/001-spec-gate-question-noise/resume-prompt.md",
     "specs/hooks-plugins-extensions/spec-gate/001-spec-gate-question-noise/spec.md",
     "specs/hooks-plugins-extensions/spec-gate/001-spec-gate-question-noise/tasks.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/acceptance-criteria.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/decision-record.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/implementation-summary.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/plan.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/spec.md",
+    "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/tasks.md",
     "specs/mcp/mcp-browser-use/001-mcp-browser-use-hub/001-research/goal.md",
     "specs/mcp/mcp-browser-use/001-mcp-browser-use-hub/001-research/implementation-summary.md",
     "specs/mcp/mcp-browser-use/001-mcp-browser-use-hub/001-research/plan.md",
@@ -30920,7 +30926,7 @@
     "specs/system-speckit/spec-folder-tooling/007-nested-subtracks/tasks.md"
   ],
   "indexSchemaVersion": 2,
-  "manifestHash": "d1682f34c1defb675f6434dbe6406fab0acec90e811b05db2ed7c691b04374c0",
+  "manifestHash": "b300d9f0cd9407519e7586c6ba010515cdee862b446bc86489cd6df3b2279462",
   "parserVersion": "1.0.0",
   "promptSetHash": null,
   "roots": [
@@ -33912,6 +33918,10 @@
     },
     {
       "path": "specs/hooks-plugins-extensions/skill-advisor/z_archive",
+      "reason": "excluded directory"
+    },
+    {
+      "path": "specs/hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction/scratch",
       "reason": "excluded directory"
     },
     {
