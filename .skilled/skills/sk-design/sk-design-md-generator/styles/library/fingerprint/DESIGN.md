@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Fingerprint reads as a developer tool that has been deliberately warmed up: a cream-paper canvas (#fafaf8) sits beneath sharp black type, a single vivid orange (#f35b22) does the work of a highlighter on key nouns, and the rest of the accent palette is borrowed from an IDE — teal, blue, pink, green as code-syntax tokens. Surfaces are flat with hairline borders; elevation is whispered, not announced. The hero alternates between editorial typography (Inter, tight tracking) and a dark CRT-style terminal panel, establishing a two-mode visual rhythm: light prose, dark code. Orange never decorates — it annotates, turning one word per headline into a call-to-action, and turning the primary button into the only filled rectangle on the page.
 
 ## Tokens — Colors
@@ -55,12 +57,12 @@ Fingerprint reads as a developer tool that has been deliberately warmed up: a cr
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| eyebrow | 11px | 1.45 | 0.88px | `--text-eyebrow` |
-| heading-sm | 30px | 1.17 | -0.6px | `--text-heading-sm` |
-| heading | 36px | 1.15 | -0.72px | `--text-heading` |
-| display | 48px | 1.15 | -2.98px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| eyebrow | — | — | 11px | 1.45 | 0.88px | `--text-eyebrow` |
+| heading-sm | — | — | 30px | 1.17 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.15 | -0.72px | `--text-heading` |
+| display | — | — | 48px | 1.15 | -2.98px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

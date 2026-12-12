@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Paper uses a warm-paper-studio language: a cream ivory canvas instead of white, calm monochrome typography in a custom display face, and a single cool blue accent that does almost no UI work. The two-tone headline (dark first line, mid-gray continuation) is the signature move — it treats the hero copy as a composition of weights rather than a single block. Surfaces sit flat on the page with one barely-there card shadow, borders are hairline, and the product feels like a printed notebook page under cool studio light. Most of the chromatic energy lives inside the product screenshot; the marketing surface around it stays restrained, near-achromatic, and grid-quiet.
 
 ## Tokens — Colors
@@ -57,15 +59,15 @@ Paper uses a warm-paper-studio language: a cream ivory canvas instead of white, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.33 | 0.17px | `--text-caption` |
-| body | 14px | 1.56 | -0.14px | `--text-body` |
-| body-lg | 18px | 1.75 | -0.18px | `--text-body-lg` |
-| subheading | 24px | 1.3 | 0.1px | `--text-subheading` |
-| heading-sm | 36px | 1.2 | -0.36px | `--text-heading-sm` |
-| heading | 48px | 1.14 | -0.96px | `--text-heading` |
-| display | 64px | 1 | -1.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.33 | 0.17px | `--text-caption` |
+| body | — | — | 14px | 1.56 | -0.14px | `--text-body` |
+| body-lg | — | — | 18px | 1.75 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.3 | 0.1px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.2 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.14 | -0.96px | `--text-heading` |
+| display | — | — | 64px | 1 | -1.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

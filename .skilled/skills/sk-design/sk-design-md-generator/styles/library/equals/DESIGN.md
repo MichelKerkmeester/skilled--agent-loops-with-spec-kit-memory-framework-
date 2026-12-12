@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Equals feels like a newspaper broadsheet that learned to breathe — authoritative serif headlines punching at 110px sit on a warm cream field (#FAF9F5), while playful pastel color swatches float loosely in the background like spreadsheet cells coming undone. The tension between Serrif Condensed's editorial weight and Unica77's tight UI precision creates a dual-register: serious data tool and approachable product. Yellow (#FFCC00) announces itself only on the top announcement bar, orchid purple (#B074CE) appears exclusively on CTA buttons — two accent colors that never compete because they never share the same zone. Thin horizontal rules divide sections instead of whitespace padding, referencing spreadsheet grid lines as a structural metaphor throughout the page.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ Equals feels like a newspaper broadsheet that learned to breathe — authoritati
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.54 | — | `--text-caption` |
-| body | 16px | 1.5 | -0.08px | `--text-body` |
-| subheading | 18px | 1.33 | -0.072px | `--text-subheading` |
-| heading-sm | 24px | 1.29 | — | `--text-heading-sm` |
-| heading | 40px | 1.1 | -0.8px | `--text-heading` |
-| heading-lg | 48px | 1.04 | -0.48px | `--text-heading-lg` |
-| display | 110px | 1 | -2.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.54 | — | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.08px | `--text-body` |
+| subheading | — | — | 18px | 1.33 | -0.072px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.29 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 1.1 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.04 | -0.48px | `--text-heading-lg` |
+| display | — | — | 110px | 1 | -2.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

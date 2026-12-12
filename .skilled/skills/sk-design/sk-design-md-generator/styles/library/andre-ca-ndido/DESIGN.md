@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 André Cândido's portfolio operates as an editorial design studio: a near-monochrome canvas of off-white paper and near-black ink, with one warm yellow accent that breaks the page like a highlighter mark. The signature is the pairing of PP Mori — a geometric sans — with Editorial New, a high-contrast didone serif used at extreme display sizes (up to 160px) for headlines that behave like magazine covers. Components are quiet and lightweight: hairline borders, pill-shaped buttons (24-50px radius), capsule-shaped images (800px radius), and no shadows. The footer inverts into a deep #111118 panel where the yellow reappears, creating a single dramatic dark moment in an otherwise airy light page. The visual system is dense with personality despite being 97% achromatic — circular text badges, playful geometric project cards, and asymmetric editorial grids give it character without color.
 
 ## Tokens — Colors
@@ -38,16 +40,16 @@ André Cândido's portfolio operates as an editorial design studio: a near-monoc
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 1.28px | `--text-caption` |
-| body-sm | 14px | 1.4 | 1.5px | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.2 | — | `--text-heading-sm` |
-| heading | 48px | 1.1 | — | `--text-heading` |
-| heading-lg | 72px | 1.1 | — | `--text-heading-lg` |
-| display | 160px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 1.28px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 1.5px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 72px | 1.1 | — | `--text-heading-lg` |
+| display | — | — | 160px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -200,6 +202,7 @@ Create a Primary Action Button: #111118 background, #ffffff text, 9999px radius,
   --tracking-body-sm: 1.5px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
   --text-heading-sm: 24px;
@@ -285,6 +288,7 @@ Create a Primary Action Button: #111118 background, #ffffff text, 9999px radius,
   --tracking-body-sm: 1.5px;
   --text-body: 16px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.4;
   --text-heading-sm: 24px;

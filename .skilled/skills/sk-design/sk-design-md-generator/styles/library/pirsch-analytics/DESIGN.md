@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pirsch uses a warm paper-notebook language: a soft cream canvas (#f8f5ed) replaces the usual SaaS white, and the only chromatic punctuation is a sunshine yellow (#ffda6e) that reads as a highlighter, not a brand stamp. Almost the entire interface is achromatic — ink-black text and 1px hairline borders do the structural work that shadows and fills do elsewhere. Typography is a single family (DM Sans) running from a whisper at 14px to a commanding 64px display, with generous 8px-grid breathing room and unusually rounded 24px corners that make cards feel like sticky notes. Green (#6ece9d) appears sparingly as a status/availability signal (happy-customer badge, theme-toggle dot) and never competes with yellow. The overall feel is editorial and tactile — closer to a printed report than a dashboard.
 
 ## Tokens — Colors
@@ -28,15 +30,15 @@ Pirsch uses a warm paper-notebook language: a soft cream canvas (#f8f5ed) replac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.5 | — | `--text-subheading` |
-| heading-sm | 24px | 1.5 | — | `--text-heading-sm` |
-| heading | 28px | 1.25 | — | `--text-heading` |
-| display | 64px | 1.25 | -1.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.5 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.5 | 0px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.25 | 0px | `--text-heading` |
+| display | — | — | 64px | 1.25 | -1.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -233,16 +235,22 @@ The system is 0% colorful at the structural level, so its two accent colors must
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 28px;
   --leading-heading: 1.25;
+  --tracking-heading: 0px;
   --text-display: 64px;
   --leading-display: 1.25;
   --tracking-display: -1.02px;
@@ -306,16 +314,22 @@ The system is 0% colorful at the structural level, so its two accent colors must
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.5;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.5;
+  --tracking-heading-sm: 0px;
   --text-heading: 28px;
   --leading-heading: 1.25;
+  --tracking-heading: 0px;
   --text-display: 64px;
   --leading-display: 1.25;
   --tracking-display: -1.02px;

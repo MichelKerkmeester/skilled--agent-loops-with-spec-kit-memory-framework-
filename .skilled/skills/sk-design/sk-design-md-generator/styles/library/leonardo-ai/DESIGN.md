@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Leonardo.ai is a cinematic dark-mode creative arena: near-black canvas (#000000) serves as an infinite gallery floor, and the interface speaks through sheer typographic mass rather than chrome. The brand voice is built on one saturated violet (#6e60ee) used sparingly as identity punctuation, surrounded by a vivid six-color tag palette (green, violet, yellow, pink, coral, blue) that acts as categorical color-coding for plans, styles, and creator types. Display type reaches absurd scale (up to 165px) with compressed line-heights of 0.80–0.90 and tight -0.02em tracking, making headlines feel like sculptural objects rather than text. Controls are soft and pill-shaped (60px radius), surfaces are nearly borderless, and the layout breathes with generous negative space punctuated by a tight card grid of generated imagery. The system is editorial-meets-product: it treats the page itself as a generative canvas where the UI recedes and the creator's output dominates.
 
 ## Tokens — Colors
@@ -54,16 +56,16 @@ Leonardo.ai is a cinematic dark-mode creative arena: near-black canvas (#000000)
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | — | `--text-caption` |
-| body | 14px | 1.33 | — | `--text-body` |
-| subheading | 19px | 1.15 | — | `--text-subheading` |
-| heading-sm | 34px | 0.92 | -0.68px | `--text-heading-sm` |
-| heading | 48px | 0.9 | -0.96px | `--text-heading` |
-| heading-lg | 78px | 0.85 | -1.56px | `--text-heading-lg` |
-| display | 98px | 0.8 | -1.96px | `--text-display` |
-| display-xl | 165px | 0.8 | -3.3px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | — | `--text-caption` |
+| body | — | — | 14px | 1.33 | — | `--text-body` |
+| subheading | — | — | 19px | 1.15 | — | `--text-subheading` |
+| heading-sm | — | — | 34px | 0.92 | -0.68px | `--text-heading-sm` |
+| heading | — | — | 48px | 0.9 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 78px | 0.85 | -1.56px | `--text-heading-lg` |
+| display | — | — | 98px | 0.8 | -1.96px | `--text-display` |
+| display-xl | — | — | 165px | 0.8 | -3.3px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

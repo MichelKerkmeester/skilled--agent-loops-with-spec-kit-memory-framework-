@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Partiful runs on celebration energy: a white canvas that gives way to full-bleed photographic heroes washed in purple-to-pink gradients, then returns to white for feature sections with soft periwinkle-to-white gradient backgrounds. The type system pairs a custom display face (Partiful Display Medium) for statement headlines — used at sizes up to 112px with tight -0.03em tracking — with TWK Lausanne Pan across all weights for UI text, giving the whole interface a confident, slightly editorial quality. Black is the primary action color: filled black buttons, black borders, black headings — no blue accent, just pure contrast. Decorative depth comes from invitation card imagery, scattered at tilted angles against gradient washes, making the UI feel like a physical party surface rather than a software dashboard.
 
 ## Tokens — Colors
@@ -125,14 +127,14 @@ Partiful runs on celebration energy: a white canvas that gives way to full-bleed
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.2 | -0.22px | `--text-caption` |
-| body | 14px | 1.4 | -0.28px | `--text-body` |
-| heading-sm | 18px | 1.4 | -0.36px | `--text-heading-sm` |
-| heading | 24px | 1.2 | -0.96px | `--text-heading` |
-| heading-lg | 36px | 1.2 | -1.44px | `--text-heading-lg` |
-| display | 48px | 1 | -0.96px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.2 | -0.22px | `--text-caption` |
+| body | — | — | 14px | 1.4 | -0.28px | `--text-body` |
+| heading-sm | — | — | 18px | 1.4 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | -0.96px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.2 | -1.44px | `--text-heading-lg` |
+| display | — | — | 48px | 1 | -0.96px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

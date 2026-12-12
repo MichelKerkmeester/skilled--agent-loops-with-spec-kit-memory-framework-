@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Refero uses a white-canvas editorial language where a high-contrast serif headline font (Title) carries nearly all expressive weight against an otherwise achromatic UI. The page breathes with generous vertical rhythm, letting black-on-white hierarchy do the work that other systems hand to color. The single accent move is a filled black pill button against white — no gradients, no color splashes, just ink-weight contrast. Borders and muted grays form a quiet structural grid, while the inset blue-tinted shadow on surface elements is the only chromatic whisper in an otherwise monochrome system.
 
 ## Tokens — Colors
@@ -40,14 +42,14 @@ Refero uses a white-canvas editorial language where a high-contrast serif headli
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.4 | -0.34px | `--text-caption` |
-| body-sm | 15px | 1.5 | -0.38px | `--text-body-sm` |
-| heading-sm | 20px | 1.4 | -0.4px | `--text-heading-sm` |
-| heading | 25px | 1.2 | -0.38px | `--text-heading` |
-| heading-lg | 36px | 1.28 | -0.72px | `--text-heading-lg` |
-| display | 64px | 1.12 | -1.28px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.4 | -0.34px | `--text-caption` |
+| body-sm | — | — | 15px | 1.5 | -0.38px | `--text-body-sm` |
+| heading-sm | — | — | 20px | 1.4 | -0.4px | `--text-heading-sm` |
+| heading | — | — | 25px | 1.2 | -0.38px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.28 | -0.72px | `--text-heading-lg` |
+| display | — | — | 64px | 1.12 | -1.28px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

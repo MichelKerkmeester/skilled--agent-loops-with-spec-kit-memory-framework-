@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 OpenServ operates in a bright, almost gallery-like visual register: pure white canvas, hairline-bordered surface cards, and two high-contrast typographic voices — a geometric grotesque for UI and a whisper-light transitional serif for headlines and section moments. Color is rationed: a single vivid violet (#5f79ff) carries every interactive moment, while a saturated mint (#01fe93) flashes only on success, highlights, and a thin gradient stripe at section boundaries. The interface is deliberately unweighted — no drop shadows on content, no decorative gradients, no emoji-grade illustration. Rounded geometry at 16px for surfaces and 100px for action buttons gives the whole product a soft, optimistic feel without sliding into the rounded-everything SaaS template.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ OpenServ operates in a bright, almost gallery-like visual register: pure white c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 15px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.25 | — | `--text-subheading` |
-| heading-sm | 24px | 1.2 | — | `--text-heading-sm` |
-| heading | 30px | 1.18 | — | `--text-heading` |
-| heading-lg | 40px | 1.1 | — | `--text-heading-lg` |
-| display | 72px | 0.9 | -1.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body | — | — | 15px | 1.4 | — | `--text-body` |
+| subheading | — | — | 20px | 1.25 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.18 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.1 | — | `--text-heading-lg` |
+| display | — | — | 72px | 0.9 | -1.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

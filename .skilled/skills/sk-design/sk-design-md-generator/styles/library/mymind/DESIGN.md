@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 mymind feels like a private journal left open on a warm windowsill — soft, diffuse light bleeding in from orange-to-white gradients that suffuse the entire canvas in ambient warmth. The hero background is a radial bloom of coral-orange fading to white, not a photograph or illustration, just color as atmosphere. Typography does the heavy lifting: Louize serif at 96–140px with aggressive negative tracking (-0.062em) creates editorial weight that editorial magazines would recognize, while Nunito handles micro-UI labels at tracked-out uppercase (0.063em to 0.125em) — the two extremes of the letter-spacing scale are the system's visual signature. Cards sit on tinted pastel surfaces (#e5eaf2, #f3f0e7, #dde9d3) rather than generic white, each hue suggesting a different mood of content. The single chromatic accent — Ember Orange #ff5924 — appears only as an outlined pill button border and brand moment, never as a filled CTA, making it feel like a mark rather than a command.
 
 ## Tokens — Colors
@@ -109,15 +111,15 @@ mymind feels like a private journal left open on a warm windowsill — soft, dif
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 15px | 1.33 | 2px | `--text-caption` |
-| body | 18px | 1.67 | -0.36px | `--text-body` |
-| subheading | 22px | 1.4 | -0.44px | `--text-subheading` |
-| heading-sm | 32px | 1.19 | -1.92px | `--text-heading-sm` |
-| heading | 52px | 1 | -2.08px | `--text-heading` |
-| heading-lg | 80px | 0.88 | -4.96px | `--text-heading-lg` |
-| display | 140px | 0.85 | -8.68px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 15px | 1.33 | 2px | `--text-caption` |
+| body | — | — | 18px | 1.67 | -0.36px | `--text-body` |
+| subheading | — | — | 22px | 1.4 | -0.44px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.19 | -1.92px | `--text-heading-sm` |
+| heading | — | — | 52px | 1 | -2.08px | `--text-heading` |
+| heading-lg | — | — | 80px | 0.88 | -4.96px | `--text-heading-lg` |
+| display | — | — | 140px | 0.85 | -8.68px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

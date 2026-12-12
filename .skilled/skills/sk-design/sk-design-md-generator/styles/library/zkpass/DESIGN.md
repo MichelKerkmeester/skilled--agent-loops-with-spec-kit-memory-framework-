@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 zkPass is an encrypted-terminal meets editorial-broadsheet: a near-black canvas serves as the substrate for a single vivid chartreuse accent (#c5ff4a) that behaves like a signal light in a dark room. The display voice is PT Serif at weight 300 — a deliberate contrarian choice that lends editorial gravity to a cryptographic protocol, contrasting the cold tech feel with a typeset-newspaper authority. Body and UI chrome switch to Inter Tight, with uppercase tracked-out labels (0.18–0.26em) that read as classified-document metadata. Surfaces stack tightly: pure black canvas → near-black cards → slightly raised panels, all separated by hairline borders rather than shadows. The lime green only ever appears in three roles: filled CTA, glowing border, and italic accent word inside headlines. Everything else stays monochrome.
 
 ## Tokens — Colors
@@ -61,15 +63,15 @@ zkPass is an encrypted-terminal meets editorial-broadsheet: a near-black canvas 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.24px | `--text-caption` |
-| body | 14px | 1.55 | — | `--text-body` |
-| subheading | 20px | 1.3 | -0.2px | `--text-subheading` |
-| heading-sm | 32px | 1.15 | -0.4px | `--text-heading-sm` |
-| heading | 49px | 1.05 | -1px | `--text-heading` |
-| heading-lg | 72px | 0.98 | -1.8px | `--text-heading-lg` |
-| display | 89px | 0.94 | -3.1px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.24px | `--text-caption` |
+| body | — | — | 14px | 1.55 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.3 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.15 | -0.4px | `--text-heading-sm` |
+| heading | — | — | 49px | 1.05 | -1px | `--text-heading` |
+| heading-lg | — | — | 72px | 0.98 | -1.8px | `--text-heading-lg` |
+| display | — | — | 89px | 0.94 | -3.1px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -292,6 +294,7 @@ Example Component Prompts:
   --tracking-caption: 0.24px;
   --text-body: 14px;
   --leading-body: 1.55;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.2px;
@@ -388,6 +391,7 @@ Example Component Prompts:
   --tracking-caption: 0.24px;
   --text-body: 14px;
   --leading-body: 1.55;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.3;
   --tracking-subheading: -0.2px;

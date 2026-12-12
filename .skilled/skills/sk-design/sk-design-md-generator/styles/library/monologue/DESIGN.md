@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Monologue operates as a dark editorial canvas draped in near-black with a single electric teal pulse. The visual identity is anchored by Instrument Serif at dramatic scale — italicized headlines ranging from 28px to 400px create a magazine-cover weight, with the brand wordmark blooming across the full viewport as ghostly gray type. DM Mono handles the technical/UI chrome: labels, tags, and structural annotations that read as system metadata rather than copy. Surfaces are matte and paper-thin against the void; a solitary white download button and the teal-gradient product card provide the only points of physical weight. The mood is late-night workstation meets luxury print — confident, quiet, and typographically opinionated.
 
 ## Tokens — Colors
@@ -69,15 +71,15 @@ Monologue operates as a dark editorial canvas draped in near-black with a single
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | 0.21px | `--text-caption` |
-| body | 17px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.2 | -0.2px | `--text-subheading` |
-| heading-sm | 32px | 1.1 | 0.26px | `--text-heading-sm` |
-| heading | 48px | 1.1 | -1.44px | `--text-heading` |
-| heading-lg | 72px | 1 | -2.16px | `--text-heading-lg` |
-| display | 96px | 0.9 | -3.84px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 0.21px | `--text-caption` |
+| body | — | — | 17px | 1.4 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.1 | 0.26px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.1 | -1.44px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | -2.16px | `--text-heading-lg` |
+| display | — | — | 96px | 0.9 | -3.84px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -311,6 +313,7 @@ The system uses a three-font editorial model: Instrument Serif (display), DM Mon
   --tracking-caption: 0.21px;
   --text-body: 17px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.2px;
@@ -424,6 +427,7 @@ The system uses a three-font editorial model: Instrument Serif (display), DM Mon
   --tracking-caption: 0.21px;
   --text-body: 17px;
   --leading-body: 1.4;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.2px;

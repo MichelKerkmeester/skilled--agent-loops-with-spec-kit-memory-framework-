@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Wise Design hits like a silk-screened protest poster — electric lime green (#87ea5c) floods the hero at full saturation, then dark forest ink (#083400) type slams across it at display scale. The palette is deliberately non-fintech: vivid yellow (#ffea4b), peach (#ffbd89), cotton candy pink (#ffd5f0), and deep aubergine (#2a0831) coexist like a global currency collection. Wise Sans at weight 900 with 0.85 line-height is the signature — letterforms stack so tightly they almost collide, creating billboard compression at digital scale. Pills (9999px radius) are the only rounded UI element, while large content blocks use generous 86px radii creating soft-edged cards that contrast the aggressive type. The design system oscillates between screaming and whispering — massive stacked display type then a single quiet midsize line on white.
 
 ## Tokens — Colors
@@ -52,15 +54,15 @@ Wise Design hits like a silk-screened protest poster — electric lime green (#8
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| body-sm | 16px | 1.5 | -0.08px | `--text-body-sm` |
-| body | 18px | 1.44 | -0.09px | `--text-body` |
-| subheading | 22px | 1.25 | -0.12px | `--text-subheading` |
-| heading-sm | 25px | 1.25 | -0.18px | `--text-heading-sm` |
-| heading | 45px | 1.17 | -0.5px | `--text-heading` |
-| heading-lg | 58px | 1.03 | -1.39px | `--text-heading-lg` |
-| display | 72px | 1 | -2.16px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| body-sm | — | — | 16px | 1.5 | -0.08px | `--text-body-sm` |
+| body | — | — | 18px | 1.44 | -0.09px | `--text-body` |
+| subheading | — | — | 22px | 1.25 | -0.12px | `--text-subheading` |
+| heading-sm | — | — | 25px | 1.25 | -0.18px | `--text-heading-sm` |
+| heading | — | — | 45px | 1.17 | -0.5px | `--text-heading` |
+| heading-lg | — | — | 58px | 1.03 | -1.39px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -2.16px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

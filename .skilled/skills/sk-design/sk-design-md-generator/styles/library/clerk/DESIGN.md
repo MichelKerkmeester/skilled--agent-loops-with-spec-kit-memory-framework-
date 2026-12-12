@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Clerk uses a split-personality canvas: the marketing shell is near-white (#f7f7f8) with barely-there borders and generous whitespace, while product demo surfaces drop into near-black (#212126) dark cards that showcase UI components in context. The single brand color — a mid-range violet (#6c47ff) — appears with surgical restraint: only on primary CTAs and the occasional heading accent, making every appearance feel deliberate. Typography defaults to Geist, a custom numeric-optimized face at tight negative tracking (-0.035em), giving headlines a technical density that signals developer-first thinking without heavy weight. The gradient system layers violet with stray yellow (#fff963) and cyan (#5de3ff) halos at low opacity, creating an atmospheric shimmer behind hero content rather than decorative noise.
 
 ## Tokens — Colors
@@ -68,13 +70,13 @@ Clerk uses a split-personality canvas: the marketing shell is near-white (#f7f7f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | — | `--text-caption` |
-| heading-sm | 18px | 1.4 | -0.27px | `--text-heading-sm` |
-| heading | 20px | 1.25 | -0.3px | `--text-heading` |
-| heading-lg | 32px | 1.13 | -1.12px | `--text-heading-lg` |
-| display | 64px | 1 | -2.24px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | 0px | `--text-caption` |
+| heading-sm | — | — | 18px | 1.4 | -0.27px | `--text-heading-sm` |
+| heading | — | — | 20px | 1.25 | -0.3px | `--text-heading` |
+| heading-lg | — | — | 32px | 1.13 | -1.12px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -2.24px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -333,6 +335,7 @@ When building sections on #212126 or darker surfaces:
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.4;
   --tracking-heading-sm: -0.27px;
@@ -451,6 +454,7 @@ When building sections on #212126 or darker surfaces:
   /* Typography — Scale */
   --text-caption: 10px;
   --leading-caption: 1.4;
+  --tracking-caption: 0px;
   --text-heading-sm: 18px;
   --leading-heading-sm: 1.4;
   --tracking-heading-sm: -0.27px;

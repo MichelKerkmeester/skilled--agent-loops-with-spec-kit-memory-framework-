@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sanity.io speaks with the confident restraint of an editorial design system: vast dark hero sections anchored by full-bleed organic photography, then a clean white grid where large Waldenburg headlines do the heavy lifting. Orange (#ff4100) functions as the only chromatic punctuation on a near-monochrome stage — it appears on the logo dot, the Get Started button, and occasional tags, never as decoration. Numbered sections (01–05) evoke a Swiss editorial layout, and the Waldenburg typeface's tight tracking at display sizes (–4.48px at 112px) creates a compressed, architectural rhythm. The UI is a content platform that treats its own product as the hero — Studio screenshots, code editors, and structured content forms appear in the marketing surface itself, blurring the line between product and pitch.
 
 ## Tokens — Colors
@@ -46,18 +48,18 @@ Sanity.io speaks with the confident restraint of an editorial design system: vas
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 11px | 1.3 | — | `--text-micro` |
-| caption | 13px | 1.4 | — | `--text-caption` |
-| body-sm | 15px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.5 | -0.02px | `--text-body` |
-| body-lg | 20px | 1.5 | -0.02px | `--text-body-lg` |
-| subheading | 32px | 1.13 | -0.48px | `--text-subheading` |
-| heading-sm | 48px | 1.1 | -1.44px | `--text-heading-sm` |
-| heading | 60px | 1.08 | -1.8px | `--text-heading` |
-| heading-lg | 72px | 1.05 | -2.52px | `--text-heading-lg` |
-| display | 112px | 1 | -4.48px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 11px | 1.3 | — | `--text-micro` |
+| caption | — | — | 13px | 1.4 | — | `--text-caption` |
+| body-sm | — | — | 15px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.02px | `--text-body` |
+| body-lg | — | — | 20px | 1.5 | -0.02px | `--text-body-lg` |
+| subheading | — | — | 32px | 1.13 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 48px | 1.1 | -1.44px | `--text-heading-sm` |
+| heading | — | — | 60px | 1.08 | -1.8px | `--text-heading` |
+| heading-lg | — | — | 72px | 1.05 | -2.52px | `--text-heading-lg` |
+| display | — | — | 112px | 1 | -4.48px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Warp operates in a deep charcoal universe: near-black canvas (#121212) layered with subtly lighter surfaces (#1e1e1d, #353534) and no shadows — elevation is communicated entirely through background-color steps. The primary typeface, Matter, does all the expressive heavy lifting: tight negative tracking at display sizes (-0.04em at 56-64px) whispers confidence rather than shouting, and the custom OpenType features (cv03, cv04, cv09, cv11) give it a precision-engineered feel that generic sans-serifs lack. Color is almost entirely absent — the one chromatic exception, a muted sage-green (#799c92), surfaces exclusively as an accent on section subheadings, making it feel like a terminal prompt color that escaped into the UI. The terminal product screenshot is the hero; the interface reproduces itself as marketing material, blurring the line between product and page.
 
 ## Tokens — Colors
@@ -85,16 +87,16 @@ Warp operates in a deep charcoal universe: near-black canvas (#121212) layered w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 1.2px | `--text-caption` |
-| body-sm | 14px | 1.38 | -0.2px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.19px | `--text-body` |
-| subheading | 18px | 1.4 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.35 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.2 | -0.64px | `--text-heading` |
-| heading-lg | 48px | 1.1 | -0.96px | `--text-heading-lg` |
-| display | 64px | 0.9 | -2.56px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 1.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.38 | -0.2px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.19px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.35 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | -0.96px | `--text-heading-lg` |
+| display | — | — | 64px | 0.9 | -2.56px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

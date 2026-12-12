@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Pure void aesthetic — the page opens as a black rectangle with a single orange nav item and a whispered 'Scroll to Explore', then erupts into massive display type at 87px. The #000000 canvas is absolute, not 'dark gray' — no surface gradients, no depth layers, no decorative noise. Geist at 87px weight 600 with -0.04em letter-spacing is the visual anchor: compressed, wide, mechanical. The single accent, #ff4d00 ember orange, appears only on the active nav item — never on CTAs, never on buttons — making it feel like an indicator light, not a brand color. Grid-bordered client logo tiles in #454545 create a dense, file-cabinet inventory feel against pure black.
 
 ## Tokens — Colors
@@ -33,13 +35,13 @@ Pure void aesthetic — the page opens as a black rectangle with a single orange
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| heading-sm | 20px | 1.23 | -0.4px | `--text-heading-sm` |
-| heading | 24px | 1.07 | -0.48px | `--text-heading` |
-| heading-lg | 38px | 1 | -1.14px | `--text-heading-lg` |
-| display | 87px | 0.89 | -3.48px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| heading-sm | — | — | 20px | 1.23 | -0.4px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.07 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 38px | 1 | -1.14px | `--text-heading-lg` |
+| display | — | — | 87px | 0.89 | -3.48px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Adam Lippes is a monochrome editorial atelier built on cream paper (#fefcf8) with Optima typography and full-bleed fashion photography. The interface is deliberately restrained: zero chromatic accents, zero decorative gradients, near-zero corner radii — the photographic plate IS the design. Product imagery carries all visual weight inside a dense five-column grid; UI chrome recedes behind hairline rules and uppercase tracked nav. Buttons are stark black fills or ghost outlines against the warm canvas, and the only tonal shifts between pages come from the photography itself, never from UI chroma.
 
 ## Tokens — Colors
@@ -45,11 +47,11 @@ Adam Lippes is a monochrome editorial atelier built on cream paper (#fefcf8) wit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | 0.31px | `--text-caption` |
-| body | 14px | 1.4 | 0.43px | `--text-body` |
-| heading | 24px | 1.2 | 0.74px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | 0.31px | `--text-caption` |
+| body | — | — | 14px | 1.4 | 0.43px | `--text-body` |
+| heading | — | — | 24px | 1.2 | 0.74px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

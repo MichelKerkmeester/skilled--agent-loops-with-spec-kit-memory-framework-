@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Dialog feels like a high-end retail floor plan rendered in digital form — neutral, airy, and unhurried, with one warm accent that acts like a price tag sticker on white linen. The #f7f7f7 near-white background and pure white cards create a surface hierarchy so subtle it reads as continuous space rather than layered depth. PP Radio Grotesk Light at 50-70px is the defining move: a geometric grotesque rendered at its lightest weight makes large headlines feel handwritten on paper rather than stamped — zero aggression, maximum presence. The single orange #f69251 appears exclusively on CTAs, pulling attention the way a sale tag pops in a neutral showroom. Pill-shaped buttons (28px radius) float against square-cornered containers, the only soft shape in an otherwise rectilinear system.
 
 ## Tokens — Colors
@@ -68,15 +70,15 @@ Dialog feels like a high-end retail floor plan rendered in digital form — neut
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 24px | 1.33 | — | `--text-heading-sm` |
-| heading | 32px | 1.3 | -0.32px | `--text-heading` |
-| heading-lg | 50px | 1.2 | -0.5px | `--text-heading-lg` |
-| display | 70px | 1.15 | -0.7px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | — | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.3 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 50px | 1.2 | -0.5px | `--text-heading-lg` |
+| display | — | — | 70px | 1.15 | -0.7px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

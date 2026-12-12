@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"industrial catalogue under studio light — the product is the only rich object on the page and everything else is whispered around it"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/ced22f54-921e-4cf3-bce5-fc54269fbed9.jpg)
 - **Style UUID:** `aecf9dda-5cba-4dc7-9e73-59b65d895cdf`
-- **Captured:** 2026-07-18T10:09:37.816Z
+- **Captured:** 2026-12-12T13:13:04.296Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `teenage-engineering-canonical.json`

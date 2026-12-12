@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Val Town uses a daylight-IDE visual language: a near-white canvas with a single vivid cyan as the "run" button accent, playful magenta and violet used sparingly to energize specific words inside otherwise neutral type, and the hero is always a real code editor mock rather than abstract illustration. Typography carries the brand more than color does — IBM Plex Sans at 400 for body, 700 for headings, and iA Writer Mono for all code, giving every screen the feel of a well-typeset terminal. Components are flat and low-elevation, relying on hairline borders and a cool light-gray card surface (#f1f5f9) to separate layers; depth only appears in the code editor mock where a soft 20px shadow lifts the card off the page. Color is rationed like a developer's cursor: it only appears where state changes, where code is highlighted, or where a single word deserves emphasis — the rest of the UI stays monochrome and quiet.
 
 ## Tokens — Colors
@@ -47,16 +49,16 @@ Val Town uses a daylight-IDE visual language: a near-white canvas with a single 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.6 | 1px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.35px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.4px | `--text-body` |
-| subheading | 18px | 1.56 | -0.45px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.6px | `--text-heading-sm` |
-| heading | 36px | 1.25 | -0.9px | `--text-heading` |
-| heading-lg | 48px | 1.14 | -1.2px | `--text-heading-lg` |
-| display | 60px | 1.11 | -1.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.6 | 1px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.4px | `--text-body` |
+| subheading | — | — | 18px | 1.56 | -0.45px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.25 | -0.9px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.14 | -1.2px | `--text-heading-lg` |
+| display | — | — | 60px | 1.11 | -1.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

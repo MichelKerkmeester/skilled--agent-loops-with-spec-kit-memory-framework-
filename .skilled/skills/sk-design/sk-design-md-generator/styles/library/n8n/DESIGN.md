@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 n8n is a dark workflow canvas that feels like staring into a running machine at night — deep purple-black surfaces lit from within by orange fire and electric blue current. The #0e0918 base is nearly black but carries a violet undertone that makes the darkness feel technological rather than neutral. The signature visual move is the orange-to-red gradient CTA against this void: rgb(253,137,37) → rgb(255,12,0) at 30deg creates an ember glow that reads as kinetic energy. Typography runs entirely in geomanist at weights 300 and 400 — the light weight at 54px headline sizes feels deliberately restrained, letting the lightning bolt hero illustration do the shouting. Cards are not floating objects but embedded panels, using inset white-10% borders and faint orange inset bottom-glows (rgba(255,142,93,0.3)) that suggest backlit hardware.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ n8n is a dark workflow canvas that feels like staring into a running machine at 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.29px | `--text-body` |
-| subheading | 18px | 1.4 | — | `--text-subheading` |
-| heading-sm | 20px | 1.25 | — | `--text-heading-sm` |
-| heading | 24px | 1.2 | -0.17px | `--text-heading` |
-| heading-lg | 48px | 0.94 | -0.86px | `--text-heading-lg` |
-| display | 54px | 0.88 | -1.08px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.29px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | -0.17px | `--text-heading` |
+| heading-lg | — | — | 48px | 0.94 | -0.86px | `--text-heading-lg` |
+| display | — | — | 54px | 0.88 | -1.08px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

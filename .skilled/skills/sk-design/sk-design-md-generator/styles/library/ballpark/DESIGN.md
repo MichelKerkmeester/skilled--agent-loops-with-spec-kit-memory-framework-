@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ballpark uses a confident, editorial research-platform language: a near-pure white canvas, oversized grotesque display headlines, and a single warm vermilion accent (#fc4a2b) that fires across borders, highlights, and icon strokes. The system feels quiet by default — almost every surface is white or whisper-gray — and lets the orange act as a small, functional flash against monochrome typography. Components are flat and pill-leaning: floating rounded tags, hairline-bordered cards, and a dark CTA that grounds the page against the airy type. The result reads like a magazine spread that happens to be a SaaS homepage — weight, scale, and one chromatic note doing all the work.
 
 ## Tokens — Colors
@@ -72,14 +74,14 @@ Ballpark uses a confident, editorial research-platform language: a near-pure whi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | -0.01px | `--text-caption` |
-| body | 16px | 1.5 | -0.01px | `--text-body` |
-| subheading | 18px | 1.46 | -0.014px | `--text-subheading` |
-| heading-sm | 20px | 1.6 | -0.02px | `--text-heading-sm` |
-| heading | 24px | 1.43 | -0.03px | `--text-heading` |
-| display | 96px | 1 | -0.035px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | -0.01px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.01px | `--text-body` |
+| subheading | — | — | 18px | 1.46 | -0.014px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.6 | -0.02px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.43 | -0.03px | `--text-heading` |
+| display | — | — | 96px | 1 | -0.035px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

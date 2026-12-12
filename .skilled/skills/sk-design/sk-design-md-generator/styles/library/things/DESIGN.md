@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Things presents a gallery-like product page where the app speaks through generous white space, tilted product mockups, and a single confident blue accent. The aesthetic borrows from Apple's editorial restraint — system fonts, near-grayscale neutrals, subtle layered elevation, and rounded cards with 18px radii feel premium without ever feeling cold. Color appears sparingly and functionally: a vivid blue for links, icons, and the circular play control; a slightly lighter blue for secondary headings; and a near-black (#303336) for body text against a faintly cool canvas (#f2f5f7). Sections breathe with 40-80px vertical gaps, and hierarchy is carried by type weight (600-800 for headings) and generous line-height rather than decorative flourishes.
 
 ## Tokens — Colors
@@ -33,14 +35,14 @@ Things presents a gallery-like product page where the app speaks through generou
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.4 | — | `--text-caption` |
-| body | 15px | 1.6 | — | `--text-body` |
-| subheading | 18px | 1.3 | — | `--text-subheading` |
-| heading-sm | 20px | 1.25 | — | `--text-heading-sm` |
-| heading | 24px | 1.2 | — | `--text-heading` |
-| display | 36px | 1.2 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.4 | — | `--text-caption` |
+| body | — | — | 15px | 1.6 | — | `--text-body` |
+| subheading | — | — | 18px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.2 | — | `--text-heading` |
+| display | — | — | 36px | 1.2 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

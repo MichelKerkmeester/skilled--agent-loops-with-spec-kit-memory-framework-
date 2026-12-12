@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Lóvi operates as a prescription-grade beauty interface: deep indigo ink on near-white porcelain, with a single saturated violet as the brand voice. The visual system is deliberately clinical-minimal — almost all surfaces are paper-white or bone, borders are hairline or non-existent, and the only significant shadow is a single low-opacity elevation wash. Typography is split between a custom geometric display face (ES Rebond Grotesque) for headlines and a neutral sans (Inter) for body, creating a clear hierarchy without color shouting. The rich chromatic spectrum detected in raw data (pinks, greens, oranges) is almost entirely decorative or illustrative — design-system tokens are austere: one brand violet, a muted lavender for secondary text, and a handful of semantic accents. Every screen should feel like a clinical leaflet: calm, confident, printed rather than rendered.
 
 ## Tokens — Colors
@@ -72,17 +74,17 @@ Lóvi operates as a prescription-grade beauty interface: deep indigo ink on near
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.25px | `--text-caption` |
-| body-sm | 14px | 1.29 | -0.35px | `--text-body-sm` |
-| body | 16px | 1.38 | -0.44px | `--text-body` |
-| body-lg | 18px | 1.38 | -0.5px | `--text-body-lg` |
-| subheading | 24px | 1.25 | -1.49px | `--text-subheading` |
-| heading-sm | 28px | 1.14 | -0.64px | `--text-heading-sm` |
-| heading | 32px | 1.05 | -0.99px | `--text-heading` |
-| heading-lg | 44px | 0.92 | -1.58px | `--text-heading-lg` |
-| display | 48px | 0.91 | -2.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.25px | `--text-caption` |
+| body-sm | — | — | 14px | 1.29 | -0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.38 | -0.44px | `--text-body` |
+| body-lg | — | — | 18px | 1.38 | -0.5px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.25 | -1.49px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.14 | -0.64px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.05 | -0.99px | `--text-heading` |
+| heading-lg | — | — | 44px | 0.92 | -1.58px | `--text-heading-lg` |
+| display | — | — | 48px | 0.91 | -2.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

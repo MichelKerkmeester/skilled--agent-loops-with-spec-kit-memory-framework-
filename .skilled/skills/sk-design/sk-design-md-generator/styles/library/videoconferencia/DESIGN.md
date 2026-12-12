@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Microsoft Teams' page feels like a sunlit open-plan office — bright white expanses punctuated by the distinctive Teams violet-purple (#5d5bd4) and dense navy text (#17253d). The light is almost clinical, with near-zero ambient color tinting, pulling all chromatic attention to the vivid Teams purple accent and photography. Segoe UI Variable's tight negative tracking at display sizes (−0.025em at 48px) is the typographic signature — Microsoft's own variable font doing what no system font substitute can replicate, with headlines that compress horizontally as they scale up. Cards sit as floating white rectangles with a 24px corner radius and a paired micro-shadow system, never harsh — rgba(0,0,0,0.12) 0px 0px 2px plus rgba(0,0,0,0.14) 0px 2px 4px creates a faint lift without drama. The only pill-shaped element (200px radius) reserved for one secondary UI button variant signals interactivity hierarchy without color alone.
 
 ## Tokens — Colors
@@ -61,16 +63,16 @@ Microsoft Teams' page feels like a sunlit open-plan office — bright white expa
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.43 | -0.36px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.42px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.4px | `--text-body` |
-| subheading | 20px | 1.4 | -0.5px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.25 | -0.48px | `--text-heading` |
-| heading-lg | 48px | 1.17 | -0.48px | `--text-heading-lg` |
-| display | 62px | 1.16 | -0.62px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.43 | -0.36px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.42px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.4px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | -0.5px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.17 | -0.48px | `--text-heading-lg` |
+| display | — | — | 62px | 1.16 | -0.62px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sketch's design language is a writer's studio reimagined as software: a quiet, nearly grayscale canvas where one warm serif headline and a single soft pink-to-lavender gradient do all the emotional work. The interface itself is restrained — Inter at modest sizes, thin dividers, pill-shaped controls — letting the product (the Sketch app) and the community's quotes breathe. The signature move is the dark pill CTA wrapped in a diffused magenta halo: a button that glows like a desk lamp at dusk, signaling action without shouting. Color is rationed; when it appears, it arrives as atmospheric wash (the hero gradient) or as a tiny punctuation (a violet badge, a teal tag), never as structural fill.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ Sketch's design language is a writer's studio reimagined as software: a quiet, n
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | — | `--text-caption` |
-| body-lg | 15px | 1.6 | — | `--text-body-lg` |
-| heading-sm | 20px | 1.4 | — | `--text-heading-sm` |
-| heading | 22px | 1.33 | — | `--text-heading` |
-| heading-lg | 24px | 1.25 | — | `--text-heading-lg` |
-| display-sm | 44px | 1 | -0.88px | `--text-display-sm` |
-| display | 76px | 1 | -1.75px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | — | `--text-caption` |
+| body-lg | — | — | 15px | 1.6 | — | `--text-body-lg` |
+| heading-sm | — | — | 20px | 1.4 | — | `--text-heading-sm` |
+| heading | — | — | 22px | 1.33 | — | `--text-heading` |
+| heading-lg | — | — | 24px | 1.25 | — | `--text-heading-lg` |
+| display-sm | — | — | 44px | 1 | -0.88px | `--text-display-sm` |
+| display | — | — | 76px | 1 | -1.75px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 This design system feels like a heavy metal concert flyer brought to life as a direct-to-consumer brand. The aesthetic is built on brutalist principles: a stark palette of pure black and white, zero rounded corners, and aggressive, uppercase typography. This creates a hard, confrontational edge, deliberately rejecting the soft, approachable look of typical beverage companies. Splashes of antique gold in logos and links are the only moments of warmth, acting like a glint of metal on a matte black surface. The layout uses full-bleed, high-contrast sections, creating a jarring, powerful rhythm that mirrors the brand's 'Murder Your Thirst' tagline.
 
 ## Tokens — Colors
@@ -40,15 +42,15 @@ This design system feels like a heavy metal concert flyer brought to life as a d
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.67 | — | `--text-body` |
-| subheading | 24px | 1.2 | — | `--text-subheading` |
-| heading-sm | 36px | 1.13 | — | `--text-heading-sm` |
-| heading | 45px | 1.05 | — | `--text-heading` |
-| display | 60px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.67 | — | `--text-body` |
+| subheading | — | — | 24px | 1.2 | — | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.13 | — | `--text-heading-sm` |
+| heading | — | — | 45px | 1.05 | — | `--text-heading` |
+| display | — | — | 60px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The design feels like a high-security airlock transitioning into a well-lit control room. An immersive, deep-space dark hero (#1D1D21) establishes a serious, secure atmosphere, which gives way to crisp white (#FFFFFF) content sections focused on informational clarity. The signature brand blue (#145FE4) is used exclusively for calls-to-action and active states, acting like an indicator light confirming interaction. Typography is a key differentiator; the custom font `agileSans` at large sizes with tight negative letter-spacing creates dense, architectural headlines. Buttons are distinctly full-pill (9999px radius), contrasting with the generally sharp, un-rounded cards, creating a focused tension between interactive and container elements.
 
 ## Tokens — Colors
@@ -38,15 +40,15 @@ The design feels like a high-security airlock transitioning into a well-lit cont
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.43 | — | `--text-subheading` |
-| heading-sm | 32px | 1.25 | -0.74px | `--text-heading-sm` |
-| heading | 48px | 1.2 | -1.1px | `--text-heading` |
-| heading-lg | 64px | 1.1 | -1.47px | `--text-heading-lg` |
-| display | 88px | 1.1 | -2.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | — | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.43 | — | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.25 | -0.74px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.2 | -1.1px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.1 | -1.47px | `--text-heading-lg` |
+| display | — | — | 88px | 1.1 | -2.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Arcade's visual system is a white-canvas product surface accented by one saturated electric-blue (#2142e7) and a signature flowing blue gradient that anchors the hero. Typography is Inter across all sizes, with weight concentrated in the 400–700 band and tight negative tracking on display sizes that tightens the type optically as it scales. The interface reads as functional and quiet: gray-on-white content blocks, thin borders, compact 12–16px radii, and cool-tinted shadows built on rgba(17,24,39,...) that keep every elevated surface feeling on-brand. Color is rationed — one blue does the work of accent, CTA, and focus — while everything else is a neutral ramp. Density is comfortable but not airy: 8px and 12px gaps dominate micro-spacing, 32–48px separates sections.
 
 ## Tokens — Colors
@@ -41,17 +43,17 @@ Arcade's visual system is a white-canvas product surface accented by one saturat
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | — | `--text-body-sm` |
-| body | 16px | 1.56 | — | `--text-body` |
-| subheading | 18px | 1.5 | -0.126px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | -0.14px | `--text-heading-sm` |
-| heading | 24px | 1.33 | -0.24px | `--text-heading` |
-| heading-lg | 30px | 1.29 | -0.45px | `--text-heading-lg` |
-| display | 48px | 1.14 | -0.96px | `--text-display` |
-| display-lg | 64px | 1.06 | -1.6px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.56 | — | `--text-body` |
+| subheading | — | — | 18px | 1.5 | -0.126px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | -0.14px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.33 | -0.24px | `--text-heading` |
+| heading-lg | — | — | 30px | 1.29 | -0.45px | `--text-heading-lg` |
+| display | — | — | 48px | 1.14 | -0.96px | `--text-display` |
+| display-lg | — | — | 64px | 1.06 | -1.6px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

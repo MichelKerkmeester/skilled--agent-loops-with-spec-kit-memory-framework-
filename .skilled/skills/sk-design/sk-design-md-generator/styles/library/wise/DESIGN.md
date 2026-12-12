@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Wise speaks in a confident, slightly loud voice: a deep forest green (#163300) carries most of the surface area — text, nav, dark sections, icons — while a single electric lime (#9fe870) acts as functional punctuation on CTAs, active tabs, and key highlights. The display type is almost aggressive: Wise Sans at weight 900, tightly tracked, shouted across the hero in 100px+ block letters. The rest of the system stays restrained on a near-white canvas with soft gray surfaces (#e8ebe6). Components are pill-shaped by default — buttons, nav segments, flag thumbnails, image masks — with gentle 10px radii reserved for cards and inputs. Color rarely gradients; instead, the lime–forest pairing inverts cleanly when sections go dark, creating rhythm without decoration.
 
 ## Tokens — Colors
@@ -58,18 +60,18 @@ Wise speaks in a confident, slightly loud voice: a deep forest green (#163300) c
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 12px | 1.63 | -0.036px | `--text-micro` |
-| caption | 14px | 1.55 | -0.07px | `--text-caption` |
-| body-sm | 16px | 1.5 | -0.096px | `--text-body-sm` |
-| body | 18px | 1.5 | -0.126px | `--text-body` |
-| body-lg | 25px | 1.3 | -0.225px | `--text-body-lg` |
-| subheading | 36px | 1.25 | -0.396px | `--text-subheading` |
-| heading-sm | 45px | 1.1 | -0.495px | `--text-heading-sm` |
-| heading | 61px | 1.1 | -0.915px | `--text-heading` |
-| heading-lg | 89px | 0.85 | -2.67px | `--text-heading-lg` |
-| display | 105px | 0.85 | -3.15px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 12px | 1.63 | -0.036px | `--text-micro` |
+| caption | — | — | 14px | 1.55 | -0.07px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | -0.096px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | -0.126px | `--text-body` |
+| body-lg | — | — | 25px | 1.3 | -0.225px | `--text-body-lg` |
+| subheading | — | — | 36px | 1.25 | -0.396px | `--text-subheading` |
+| heading-sm | — | — | 45px | 1.1 | -0.495px | `--text-heading-sm` |
+| heading | — | — | 61px | 1.1 | -0.915px | `--text-heading` |
+| heading-lg | — | — | 89px | 0.85 | -2.67px | `--text-heading-lg` |
+| display | — | — | 105px | 0.85 | -3.15px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

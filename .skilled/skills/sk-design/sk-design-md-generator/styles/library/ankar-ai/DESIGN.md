@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Ankar operates as an editorial-monochrome system: strict black, white, and grays with zero chromatic accents. The hero is a full-bleed dark vault with a cinematic radial light burst, where a weight-300 transitional serif headline whispers authority instead of shouting it. Below, the page becomes a white atelier — generous whitespace, four-column feature cards with dark gradient surfaces holding white icons, and a calm sans-serif body. The aesthetic borrows from law journals and architectural monographs: disciplined, quiet, and expensive. Restrained 4px corners on buttons keep the feel precise rather than friendly, and the only typographic flourish is the serif's tight line-height (0.98–1.06) which lets display sizes feel carved rather than stacked.
 
 ## Tokens — Colors
@@ -64,17 +66,17 @@ Ankar operates as an editorial-monochrome system: strict black, white, and grays
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| body | 14px | 1.58 | — | `--text-body` |
-| body-lg | 16px | 1.3 | — | `--text-body-lg` |
-| subheading | 18px | 1.3 | — | `--text-subheading` |
-| heading-sm | 24px | 1.06 | -0.24px | `--text-heading-sm` |
-| heading | 32px | 1.04 | -0.32px | `--text-heading` |
-| heading-lg | 40px | 1 | -0.4px | `--text-heading-lg` |
-| display | 48px | 0.98 | -0.48px | `--text-display` |
-| display-xl | 64px | 1 | -0.64px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| body | — | — | 14px | 1.58 | 0px | `--text-body` |
+| body-lg | — | — | 16px | 1.3 | 0px | `--text-body-lg` |
+| subheading | — | — | 18px | 1.3 | 0px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.06 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.04 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 40px | 1 | -0.4px | `--text-heading-lg` |
+| display | — | — | 48px | 0.98 | -0.48px | `--text-display` |
+| display-xl | — | — | 64px | 1 | -0.64px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 
@@ -278,12 +280,16 @@ Max-width 1200px centered column with generous side margins. The page opens with
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.58;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.3;
+  --tracking-body-lg: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.06;
   --tracking-heading-sm: -0.24px;
@@ -375,12 +381,16 @@ Max-width 1200px centered column with generous side margins. The page opens with
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-body: 14px;
   --leading-body: 1.58;
+  --tracking-body: 0px;
   --text-body-lg: 16px;
   --leading-body-lg: 1.3;
+  --tracking-body-lg: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.3;
+  --tracking-subheading: 0px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.06;
   --tracking-heading-sm: -0.24px;

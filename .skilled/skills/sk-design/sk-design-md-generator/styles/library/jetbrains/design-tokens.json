@@ -124,7 +124,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -134,7 +135,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.54
+        "lineHeight": 1.54,
+        "letterSpacing": "0.005em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -144,7 +146,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "13px",
         "fontWeight": 600,
-        "lineHeight": 1.54
+        "lineHeight": 1.54,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -154,7 +157,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -164,7 +168,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0.002em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -174,7 +179,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.002em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -184,7 +190,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -194,7 +201,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -204,7 +212,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "20px",
         "fontWeight": 600,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -214,7 +223,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "29px",
         "fontWeight": 300,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 29px"
@@ -224,7 +234,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "35px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 35px"
@@ -234,7 +245,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "43px",
         "fontWeight": 600,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 43px"
@@ -244,7 +256,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "72px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 72px"
@@ -254,7 +267,8 @@
         "fontFamily": "JetBrains Sans",
         "fontSize": "79px",
         "fontWeight": 500,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.001em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 79px"

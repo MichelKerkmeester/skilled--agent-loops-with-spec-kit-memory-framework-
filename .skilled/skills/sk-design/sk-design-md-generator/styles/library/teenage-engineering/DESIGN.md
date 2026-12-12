@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 teenage engineering reads as an industrial product catalogue rendered in typographic whispers: a near-white canvas of #f6f8f7 hosts photographed products on seamless studio backdrops, while everything else — nav items, body copy, borders, labels — sits in ultra-thin weight 100 type that almost disappears into the page. The contrast comes not from ornament but from material: products are the only dense visual objects; the UI around them is mostly negative space, hairline rules, and one occasional dark band of #0f0e12 that acts like a display case wall. Zero rounded corners, zero drop shadows, zero gradients — every edge is a straight cut, every surface is flat. Color is deliberately rationed: pure black text, gray hairlines, a slightly purplish near-black for inverted sections, and a single chromatic note (the amber warning triangle) that earns its presence by being the only non-neutral element on the page.
 
 ## Tokens — Colors
@@ -34,13 +36,13 @@ teenage engineering reads as an industrial product catalogue rendered in typogra
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.5 | — | `--text-caption` |
-| subheading | 19px | 1.15 | — | `--text-subheading` |
-| heading-sm | 24px | 1.15 | — | `--text-heading-sm` |
-| heading | 26px | 1.15 | — | `--text-heading` |
-| heading-lg | 40px | 1.11 | — | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.5 | — | `--text-caption` |
+| subheading | — | — | 19px | 1.15 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.15 | — | `--text-heading-sm` |
+| heading | — | — | 26px | 1.15 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.11 | — | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 

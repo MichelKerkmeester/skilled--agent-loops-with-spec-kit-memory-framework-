@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 PayPal ES radiates electric confidence — a sky-blue hero floods the first viewport with near-neon energy (#60CDFF), while the rest of the page alternates between cobalt navy (#002991) and pure white, creating a two-temperature rhythm of cool sky and deep sea. The defining typographic move is PayPal Pro at weight 900 running from 67px to 181px, with letter-spacing at -0.03em: headlines feel like they were stamped onto the surface, not set in type. The plain body font carries a consistent -0.02em tracking that keeps even 14px text feeling intentional. Buttons are universally pill-shaped (1000px radius) against chromatic backgrounds, using transparent fills with 1px borders — never solid fills — creating an outline-only button language that feels airy against intense color fields. Photography is used full-bleed behind type overlays, with white super-size letterforms bleeding off crop edges as a graphic device.
 
 ## Tokens — Colors
@@ -39,16 +41,16 @@ PayPal ES radiates electric confidence — a sky-blue hero floods the first view
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.57 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 18px | 1.43 | -0.36px | `--text-subheading` |
-| heading-sm | 22px | 1.2 | -0.44px | `--text-heading-sm` |
-| heading | 38px | 1.15 | -0.76px | `--text-heading` |
-| heading-lg | 67px | 1.1 | -2.01px | `--text-heading-lg` |
-| display | 121px | 1 | -3.63px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.57 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 18px | 1.43 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 22px | 1.2 | -0.44px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.15 | -0.76px | `--text-heading` |
+| heading-lg | — | — | 67px | 1.1 | -2.01px | `--text-heading-lg` |
+| display | — | — | 121px | 1 | -3.63px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

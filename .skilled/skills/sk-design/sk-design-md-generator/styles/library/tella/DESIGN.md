@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Tella pulses with electric violet energy — a hero that washes the entire viewport in saturated purple (#5e51f8 to #251544), then cuts hard to white for feature sections. The contrast is deliberate and jarring in the best way: you go from immersive chromatic field to clinical white card grid without transition. The headline font NaN Jaune Midi Bold does the heavy lifting — a chunky, tightly-tracked display face at -0.054em letter-spacing that feels like broadcast TV titles squeezed into browser chrome. Lavender-tinted secondary text (#cfcbfd on dark, #d7d3fd on features) carries brand color even into body copy, preventing the white sections from losing brand identity. The pill-shaped dark CTA floating in a violet sea is the signature contradiction: the most important action is the darkest, most contained element on the page.
 
 ## Tokens — Colors
@@ -57,16 +59,16 @@ Tella pulses with electric violet energy — a hero that washes the entire viewp
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 18 | — | `--text-caption` |
-| body-sm | 14px | 22 | — | `--text-body-sm` |
-| body | 16px | 25 | — | `--text-body` |
-| subheading | 18px | 27 | — | `--text-subheading` |
-| heading-sm | 24px | 29 | — | `--text-heading-sm` |
-| heading | 30px | 36 | — | `--text-heading` |
-| heading-lg | 56px | 62 | -3.02px | `--text-heading-lg` |
-| display | 84px | 93 | -4.54px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 18 | — | `--text-caption` |
+| body-sm | — | — | 14px | 22 | — | `--text-body-sm` |
+| body | — | — | 16px | 25 | — | `--text-body` |
+| subheading | — | — | 18px | 27 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 29 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 36 | — | `--text-heading` |
+| heading-lg | — | — | 56px | 62 | -3.02px | `--text-heading-lg` |
+| display | — | — | 84px | 93 | -4.54px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Wonder operates as a dark-first design cosmos: a near-black violet canvas (#0f0217) creates the immersive backdrop for the brand, punctuated by a single vivid violet accent (#d262ff) that makes actions feel switched on and a muted purple-gray (#44374a) that does the quiet structural work of every border and divider. The system alternates between full-bleed dark atmosphere sections and bright white content panels, creating rhythm through contrast rather than ornament. Typography is led by Uncut Sans Variable — geometric, wide-tracked at small sizes, tight-tracked at display sizes — paired with Martian Mono for all technical metadata, dimensions, and annotation. Surfaces are flat with hairline borders instead of heavy shadows; the few elevated cards use a barely-there 1px border and large radius (14px) to feel like floating glass plates rather than solid panels. Components are sparse and confident: pill-shaped badges, 8px-radius buttons in either filled violet or ghost outline, and very few decorative flourishes beyond a hand-drawn squiggle motif.
 
 ## Tokens — Colors
@@ -55,13 +57,13 @@ Wonder operates as a dark-first design cosmos: a near-black violet canvas (#0f02
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.5 | 0.5px | `--text-caption` |
-| body | 14px | 1.43 | -0.21px | `--text-body` |
-| heading-sm | 24px | 1.33 | -0.96px | `--text-heading-sm` |
-| heading | 38px | 1.1 | -1.9px | `--text-heading` |
-| display | 50px | 1.12 | -2.5px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.5 | 0.5px | `--text-caption` |
+| body | — | — | 14px | 1.43 | -0.21px | `--text-body` |
+| heading-sm | — | — | 24px | 1.33 | -0.96px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.1 | -1.9px | `--text-heading` |
+| display | — | — | 50px | 1.12 | -2.5px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

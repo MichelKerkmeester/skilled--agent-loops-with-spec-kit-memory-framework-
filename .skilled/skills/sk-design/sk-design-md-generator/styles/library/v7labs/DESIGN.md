@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 V7 stages its interface like a film studio: a single warm amber hero floods the first screen with vertical curtain-like light streaks, then gives way to a high-contrast editorial system of cream-white canvases and near-black panels. The voice is serious and archival — Martina Plantijn serif at whisper-light weight for headlines carries a printed-publication authority, while the dense sans-serif body text in STK Bureau keeps the data-heavy product feel quiet and clinical. Color discipline is absolute in the interface: every interactive surface is either pure white, pure black, or the deep warm neutral, with the amber orange reserved almost exclusively for atmospheric hero and statistic blocks — never for buttons, never for links, never for accents. Components are pill-shaped and minimal, sitting flush on the page with hairline borders and almost no shadow, reinforcing the impression of a system designed for decisions rather than decoration.
 
 ## Tokens — Colors
@@ -60,16 +62,16 @@ V7 stages its interface like a film studio: a single warm amber hero floods the 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | -0.01px | `--text-caption` |
-| body-sm | 14px | 1.25 | -0.01px | `--text-body-sm` |
-| body | 16px | 1.4 | -0.01px | `--text-body` |
-| subheading | 18px | 1.43 | -0.02px | `--text-subheading` |
-| subheading-lg | 24px | 1.4 | -0.02px | `--text-subheading-lg` |
-| heading-sm | 30px | 1.33 | -0.01px | `--text-heading-sm` |
-| heading | 40px | 1.07 | -0.02px | `--text-heading` |
-| display | 60px | 1 | -0.02px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | -0.01px | `--text-caption` |
+| body-sm | — | — | 14px | 1.25 | -0.01px | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | -0.01px | `--text-body` |
+| subheading | — | — | 18px | 1.43 | -0.02px | `--text-subheading` |
+| subheading-lg | — | — | 24px | 1.4 | -0.02px | `--text-subheading-lg` |
+| heading-sm | — | — | 30px | 1.33 | -0.01px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.07 | -0.02px | `--text-heading` |
+| display | — | — | 60px | 1 | -0.02px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

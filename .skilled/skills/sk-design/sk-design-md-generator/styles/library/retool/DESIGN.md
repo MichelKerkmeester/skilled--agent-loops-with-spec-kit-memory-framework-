@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Retool operates on a near-black canvas — #151515 as the dominant ground — with off-white text (#e9ebdf) that reads more like parchment than pure white, giving the dark surface a warm, organic quality rather than a cold tech-void. Typography is the primary design tool: the custom 'saansFont' runs from weight 300 at 72px down to 380 at body sizes, with aggressive negative tracking at large scales creating compressed, authoritative headlines that feel proprietary. Surface depth is achieved through a three-step stack (#0e0e0 → #151515 → #242424) with no shadows — cards are literally darker or lighter slabs of the same material, not elevated objects. The only chromatic punctuation is muted teal (#185849, #0e352c) used as subtle background washes, while the hero gradient bleeds warm earthy tones (amber-rust into near-black) from the bottom-left, creating atmospheric depth without visual noise. Buttons are square-cornered or pill-cornered depending on context — no in-between — reinforcing a binary, decisive visual grammar.
 
 ## Tokens — Colors
@@ -50,16 +52,16 @@ Retool operates on a near-black canvas — #151515 as the dominant ground — wi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.2 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.24px | `--text-heading-sm` |
-| heading | 36px | 1.05 | -0.36px | `--text-heading` |
-| heading-lg | 48px | 1.05 | -0.48px | `--text-heading-lg` |
-| display | 72px | 1 | -1.58px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 18px | 1.2 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.24px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.05 | -0.36px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.05 | -0.48px | `--text-heading-lg` |
+| display | — | — | 72px | 1 | -1.58px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -293,6 +295,7 @@ All gradients either start or terminate in #151515 or transparent — they emerg
   --tracking-body-sm: 0.14px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.18px;
@@ -393,6 +396,7 @@ All gradients either start or terminate in #151515 or transparent — they emerg
   --tracking-body-sm: 0.14px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 18px;
   --leading-subheading: 1.2;
   --tracking-subheading: -0.18px;

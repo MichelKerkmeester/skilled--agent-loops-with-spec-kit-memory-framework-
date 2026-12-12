@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The design evokes a scholarly apothecary's formulary, where every element is presented with meticulous precision. It operates on a starkly limited palette of warm off-white and charcoal, creating a high-contrast, text-forward environment. A rigid, architectural layout with sharp 0px corners dominates, reinforcing a sense of order and clinical quality. The system's signature is the typographic tension between the humanist serif 'Zapf-Humanist' for expressive headlines and the neutral sans-serif 'SuisseIntl' for all functional text, lending an air of classicism to a modern digital interface.
 
 ## Tokens — Colors
@@ -36,12 +38,12 @@ The design evokes a scholarly apothecary's formulary, where every element is pre
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.7 | — | `--text-caption` |
-| body | 14px | 1.6 | — | `--text-body` |
-| heading-sm | 18px | 1.33 | — | `--text-heading-sm` |
-| heading | 30px | 1.2 | — | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.7 | — | `--text-caption` |
+| body | — | — | 14px | 1.6 | — | `--text-body` |
+| heading-sm | — | — | 18px | 1.33 | — | `--text-heading-sm` |
+| heading | — | — | 30px | 1.2 | — | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

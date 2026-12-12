@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Feels like sunlight through a minimalist gallery — vast white space with black typography and a single warm-amber focal point that draws the eye like a lantern in snow. The page is dominated by pure white (#ffffff) and near-white (#f5f5f7) surfaces with near-black (#101010) text, creating extreme contrast. system-ui at display sizes (54-80px) with tight letter-spacing (-0.013em) and weight 400-700 gives headlines a native-OS feel that reinforces the Mac-utility identity. The amber-orange gradient logo (rgb(240,100,19) → rgb(254,171,48)) is the only warm element on an otherwise monochrome canvas, making it impossibly magnetic. Blue CTA buttons (#0088ff) with 100px pill radius are the sole call to action — warm brand, cool CTA, white field.
 
 ## Tokens — Colors
@@ -46,15 +48,15 @@ Feels like sunlight through a minimalist gallery — vast white space with black
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 18 | -0.41px | `--text-caption` |
-| body | 16px | 24 | — | `--text-body` |
-| subheading | 18px | 24 | — | `--text-subheading` |
-| heading-sm | 22px | 28 | — | `--text-heading-sm` |
-| heading | 40px | 44 | -0.24px | `--text-heading` |
-| heading-lg | 54px | 56 | -0.7px | `--text-heading-lg` |
-| display | 80px | 80 | -1.04px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 18 | -0.41px | `--text-caption` |
+| body | — | — | 16px | 24 | — | `--text-body` |
+| subheading | — | — | 18px | 24 | — | `--text-subheading` |
+| heading-sm | — | — | 22px | 28 | — | `--text-heading-sm` |
+| heading | — | — | 40px | 44 | -0.24px | `--text-heading` |
+| heading-lg | — | — | 54px | 56 | -0.7px | `--text-heading-lg` |
+| display | — | — | 80px | 80 | -1.04px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

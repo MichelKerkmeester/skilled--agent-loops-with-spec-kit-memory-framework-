@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Intercom's design language reads like an editorial magazine printed on warm cream paper: an off-white canvas (#faf9f6) replaces the cold SaaS gray, all body and display type sits at weight 300 for a whisper-light confidence, and a single vivid violet (#0007cb) does nearly all the chromatic work in small, deliberate doses. Sharp 4px corners on every control reject the rounded-softness trend in favor of architectural precision, and SaansMono at wide tracking acts as a labeling system — the way captions and tags function in print. Serrif at 300 weight appears inside body copy as a quiet editorial counterpoint, the one concession to typographic richness in an otherwise austere system. Components feel weightless: thin hairline borders in warm stone (#dedbd6), no decorative shadows, black-filled primary buttons that anchor without weight.
 
 ## Tokens — Colors
@@ -60,17 +62,17 @@ Intercom's design language reads like an editorial magazine printed on warm crea
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | 1.2px | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.25 | -0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.4 | -0.48px | `--text-heading-sm` |
-| heading | 32px | 1.43 | -0.64px | `--text-heading` |
-| heading-lg | 40px | 1.25 | -1.2px | `--text-heading-lg` |
-| display | 54px | 1 | -1.62px | `--text-display` |
-| display-lg | 80px | 0.95 | -2.4px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | 1.2px | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.25 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.4 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.43 | -0.64px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.25 | -1.2px | `--text-heading-lg` |
+| display | — | — | 54px | 1 | -1.62px | `--text-display` |
+| display-lg | — | — | 80px | 0.95 | -2.4px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -299,6 +301,7 @@ Intercom's typographic system is defined by what it does NOT do: it never sets d
   --tracking-caption: 1.2px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;
@@ -398,6 +401,7 @@ Intercom's typographic system is defined by what it does NOT do: it never sets d
   --tracking-caption: 1.2px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.4;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
   --tracking-body: -0.16px;

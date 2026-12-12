@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sunday presents Memo in an editorial product-launch register: a pure white canvas dominated by massive single-weight headlines, photographic storytelling, and a single vivid yellow used as rare punctuation against a near-total absence of color. Typography is the brand — one weight (400) stretched across a scale from 14px to 142px, with slight negative tracking on display sizes, giving the page the cadence of a magazine spread rather than a software product page. The interface is sparse to the point of asceticism: centered navigation, no sidebar, no cards with shadows, no decorative gradient meshes. Color appears only as functional signal — yellow for highlight states and beta CTAs, black for everything else. The visual system reads as confidence through restraint: the robot does the talking, the page stays out of the way.
 
 ## Tokens — Colors
@@ -50,18 +52,18 @@ Sunday presents Memo in an editorial product-launch register: a pure white canva
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.43 | 0.3px | `--text-caption` |
-| body-sm | 14px | 1.71 | — | `--text-body-sm` |
-| body | 16px | 1.5 | -0.4px | `--text-body` |
-| subheading | 18px | 1.4 | -0.45px | `--text-subheading` |
-| heading-sm | 20px | 1.33 | -0.5px | `--text-heading-sm` |
-| heading-lg | 32px | 1.2 | -0.8px | `--text-heading-lg` |
-| display | 84px | 1 | -2.1px | `--text-display` |
-| display-lg | 104px | 1 | -2.6px | `--text-display-lg` |
-| display-xl | 120px | 1 | -3px | `--text-display-xl` |
-| display-2xl | 142px | 1 | -3.55px | `--text-display-2xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.43 | 0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.71 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.4px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.45px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.33 | -0.5px | `--text-heading-sm` |
+| heading-lg | — | — | 32px | 1.2 | -0.8px | `--text-heading-lg` |
+| display | — | — | 84px | 1 | -2.1px | `--text-display` |
+| display-lg | — | — | 104px | 1 | -2.6px | `--text-display-lg` |
+| display-xl | — | — | 120px | 1 | -3px | `--text-display-xl` |
+| display-2xl | — | — | 142px | 1 | -3.55px | `--text-display-2xl` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The design system establishes a feeling of digital-native trust, grounded in a high-contrast, minimalist palette. A precise foundation of pure white (#ffffff) and near-black (#0a0b0d) creates an environment of clarity and focus. The system's entire personality is injected through a single, electric `Coinbase Blue` (#0052ff), which is reserved exclusively for primary actions and brand marks, acting as a confident guide. A suite of custom fonts (Coinbase Display, Sans, Text) provides a unique and cohesive typographic voice across all scales. Depth is achieved not with shadows but with bold, full-width color blocks, alternating between bright white and deep midnight sections, creating a clean, architectural rhythm.
 
 ## Tokens — Colors
@@ -47,15 +49,15 @@ The design system establishes a feeling of digital-native trust, grounded in a h
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.54 | — | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.56 | — | `--text-subheading` |
-| heading-sm | 28px | 1.25 | — | `--text-heading-sm` |
-| heading | 44px | 1.09 | — | `--text-heading` |
-| heading-lg | 64px | 1 | — | `--text-heading-lg` |
-| display | 80px | 1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.54 | — | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.56 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 44px | 1.09 | — | `--text-heading` |
+| heading-lg | — | — | 64px | 1 | — | `--text-heading-lg` |
+| display | — | — | 80px | 1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The design aesthetic is gentle, creative, and tactile, evoking the feeling of a personal journal or artist's scrapbook. This is achieved through a warm, off-white canvas (#fff3e7), a palette of soft pastels (#9bd8a9, #fde99b), and organic, torn-paper collage elements. The primary visual signature is the typographic pairing: a sophisticated, tightly-tracked serif (`UntitledSerifFont`) for large, literary headlines, contrasted with a clean, functional sans-serif (`UntitledSansFont`) for all UI and body text. Rounded corners (14px, 24px) are prevalent, but are punctuated by pill-shaped buttons, creating a soft and approachable interface. Deep, multi-layered shadows provide a subtle, non-intrusive sense of depth, making elements feel floated rather than stacked.
 
 ## Tokens — Colors
@@ -46,16 +48,16 @@ The design aesthetic is gentle, creative, and tactile, evoking the feeling of a 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.5 | 0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.24px | `--text-body` |
-| subheading | 24px | 1.4 | -0.72px | `--text-subheading` |
-| heading-sm | 36px | 1.2 | -0.72px | `--text-heading-sm` |
-| heading | 46px | 1.1 | -1.38px | `--text-heading` |
-| heading-lg | 56px | 1.05 | -2.24px | `--text-heading-lg` |
-| display | 66px | 1.1 | -2.64px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | 0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.24px | `--text-body` |
+| subheading | — | — | 24px | 1.4 | -0.72px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.2 | -0.72px | `--text-heading-sm` |
+| heading | — | — | 46px | 1.1 | -1.38px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.05 | -2.24px | `--text-heading-lg` |
+| display | — | — | 66px | 1.1 | -2.64px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

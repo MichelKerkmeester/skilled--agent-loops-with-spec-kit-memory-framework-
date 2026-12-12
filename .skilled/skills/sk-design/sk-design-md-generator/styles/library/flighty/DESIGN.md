@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Flighty is a departure-board-meets-control-tower: the upper page reads as a crisp white airport information panel, then the page drops into a deep midnight-violet control room with glowing screens in the dark. The palette is overwhelmingly achromatic, with one vivid blue (#007bff) reserved for actions and one amber-yellow (#f7be00) for the download conversion — a signal-light system against the dark and light surfaces. Typography is confident and heavy: a 56px display headline with tight -0.025em tracking that lands like a gate-change announcement, supported by compact system-ui body text. The signature element is the phone mockup surrounded by floating notification cards — soft, shadowed, slightly tilted cards showing real-time flight data (delays, gate changes, check-in opens) that orbit the device and make the product feel alive rather than static. Surfaces are nearly flat with ultra-low-opacity shadows (0.02–0.04) and hairline borders, so depth comes from layering and the page's light-to-dark transition, not from heavy drop shadows.
 
 ## Tokens — Colors
@@ -74,12 +76,12 @@ Flighty is a departure-board-meets-control-tower: the upper page reads as a cris
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.2 | — | `--text-caption` |
-| heading-sm | 22px | 1.38 | -0.55px | `--text-heading-sm` |
-| heading | 32px | 1.1 | -0.8px | `--text-heading` |
-| display | 56px | 1 | -1.4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.2 | 0px | `--text-caption` |
+| heading-sm | — | — | 22px | 1.38 | -0.55px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -0.8px | `--text-heading` |
+| display | — | — | 56px | 1 | -1.4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -311,6 +313,7 @@ Two gradients define the dark-mode atmosphere: a diagonal indigo-to-near-black w
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.38;
   --tracking-heading-sm: -0.55px;
@@ -421,6 +424,7 @@ Two gradients define the dark-mode atmosphere: a diagonal indigo-to-near-black w
   /* Typography — Scale */
   --text-caption: 12px;
   --leading-caption: 1.2;
+  --tracking-caption: 0px;
   --text-heading-sm: 22px;
   --leading-heading-sm: 1.38;
   --tracking-heading-sm: -0.55px;

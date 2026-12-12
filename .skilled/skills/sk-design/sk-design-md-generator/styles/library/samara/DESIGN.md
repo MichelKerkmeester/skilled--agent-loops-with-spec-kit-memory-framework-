@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The design feels like an architectural plan rendered on warm, premium paper. It establishes authority through restraint, using vast negative space and a whisper-thin display font (Regola Light) for headlines, making them feel expansive and considered rather than loud. The palette is strictly controlled: a warm off-white (#fdfdf7) background, black ink for text, and a single, vibrant Sky Blue (#0096f7) for all primary actions. This creates a calm, focused environment where the product—modern, livable spaces—is the hero. Soft 12px radii on cards and buttons provide a touch of organic friendliness to the otherwise precise, geometric typography.
 
 ## Tokens — Colors
@@ -33,18 +35,18 @@ The design feels like an architectural plan rendered on warm, premium paper. It 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption-sm | 12px | 1.5 | -0.48px | `--text-caption-sm` |
-| caption | 14px | 1.5 | -0.56px | `--text-caption` |
-| body-sm | 16px | 1.49 | -0.22px | `--text-body-sm` |
-| body | 18px | 1.33 | -0.18px | `--text-body` |
-| body-lg | 23px | 1.25 | -0.46px | `--text-body-lg` |
-| subheading | 30px | 1.14 | -0.9px | `--text-subheading` |
-| heading-sm | 36px | 1.1 | -0.5px | `--text-heading-sm` |
-| heading | 48px | 1 | -1.3px | `--text-heading` |
-| heading-lg | 60px | 0.96 | -2.46px | `--text-heading-lg` |
-| display | 96px | 0.9 | -4.51px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption-sm | — | — | 12px | 1.5 | -0.48px | `--text-caption-sm` |
+| caption | — | — | 14px | 1.5 | -0.56px | `--text-caption` |
+| body-sm | — | — | 16px | 1.49 | -0.22px | `--text-body-sm` |
+| body | — | — | 18px | 1.33 | -0.18px | `--text-body` |
+| body-lg | — | — | 23px | 1.25 | -0.46px | `--text-body-lg` |
+| subheading | — | — | 30px | 1.14 | -0.9px | `--text-subheading` |
+| heading-sm | — | — | 36px | 1.1 | -0.5px | `--text-heading-sm` |
+| heading | — | — | 48px | 1 | -1.3px | `--text-heading` |
+| heading-lg | — | — | 60px | 0.96 | -2.46px | `--text-heading-lg` |
+| display | — | — | 96px | 0.9 | -4.51px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Marco's site reads like a personal workspace laid out on cool paper: a near-white canvas, furniture-soft cards, and dense but breathable type that feels like a Moleskine spread in morning light. The layout is a disciplined two-column grid — a long-form manifesto on the left, a stack of embedded widgets, app screenshots, and avatar cards on the right — held together by generous rounded corners and whisper-light shadows. Color is rationed: 99% of the page is neutral, with violet and coral-pink appearing only as tiny functional punctuation for active links, the 'Work' status dot, and one warm gradient card. Typography is the main voice — three custom geometric sans-serifs (Maison Neue, Graphik, Neue Montreal) layered with careful tracking shifts, wide on micro-labels and tightening on larger display sizes.
 
 ## Tokens — Colors
@@ -80,16 +82,16 @@ Marco's site reads like a personal workspace laid out on cool paper: a near-whit
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| label-sm | 10px | 1.2 | 0.75px | `--text-label-sm` |
-| label | 12px | 1.25 | 0.6px | `--text-label` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.38 | 0.1px | `--text-subheading` |
-| heading-sm | 24px | 1.25 | — | `--text-heading-sm` |
-| heading | 31px | 1.25 | -0.4px | `--text-heading` |
-| display | 40px | 1.67 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| label-sm | — | — | 10px | 1.2 | 0.75px | `--text-label-sm` |
+| label | — | — | 12px | 1.25 | 0.6px | `--text-label` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.38 | 0.1px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.25 | 0px | `--text-heading-sm` |
+| heading | — | — | 31px | 1.25 | -0.4px | `--text-heading` |
+| display | — | — | 40px | 1.67 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -333,18 +335,22 @@ The type system inverts the usual tracking relationship: micro-labels (8–12px)
   --tracking-label: 0.6px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.38;
   --tracking-subheading: 0.1px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.25;
+  --tracking-heading-sm: 0px;
   --text-heading: 31px;
   --leading-heading: 1.25;
   --tracking-heading: -0.4px;
   --text-display: 40px;
   --leading-display: 1.67;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -457,18 +463,22 @@ The type system inverts the usual tracking relationship: micro-labels (8–12px)
   --tracking-label: 0.6px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.38;
   --tracking-subheading: 0.1px;
   --text-heading-sm: 24px;
   --leading-heading-sm: 1.25;
+  --tracking-heading-sm: 0px;
   --text-heading: 31px;
   --leading-heading: 1.25;
   --tracking-heading: -0.4px;
   --text-display: 40px;
   --leading-display: 1.67;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

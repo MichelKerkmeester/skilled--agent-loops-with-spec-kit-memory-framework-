@@ -7,6 +7,6 @@ Extracted design style for the sk-design token library.
 - **North star:** *"Type specimen museum on white paper"*
 - **Preview screenshot:** [image](https://images.refero.design/styles/refero.design/image/4dab43bc-8ccd-490b-b315-4f72fed3759c.jpg)
 - **Style UUID:** `973332dc-4e10-4e90-85d8-3bce9c3cd3ed`
-- **Captured:** 2026-07-18T10:11:50.347Z
+- **Captured:** 2026-12-12T13:14:57.969Z
 
 Files: `DESIGN.md` · `css-variables.css` · `tailwind-v4.css` · `design-tokens.json` · `sociotype-canonical.json`

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Adora wraps a precise product-analytics interface inside an impressionist gallery — white cards and crisp dashboards sit on canvas-like backgrounds of swirling oil-paint color, with hand-drawn squiggle underlines giving headings a notebook-becoming-poster feel. The color story is white-surface discipline broken by a single vivid violet for action and a palette of pastel accents (sky blue, lime, bubblegum pink, hot magenta) that are used as small confetti, not washes. Shapes are confidently rounded: cards and the product frame are very generous (40-64px), badges and the floating nav pill are stadium-rounded, buttons are gently rounded (8-12px). Typography pairs a custom display face (PolySans) at heavy weights for headlines against Plus Jakarta Sans at 400-500 for UI, with universal -0.02em tracking pulling the whole system tight and contemporary.
 
 ## Tokens — Colors
@@ -43,16 +45,16 @@ Adora wraps a precise product-analytics interface inside an impressionist galler
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.6 | -0.28px | `--text-caption` |
-| body-sm | 16px | 1.6 | -0.32px | `--text-body-sm` |
-| body | 18px | 1.6 | -0.36px | `--text-body` |
-| subheading | 20px | 1.6 | -0.4px | `--text-subheading` |
-| heading-sm | 32px | 1.1 | -0.64px | `--text-heading-sm` |
-| heading | 38px | 1.1 | -0.76px | `--text-heading` |
-| heading-lg | 58px | 1.1 | -1.16px | `--text-heading-lg` |
-| display | 68px | 1.1 | -1.36px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.6 | -0.28px | `--text-caption` |
+| body-sm | — | — | 16px | 1.6 | -0.32px | `--text-body-sm` |
+| body | — | — | 18px | 1.6 | -0.36px | `--text-body` |
+| subheading | — | — | 20px | 1.6 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.1 | -0.64px | `--text-heading-sm` |
+| heading | — | — | 38px | 1.1 | -0.76px | `--text-heading` |
+| heading-lg | — | — | 58px | 1.1 | -1.16px | `--text-heading-lg` |
+| display | — | — | 68px | 1.1 | -1.36px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

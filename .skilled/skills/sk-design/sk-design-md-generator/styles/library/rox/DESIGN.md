@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Rox uses a high-contrast editorial language on a warm stone canvas: a single massive serif display headline commands the hero while the product interface speaks in compact, hairline-bordered UI. The palette is near-monochrome — warm grays ranging from #ececea canvas to #1c1917 ink — with one electric blue used exclusively for the primary action button. Status states (Enriching, Engaging, Replying) are the only place where multiple chromatic colors appear, and they appear small, as pill badges, never as decorative washes. The system feels like a financial broadsheet redesigned as software: authoritative type, no rounding softness, minimal shadow, and information density where it counts.
 
 ## Tokens — Colors
@@ -61,14 +63,14 @@ Rox uses a high-contrast editorial language on a warm stone canvas: a single mas
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.3 | -0.3px | `--text-caption` |
-| body | 14px | 1.3 | -0.42px | `--text-body` |
-| heading-sm | 18px | 1.3 | -0.36px | `--text-heading-sm` |
-| heading | 20px | 1.2 | -0.4px | `--text-heading` |
-| heading-lg | 24px | 1.2 | -0.48px | `--text-heading-lg` |
-| display | 106px | 0.8 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.3 | -0.3px | `--text-caption` |
+| body | — | — | 14px | 1.3 | -0.42px | `--text-body` |
+| heading-sm | — | — | 18px | 1.3 | -0.36px | `--text-heading-sm` |
+| heading | — | — | 20px | 1.2 | -0.4px | `--text-heading` |
+| heading-lg | — | — | 24px | 1.2 | -0.48px | `--text-heading-lg` |
+| display | — | — | 106px | 0.8 | 0px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -310,6 +312,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-heading-lg: -0.48px;
   --text-display: 106px;
   --leading-display: 0.8;
+  --tracking-display: 0px;
 
   /* Typography — Weights */
   --font-weight-regular: 400;
@@ -415,6 +418,7 @@ No distinct primary action color was observed; use the extracted neutral button 
   --tracking-heading-lg: -0.48px;
   --text-display: 106px;
   --leading-display: 0.8;
+  --tracking-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

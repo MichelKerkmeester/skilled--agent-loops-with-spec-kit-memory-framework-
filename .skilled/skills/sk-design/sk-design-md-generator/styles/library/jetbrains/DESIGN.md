@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 JetBrains' site feels like the interior of a deep-space control room — pure black (#000000) ground plane with electric violet-to-blue gradients erupting from the darkness like bioluminescent nebulae. The defining moves are the chromatic product icon ecosystem (each IDE gets a vivid multicolor badge) floating against near-black surfaces, and the blue radial glow (rgba(0,71,253,0.8) at 75% opacity) diffused behind hero content like a spotlight on a dark stage. Headlines at 72-79px use JetBrains Sans weight 600 with tight letter-spacing, while the hot-pink accent (#f31199, CSS var --main-page-pink) fires only on category labels and brand moments — a neon sign in a dark corridor. Cards use 24px radius with translucent violet or pink fills (rgba(90,31,208,0.3), rgba(243,17,180,0.2)) that glow rather than separate.
 
 ## Tokens — Colors
@@ -45,16 +47,16 @@ JetBrains' site feels like the interior of a deep-space control room — pure bl
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 13px | 1.2 | 0.065px | `--text-caption` |
-| body-sm | 16px | 1.5 | 0.032px | `--text-body-sm` |
-| body | 20px | 1.4 | — | `--text-body` |
-| subheading | 29px | 1.34 | -0.029px | `--text-subheading` |
-| heading-sm | 35px | 1.2 | -0.035px | `--text-heading-sm` |
-| heading | 43px | 1.14 | -0.043px | `--text-heading` |
-| heading-lg | 72px | 1 | -0.36px | `--text-heading-lg` |
-| display | 79px | 0.9 | -0.395px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 13px | 1.2 | 0.065px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0.032px | `--text-body-sm` |
+| body | — | — | 20px | 1.4 | — | `--text-body` |
+| subheading | — | — | 29px | 1.34 | -0.029px | `--text-subheading` |
+| heading-sm | — | — | 35px | 1.2 | -0.035px | `--text-heading-sm` |
+| heading | — | — | 43px | 1.14 | -0.043px | `--text-heading` |
+| heading-lg | — | — | 72px | 1 | -0.36px | `--text-heading-lg` |
+| display | — | — | 79px | 0.9 | -0.395px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

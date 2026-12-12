@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The design feels like a pragmatic, high-precision instrument. It's built on a strict and disciplined monochrome palette of black, white, and echelon grays, where color is intentionally excluded from the core UI to emphasize function. The custom font, 'Cal Sans', defines the visual identity with its geometric yet open letterforms, giving headlines a technical but approachable character. Nearly all interactive elements are either solid black or pill-shaped outlines, creating a binary system of action. Cards are the fundamental building block, using soft 8-12px radii and extremely subtle shadows to create a quiet, layered topology on a light gray background.
 
 ## Tokens — Colors
@@ -57,16 +59,16 @@ The design feels like a pragmatic, high-precision instrument. It's built on a st
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.2px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.19px | `--text-body` |
-| subheading | 18px | 1.4 | -0.2px | `--text-subheading` |
-| heading-sm | 20px | 1.3 | 0.2px | `--text-heading-sm` |
-| heading | 24px | 1.3 | 0.24px | `--text-heading` |
-| heading-lg | 48px | 1.1 | 0.48px | `--text-heading-lg` |
-| display | 64px | 1.1 | 0.64px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.2px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.19px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.2px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.3 | 0.2px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.3 | 0.24px | `--text-heading` |
+| heading-lg | — | — | 48px | 1.1 | 0.48px | `--text-heading-lg` |
+| display | — | — | 64px | 1.1 | 0.64px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

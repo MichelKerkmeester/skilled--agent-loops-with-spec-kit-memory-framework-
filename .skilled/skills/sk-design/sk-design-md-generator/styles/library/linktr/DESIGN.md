@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Linktree speaks in full-volume color blocks: each section is a saturated wall of lime, cobalt, or maroon, and content floats on top as white pills and dark text. The system treats color as the layout, not decoration — headers, cards, and CTAs inherit the section hue rather than fighting it, while a recurring chartreuse green acts as the brand's singular action accent. Typography is a single custom geometric sans (Linksans) set extra-bold with tight negative tracking at display sizes, giving headlines a compressed, poster-like weight. Shapes are aggressively rounded: nav bars and buttons become perfect pills, cards become lozenges, and only form inputs keep a modest 8px corner. The result reads as a series of bold editorial spreads rather than a conventional product page.
 
 ## Tokens — Colors
@@ -55,17 +57,17 @@ Linktree speaks in full-volume color blocks: each section is a saturated wall of
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | — | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.31 | -0.4px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | -0.48px | `--text-heading-sm` |
-| heading | 28px | 1.2 | -0.56px | `--text-heading` |
-| heading-lg | 51px | 1.06 | -1.22px | `--text-heading-lg` |
-| display-alt | 56px | 1.06 | -1.34px | `--text-display-alt` |
-| display | 80px | 1 | -3.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.31 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.2 | -0.56px | `--text-heading` |
+| heading-lg | — | — | 51px | 1.06 | -1.22px | `--text-heading-lg` |
+| display-alt | — | — | 56px | 1.06 | -1.34px | `--text-display-alt` |
+| display | — | — | 80px | 1 | -3.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

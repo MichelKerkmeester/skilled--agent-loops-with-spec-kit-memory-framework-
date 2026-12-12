@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Delphi reads like an editorial spread on warm parchment: cream canvas, brown-black ink, a serif display voice, and orange sparks of energy. The product promises digital preservation of human expertise, and the visual language mirrors that — quiet, literary surfaces, generous whitespace, and chrome that feels printed rather than engineered. Color is used sparingly: the page stays achromatic-warm, with a single dark-chestnut button tone and a vivid ember orange reserved for trust signals, highlights, and the conversational heat of the hero's scattered question cards. Components are flat, low-elevation, and rely on thin hairlines and soft 12px corners rather than shadow stacks. Typography carries the personality — a humanist serif at whisper-light weight for headlines, a workhorse sans for body — creating the rhythm of a long-form magazine sitting next to a product interface.
 
 ## Tokens — Colors
@@ -56,15 +58,15 @@ Delphi reads like an editorial spread on warm parchment: cream canvas, brown-bla
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.2 | -0.012px | `--text-caption` |
-| body | 15px | 1.32 | -0.015px | `--text-body` |
-| subheading | 20px | 1.32 | -0.24px | `--text-subheading` |
-| heading-sm | 24px | 1.22 | -0.312px | `--text-heading-sm` |
-| heading | 40px | 1.2 | -0.8px | `--text-heading` |
-| heading-lg | 56px | 1 | -1.232px | `--text-heading-lg` |
-| display | 64px | 1 | -1.92px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.2 | -0.012px | `--text-caption` |
+| body | — | — | 15px | 1.32 | -0.015px | `--text-body` |
+| subheading | — | — | 20px | 1.32 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.22 | -0.312px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.2 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 56px | 1 | -1.232px | `--text-heading-lg` |
+| display | — | — | 64px | 1 | -1.92px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

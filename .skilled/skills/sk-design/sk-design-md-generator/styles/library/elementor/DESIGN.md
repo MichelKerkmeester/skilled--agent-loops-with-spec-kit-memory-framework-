@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Elementor's visual system is a high-contrast monochrome stage where black and near-white alternate as the sole performers — no brand color claims the throne, just pure #000000 and #f6f6f6 pushed to 19:1 contrast ratios. The hero is a full-bleed moody lifestyle photograph with massive weight-900 Roobert headlines in white overlay, commanding attention through scale rather than color. Roobert's 'ss14' feature and tight negative letter-spacing (-0.02em at display sizes) give the type a compressed urgency. Black-filled CTA buttons and white-filled secondary buttons create the only color distinction on the page — the entire interactive vocabulary runs on this two-tone switch. Cards flip between pure black (#000000, 16px radius, 24px padding) and pure white (#ffffff, 16px radius, 48px/32px padding), creating a checkerboard depth without any shadow or elevation.
 
 ## Tokens — Colors
@@ -41,16 +43,16 @@ Elementor's visual system is a high-contrast monochrome stage where black and ne
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.5 | — | `--text-caption` |
-| body-sm | 16px | 1.5 | — | `--text-body-sm` |
-| body | 18px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.4 | — | `--text-subheading` |
-| heading-sm | 32px | 1.3 | -0.32px | `--text-heading-sm` |
-| heading | 48px | 1.2 | -0.48px | `--text-heading` |
-| heading-lg | 64px | 1.2 | -1.28px | `--text-heading-lg` |
-| display | 88px | 1.1 | -1.76px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.5 | 0px | `--text-caption` |
+| body-sm | — | — | 16px | 1.5 | 0px | `--text-body-sm` |
+| body | — | — | 18px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.4 | 0px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.3 | -0.32px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.2 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 64px | 1.2 | -1.28px | `--text-heading-lg` |
+| display | — | — | 88px | 1.1 | -1.76px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -241,12 +243,16 @@ The rule: every card must be the inverse of its parent section. There is no 'ele
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.3;
   --tracking-heading-sm: -0.32px;
@@ -328,12 +334,16 @@ The rule: every card must be the inverse of its parent section. There is no 'ele
   /* Typography — Scale */
   --text-caption: 14px;
   --leading-caption: 1.5;
+  --tracking-caption: 0px;
   --text-body-sm: 16px;
   --leading-body-sm: 1.5;
+  --tracking-body-sm: 0px;
   --text-body: 18px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.4;
+  --tracking-subheading: 0px;
   --text-heading-sm: 32px;
   --leading-heading-sm: 1.3;
   --tracking-heading-sm: -0.32px;

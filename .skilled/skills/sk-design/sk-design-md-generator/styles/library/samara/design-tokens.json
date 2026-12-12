@@ -69,7 +69,8 @@
         "fontFamily": "regola-book",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -79,7 +80,8 @@
         "fontFamily": "regola-book",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.49
+        "lineHeight": 1.49,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -89,7 +91,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -99,7 +102,8 @@
         "fontFamily": "regola-book",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -109,7 +113,8 @@
         "fontFamily": "regola-book",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -119,7 +124,8 @@
         "fontFamily": "regola-regular",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -129,7 +135,8 @@
         "fontFamily": "regola-book",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.28
+        "lineHeight": 1.28,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -139,7 +146,8 @@
         "fontFamily": "regola-regular",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.28
+        "lineHeight": 1.28,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -149,7 +157,8 @@
         "fontFamily": "regola-book",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -159,7 +168,8 @@
         "fontFamily": "regola-book",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -169,7 +179,8 @@
         "fontFamily": "regola-book",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -179,7 +190,8 @@
         "fontFamily": "regola-book",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.6
+        "lineHeight": 1.6,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -189,7 +201,8 @@
         "fontFamily": "regola-regular",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 15px"
@@ -199,7 +212,8 @@
         "fontFamily": "regola-book",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -209,7 +223,8 @@
         "fontFamily": "regola-book",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -219,7 +234,8 @@
         "fontFamily": "regola-light",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -229,7 +245,8 @@
         "fontFamily": "regola-book",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -239,7 +256,8 @@
         "fontFamily": "regola-light",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -249,7 +267,8 @@
         "fontFamily": "regola-light",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 23px"
@@ -259,7 +278,8 @@
         "fontFamily": "regola-book",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 23px"
@@ -269,7 +289,8 @@
         "fontFamily": "regola-light",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 23px"
@@ -279,7 +300,8 @@
         "fontFamily": "regola-book",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 23px"
@@ -289,7 +311,8 @@
         "fontFamily": "regola-light",
         "fontSize": "29px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.014em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 29px"
@@ -299,7 +322,8 @@
         "fontFamily": "regola-light",
         "fontSize": "30px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -309,7 +333,8 @@
         "fontFamily": "regola-light",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.16
+        "lineHeight": 1.16,
+        "letterSpacing": "-0.027em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -319,7 +344,8 @@
         "fontFamily": "regola-light",
         "fontSize": "36px",
         "fontWeight": 400,
-        "lineHeight": 1.28
+        "lineHeight": 1.28,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 36px"
@@ -329,7 +355,8 @@
         "fontFamily": "regola-light",
         "fontSize": "43px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "-0.047em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 43px"
@@ -339,7 +366,8 @@
         "fontFamily": "regola-light",
         "fontSize": "48px",
         "fontWeight": 400,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"
@@ -349,7 +377,8 @@
         "fontFamily": "regola-light",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.033em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 60px"
@@ -359,7 +388,8 @@
         "fontFamily": "regola-light",
         "fontSize": "96px",
         "fontWeight": 400,
-        "lineHeight": 0.96
+        "lineHeight": 0.96,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 96px"
@@ -369,7 +399,8 @@
         "fontFamily": "regola-book",
         "fontSize": "96px",
         "fontWeight": 400,
-        "lineHeight": 0.96
+        "lineHeight": 0.96,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 96px"
@@ -379,7 +410,8 @@
         "fontFamily": "regola-light",
         "fontSize": "96px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.041em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 96px"

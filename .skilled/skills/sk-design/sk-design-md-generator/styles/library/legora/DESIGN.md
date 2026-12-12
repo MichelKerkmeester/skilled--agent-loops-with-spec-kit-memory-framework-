@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Legora reads like an editorial legal journal printed on warm cream paper: a near-monochrome canvas of ivory and ink, whisper-weight serif headlines at 88px, and a body set in a humanist grotesk that feels more like column text than UI copy. The brand signals authority through restraint — no chromatic accents, no decorative gradients, no colored CTAs — instead relying on a single solid-black button as the only piece of high-contrast furniture on otherwise quiet pages. Surfaces are separated by the thinnest possible rules and faint tinted washes (a barely-there sage, a barely-there slate-blue) rather than shadows or elevation. Photography arrives as one cinematic, full-bleed still per page; everything else is typographic and product-screenshot driven, with product surfaces rendered in muted pastel blocks that act as visual breathing room between dense legal copy.
 
 ## Tokens — Colors
@@ -81,12 +83,12 @@ Legora reads like an editorial legal journal printed on warm cream paper: a near
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 0.8 | 0.1px | `--text-caption` |
-| heading-sm | 20px | 1.3 | — | `--text-heading-sm` |
-| heading | 32px | 1.1 | -0.32px | `--text-heading` |
-| display | 88px | 0.95 | -1.76px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 0.8 | 0.1px | `--text-caption` |
+| heading-sm | — | — | 20px | 1.3 | 0px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -0.32px | `--text-heading` |
+| display | — | — | 88px | 0.95 | -1.76px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -286,6 +288,7 @@ Every typographic choice reinforces the idea that this is a legal publication, n
   --tracking-caption: 0.1px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.3;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.1;
   --tracking-heading: -0.32px;
@@ -372,6 +375,7 @@ Every typographic choice reinforces the idea that this is a legal publication, n
   --tracking-caption: 0.1px;
   --text-heading-sm: 20px;
   --leading-heading-sm: 1.3;
+  --tracking-heading-sm: 0px;
   --text-heading: 32px;
   --leading-heading: 1.1;
   --tracking-heading: -0.32px;

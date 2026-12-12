@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Bang & Olufsen runs on a gallery-museum logic: near-pure white porcelain canvases with products floating as sculptural objects, interrupted by rare full-bleed chromatic chambers — a deep ultramarine violet that swallows the screen, occasionally a saturated terracotta-red moment — for emotional punctuation. Typography is a single custom neo-grotesque (BeoSupreme) that does all the talking: whisper-tight at display sizes, generously tracked uppercase at micro-labels, no other typeface needed. Components are stripped to their bones: pill-shaped ghost controls, hairline borders, no decorative shadows, no gradient buttons, no icon flourishes. The grid is generous, the negative space is the luxury. Every product gets its own floating pedestal; the surrounding white is the room. Color is rationed like a precious material — when it appears, it owns the entire frame.
 
 ## Tokens — Colors
@@ -36,13 +38,13 @@ Bang & Olufsen runs on a gallery-museum logic: near-pure white porcelain canvase
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.67 | 0.288px | `--text-caption` |
-| body-sm | 14px | 1.43 | -0.196px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.224px | `--text-body` |
-| subheading | 24px | 1.25 | -0.336px | `--text-subheading` |
-| heading | 36px | 1.15 | -2.016px | `--text-heading` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.67 | 0.288px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | -0.196px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.224px | `--text-body` |
+| subheading | — | — | 24px | 1.25 | -0.336px | `--text-subheading` |
+| heading | — | — | 36px | 1.15 | -2.016px | `--text-heading` |
 
 ## Tokens — Spacing & Shapes
 

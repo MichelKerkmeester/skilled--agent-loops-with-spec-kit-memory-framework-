@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Canva's design system is a candy-colored creative studio: a canvas that breathes, floats, and splashes through saturated gradient skies. The interface alternates between pure white workspace moments and full-bleed chromatic panels that serve as the real product showcase — teal-to-violet, magenta-to-coral, emerald-to-lime — each one a mood rather than a decorative fill. Typography is a custom humanist sans (Canva Sans) that stays warm and friendly at every weight; display sizes stretch to 80px with whisper-tight tracking, while body text sits at 16–18px in a comfortable 1.4–1.5 line height. Surfaces are flat with subtle 8px rounding and barely-there blue-tinted shadows; elevation is implied through color and gradient rather than depth. The wordmark is a hand-cut italic script, the only curved-letterform in the system, acting as a signature stamp on the otherwise geometric UI.
 
 ## Tokens — Colors
@@ -51,18 +53,18 @@ Canva's design system is a candy-colored creative studio: a canvas that breathes
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 1.38 | -0.14px | `--text-caption` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| body-lg | 18px | 1.57 | -0.18px | `--text-body-lg` |
-| subheading | 24px | 1.4 | -0.24px | `--text-subheading` |
-| heading-sm | 28px | 1.33 | -0.28px | `--text-heading-sm` |
-| heading | 32px | 1.25 | -0.32px | `--text-heading` |
-| heading-lg | 36px | 1.25 | -0.36px | `--text-heading-lg` |
-| display | 56px | 1.1 | -0.56px | `--text-display` |
-| hero | 64px | 1.1 | -0.64px | `--text-hero` |
-| mega | 80px | 1.1 | -0.8px | `--text-mega` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 1.38 | -0.14px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| body-lg | — | — | 18px | 1.57 | -0.18px | `--text-body-lg` |
+| subheading | — | — | 24px | 1.4 | -0.24px | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.33 | -0.28px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | -0.32px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.25 | -0.36px | `--text-heading-lg` |
+| display | — | — | 56px | 1.1 | -0.56px | `--text-display` |
+| hero | — | — | 64px | 1.1 | -0.64px | `--text-hero` |
+| mega | — | — | 80px | 1.1 | -0.8px | `--text-mega` |
 
 ## Tokens — Spacing & Shapes
 

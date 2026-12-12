@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 (dot)connect operates as a Swiss-engineering canvas: a warm off-white stage (#fcfbf8) where a single near-black ink (#001011) does almost all the work, and a vivid orange (#fd5321) appears only as deliberate punctuation — never decoration. The typographic signature is extreme: headlines balloon to 72-101px with aggressive negative tracking (-0.025em), creating a display voice that feels architectural rather than marketing-soft. Components are softly rounded (20-24px radii on cards and buttons), never sharp, never heavy — elevation is implied through hairline borders and tonal surface shifts, not shadows. The system reads as 'engineering blueprint with a pulse of fire': monochromatic discipline broken by one warm chromatic gesture per viewport.
 
 ## Tokens — Colors
@@ -39,15 +41,15 @@
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.5 | 0.16px | `--text-caption` |
-| body | 18px | 1.4 | 0.18px | `--text-body` |
-| subheading | 24px | 1.4 | -0.29px | `--text-subheading` |
-| heading-sm | 32px | 1.1 | -0.38px | `--text-heading-sm` |
-| heading | 36px | 1.1 | -0.72px | `--text-heading` |
-| heading-lg | 72px | 0.9 | -1.8px | `--text-heading-lg` |
-| display | 101px | 0.8 | -2.53px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.5 | 0.16px | `--text-caption` |
+| body | — | — | 18px | 1.4 | 0.18px | `--text-body` |
+| subheading | — | — | 24px | 1.4 | -0.29px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.1 | -0.38px | `--text-heading-sm` |
+| heading | — | — | 36px | 1.1 | -0.72px | `--text-heading` |
+| heading-lg | — | — | 72px | 0.9 | -1.8px | `--text-heading-lg` |
+| display | — | — | 101px | 0.8 | -2.53px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

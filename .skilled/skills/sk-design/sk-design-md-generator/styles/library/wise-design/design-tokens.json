@@ -89,7 +89,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 2
+        "lineHeight": 2,
+        "letterSpacing": "-0.007em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -99,7 +100,8 @@
         "fontFamily": "Inter",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -109,7 +111,8 @@
         "fontFamily": "Inter",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -119,7 +122,8 @@
         "fontFamily": "Inter",
         "fontSize": "18px",
         "fontWeight": 600,
-        "lineHeight": 1.44
+        "lineHeight": 1.44,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -129,7 +133,8 @@
         "fontFamily": "Inter",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -139,7 +144,8 @@
         "fontFamily": "Inter",
         "fontSize": "25px",
         "fontWeight": 400,
-        "lineHeight": 1.03
+        "lineHeight": 1.03,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 25px"
@@ -149,7 +155,8 @@
         "fontFamily": "Inter",
         "fontSize": "45px",
         "fontWeight": 600,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 45px"
@@ -159,7 +166,8 @@
         "fontFamily": "Inter",
         "fontSize": "58px",
         "fontWeight": 600,
-        "lineHeight": 1.17
+        "lineHeight": 1.17,
+        "letterSpacing": "-0.024em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 58px"
@@ -169,7 +177,8 @@
         "fontFamily": "Inter",
         "fontSize": "72px",
         "fontWeight": 600,
-        "lineHeight": 0.33
+        "lineHeight": 0.33,
+        "letterSpacing": "-0.011em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 72px"
@@ -179,7 +188,8 @@
         "fontFamily": "Wise Sans",
         "fontSize": "187px",
         "fontWeight": 900,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 187px"
@@ -189,7 +199,8 @@
         "fontFamily": "Wise Sans",
         "fontSize": "288px",
         "fontWeight": 900,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 288px"
@@ -199,7 +210,8 @@
         "fontFamily": "Wise Sans",
         "fontSize": "306px",
         "fontWeight": 900,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 306px"
@@ -209,7 +221,8 @@
         "fontFamily": "Wise Sans",
         "fontSize": "374px",
         "fontWeight": 400,
-        "lineHeight": 0.07
+        "lineHeight": 0.07,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 374px"
@@ -219,7 +232,8 @@
         "fontFamily": "Inter",
         "fontSize": "432px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 432px"
@@ -229,7 +243,8 @@
         "fontFamily": "Zen Kaku Gothic New",
         "fontSize": "432px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 432px"
@@ -239,7 +254,8 @@
         "fontFamily": "Wise Sans",
         "fontSize": "562px",
         "fontWeight": 900,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 562px"

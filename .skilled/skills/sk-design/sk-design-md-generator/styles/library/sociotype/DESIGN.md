@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Sociotype is a type foundry site that operates as a curated letterform gallery: a near-pure black-and-white canvas where custom typefaces are the only chromatic event. The interface is essentially a specimen book rendered in a browser — enormous 251px type specimens sit on paper-white backgrounds, with hairline 1px borders and zero shadows drawing all the visual weight. The hero breaks the monochrome contract with a single full-bleed atmospheric photograph (refracted glass, water, prismatic color) used as a rotating feature stage, letting the photography supply the one moment of saturated color per page load. Navigation, labels, and chrome are uniformly small (11–14px) Onsite Regular with wide letter-spacing, behaving like museum wall text rather than app UI. Components are stripped to their minimum: a top bar, a size selector, a fullscreen toggle, arrow-suffix text links, and category lists — every element defers to the type being sold.
 
 ## Tokens — Colors
@@ -73,14 +75,14 @@ Sociotype is a type foundry site that operates as a curated letterform gallery: 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.38 | 0.88px | `--text-caption` |
-| body | 14px | 1.29 | 0.21px | `--text-body` |
-| heading-sm | 18px | 1.19 | 0.45px | `--text-heading-sm` |
-| heading | 26px | 1.13 | 0.39px | `--text-heading` |
-| heading-lg | 40px | 1 | 0.6px | `--text-heading-lg` |
-| display | 251px | 1.25 | 0.25px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.38 | 0.88px | `--text-caption` |
+| body | — | — | 14px | 1.29 | 0.21px | `--text-body` |
+| heading-sm | — | — | 18px | 1.19 | 0.45px | `--text-heading-sm` |
+| heading | — | — | 26px | 1.13 | 0.39px | `--text-heading` |
+| heading-lg | — | — | 40px | 1 | 0.6px | `--text-heading-lg` |
+| display | — | — | 251px | 1.25 | 0.25px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

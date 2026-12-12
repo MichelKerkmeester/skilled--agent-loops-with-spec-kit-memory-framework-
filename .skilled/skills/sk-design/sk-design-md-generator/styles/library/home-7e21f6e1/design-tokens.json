@@ -94,7 +94,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.58
+        "lineHeight": 1.58,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -104,7 +105,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 2.08
+        "lineHeight": 2.08,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -114,7 +116,8 @@
         "fontFamily": "Cera Pro Italic",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.58
+        "lineHeight": 1.58,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -124,7 +127,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.58
+        "lineHeight": 1.58,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -134,7 +138,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 1.62
+        "lineHeight": 1.62,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 12px"
@@ -144,7 +149,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -154,7 +160,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -164,7 +171,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "14px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -174,7 +182,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -184,7 +193,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -194,7 +204,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -204,7 +215,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -214,7 +226,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.19
+        "lineHeight": 1.19,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -224,7 +237,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -234,7 +248,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -244,7 +259,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -254,7 +270,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -264,7 +281,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -274,7 +292,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -284,7 +303,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.56
+        "lineHeight": 1.56,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -294,7 +314,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -304,7 +325,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "19px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 19px"
@@ -314,7 +336,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -324,7 +347,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -334,7 +358,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "30px",
         "fontWeight": 700,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -344,7 +369,8 @@
         "fontFamily": "Cera Pro",
         "fontSize": "37px",
         "fontWeight": 700,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 37px"

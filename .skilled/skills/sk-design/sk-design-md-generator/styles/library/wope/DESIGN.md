@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Wope - violet horizon interface. The page feels like a control deck lit from beneath by ultraviolet light: a nearly black-violet canvas, pale gray body copy, and concentrated purple glow under the product UI. The signature move is contrast by illumination rather than by layering — surfaces stay close to #0a0118 and depth comes from translucent white borders, blur, and radiant gradients instead of heavy shadow. Rebond Grotesque appears only where the brand wants scale and impact, while Inter V handles everything else with tight negative tracking in larger sizes and occasional wide-tracked utility text. Buttons, badges, and small controls are all full pills at 999px radius, set against mostly 16px cards, so soft controls float inside a more architectural content frame.
 
 ## Tokens — Colors
@@ -46,15 +48,15 @@ Wope - violet horizon interface. The page feels like a control deck lit from ben
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 14px | 16 | -0.28px | `--text-caption` |
-| body | 16px | 21 | -0.16px | `--text-body` |
-| subheading | 18px | 28 | -0.36px | `--text-subheading` |
-| heading-sm | 24px | 36 | -0.48px | `--text-heading-sm` |
-| heading | 28px | 48 | 2.24px | `--text-heading` |
-| heading-lg | 56px | 74 | -1.12px | `--text-heading-lg` |
-| display | 72px | 80 | -1.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 14px | 16 | -0.28px | `--text-caption` |
+| body | — | — | 16px | 21 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 28 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 24px | 36 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 28px | 48 | 2.24px | `--text-heading` |
+| heading-lg | — | — | 56px | 74 | -1.12px | `--text-heading-lg` |
+| display | — | — | 72px | 80 | -1.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

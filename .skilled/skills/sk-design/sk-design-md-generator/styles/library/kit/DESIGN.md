@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Kit reads like a warm editorial notebook — cream-tinted parchment (#f2efe9) as the page base, heavy black headlines punching out of it at weight 700, and a single sky-blue accent (#44b1ff) that appears on CTAs and interactive highlights against the near-black (#1e1e1e). The palette is intentionally muted and hand-curated: soft pastel blocks (dusty blue, blush pink, peach, sage green) appear as section backgrounds, never as text or interaction states, making the one vivid blue feel like a highlighter on a notebook page. KitSansFont at 80px/64px in the custom weight 500 dominates hero spaces with tight -0.009em tracking, while Libre Franklin handles everything else across the content hierarchy — a two-font system where custom display and workhorse utility stay in clearly assigned lanes. Radius tokens are tight and intentional: 12px on buttons and cards, 8px on secondary UI, creating a slightly-rounded-but-serious personality that avoids both sharp corporate rigidity and bubbly consumer softness.
 
 ## Tokens — Colors
@@ -41,15 +43,15 @@ Kit reads like a warm editorial notebook — cream-tinted parchment (#f2efe9) as
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | -0.25px | `--text-caption` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 18px | 1.56 | -0.14px | `--text-subheading` |
-| heading-sm | 20px | 1.4 | -0.16px | `--text-heading-sm` |
-| heading | 48px | 1.25 | -0.43px | `--text-heading` |
-| heading-lg | 56px | 1.25 | -0.5px | `--text-heading-lg` |
-| display | 80px | 0.95 | -0.72px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | -0.25px | `--text-caption` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 18px | 1.56 | -0.14px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.4 | -0.16px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.25 | -0.43px | `--text-heading` |
+| heading-lg | — | — | 56px | 1.25 | -0.5px | `--text-heading-lg` |
+| display | — | — | 80px | 0.95 | -0.72px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

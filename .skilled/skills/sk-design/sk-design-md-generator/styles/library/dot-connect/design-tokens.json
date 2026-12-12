@@ -54,7 +54,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -64,7 +65,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -74,7 +76,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -84,7 +87,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.025em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -94,7 +98,8 @@
         "fontFamily": "DotConnect",
         "fontSize": "19px",
         "fontWeight": 500,
-        "lineHeight": 1.67
+        "lineHeight": 1.67,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 19px"
@@ -104,7 +109,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -114,7 +120,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -124,7 +131,8 @@
         "fontFamily": "DotConnect",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -134,7 +142,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "24px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 24px"
@@ -144,7 +153,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 32px"
@@ -154,7 +164,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "36px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -164,7 +175,8 @@
         "fontFamily": "DotConnect",
         "fontSize": "36px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 36px"
@@ -174,7 +186,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "72px",
         "fontWeight": 500,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.025em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 72px"
@@ -184,7 +197,8 @@
         "fontFamily": "DotConnect",
         "fontSize": "73px",
         "fontWeight": 500,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 73px"
@@ -194,7 +208,8 @@
         "fontFamily": "AeonikPro",
         "fontSize": "101px",
         "fontWeight": 500,
-        "lineHeight": 0.8
+        "lineHeight": 0.8,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 101px"

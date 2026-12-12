@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Headspace lives in a sunlit wellness retreat on warm paper: a cream canvas (#f9f4f2) that breathes, bold rounded surfaces, and tightly tracked headlines that feel confident and calm rather than clinical. The palette is predominantly achromatic with a warm dark text scale (#2d2c2b, #44423f) that never goes cold-black on body copy, and color is deployed as deliberate emotional punctuation — Headspace yellow for energy, electric blue for the primary signup, and a deep violet for contemplative moments. Radii are generous: 16-32px on cards and feature blocks, 8px on buttons and inputs, and 9999px (800px in tokens) for pills and circular elements, giving every surface a soft, huggable quality. Typography is a single custom geometric sans (Headspace Apercu) at weights 400/500/700 with negative letter-spacing that tightens as sizes scale up, producing headlines that feel sculpted rather than shouted.
 
 ## Tokens — Colors
@@ -41,17 +43,17 @@ Headspace lives in a sunlit wellness retreat on warm paper: a cream canvas (#f9f
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.12px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.14px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.16px | `--text-body` |
-| subheading | 20px | 1.33 | -0.5px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.6px | `--text-heading-sm` |
-| heading | 32px | 1.3 | -0.8px | `--text-heading` |
-| heading-lg | 40px | 1.29 | -1px | `--text-heading-lg` |
-| display | 52px | 1.13 | -1.56px | `--text-display` |
-| display-lg | 72px | 1.1 | -2.16px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.14px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.16px | `--text-body` |
+| subheading | — | — | 20px | 1.33 | -0.5px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.6px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.3 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.29 | -1px | `--text-heading-lg` |
+| display | — | — | 52px | 1.13 | -1.56px | `--text-display` |
+| display-lg | — | — | 72px | 1.1 | -2.16px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

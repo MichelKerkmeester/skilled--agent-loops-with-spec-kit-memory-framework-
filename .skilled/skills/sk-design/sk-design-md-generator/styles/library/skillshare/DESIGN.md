@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Skillshare operates in stark black-and-white contrast with a single electric cyan-green accent that fires only on key interactive moments. The hero splits between a chalk-white left panel with bold headline weight and a pure black right panel hosting the registration flow — a literal light/dark duality that mirrors its creator/learner tension. Photo cards of instructors are presented edge-to-edge without padding, letting faces fill the frame; identity replaces ornament. The GT Walsheim Pro typeface at weight 700 for headlines and tight 0.90-0.96 line heights on large sizes creates a stacked, poster-like density. Cyan-green (#55da9b) and the brighter #00ff84 appear exclusively on CTAs and checkmarks — tiny amounts of color doing maximum work against acres of black and white.
 
 ## Tokens — Colors
@@ -45,15 +47,15 @@ Skillshare operates in stark black-and-white contrast with a single electric cya
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.45 | 1.1px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading-sm | 28px | 1.25 | — | `--text-heading-sm` |
-| heading | 38px | 1.1 | — | `--text-heading` |
-| heading-lg | 46px | 0.96 | — | `--text-heading-lg` |
-| display | 48px | 0.9 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.45 | 1.1px | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 20px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 28px | 1.25 | — | `--text-heading-sm` |
+| heading | — | — | 38px | 1.1 | — | `--text-heading` |
+| heading-lg | — | — | 46px | 0.96 | — | `--text-heading-lg` |
+| display | — | — | 48px | 0.9 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

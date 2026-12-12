@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mural hits like a blackboard in a bright studio — the hero opens pitch-black with oversized serif-adjacent display type bleeding edge to edge, then the page snaps into clinical white with the same confidence. The dual-font system is the signature move: STK Bureau (weight 300 only) handles all display and headline work with tight negative tracking (-0.04 to -0.05em), while ABC Social runs everything from captions to body in a humanist groove. Electric jade (#00c27a) is the single chromatic anchor — appearing on CTAs and key links against both black and white backgrounds, creating identical urgency in both contexts. Cards live in a borderless, shadow-free world where containment comes from background-color switches (#eeeeee, #ffffff) rather than depth. The Mural logomark's rainbow-spectrum identity is carefully quarantined from the page palette — the product itself runs monochromatic with jade as its only relief valve.
 
 ## Tokens — Colors
@@ -45,15 +47,15 @@ Mural hits like a blackboard in a bright studio — the hero opens pitch-black w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.5 | 1.925px | `--text-caption` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.43 | — | `--text-subheading` |
-| heading-sm | 26px | 1.1 | -0.52px | `--text-heading-sm` |
-| heading | 40px | 1.1 | -0.8px | `--text-heading` |
-| heading-lg | 54px | 1.1 | -2.16px | `--text-heading-lg` |
-| display | 80px | 1 | -4px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.5 | 1.925px | `--text-caption` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.43 | — | `--text-subheading` |
+| heading-sm | — | — | 26px | 1.1 | -0.52px | `--text-heading-sm` |
+| heading | — | — | 40px | 1.1 | -0.8px | `--text-heading` |
+| heading-lg | — | — | 54px | 1.1 | -2.16px | `--text-heading-lg` |
+| display | — | — | 80px | 1 | -4px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

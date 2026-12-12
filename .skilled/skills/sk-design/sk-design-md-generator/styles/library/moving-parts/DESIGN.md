@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Moving Parts is a high-contrast tool for builders: matte white canvas, pure black ink, and one electric blue (#0000ff) that does all the chromatic work — filled buttons, borders, active states, and the product surfaces themselves. The type system is deliberately polyglot: Unica77 carries the voice everywhere (with eight stylistic alternates engaged), Whyte Semi-Mono handles UI chrome and labels, and display moments pivot to extreme display faces like Druk XXCondensed at 195–248px and Fraunces serifs at 100-weight thin. Hierarchy comes from font selection and weight, not size alone. Cards float with very large radii (76–106px), shadows are rare and heavy (rgba(0,0,0,0.3) 15px 20px 30px), and yellow (#fffc52) appears as a flat accent surface to break sections — never as text or decorative gradient. A single conic-gradient sphere anchors the hero as the only ornamental flourish; everything else stays industrial and quiet.
 
 ## Tokens — Colors
@@ -101,16 +103,16 @@ Moving Parts is a high-contrast tool for builders: matte white canvas, pure blac
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.36 | — | `--text-caption` |
-| body-sm | 17px | 1.36 | 0.01px | `--text-body-sm` |
-| subheading | 25px | 1.2 | -0.01px | `--text-subheading` |
-| heading-sm | 30px | 1.18 | -0.005px | `--text-heading-sm` |
-| heading | 47px | 1.05 | -0.04px | `--text-heading` |
-| heading-lg | 70px | 0.96 | -0.04px | `--text-heading-lg` |
-| display | 100px | 0.92 | -0.04px | `--text-display` |
-| mega-display | 248px | 1.2 | — | `--text-mega-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.36 | — | `--text-caption` |
+| body-sm | — | — | 17px | 1.36 | 0.01px | `--text-body-sm` |
+| subheading | — | — | 25px | 1.2 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 30px | 1.18 | -0.005px | `--text-heading-sm` |
+| heading | — | — | 47px | 1.05 | -0.04px | `--text-heading` |
+| heading-lg | — | — | 70px | 0.96 | -0.04px | `--text-heading-lg` |
+| display | — | — | 100px | 0.92 | -0.04px | `--text-display` |
+| mega-display | — | — | 248px | 1.2 | 0px | `--text-mega-display` |
 
 ## Tokens — Spacing & Shapes
 
@@ -356,6 +358,7 @@ The site is max-width contained (~1200px) on a pure white canvas, with frequent 
   --tracking-display: -0.04px;
   --text-mega-display: 248px;
   --leading-mega-display: 1.2;
+  --tracking-mega-display: 0px;
 
   /* Typography — Weights */
   --font-weight-thin: 100;
@@ -481,6 +484,7 @@ The site is max-width contained (~1200px) on a pure white canvas, with frequent 
   --tracking-display: -0.04px;
   --text-mega-display: 248px;
   --leading-mega-display: 1.2;
+  --tracking-mega-display: 0px;
 
   /* Spacing */
   --spacing-4: 4px;

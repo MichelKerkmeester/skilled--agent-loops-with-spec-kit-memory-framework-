@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Descript's visual language is deep burgundy darkness cut by coral-red action — like the interior of a recording booth where the walls absorb everything and only the signal glows. The #390a1a near-black burgundy dominates 70% of the hero, creating a theater-dark immersion that makes the coral-red CTA (#f73b3b) feel like an on-air indicator light. Headlines use Gamuth Display, a custom editorial serif at 88px — an unusual choice for a SaaS product that signals craft and content creation rather than enterprise utility. The light sections (#faf8f7, a warm off-white) provide contrast between dark bands without ever going pure white, keeping the palette unified in warmth. Tag labels like 'AI VIDEO EDITOR' use Brett, a custom typeface with wide 0.04em tracking that mimics broadcast chyron styling.
 
 ## Tokens — Colors
@@ -57,15 +59,15 @@ Descript's visual language is deep burgundy darkness cut by coral-red action —
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 16px | 1.5 | -0.32px | `--text-caption` |
-| body-sm | 18px | 1.56 | -0.36px | `--text-body-sm` |
-| body | 20px | 1.5 | -0.4px | `--text-body` |
-| subheading | 24px | 1.33 | -0.48px | `--text-subheading` |
-| heading-sm | 40px | 1.2 | — | `--text-heading-sm` |
-| heading | 56px | 1.1 | — | `--text-heading` |
-| display | 88px | 1.1 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 16px | 1.5 | -0.32px | `--text-caption` |
+| body-sm | — | — | 18px | 1.56 | -0.36px | `--text-body-sm` |
+| body | — | — | 20px | 1.5 | -0.4px | `--text-body` |
+| subheading | — | — | 24px | 1.33 | -0.48px | `--text-subheading` |
+| heading-sm | — | — | 40px | 1.2 | — | `--text-heading-sm` |
+| heading | — | — | 56px | 1.1 | — | `--text-heading` |
+| display | — | — | 88px | 1.1 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

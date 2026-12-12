@@ -64,7 +64,8 @@
         "fontFamily": "Plain",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 2.08
+        "lineHeight": 2.08,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -74,7 +75,8 @@
         "fontFamily": "Plain",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 14px"
@@ -84,7 +86,8 @@
         "fontFamily": "Plain",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.57
+        "lineHeight": 1.57,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -94,7 +97,8 @@
         "fontFamily": "Plain",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -104,7 +108,8 @@
         "fontFamily": "Plain",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -114,7 +119,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -124,7 +130,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "16px",
         "fontWeight": 900,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -134,7 +141,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "18px",
         "fontWeight": 900,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -144,7 +152,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "18px",
         "fontWeight": 900,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -154,7 +163,8 @@
         "fontFamily": "Plain",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -164,7 +174,8 @@
         "fontFamily": "Plain",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 22px"
@@ -174,7 +185,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "22px",
         "fontWeight": 900,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -184,7 +196,8 @@
         "fontFamily": "Plain",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 26px"
@@ -194,7 +207,8 @@
         "fontFamily": "Plain",
         "fontSize": "38px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 38px"
@@ -204,7 +218,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "45px",
         "fontWeight": 900,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 45px"
@@ -214,7 +229,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "55px",
         "fontWeight": 900,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 55px"
@@ -224,7 +240,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "67px",
         "fontWeight": 900,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 67px"
@@ -234,7 +251,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "99px",
         "fontWeight": 900,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 99px"
@@ -244,7 +262,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "121px",
         "fontWeight": 900,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 121px"
@@ -254,7 +273,8 @@
         "fontFamily": "PayPal Pro",
         "fontSize": "181px",
         "fontWeight": 900,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 181px"

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The design feels like being inside a piece of precision software—a dark, focused digital workspace where thoughts crystallize. The foundation is a near-black, void-like background (#171717), creating a high-contrast canvas. A single, electric violet accent (#7c3aed, #a78bfa) is used strictly for interactive elements like CTAs and links, acting as functional beacons in the dark. Typography is exclusively the system's native UI font, reinforcing its identity as a functional tool rather than a stylized marketing site. Instead of drop shadows, surfaces use a subtle, 1px white inset highlight, giving them an internal luminescence as if lit from within.
 
 ## Tokens — Colors
@@ -35,16 +37,16 @@ The design feels like being inside a piece of precision software—a dark, focus
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.24px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.28px | `--text-body-sm` |
-| body | 16px | 1.5 | -0.32px | `--text-body` |
-| subheading | 18px | 1.4 | -0.36px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.48px | `--text-heading-sm` |
-| heading | 28px | 1.25 | -0.56px | `--text-heading` |
-| heading-lg | 36px | 1.25 | -0.72px | `--text-heading-lg` |
-| display | 60px | 1.1 | -1.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.24px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.28px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | -0.32px | `--text-body` |
+| subheading | — | — | 18px | 1.4 | -0.36px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.48px | `--text-heading-sm` |
+| heading | — | — | 28px | 1.25 | -0.56px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.25 | -0.72px | `--text-heading-lg` |
+| display | — | — | 60px | 1.1 | -1.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

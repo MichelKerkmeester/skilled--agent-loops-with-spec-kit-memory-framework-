@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Zapier reads like a sunlit maker's notebook rather than enterprise software: a warm cream canvas (#fffefb, #f8f4f0) replaces the usual stark white, and text sits in warm near-blacks (#201515, #36342e) rather than cool blue-grays. Typography pairs Inter for UI with Degular Display, a custom face that runs positive letter-spacing counter to most display type's tightening instinct, and GT Alpina — a weight-250 serif that lifts select headings into editorial territory. One vivid orange (#ff4f00) punctuates brand marks and filled button surfaces; a deep violet (#2b2358) appears only inside illustrations. Surfaces are paper-thin — hairline borders, almost no elevation, pill-shaped controls at 20px radii — and spacing follows a 4px rhythm with generous breathing room between sections. The overall mood is approachable, editorial, and human: automation framed as craft, not as cold infrastructure.
 
 ## Tokens — Colors
@@ -59,16 +61,16 @@ Zapier reads like a sunlit maker's notebook rather than enterprise software: a w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.1px | `--text-caption` |
-| body-lg | 16px | 1.5 | -0.16px | `--text-body-lg` |
-| subheading | 18px | 1.43 | -0.18px | `--text-subheading` |
-| heading-sm | 24px | 1.33 | -0.43px | `--text-heading-sm` |
-| heading | 32px | 1.25 | -0.58px | `--text-heading` |
-| heading-lg | 36px | 1.2 | -0.72px | `--text-heading-lg` |
-| display | 48px | 1.14 | -1.34px | `--text-display` |
-| display-lg | 56px | 1.1 | -1.57px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.1px | `--text-caption` |
+| body-lg | — | — | 16px | 1.5 | -0.16px | `--text-body-lg` |
+| subheading | — | — | 18px | 1.43 | -0.18px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.33 | -0.43px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.25 | -0.58px | `--text-heading` |
+| heading-lg | — | — | 36px | 1.2 | -0.72px | `--text-heading-lg` |
+| display | — | — | 48px | 1.14 | -1.34px | `--text-display` |
+| display-lg | — | — | 56px | 1.1 | -1.57px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 

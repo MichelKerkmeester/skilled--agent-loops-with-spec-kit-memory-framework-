@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Audyr uses a typeset-document language: white paper canvas, black ink text, and the faintest gray rules separating content blocks. The entire interface is intentionally near-monochrome — no brand color accent, no decorative gradients, no illustrated atmosphere — so the product's promise of clarity becomes the page's visual promise too. Typography carries all hierarchy through a single sans-serif (Inter) at three weights and tight -0.025em tracking that compresses letterforms into confident, compact blocks at every scale. Components are quietly constructed with hairline borders in #ededed, 4–8px radii on interactive elements, and shadows so subtle they read as paper grain rather than elevation. The system feels editorial — closer to a beautifully set technical brief than a typical SaaS landing page.
 
 ## Tokens — Colors
@@ -33,16 +35,16 @@ Audyr uses a typeset-document language: white paper canvas, black ink text, and 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.5 | -0.3px | `--text-caption` |
-| body-sm | 14px | 1.5 | -0.35px | `--text-body-sm` |
-| body | 16px | 1.56 | -0.4px | `--text-body` |
-| subheading | 18px | 1.63 | -0.45px | `--text-subheading` |
-| heading-sm | 20px | 1.5 | -0.5px | `--text-heading-sm` |
-| heading | 24px | 1.4 | -0.6px | `--text-heading` |
-| heading-lg | 30px | 1.38 | -0.75px | `--text-heading-lg` |
-| display | 48px | 1.11 | -1.2px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.5 | -0.3px | `--text-caption` |
+| body-sm | — | — | 14px | 1.5 | -0.35px | `--text-body-sm` |
+| body | — | — | 16px | 1.56 | -0.4px | `--text-body` |
+| subheading | — | — | 18px | 1.63 | -0.45px | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.5 | -0.5px | `--text-heading-sm` |
+| heading | — | — | 24px | 1.4 | -0.6px | `--text-heading` |
+| heading-lg | — | — | 30px | 1.38 | -0.75px | `--text-heading-lg` |
+| display | — | — | 48px | 1.11 | -1.2px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

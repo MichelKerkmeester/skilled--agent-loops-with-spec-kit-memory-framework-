@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Apple's product page visual system is a near-monochrome cathedral of negative space where a single product floats centered under enormous display type. The canvas is fog-gray #f5f5f7 with pure white surfaces layered above, and the entire chromatic range is reduced to one precise blue (#0071e3) that exists only to make the buy button switch on. Typography carries the design: SF Pro Display at weight 600 with aggressive negative tracking at 56–96px creates headlines that feel carved rather than typed, while body copy at 17–21px stays whisper-thin to let the product breathe. Components are reduced to essential geometry — pill buttons at 980px radius, rounded cards at 28px, no shadows, no decorative borders — so the imagery and type do all the emotional work.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ Apple's product page visual system is a near-monochrome cathedral of negative sp
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.33 | -0.22px | `--text-caption` |
-| body-sm | 17px | 1.47 | -0.32px | `--text-body-sm` |
-| body | 20px | 1.47 | -0.2px | `--text-body` |
-| subheading | 28px | 1.14 | -0.25px | `--text-subheading` |
-| heading-sm | 32px | 1.19 | -0.16px | `--text-heading-sm` |
-| heading | 56px | 1.07 | 0.22px | `--text-heading` |
-| heading-lg | 72px | 1.07 | 0.5px | `--text-heading-lg` |
-| display | 96px | 1.07 | 1.15px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.33 | -0.22px | `--text-caption` |
+| body-sm | — | — | 17px | 1.47 | -0.32px | `--text-body-sm` |
+| body | — | — | 20px | 1.47 | -0.2px | `--text-body` |
+| subheading | — | — | 28px | 1.14 | -0.25px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.19 | -0.16px | `--text-heading-sm` |
+| heading | — | — | 56px | 1.07 | 0.22px | `--text-heading` |
+| heading-lg | — | — | 72px | 1.07 | 0.5px | `--text-heading-lg` |
+| display | — | — | 96px | 1.07 | 1.15px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

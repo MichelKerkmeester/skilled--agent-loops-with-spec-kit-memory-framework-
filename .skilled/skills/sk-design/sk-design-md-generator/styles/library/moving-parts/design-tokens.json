@@ -119,7 +119,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 2.38
+        "lineHeight": 2.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 12px"
@@ -129,7 +130,8 @@
         "fontFamily": "Arial",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -139,7 +141,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "17px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -149,7 +152,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.89
+        "lineHeight": 1.89,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -159,7 +163,8 @@
         "fontFamily": "Unica77",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -169,7 +174,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "21px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 21px"
@@ -179,7 +185,8 @@
         "fontFamily": "Unica77",
         "fontSize": "21px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 21px"
@@ -189,7 +196,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "21px",
         "fontWeight": 400,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 21px"
@@ -199,7 +207,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "21px",
         "fontWeight": 500,
-        "lineHeight": 1.15
+        "lineHeight": 1.15,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 21px"
@@ -209,7 +218,8 @@
         "fontFamily": "Unica77",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 22px"
@@ -219,7 +229,8 @@
         "fontFamily": "Unica77",
         "fontSize": "23px",
         "fontWeight": 400,
-        "lineHeight": 1.37
+        "lineHeight": 1.37,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-6 at 23px"
@@ -229,7 +240,8 @@
         "fontFamily": "Inter",
         "fontSize": "25px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 25px"
@@ -239,7 +251,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "25px",
         "fontWeight": 500,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.006em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 25px"
@@ -249,7 +262,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "25px",
         "fontWeight": 500,
-        "lineHeight": 1.36
+        "lineHeight": 1.36,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 25px"
@@ -259,7 +273,8 @@
         "fontFamily": "Unica77",
         "fontSize": "26px",
         "fontWeight": 700,
-        "lineHeight": 1.19
+        "lineHeight": 1.19,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 26px"
@@ -269,7 +284,8 @@
         "fontFamily": "ui-monospace",
         "fontSize": "26px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-5 at 26px"
@@ -279,7 +295,8 @@
         "fontFamily": "Unica77",
         "fontSize": "27px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-6 at 27px"
@@ -289,7 +306,8 @@
         "fontFamily": "Unica77",
         "fontSize": "27px",
         "fontWeight": 600,
-        "lineHeight": 1.47
+        "lineHeight": 1.47,
+        "letterSpacing": "0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-7 at 27px"
@@ -299,7 +317,8 @@
         "fontFamily": "Unica77",
         "fontSize": "27px",
         "fontWeight": 400,
-        "lineHeight": 1.81
+        "lineHeight": 1.81,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-8 at 27px"
@@ -309,7 +328,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "27px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-9 at 27px"
@@ -319,7 +339,8 @@
         "fontFamily": "Inter",
         "fontSize": "27px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-10 at 27px"
@@ -329,7 +350,8 @@
         "fontFamily": "Fraunces 72pt Soft",
         "fontSize": "27px",
         "fontWeight": 200,
-        "lineHeight": 1.29
+        "lineHeight": 1.29,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-11 at 27px"
@@ -339,7 +361,8 @@
         "fontFamily": "Fraunces 72pt Soft",
         "fontSize": "27px",
         "fontWeight": 200,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-12 at 27px"
@@ -349,7 +372,8 @@
         "fontFamily": "Unica77",
         "fontSize": "27px",
         "fontWeight": 500,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-13 at 27px"
@@ -359,7 +383,8 @@
         "fontFamily": "Unica77",
         "fontSize": "27px",
         "fontWeight": 400,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-14 at 27px"
@@ -369,7 +394,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "27px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-15 at 27px"
@@ -379,7 +405,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "27px",
         "fontWeight": 500,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-16 at 27px"
@@ -389,7 +416,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "27px",
         "fontWeight": 500,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-17 at 27px"
@@ -399,7 +427,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "27px",
         "fontWeight": 400,
-        "lineHeight": 1.21
+        "lineHeight": 1.21,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-18 at 27px"
@@ -409,7 +438,8 @@
         "fontFamily": "Unica77",
         "fontSize": "28px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-19 at 28px"
@@ -419,7 +449,8 @@
         "fontFamily": "Unica77",
         "fontSize": "28px",
         "fontWeight": 600,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-20 at 28px"
@@ -429,7 +460,8 @@
         "fontFamily": "Unica77",
         "fontSize": "28px",
         "fontWeight": 500,
-        "lineHeight": 1.71
+        "lineHeight": 1.71,
+        "letterSpacing": "0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-21 at 28px"
@@ -439,7 +471,8 @@
         "fontFamily": "Unica77",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-22 at 28px"
@@ -449,7 +482,8 @@
         "fontFamily": "Inter",
         "fontSize": "28px",
         "fontWeight": 600,
-        "lineHeight": 1.48
+        "lineHeight": 1.48,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-23 at 28px"
@@ -459,7 +493,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "30px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -469,7 +504,8 @@
         "fontFamily": "Unica77",
         "fontSize": "30px",
         "fontWeight": 500,
-        "lineHeight": 1.61
+        "lineHeight": 1.61,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-2 at 30px"
@@ -479,7 +515,8 @@
         "fontFamily": "Unica77",
         "fontSize": "31px",
         "fontWeight": 400,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-3 at 31px"
@@ -489,7 +526,8 @@
         "fontFamily": "Unica77",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-4 at 32px"
@@ -499,7 +537,8 @@
         "fontFamily": "Unica77",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.32
+        "lineHeight": 1.32,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-5 at 32px"
@@ -509,7 +548,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "32px",
         "fontWeight": 500,
-        "lineHeight": 0.87
+        "lineHeight": 0.87,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-6 at 32px"
@@ -519,7 +559,8 @@
         "fontFamily": "Unica77",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-7 at 32px"
@@ -529,7 +570,8 @@
         "fontFamily": "Unica77",
         "fontSize": "32px",
         "fontWeight": 400,
-        "lineHeight": 1.37
+        "lineHeight": 1.37,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-8 at 32px"
@@ -539,7 +581,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "34px",
         "fontWeight": 500,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-9 at 34px"
@@ -549,7 +592,8 @@
         "fontFamily": "Inter",
         "fontSize": "35px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-10 at 35px"
@@ -559,7 +603,8 @@
         "fontFamily": "Whyte Semi-Mono",
         "fontSize": "35px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-11 at 35px"
@@ -569,7 +614,8 @@
         "fontFamily": "Unica77",
         "fontSize": "35px",
         "fontWeight": 700,
-        "lineHeight": 1.12
+        "lineHeight": 1.12,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl-12 at 35px"
@@ -579,7 +625,8 @@
         "fontFamily": "Fraunces 72pt Soft",
         "fontSize": "36px",
         "fontWeight": 200,
-        "lineHeight": 1.35
+        "lineHeight": 1.35,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -589,7 +636,8 @@
         "fontFamily": "Inter",
         "fontSize": "37px",
         "fontWeight": 600,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "-0.004em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 37px"
@@ -599,7 +647,8 @@
         "fontFamily": "Unica77",
         "fontSize": "38px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 38px"
@@ -609,7 +658,8 @@
         "fontFamily": "Unica77",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.27
+        "lineHeight": 1.27,
+        "letterSpacing": "-0.005em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 40px"
@@ -619,7 +669,8 @@
         "fontFamily": "Inter",
         "fontSize": "42px",
         "fontWeight": 500,
-        "lineHeight": 0.98
+        "lineHeight": 0.98,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-5 at 42px"
@@ -629,7 +680,8 @@
         "fontFamily": "Fraunces 72pt SuperSoft",
         "fontSize": "45px",
         "fontWeight": 200,
-        "lineHeight": 1.06
+        "lineHeight": 1.06,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-6 at 45px"
@@ -639,7 +691,8 @@
         "fontFamily": "Unica77",
         "fontSize": "47px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-7 at 47px"
@@ -649,7 +702,8 @@
         "fontFamily": "Unica77",
         "fontSize": "51px",
         "fontWeight": 500,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 51px"
@@ -659,7 +713,8 @@
         "fontFamily": "Inter",
         "fontSize": "52px",
         "fontWeight": 500,
-        "lineHeight": 0.98
+        "lineHeight": 0.98,
+        "letterSpacing": "-0.003em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 52px"
@@ -669,7 +724,8 @@
         "fontFamily": "Unica77",
         "fontSize": "53px",
         "fontWeight": 500,
-        "lineHeight": 0.92
+        "lineHeight": 0.92,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 53px"
@@ -679,7 +735,8 @@
         "fontFamily": "Unica77",
         "fontSize": "58px",
         "fontWeight": 500,
-        "lineHeight": 1.05
+        "lineHeight": 1.05,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 58px"
@@ -689,7 +746,8 @@
         "fontFamily": "Fraunces 72pt Soft",
         "fontSize": "60px",
         "fontWeight": 100,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-5 at 60px"
@@ -699,7 +757,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "60px",
         "fontWeight": 500,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-6 at 60px"
@@ -709,7 +768,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "60px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-7 at 60px"
@@ -719,7 +779,8 @@
         "fontFamily": "Unica77",
         "fontSize": "62px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-8 at 62px"
@@ -729,7 +790,8 @@
         "fontFamily": "Unica77",
         "fontSize": "62px",
         "fontWeight": 600,
-        "lineHeight": 0.94
+        "lineHeight": 0.94,
+        "letterSpacing": "0.01em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-9 at 62px"
@@ -739,7 +801,8 @@
         "fontFamily": "Unica77",
         "fontSize": "67px",
         "fontWeight": 700,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-10 at 67px"
@@ -749,7 +812,8 @@
         "fontFamily": "Unica77",
         "fontSize": "70px",
         "fontWeight": 700,
-        "lineHeight": 0.96
+        "lineHeight": 0.96,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-11 at 70px"
@@ -759,7 +823,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "81px",
         "fontWeight": 500,
-        "lineHeight": 0.82
+        "lineHeight": 0.82,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-12 at 81px"
@@ -769,7 +834,8 @@
         "fontFamily": "TAN-BUSTER",
         "fontSize": "91px",
         "fontWeight": 600,
-        "lineHeight": 1.18
+        "lineHeight": 1.18,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-13 at 91px"
@@ -779,7 +845,8 @@
         "fontFamily": "PP Neue Montreal",
         "fontSize": "98px",
         "fontWeight": 500,
-        "lineHeight": 0.84
+        "lineHeight": 0.84,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-14 at 98px"
@@ -789,7 +856,8 @@
         "fontFamily": "Unica77",
         "fontSize": "100px",
         "fontWeight": 700,
-        "lineHeight": 0.93
+        "lineHeight": 0.93,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-15 at 100px"
@@ -799,7 +867,8 @@
         "fontFamily": "Unica77",
         "fontSize": "110px",
         "fontWeight": 700,
-        "lineHeight": 0.95
+        "lineHeight": 0.95,
+        "letterSpacing": "-0.04em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-16 at 110px"
@@ -809,7 +878,8 @@
         "fontFamily": "Druk XXCondensed Super",
         "fontSize": "195px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-17 at 195px"
@@ -819,7 +889,8 @@
         "fontFamily": "Druk XXCondensed Super",
         "fontSize": "248px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-18 at 248px"

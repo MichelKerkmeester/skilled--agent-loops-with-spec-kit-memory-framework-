@@ -99,7 +99,8 @@
         "fontFamily": "Inter",
         "fontSize": "5px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 5px"
@@ -109,7 +110,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "5px",
         "fontWeight": 300,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 5px"
@@ -119,7 +121,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "8px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.022em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 8px"
@@ -129,7 +132,8 @@
         "fontFamily": "Inter",
         "fontSize": "10px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 10px"
@@ -139,7 +143,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "10px",
         "fontWeight": 300,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-5 at 10px"
@@ -149,7 +154,8 @@
         "fontFamily": "sans-serif",
         "fontSize": "12px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-6 at 12px"
@@ -159,7 +165,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "12px",
         "fontWeight": 300,
-        "lineHeight": 1.34
+        "lineHeight": 1.34,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-7 at 12px"
@@ -169,7 +176,8 @@
         "fontFamily": "Roboto Mono",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -179,7 +187,8 @@
         "fontFamily": "Inter",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -189,7 +198,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "14px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.013em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 14px"
@@ -199,7 +209,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 14px"
@@ -209,7 +220,8 @@
         "fontFamily": "Inter",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -219,7 +231,8 @@
         "fontFamily": "Inter",
         "fontSize": "15px",
         "fontWeight": 500,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -229,7 +242,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "15px",
         "fontWeight": 300,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.012em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -239,7 +253,8 @@
         "fontFamily": "Inter",
         "fontSize": "15px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -249,7 +264,8 @@
         "fontFamily": "Inter",
         "fontSize": "17px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.01em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 17px"
@@ -259,7 +275,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "20px",
         "fontWeight": 400,
-        "lineHeight": 1.32
+        "lineHeight": 1.32,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -269,7 +286,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "20px",
         "fontWeight": 300,
-        "lineHeight": 1.32
+        "lineHeight": 1.32,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 20px"
@@ -279,7 +297,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.32
+        "lineHeight": 1.32,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -289,7 +308,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 1.32
+        "lineHeight": 1.32,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 24px"
@@ -299,7 +319,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "40px",
         "fontWeight": 400,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 40px"
@@ -309,7 +330,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "56px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 56px"
@@ -319,7 +341,8 @@
         "fontFamily": "Martina Plantijn Light",
         "fontSize": "64px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "-0.03em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 64px"

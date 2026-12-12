@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Render presents a clinical, paper-white canvas for cloud infrastructure — an interface that feels like a well-organized technical schematic rather than a marketing surface. The system is overwhelmingly achromatic: #0d0d0d text on #ffffff surfaces, separated by hairline #e3e3e3 borders, with one vivid violet (#8a05ff) acting as the singular brand punctuation and a warm-to-cool gradient (violet→orange) reserved for hero emphasis. Typography is the primary expressive tool — Roobert at light weight 300 with tight tracking carries headlines with geometric quietness, while PPNeueMontreal handles UI with workmanlike neutrality. Code-adjacent elements use PPNeueMontrealMono, lending technical credibility without resorting to cliché terminal aesthetics. Components are square-cornered, border-defined, and low-elevation; the interface reads as a grid of confident panels rather than floating cards. Color appears sparingly — a violet step number, a soft tinted surface, a gradient text phrase — so when it does appear, it carries weight.
 
 ## Tokens — Colors
@@ -52,18 +54,18 @@ Render presents a clinical, paper-white canvas for cloud infrastructure — an i
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.38 | -0.01px | `--text-caption` |
-| body-sm | 14px | 1.43 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 20px | 1.33 | -0.01px | `--text-subheading` |
-| heading-sm | 24px | 1.21 | 0.02px | `--text-heading-sm` |
-| heading | 32px | 1.1 | -0.01px | `--text-heading` |
-| heading-lg | 40px | 1.08 | -0.015px | `--text-heading-lg` |
-| heading-xl | 48px | 1.07 | -0.02px | `--text-heading-xl` |
-| display | 64px | 1.05 | -0.025px | `--text-display` |
-| display-lg | 80px | 1 | -0.03px | `--text-display-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.38 | -0.01px | `--text-caption` |
+| body-sm | — | — | 14px | 1.43 | 0px | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | 0px | `--text-body` |
+| subheading | — | — | 20px | 1.33 | -0.01px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.21 | 0.02px | `--text-heading-sm` |
+| heading | — | — | 32px | 1.1 | -0.01px | `--text-heading` |
+| heading-lg | — | — | 40px | 1.08 | -0.015px | `--text-heading-lg` |
+| heading-xl | — | — | 48px | 1.07 | -0.02px | `--text-heading-xl` |
+| display | — | — | 64px | 1.05 | -0.025px | `--text-display` |
+| display-lg | — | — | 80px | 1 | -0.03px | `--text-display-lg` |
 
 ## Tokens — Spacing & Shapes
 
@@ -284,8 +286,10 @@ Render's type system operates on three tiers with strict role separation. **Roob
   --tracking-caption: -0.01px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.01px;
@@ -386,8 +390,10 @@ Render's type system operates on three tiers with strict role separation. **Roob
   --tracking-caption: -0.01px;
   --text-body-sm: 14px;
   --leading-body-sm: 1.43;
+  --tracking-body-sm: 0px;
   --text-body: 16px;
   --leading-body: 1.5;
+  --tracking-body: 0px;
   --text-subheading: 20px;
   --leading-subheading: 1.33;
   --tracking-subheading: -0.01px;

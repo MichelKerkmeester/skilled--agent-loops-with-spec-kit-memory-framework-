@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Webflow presents a studio-grade design platform language: a stark white canvas, near-black type, and a single saturated blue that punctuates the interface with quiet authority. Headlines speak at monumental sizes (56–80px) in a custom geometric variable sans, carrying tight negative tracking that makes each character feel chiseled rather than typeset. The visual rhythm is generous — large vertical breathing room between sections, cards floating on soft 8px radii with barely-there shadows, and product imagery embedded in realistic browser chrome to demonstrate capability rather than describe it. Color discipline is extreme: the palette is almost entirely achromatic, with the brand blue (#146ef5) reserved for primary actions, active states, and link emphasis, and the entire chromatic spectrum compressed to just two more hues (a soft green and warm orange) that appear only in micro-illustration contexts.
 
 ## Tokens — Colors
@@ -44,16 +46,16 @@ Webflow presents a studio-grade design platform language: a stark white canvas, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 10px | 1.4 | — | `--text-caption` |
-| body-lg | 16px | 1.6 | — | `--text-body-lg` |
-| subheading | 20px | 1.3 | — | `--text-subheading` |
-| heading-sm | 24px | 1.3 | — | `--text-heading-sm` |
-| heading | 32px | 1.2 | — | `--text-heading` |
-| heading-lg | 40px | 1.04 | -0.4px | `--text-heading-lg` |
-| display | 56px | 1.04 | -0.56px | `--text-display` |
-| display-xl | 80px | 1 | -0.8px | `--text-display-xl` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 10px | 1.4 | — | `--text-caption` |
+| body-lg | — | — | 16px | 1.6 | — | `--text-body-lg` |
+| subheading | — | — | 20px | 1.3 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.3 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 1.2 | — | `--text-heading` |
+| heading-lg | — | — | 40px | 1.04 | -0.4px | `--text-heading-lg` |
+| display | — | — | 56px | 1.04 | -0.56px | `--text-display` |
+| display-xl | — | — | 80px | 1 | -0.8px | `--text-display-xl` |
 
 ## Tokens — Spacing & Shapes
 

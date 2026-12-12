@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Mobbin runs on pure achromatic restraint — zero chroma across the entire palette, forcing hierarchy through weight, size, and tone alone. The page is white space interrupted by near-black ink (#141414) at display sizes and warm-gray (#707070, #adadad) for secondary text. The custom 'saans' typeface is the single differentiator: fractional weights (440, 456, 652) that don't exist in any system font, creating headline mass that sits between regular and semibold — typography doing the work of color. 9999px pill shapes appear on every interactive element while card content sits on 16-24px rounded rectangles, making buttons feel like badges in a sea of contained thumbnails. The content itself — mobile app screenshots in grayscale cards — IS the visual texture of the page.
 
 ## Tokens — Colors
@@ -31,15 +33,15 @@ Mobbin runs on pure achromatic restraint — zero chroma across the entire palet
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 16 | 0.2px | `--text-caption` |
-| body-sm | 14px | 20 | — | `--text-body-sm` |
-| body | 16px | 22 | 0.21px | `--text-body` |
-| subheading | 20px | 28 | 0.28px | `--text-subheading` |
-| heading | 32px | 42 | — | `--text-heading` |
-| heading-lg | 56px | 63 | -0.39px | `--text-heading-lg` |
-| display | 80px | 80 | -0.88px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 16 | 0.2px | `--text-caption` |
+| body-sm | — | — | 14px | 20 | — | `--text-body-sm` |
+| body | — | — | 16px | 22 | 0.21px | `--text-body` |
+| subheading | — | — | 20px | 28 | 0.28px | `--text-subheading` |
+| heading | — | — | 32px | 42 | — | `--text-heading` |
+| heading-lg | — | — | 56px | 63 | -0.39px | `--text-heading-lg` |
+| display | — | — | 80px | 80 | -0.88px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

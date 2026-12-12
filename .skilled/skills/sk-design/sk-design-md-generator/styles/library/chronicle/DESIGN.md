@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Chronicle runs on a strict achromatic foundation: white canvas, near-black ink, and a structured gray scale — no brand color, no decorative hue, zero saturation. The product UI (rendered in electric blue inside presentation previews) is the only color that appears on the page, framed as content rather than interface chrome. Typography is a single custom variable font, Diatype, at tight negative tracking — headlines compress letterforms so aggressively at large sizes that the text feels mechanically engraved rather than set. Buttons are either filled black or ghost-outlined, both with hairline 4px radius corners, keeping the interface sharp and editorial rather than app-friendly. The overall rhythm is generous white space punctuated by 1px borders and one subtle card shadow, with sections separated by alternating white and warm-gray (#f3f3f3) bands.
 
 ## Tokens — Colors
@@ -34,15 +36,15 @@ Chronicle runs on a strict achromatic foundation: white canvas, near-black ink, 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.4 | — | `--text-caption` |
-| body-sm | 14px | 1.4 | — | `--text-body-sm` |
-| body | 16px | 1.4 | — | `--text-body` |
-| subheading | 20px | 1.2 | -0.4px | `--text-subheading` |
-| heading-sm | 32px | 1.1 | -0.74px | `--text-heading-sm` |
-| heading | 48px | 1.05 | -1.44px | `--text-heading` |
-| display | 54px | 1 | -1.62px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.4 | — | `--text-caption` |
+| body-sm | — | — | 14px | 1.4 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.4 | — | `--text-body` |
+| subheading | — | — | 20px | 1.2 | -0.4px | `--text-subheading` |
+| heading-sm | — | — | 32px | 1.1 | -0.74px | `--text-heading-sm` |
+| heading | — | — | 48px | 1.05 | -1.44px | `--text-heading` |
+| display | — | — | 54px | 1 | -1.62px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

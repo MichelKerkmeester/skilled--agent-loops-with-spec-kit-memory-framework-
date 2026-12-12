@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The design feels like a high-end piece of creative software, a focused digital workshop cloaked in darkness. A pure black #000000 canvas eliminates all distraction, forcing attention onto the content and UI. The technical, wide-set 'Tomorrow' typeface is the defining visual signature, establishing a futuristic, blueprint-like quality for all headings. A single, warm 'Ignition Orange' accent appears only on primary CTAs, acting as a functional guidance point in the monochromatic environment. Elevation is conveyed not by shadows but by subtle shifts in dark gray surfaces, creating depth like nested panels on a piece of precision hardware.
 
 ## Tokens — Colors
@@ -45,13 +47,13 @@ The design feels like a high-end piece of creative software, a focused digital w
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.1 | 1.1px | `--text-caption` |
-| body | 16px | 1.6 | — | `--text-body` |
-| subheading | 20px | 1.3 | 0.2px | `--text-subheading` |
-| heading-sm | 24px | 1.2 | 0.19px | `--text-heading-sm` |
-| heading-lg | 40px | 1 | -1.32px | `--text-heading-lg` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.1 | 1.1px | `--text-caption` |
+| body | — | — | 16px | 1.6 | — | `--text-body` |
+| subheading | — | — | 20px | 1.3 | 0.2px | `--text-subheading` |
+| heading-sm | — | — | 24px | 1.2 | 0.19px | `--text-heading-sm` |
+| heading-lg | — | — | 40px | 1 | -1.32px | `--text-heading-lg` |
 
 ## Tokens — Spacing & Shapes
 

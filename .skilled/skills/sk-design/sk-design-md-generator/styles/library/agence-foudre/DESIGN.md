@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Agence Foudre uses a bold editorial-magazine language: warm cream canvas, oversized condensed display type in vivid magenta, and a surprising deep-forest green that reads as both body text and accent. The interface is deliberately sparse — most of the viewport is empty space, and content arrives in dense typographic punches rather than card grids or product visuals. Color is used as emotional punctuation: hot pink screams, faded pink whispers, deep green grounds, and warm off-white softens every surface. Components are minimal — circular pink buttons, pill-shaped badges, and big chunky type are the only chrome. This is a portfolio/expression site, not a product UI: the brand's personality IS the typography and color, everything else stays out of the way.
 
 ## Tokens — Colors
@@ -36,18 +38,18 @@ Agence Foudre uses a bold editorial-magazine language: warm cream canvas, oversi
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| micro | 10px | 12 | — | `--text-micro` |
-| label | 12px | 14 | — | `--text-label` |
-| caption | 14px | 17 | — | `--text-caption` |
-| body-sm | 16px | 19 | — | `--text-body-sm` |
-| body | 20px | 24 | — | `--text-body` |
-| subheading | 46px | 32 | — | `--text-subheading` |
-| heading-sm | 80px | 56 | — | `--text-heading-sm` |
-| heading | 94px | 66 | — | `--text-heading` |
-| heading-lg | 130px | 91 | — | `--text-heading-lg` |
-| display | 230px | 161 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| micro | — | — | 10px | 12 | — | `--text-micro` |
+| label | — | — | 12px | 14 | — | `--text-label` |
+| caption | — | — | 14px | 17 | — | `--text-caption` |
+| body-sm | — | — | 16px | 19 | — | `--text-body-sm` |
+| body | — | — | 20px | 24 | — | `--text-body` |
+| subheading | — | — | 46px | 32 | — | `--text-subheading` |
+| heading-sm | — | — | 80px | 56 | — | `--text-heading-sm` |
+| heading | — | — | 94px | 66 | — | `--text-heading` |
+| heading-lg | — | — | 130px | 91 | — | `--text-heading-lg` |
+| display | — | — | 230px | 161 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 LEGO's digital storefront feels like a toy aisle rendered in pixels — primary colors deployed with zero restraint, product photography doing all the emotional lifting against white and near-black surfaces. The yellow (#FFD502) is the brand's pulse: it appears on badges, nav highlights, and the logo bar, a single chromatic constant amid a white/off-black neutral scaffold. The orange CTA (#F47D20) on 999px pill buttons is the only call to action color — warm, rounded, immediately readable against product whites. The dark footer (#201D48) anchors the page in LEGO's classic deep navy, grounding a page that otherwise lives in bright daylight. Type is entirely Cera Pro, a custom geometric rounded sans that echoes brick curves — weight 700 for headings at tight tracking, weight 400 for body, nothing else.
 
 ## Tokens — Colors
@@ -46,16 +48,16 @@ LEGO's digital storefront feels like a toy aisle rendered in pixels — primary 
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.58 | 0.12px | `--text-caption` |
-| body-sm | 14px | 1.56 | — | `--text-body-sm` |
-| body | 16px | 1.5 | — | `--text-body` |
-| subheading | 18px | 1.36 | — | `--text-subheading` |
-| heading-sm | 20px | 1.35 | — | `--text-heading-sm` |
-| heading | 24px | 1.19 | -0.48px | `--text-heading` |
-| heading-lg | 30px | 1.15 | -0.3px | `--text-heading-lg` |
-| display | 37px | 1.15 | -0.74px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1.58 | 0.12px | `--text-caption` |
+| body-sm | — | — | 14px | 1.56 | — | `--text-body-sm` |
+| body | — | — | 16px | 1.5 | — | `--text-body` |
+| subheading | — | — | 18px | 1.36 | — | `--text-subheading` |
+| heading-sm | — | — | 20px | 1.35 | — | `--text-heading-sm` |
+| heading | — | — | 24px | 1.19 | -0.48px | `--text-heading` |
+| heading-lg | — | — | 30px | 1.15 | -0.3px | `--text-heading-lg` |
+| display | — | — | 37px | 1.15 | -0.74px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

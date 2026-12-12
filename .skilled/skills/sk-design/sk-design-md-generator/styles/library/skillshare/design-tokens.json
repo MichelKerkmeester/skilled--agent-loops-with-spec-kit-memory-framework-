@@ -94,7 +94,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "11px",
         "fontWeight": 400,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 11px"
@@ -104,7 +105,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "11px",
         "fontWeight": 700,
-        "lineHeight": 1.4
+        "lineHeight": 1.4,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 11px"
@@ -114,7 +116,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0.1em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -124,7 +127,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -134,7 +138,8 @@
         "fontFamily": "GT Walsheim Pro Regular",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 13px"
@@ -144,7 +149,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-3 at 13px"
@@ -154,7 +160,8 @@
         "fontFamily": "GT Walsheim Pro Regular",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.85
+        "lineHeight": 1.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-4 at 13px"
@@ -164,7 +171,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-5 at 14px"
@@ -174,7 +182,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-6 at 14px"
@@ -184,7 +193,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "14px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-7 at 14px"
@@ -194,7 +204,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 15px"
@@ -204,7 +215,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "15px",
         "fontWeight": 600,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 15px"
@@ -214,7 +226,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "15px",
         "fontWeight": 700,
-        "lineHeight": 2.07
+        "lineHeight": 2.07,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 15px"
@@ -224,7 +237,8 @@
         "fontFamily": "Times",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-4 at 16px"
@@ -234,7 +248,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-5 at 16px"
@@ -244,7 +259,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-6 at 16px"
@@ -254,7 +270,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 2.5
+        "lineHeight": 2.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-7 at 16px"
@@ -264,7 +281,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-8 at 16px"
@@ -274,7 +292,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-9 at 16px"
@@ -284,7 +303,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-10 at 16px"
@@ -294,7 +314,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-11 at 16px"
@@ -304,7 +325,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.38
+        "lineHeight": 1.38,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-12 at 16px"
@@ -314,7 +336,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.25
+        "lineHeight": 1.25,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-13 at 16px"
@@ -324,7 +347,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 600,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-14 at 16px"
@@ -334,7 +358,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-15 at 16px"
@@ -344,7 +369,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 2.17
+        "lineHeight": 2.17,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg at 18px"
@@ -354,7 +380,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "18px",
         "fontWeight": 400,
-        "lineHeight": 1.33
+        "lineHeight": 1.33,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-2 at 18px"
@@ -364,7 +391,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "18px",
         "fontWeight": 500,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-3 at 18px"
@@ -374,7 +402,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "18px",
         "fontWeight": 700,
-        "lineHeight": 1.55
+        "lineHeight": 1.55,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step lg-4 at 18px"
@@ -384,7 +413,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -394,7 +424,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "22px",
         "fontWeight": 700,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-2 at 22px"
@@ -404,7 +435,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.5
+        "lineHeight": 1.5,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-3 at 22px"
@@ -414,7 +446,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "22px",
         "fontWeight": 100,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-4 at 22px"
@@ -424,7 +457,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "22px",
         "fontWeight": 700,
-        "lineHeight": 1.3
+        "lineHeight": 1.3,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-5 at 22px"
@@ -434,7 +468,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-6 at 22px"
@@ -444,7 +479,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "22px",
         "fontWeight": 400,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl-7 at 22px"
@@ -454,7 +490,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "24px",
         "fontWeight": 400,
-        "lineHeight": 1.14
+        "lineHeight": 1.14,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -464,7 +501,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "28px",
         "fontWeight": 700,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-2 at 28px"
@@ -474,7 +512,8 @@
         "fontFamily": "GT Walsheim",
         "fontSize": "28px",
         "fontWeight": 700,
-        "lineHeight": 1.43
+        "lineHeight": 1.43,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-3 at 28px"
@@ -484,7 +523,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "28px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-4 at 28px"
@@ -494,7 +534,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "28px",
         "fontWeight": 400,
-        "lineHeight": 1.45
+        "lineHeight": 1.45,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl-5 at 28px"
@@ -504,7 +545,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "34px",
         "fontWeight": 700,
-        "lineHeight": 1.1
+        "lineHeight": 1.1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 34px"
@@ -514,7 +556,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "36px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 36px"
@@ -524,7 +567,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "36px",
         "fontWeight": 700,
-        "lineHeight": 1.22
+        "lineHeight": 1.22,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-2 at 36px"
@@ -534,7 +578,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "38px",
         "fontWeight": 700,
-        "lineHeight": 0.9
+        "lineHeight": 0.9,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-3 at 38px"
@@ -544,7 +589,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "46px",
         "fontWeight": 700,
-        "lineHeight": 1.26
+        "lineHeight": 1.26,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-4 at 46px"
@@ -554,7 +600,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "46px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-5 at 46px"
@@ -564,7 +611,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "46px",
         "fontWeight": 700,
-        "lineHeight": 0.96
+        "lineHeight": 0.96,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl-6 at 46px"
@@ -574,7 +622,8 @@
         "fontFamily": "GT Walsheim Pro",
         "fontSize": "48px",
         "fontWeight": 700,
-        "lineHeight": 1
+        "lineHeight": 1,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 48px"

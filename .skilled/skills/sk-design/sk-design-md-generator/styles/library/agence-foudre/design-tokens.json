@@ -59,7 +59,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "10px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs at 10px"
@@ -69,7 +70,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-2 at 12px"
@@ -79,7 +81,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "12px",
         "fontWeight": 700,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-3 at 12px"
@@ -89,7 +92,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "12px",
         "fontWeight": 500,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xs-4 at 12px"
@@ -99,7 +103,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "13px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm at 13px"
@@ -109,7 +114,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "14px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step sm-2 at 14px"
@@ -119,7 +125,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "16px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base at 16px"
@@ -129,7 +136,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "16px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-2 at 16px"
@@ -139,7 +147,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "16px",
         "fontWeight": 400,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step base-3 at 16px"
@@ -149,7 +158,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "20px",
         "fontWeight": 700,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step xl at 20px"
@@ -159,7 +169,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "24px",
         "fontWeight": 700,
-        "lineHeight": 0.85
+        "lineHeight": 0.85,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 2xl at 24px"
@@ -169,7 +180,8 @@
         "fontFamily": "Clash Grotesk",
         "fontSize": "30px",
         "fontWeight": 500,
-        "lineHeight": 1.2
+        "lineHeight": 1.2,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 3xl at 30px"
@@ -179,7 +191,8 @@
         "fontFamily": "Beni",
         "fontSize": "46px",
         "fontWeight": 900,
-        "lineHeight": 0.7
+        "lineHeight": 0.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 4xl at 46px"
@@ -189,7 +202,8 @@
         "fontFamily": "Beni",
         "fontSize": "80px",
         "fontWeight": 900,
-        "lineHeight": 0.7
+        "lineHeight": 0.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl at 80px"
@@ -199,7 +213,8 @@
         "fontFamily": "Beni",
         "fontSize": "94px",
         "fontWeight": 900,
-        "lineHeight": 0.7
+        "lineHeight": 0.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-2 at 94px"
@@ -209,7 +224,8 @@
         "fontFamily": "Beni",
         "fontSize": "130px",
         "fontWeight": 900,
-        "lineHeight": 0.7
+        "lineHeight": 0.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-3 at 130px"
@@ -219,7 +235,8 @@
         "fontFamily": "Beni",
         "fontSize": "230px",
         "fontWeight": 900,
-        "lineHeight": 0.7
+        "lineHeight": 0.7,
+        "letterSpacing": "0em"
       },
       "$type": "typography",
       "$description": "Typography step 5xl-4 at 230px"

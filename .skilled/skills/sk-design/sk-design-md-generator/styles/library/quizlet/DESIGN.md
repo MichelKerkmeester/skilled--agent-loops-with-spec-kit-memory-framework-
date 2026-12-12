@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Quizlet presents an educational workspace on a soft blue-white canvas: a calm, distraction-free study environment where four vivid feature cards (cyan, magenta, brand violet, peach) inject personality into an otherwise restrained palette. Typography is geometric and approachable—Hurme Geometric Sans at weight 400 carrying most of the load, avoiding the over-bolded weight 700 headlines common in SaaS. Components are flat and soft-edged: 4px radius on controls, 8px on cards, 200px pill on filled buttons, with subtle rgba(40,46,62,0.1) shadows providing gentle elevation rather than dramatic depth. The single brand violet #4255ff is the focal point of the interface—links, active states, and filled interactive elements all draw from it, creating a consistent accent against the neutral charcoal #282e3 text and the cool gray canvas #f6f7fb. White card surfaces (#ffffff) and tinted lilac panels (#edefff) create a clear two-level surface hierarchy without ever needing heavy borders or saturated backgrounds.
 
 ## Tokens — Colors
@@ -37,15 +39,15 @@ Quizlet presents an educational workspace on a soft blue-white canvas: a calm, d
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 18 | — | `--text-caption` |
-| body-sm | 14px | 20 | — | `--text-body-sm` |
-| body | 16px | 24 | — | `--text-body` |
-| subheading | 20px | 28 | — | `--text-subheading` |
-| heading-sm | 24px | 32 | — | `--text-heading-sm` |
-| heading | 32px | 41 | — | `--text-heading` |
-| display | 44px | 55 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 18 | — | `--text-caption` |
+| body-sm | — | — | 14px | 20 | — | `--text-body-sm` |
+| body | — | — | 16px | 24 | — | `--text-body` |
+| subheading | — | — | 20px | 28 | — | `--text-subheading` |
+| heading-sm | — | — | 24px | 32 | — | `--text-heading-sm` |
+| heading | — | — | 32px | 41 | — | `--text-heading` |
+| display | — | — | 44px | 55 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

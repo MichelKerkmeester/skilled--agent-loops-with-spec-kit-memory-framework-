@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 Leonid Kostetskyi's site is a single-canvas editorial spread: a near-white gallery wall dominated by oversized Neue Haas Display headlines set in a muted dark-wine accent. The system runs on extreme contrast — one chromatic color (#472425, a desaturated oxblood) does all the brand work against pure white, with black and near-black handling secondary text and hairlines. Typography is the product: display faces reach 188px with negative tracking, sitting beside 8–15px uppercase utility labels. Spacing is expansive and editorial, with massive vertical breathing room between elements and no decorative ornamentation beyond one small radial starburst mark. The feel is Swiss-poster meets personal portfolio — confident, restrained, slightly austere, and unmistakably authored.
 
 ## Tokens — Colors
@@ -42,14 +44,14 @@ Leonid Kostetskyi's site is a single-canvas editorial spread: a near-white galle
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 11px | 1.6 | — | `--text-caption` |
-| body | 19px | 1.4 | — | `--text-body` |
-| subheading | 21px | 1.1 | — | `--text-subheading` |
-| heading | 27px | 1 | — | `--text-heading` |
-| heading-lg | 135px | 0.86 | -2.7px | `--text-heading-lg` |
-| display | 165px | 0.86 | — | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 11px | 1.6 | — | `--text-caption` |
+| body | — | — | 19px | 1.4 | — | `--text-body` |
+| subheading | — | — | 21px | 1.1 | — | `--text-subheading` |
+| heading | — | — | 27px | 1 | — | `--text-heading` |
+| heading-lg | — | — | 135px | 0.86 | -2.7px | `--text-heading-lg` |
+| display | — | — | 165px | 0.86 | — | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 

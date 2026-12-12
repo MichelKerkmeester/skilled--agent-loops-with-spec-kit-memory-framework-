@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
+
 The interface operates as a strict, high-contrast structural container that entirely defers visual dominance to user-generated content. A stark #000000 on #ffffff palette forms the baseline, eschewing subtle grays in favor of absolute maximum contrast for primary boundaries and text. Typographic hierarchy relies almost purely on size and aggressive negative tracking rather than color variation, turning large text strings into dense graphical blocks. The border-radius logic enforces a severe dichotomy: 50px extreme pills for global navigation elements clashing intentionally against completely sharp 0px corners on content containers.
 
 ## Tokens — Colors
@@ -38,14 +40,14 @@ The interface operates as a strict, high-contrast structural container that enti
 
 ### Type Scale
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1 | 0.36px | `--text-caption` |
-| body-sm | 16px | 1.4 | -0.08px | `--text-body-sm` |
-| body | 18px | 1.4 | -0.13px | `--text-body` |
-| subheading | 24px | 1.3 | -0.24px | `--text-subheading` |
-| heading | 56px | 1.1 | -0.5px | `--text-heading` |
-| display | 72px | 1 | -1.44px | `--text-display` |
+| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
+|------|--------|--------|------|-------------|----------------|-------|
+| caption | — | — | 12px | 1 | 0.36px | `--text-caption` |
+| body-sm | — | — | 16px | 1.4 | -0.08px | `--text-body-sm` |
+| body | — | — | 18px | 1.4 | -0.13px | `--text-body` |
+| subheading | — | — | 24px | 1.3 | -0.24px | `--text-subheading` |
+| heading | — | — | 56px | 1.1 | -0.5px | `--text-heading` |
+| display | — | — | 72px | 1 | -1.44px | `--text-display` |
 
 ## Tokens — Spacing & Shapes
 
