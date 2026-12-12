@@ -42,7 +42,7 @@ Beyond Law 4, halt on:
 
 ## 2. ⛔ MANDATORY GATES — STOP BEFORE ACTING
 
-**⚠️ BEFORE using ANY tool (except Gate Actions: the trigger index lookup, `.skilled/bin/skill-advisor.cjs`), you MUST pass all applicable gates below.**
+**⚠️ BEFORE using ANY tool (except Gate Actions: the trigger index lookup, `.skilled/bin/skill-advisor.cjs`), you MUST pass all applicable gates below. Gate 3 runs through the spec-gate hook.**
 
 #### GATE 1: UNDERSTANDING + CONTEXT SURFACING [SOFT] BLOCK
 Trigger: EACH new user message (re-evaluate even in ongoing conversations)
@@ -70,19 +70,22 @@ Trigger: EACH new user message (re-evaluate even in ongoing conversations)
 - Output: `SKILL ROUTING: [result]` or `SKILL ROUTING: User directed → [name]`; when the artifact trigger fires, add `ARTIFACT: [skill] → [what its router resolved]`
 - Skip: trivial queries only (greetings, single-line questions). The artifact trigger skips only the §6 exemption class.
 
-#### GATE 3: SPEC FOLDER QUESTION [HARD] BLOCK — ASKED FIRST
-**Fires when** the turn will write a file — creating, editing, deleting, moving, or generating one — or will write continuity state (a save, a resume, a further iteration). **Does not fire** when the request is purely read-only: review, audit, inspect, analyze, explain, standing alone, or when its only write is gitignored runtime state under `.skilled/skills/.state/`. A read-only word next to a write trigger does not disqualify it.
+#### GATE 3: SPEC FOLDER QUESTION [HARD] BLOCK — THE HOOK ASKS
+Every write, to a file or to continuity state, lives in a spec folder or a recorded skip. **The spec-gate hook decides when to ask, not you:** never run this gate yourself before tool calls, and never ask on a turn the hook left quiet.
 
-- **Machine contract:** `system-spec-kit/shared/gate-3-classifier.ts` (`classifyPrompt()`) owns the exact vocabulary; the sentence above paraphrases it.
-- **Options (stable labels, recommend one), asked via the `communication-handoff.md` §5 tool:**
+- **Ask** on a notice starting `SPEC FOLDER QUESTION` or a denied write: once, one option recommended.
+- **Announce** a notice starting `SPEC GATE: bound` in one line ("Using `<path>`, say otherwise") and continue. A one-file edit of 10 lines or fewer is a logged skip.
+- **No live hook** (`/doctor:setup` reports it): ask once before the session's first write.
+- **Machine contract:** `system-spec-kit/shared/gate-3-classifier.ts` (`classifyPrompt()`) decides which turns open the gate. Read-only turns never do.
+- **Options when you ask (stable labels, recommend one), via the `communication-handoff.md` §5 tool:**
   - **A) Existing** - Continue in the detected/current spec or its current phase child when the work fits that scope. **Reply with the folder path.**
   - **B) New** - Create a new top-level packet only when no existing packet suits the work. Decide independently whether it is standard or phased. **Reply with a new folder path.**
   - **C) Related** - Use another existing packet, a child of an existing phase parent, a related standard packet split into phases once it meets both thresholds independently, a sub-track of the track (an existing one, or a new one proposed as a whole-track map when the track's packets have grown into clusters), or a series parent for a different change to the same artifact as an existing same-track packet. **Reply with the folder or child path.**
   - **D) Skip** - Explicitly skip documentation after the required warning or when an existing exemption applies. Never the default.
 - **Which to choose:** `system-spec-kit/references/workflows/quick-reference.md` §8 and §9 for the priority, `system-spec-kit/references/structure/phase-definitions.md` §2 for the two phase thresholds and the series parent.
 - **Router commands:** evaluate Gate 3 per selected route, not once for the router. A read-only route needs no write path; a writing one is bound like any mutation.
-- **The answer holds for the ENTIRE session.** A relaunch hop is the same session. Re-ask only when the user says "new task" or "different feature", names a different spec folder, or asks.
-- **Autonomous child-dispatch exemption.** `AI_SESSION_CHILD=1` marks a non-interactive worker bound to a lineage directory. Gate 3 is PRE-RESOLVED; in that directory Law 4, Halt Conditions, Logic-Sync, Escalation and stop-for-yes are record-and-continue; acting outside it is barred. Interactive sessions always ask.
+- **The answer holds for the ENTIRE session**, and in a linked worktree for its later sessions too. A relaunch hop is the same session. Re-ask only when the user says "new task" or "different feature", names a different spec folder, or asks.
+- **Autonomous child-dispatch exemption.** `AI_SESSION_CHILD=1` marks a non-interactive worker bound to a lineage directory. Gate 3 is PRE-RESOLVED; in that directory Law 4, Halt Conditions, Logic-Sync, Escalation and stop-for-yes are record-and-continue; acting outside it is barred. Interactive sessions follow the hook.
 
 #### GATE 4: SKILL-OWNED WORKFLOW TIEBREAKERS
 Trigger-phrase routing is Gate 2's, deep-loop state discipline the deep-mode `SKILL.md`'s; both fire before the owning skill loads:
@@ -96,10 +99,10 @@ Trigger: before EVERY substantive reply, read-only turns included.
 - Open a full rule when its card does not settle the question.
 
 #### CONSOLIDATED QUESTION PROTOCOL
-Consolidate multiple questions into a SINGLE prompt. Gate 3 is asked first; any other question waits until you have read what could answer it, and comes before the work its answer would change. **Bypass phrases:** "skip context" / "fresh start" / "skip memory" / [skip] for memory loading.
+Consolidate multiple questions into a SINGLE prompt. A Gate 3 question the hook raised is asked first; any other question waits until you have read what could answer it, and comes before the work its answer would change. **Bypass phrases:** "skip context" / "fresh start" / "skip memory" / [skip] for memory loading.
 
 #### VIOLATION RECOVERY [SELF-CORRECTION]
-Trigger: About to skip Gate 3, or realized it was skipped, on a turn where it fires and neither a session answer nor the child-dispatch exemption covers it → STOP → STATE: "Before I proceed, I need to ask about documentation:" → ASK Gate 3 (A/B/C/D) → WAIT. Any other skipped gate: run it before the next tool call.
+Trigger: You wrote past a spec-gate notice or denied write without asking, or with no live hook are about to write before asking once, and neither a session answer nor the child-dispatch exemption covers it → STOP → STATE: "Before I proceed, I need to ask about documentation:" → ASK Gate 3 (A/B/C/D) → WAIT. Any other skipped gate: run it before the next tool call.
 
 ---
 
@@ -145,7 +148,7 @@ Trigger: a session bound to a spec packet, on every turn.
 - The bound packet's `goal.md` is the only source of goal state. Read the file, never a remembered summary, resend its chat slice unprompted when it changes and never stop work for an unset goal. Send only the `chat_slice` that `goal.cjs packet` prints, never the frontmatter anywhere, and no comments, anchors, dividers, section numbers or template instructions. The 4,000-character limit is measured on the durable slice, so send only at `packet_budget=ok` and cut the file first when it is over (full rule: `sk-create-goal`'s `references/budget-and-handoff.md` §4). On Claude Code, send it alone in one fenced block. Both rules override any resend wording inside a `goal.md`. Once a goal is set, acknowledge it in one line and continue, without restating it or asking whether to proceed. Goal authoring is `sk-create-goal`'s, and the template and validator are `system-spec-kit`'s.
 
 #### Self-Check (before ANY tool-using response):
-- [ ] File modification? Asked spec folder question?
+- [ ] File modification? Answered any spec-gate notice, or asked once where no hook is live?
 - [ ] Skill routing verified?
 - [ ] First code or `.md` write? Routed per the Gate 2 artifact trigger and LOADED what it resolved?
 - [ ] Saving continuity? Using the continuity writer `generate-context.js` (not Write tool)?
@@ -232,7 +235,7 @@ The roster lives in the runtime configs and `.utcp_config.json`, never in this d
 
 ## 6. 📝 SPEC FOLDER DOCUMENTATION
 
-Every conversation that modifies files MUST have a spec folder, at `specs/[track]/[###-short-name]/`. The only exemption is a trivial fix of a few characters in one file.
+Every conversation that modifies files MUST have a spec folder, at `specs/[track]/[###-short-name]/`. The only exemptions are a trivial fix of a few characters in one file and a one-file edit of 10 lines or fewer that the spec-gate hook logs as a skip.
 
 The mechanics below are `system-spec-kit`'s. Go to the owner rather than a summary here.
 
