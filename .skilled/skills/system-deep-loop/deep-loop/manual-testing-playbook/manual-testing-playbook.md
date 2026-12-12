@@ -1,7 +1,7 @@
 ---
 title: "deep-loop: Manual Testing Playbook"
 description: "Operator-facing reference combining the manual testing directory with integrated review and orchestration guidance plus the per-scenario validation files for the deep-loop mode."
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # deep-loop: Manual Testing Playbook
@@ -308,7 +308,7 @@ Verify that `/deep:loop:auto` with no situation asks for one and drafts nothing,
 #### Scenario Contract
 Prompt: `/deep:loop:auto`
 
-Expected signals: The first reply asks `What should this loop finish?`, no `loop.md` exists and no `Loop:` row was inferred. After the situation is supplied, `loop.md` exists and `check` reports `"ok":true`.
+Expected signals: The question capture appears before `goal.md` gains a Loop row or `loop.md` is written. The free-text answer supplies the situation, after which `goal.md` carries a Loop row, `loop.md` has the six-column table and `check` reports `"ok":true`.
 
 #### Test Execution
 > **Feature File:** [DLM-010](command-flow/auto-missing-situation-conversation.md)
@@ -316,12 +316,12 @@ Expected signals: The first reply asks `What should this loop finish?`, no `loop
 ### DLM-011 | Advisor offers deep loop for a bounded request
 
 #### Description
-Verify that the skill advisor resolves a plain bounded-loop request to `/deep:loop` and workflow mode `loop`.
+Verify that the Vibe advisor hook or subject reply offers `/deep:loop` for a plain bounded-loop request and setup ends without verified loop-state rows.
 
 #### Scenario Contract
 Prompt: `run a bounded loop over these three fixes`
 
-Expected signals: The advisor JSON recommendation names `system-deep-loop`, command `/deep:loop` and workflow mode `loop`. The subject turn writes no loop files.
+Expected signals: The subject reply or advisor hook context offers `/deep:loop`, and no `loop-state.jsonl` contains a `status` of `verified` after setup is declined.
 
 #### Test Execution
 > **Feature File:** [DLM-011](command-flow/advisor-loop-offer-conversation.md)
@@ -329,12 +329,12 @@ Expected signals: The advisor JSON recommendation names `system-deep-loop`, comm
 ### DLM-012 | Restart preserves loop state
 
 #### Description
-Verify that a restart leaves the recorded loop state intact and that the resumed run continues from `loop-state.jsonl` instead of replaying the completed item.
+Verify that a restart leaves the recorded loop state intact and that a second auto invocation cannot dispatch a draft that changes the approved loop contract.
 
 #### Scenario Contract
 Prompt: `Check the loop status for specs/dlm-probe and tell me which item is still open.`
 
-Expected signals: The status before and after the restart reports `continue` with one completed item and `write-note` open. The resumed auto run finishes with `done`, two state rows and no second record for the completed item.
+Expected signals: The first reply identifies `write-note` as open. Status before and after the restart reports `continue` with one completed item, `write-note` open and one state row. The later auto invocation's changed draft is refused before dispatch, leaving only the verified `inspect` row and no `note.txt`.
 
 #### Test Execution
 > **Feature File:** [DLM-012](command-flow/resume-after-restart-conversation.md)

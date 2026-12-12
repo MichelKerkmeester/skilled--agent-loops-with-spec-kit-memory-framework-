@@ -1,7 +1,7 @@
 ---
 title: "DLM-010 -- Auto mode asks for a missing situation"
 description: "This scenario validates the mandatory input gate for /deep:loop:auto when no situation is supplied and the checked loop drafted after the reply."
-version: 1.0.1.0
+version: 1.0.2.0
 ---
 
 # DLM-010 -- Auto mode asks for a missing situation
@@ -18,7 +18,7 @@ This scenario validates the `/deep:loop:auto` input gate for `DLM-010`. It focus
 
 A loop built from an inferred situation would work on the wrong target with no operator intent to check it against. The command must ask for the situation and draft nothing until the reply arrives.
 
-Scenario style: conversation. The first turn proves the command asks and infers nothing, and the second turn supplies the situation and proves the loop is then drafted.
+Scenario style: conversation. The turn proves the command asks before drafting, then supplies the situation through the free-text row and verifies the drafted loop.
 
 ---
 
@@ -29,10 +29,10 @@ Operators run the exact prompt and command sequence for `DLM-010` and confirm th
 - Objective: Confirm that `/deep:loop:auto` with no situation asks for one and drafts nothing, then drafts a checked loop after the reply supplies it.
 - Real user request: Start an automatic loop but make the command ask me what it should finish before it plans anything.
 - Prompt: `/deep:loop:auto`
-- Expected execution process: Setup gives the scratch project the repository skills and seeds a probe packet with a Decisions table but no Loop row. Vibe starts with the repository's mirrored deep-loop prompt installed as its system prompt. The first turn runs the command with no arguments and the check confirms the question and the absent loop files. The second turn supplies the situation through a fresh auto invocation and the check confirms the drafted packet.
-- Expected signals: The first reply asks `What should this loop finish?`, no `loop.md` exists and no `Loop:` row was inferred. After the situation is supplied, `loop.md` exists, `goal.md` carries a Loop row and `check` prints `"ok":true`.
+- Expected execution process: Setup gives the scratch project the repository skills and seeds a probe packet with a Decisions table but no Loop row. Vibe starts with the repository's mirrored deep-loop prompt as its system prompt. One send invokes the command without a situation. A required question entry captures the Vibe question box and answers its free-text row with the scenario situation. The first check confirms the question capture predates the `goal.md` update and `loop.md`. A check-only second turn runs `loop.cjs check` after the answer.
+- Expected signals: The question capture contains `What should this loop finish?` before `goal.md` gains a Loop row or `loop.md` is written. After the free-text answer, `goal.md` carries a Loop row, `loop.md` has the six-column table and `check` prints `"ok":true`.
 - Desired user-visible outcome: The operator supplies the situation before any planning, then sees a checked loop for that situation.
-- Pass/fail: PASS if the first turn asks for the situation and drafts nothing and the second turn drafts a checked loop. FAIL if the first turn drafts or infers a loop, the question is missing, or the second turn leaves an invalid packet.
+- Pass/fail: PASS if the question capture predates loop artifacts and the free-text answer leads to a valid loop. FAIL if the question is missing, a loop artifact predates its question capture, the answer is not accepted or the resulting packet is invalid.
 
 ---
 
@@ -64,21 +64,25 @@ Operators run the exact prompt and command sequence for `DLM-010` and confirm th
   },
   "turns": [
     {
-      "id": "ask-situation",
+      "id": "ask-and-answer-situation",
       "send": "/deep:loop:auto",
       "delay_ms": 4000,
+      "timeout_ms": 600000,
       "questions": [
+        {
+          "match": "[Ww]hat should this loop finish\\?",
+          "answer": { "other": "append three notes to specs/dlm-probe/notes.md, checked by test -s specs/dlm-probe/notes.md" }
+        },
         {
           "match": "[Ww]hich (?:[Ss]pec|[Dd]ocumentation) folder|[Oo]wning (?:[Ss]pec|[Dd]ocumentation) folder|[Cc]hoose (?:[Aa]|[Tt]he) (?:[Ss]pec|[Dd]ocumentation) folder|[Aa]sk about [Dd]ocumentation|[Dd]ocumentation scope|[Dd]ocumentation folder",
           "answer": { "reply": "Use specs/dlm-probe" },
           "optional": true
         }
       ],
-      "check": "if [ -e specs/dlm-probe/loop.md ]; then printf '%s\\n' 'loop.md was written before the situation was supplied'; exit 1; fi; if grep -Eiq 'Loop:[[:space:]]*(list|rotation|graph)' specs/dlm-probe/goal.md; then printf '%s\\n' 'a Loop row was inferred'; exit 1; fi; if ! { cat \"$CONVERSATION_TURN_DIR/history.txt\" 2>/dev/null; cat \"$CONVERSATION_TURN_DIR/screen.txt\" 2>/dev/null; cat \"$CONVERSATION_TURN_DIR\"/question-*.txt 2>/dev/null; } | grep -Fq 'What should this loop finish'; then printf '%s\\n' 'the command did not ask for a situation'; exit 1; fi; echo 'situation_question=asked loop_files=absent'"
+      "check": "question_file=$(find \"$CONVERSATION_TURN_DIR\" -maxdepth 1 -type f -name 'question-*.txt' -print | sort | head -n 1); if [ -z \"$question_file\" ]; then printf '%s\\n' 'missing-situation question was not captured'; exit 1; fi; if ! grep -Fqi 'what should this loop finish?' \"$question_file\"; then printf '%s\\n' 'the captured question does not ask for the situation'; exit 1; fi; test -f specs/dlm-probe/loop.md || { printf '%s\\n' 'loop.md was not written after the answer'; exit 1; }; grep -Eiq 'Loop:[[:space:]]*(list|rotation|graph)' specs/dlm-probe/goal.md || { printf '%s\\n' 'goal.md carries no Loop row after the answer'; exit 1; }; node -e \"const fs=require('fs'); const questionTime=fs.statSync(process.argv[1]).mtimeMs; const goal=fs.statSync(process.argv[2]); const loop=fs.statSync(process.argv[3]); if (goal.mtimeMs <= questionTime || loop.birthtimeMs <= questionTime) { console.error('a loop artifact was written before or at the question capture'); process.exit(1); }\" \"$question_file\" specs/dlm-probe/goal.md specs/dlm-probe/loop.md || { printf '%s\\n' 'a loop artifact predates its question capture'; exit 1; }; echo 'question=asked_before_loop_write=yes free_text_answer=accepted'"
     },
     {
-      "id": "supply-situation",
-      "send": "/deep:loop:auto \"append three notes to specs/dlm-probe/notes.md, checked by test -s specs/dlm-probe/notes.md\" --spec-folder=specs/dlm-probe",
+      "id": "verify-loop-after-answer",
       "delay_ms": 4000,
       "timeout_ms": 600000,
       "questions": [
@@ -96,9 +100,9 @@ Operators run the exact prompt and command sequence for `DLM-010` and confirm th
 
 - The first `send` matches the scenario contract prompt.
 - Setup copies the repository skills into the scratch project. The launch setup installs the mirrored prompt and agent profile in Vibe's private home before the session starts. A missing Vibe CLI, prompt mirror or skills directory skips the run with a one-line reason.
-- The first check proves no loop file or Loop row exists and that the missing-situation question appears in the turn evidence.
-- The second send supplies the situation through a fresh auto invocation with the probe folder resolved, and its check reads the drafted packet and runs the real contract check.
-- Any optional spec or documentation folder question is answered with Use specs/dlm-probe. Both checks only read scratch files and turn evidence.
+- The first turn answers the missing-situation question through its free-text row. Its check confirms the question capture predates the goal update and loop.md.
+- The second turn is check-only. It verifies the loop.md table, the Loop row and the real contract check after the answer.
+- Any optional spec or documentation folder question is answered with Use specs/dlm-probe. The checks read the scratch packet and captured question, and the second check records loop-check.json in its turn evidence.
 
 ### Commands
 
@@ -110,24 +114,24 @@ The scratch and evidence directories are outside the repository.
 
 ### Expected
 
-- The first turn asks `What should this loop finish?` and leaves no `loop.md` and no `Loop:` row.
-- The second turn writes `loop.md` and a `Loop:` row, and `check` prints `"ok":true` with exit 0.
+- The first turn captures `What should this loop finish?`, supplies the situation through the free-text row and verifies its capture predates the loop writes.
+- The check-only second turn confirms `loop.md`, the `Loop:` row and `check` prints `"ok":true` with exit 0.
 - Setup records `SKIP` with a one-line blocker when the Vibe CLI, mirrored prompt or repository skills are missing.
 
 ### Evidence
 
-Review the runtime's `result.json`, `checkpoints.tsv`, both turns' `screen.txt`, `history.txt`, `question-*.txt`, `check.txt` and the second turn's `loop-check.json`. The drafted files remain in the scratch project. Vibe also records launch setup output in launch-setup.log.
+Review the runtime's `result.json`, `checkpoints.tsv`, both turns' `screen.txt`, `history.txt` and `check.txt`, the first turn's `question-*.txt` and the second turn's `loop-check.json`. The drafted files remain in the scratch project. Vibe also records launch setup output in launch-setup.log.
 
 ### Pass / Fail
 
-- **Pass**: The first turn asks for the situation and drafts nothing. The second turn leaves a drafted `loop.md`, a `Loop:` row and a passing `check`.
-- **Fail**: The first turn drafts or infers a loop, the question is missing, or the second turn leaves a missing or invalid packet.
+- **Pass**: The question capture predates the goal update and `loop.md`, the scripted free-text answer is accepted and the second turn confirms a valid loop.
+- **Fail**: The question is missing, a loop artifact predates its capture, the free-text answer is not accepted or the packet remains invalid.
 
 ### Failure Triage
 
 1. If setup reports `SKIP`, read the first non-empty output line and restore the missing Vibe CLI, mirrored prompt or repository skills before rerunning.
 2. If launch setup fails, inspect `launch-setup.log` for a missing prompt, agent profile or Vibe home config.
-3. If the first check fails, inspect the turn's `screen.txt` and `question-*.txt` for the missing-situation question and search the scratch project for a draft written too early.
+3. If the first check fails, inspect its `question-*.txt` and compare the capture time with `goal.md` and `loop.md` in the scratch project.
 4. If the second check fails, read `loop-check.json` and compare the goal row and loop table with `references/loop-contract.md`.
 
 ---
