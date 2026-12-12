@@ -57,14 +57,14 @@ If the request does not establish a loop intent or owner, use its `UNKNOWN_FALLB
 After the check passes, run this cycle:
 
 1. Run `next --packet <dir>` and read the returned `round`, `ready` items and `stop` value.
-2. Continue only when `stop` is `continue`. Any other value leaves the cycle for the close.
+2. Continue only when `stop` is `continue`. On `blocked`, repair the failed item as step 5 describes, then return to step 1. Any other value leaves the cycle for the close.
 3. Dispatch the ready items to assistants. The script never spawns them. It returns at most one ready mutating item so only one writer changes the worktree at a time.
-4. Run each item's declared `verify` command and inspect the resulting evidence. Read the diff for changes before closing the item.
-5. Run `record` for each result. A `verified` record requires `--verify-cmd` and `--exit 0`. Record `failed` or `repaired` only when that is the actual result, and never treat either as verified closure.
+4. Record each result with `record --run` from the project root. The runner executes the item's declared `verify`, or the `new_cmd` of its latest `repaired` row, under a 120-second timeout, then appends a `verified` row on exit zero or a `failed` row with the exit code it observed and a short output tail. Read the diff for changes before moving on.
+5. Read the row the runner printed. Report it as `Item failed` when its status is `failed`, including a verify that hit the timeout. Repair a `blocked` item by recording `repaired` with the new command, then recording the rerun.
 6. Return to step 1.
 7. At the close, run `status` once. It prints `stop`, `reason`, `open_items` and `findings`, and the orchestrator reports them as printed.
 
-`loop.cjs` does not run verification commands or dispatch assistants. The orchestrator owns both actions and records the command it actually ran. The runner appends state to `loop-state.jsonl` and refuses rows bound to another packet or worktree.
+`loop.cjs` never dispatches assistants. It runs the verification itself and refuses a record for work that is not ready, for a second mutating item while another writer is open, and at a `done`, `capped` or `no_progress` stop. It appends state to `loop-state.jsonl` and refuses rows bound to another packet or worktree.
 
 ---
 
@@ -73,14 +73,14 @@ After the check passes, run this cycle:
 ### ✅ ALWAYS
 
 - Keep one mutating writer active per worktree. Do not dispatch another mutating item until the current item is verified and recorded.
-- Verify every item before recording it as `verified`. Include the actual verification command and its zero exit status.
+- Record every result through `record --run`, which runs the declared verify and stamps the exit it observed. Include no verification command or exit code of your own.
 - Keep the loop files under the packet, phase child or goal that owns the work.
 - Use `loop.cjs record` as the only writer for `loop-state.jsonl`.
 - Keep the packet path and worktree binding unchanged when resuming a loop.
 
 ### ❌ NEVER
 
-- Never mark an item verified based on a claim, an unrun command or an incomplete check.
+- Never mark an item verified from a claim, an unrun command or a self-reported exit code.
 - Never edit or append to `loop-state.jsonl` by hand.
 - Never run concurrent mutating dispatches against one worktree.
 - Never let the runner decide or perform assistant dispatch.
@@ -104,7 +104,7 @@ After the check passes, run this cycle:
 ## 6. SUCCESS CRITERIA
 
 - The loop is stored beside the goal that owns it and passes `check`.
-- No item is recorded as verified without a successful verification command.
+- No item is recorded as verified unless the runner observed a zero exit from its verify.
 - State entries remain bound to the same packet and worktree.
 - The final status and any unfinished work are reported accurately.
 

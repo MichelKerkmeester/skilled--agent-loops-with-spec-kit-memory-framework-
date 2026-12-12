@@ -4,7 +4,7 @@ Presentation source of truth for `/deep:loop`. The router `loop.md` owns mode se
 
 ## 1. STARTUP PRESENTATION
 
-For `:confirm` or no suffix, the consolidated prompt below is the first visible response. Ask every applicable question once, then wait.
+For `:confirm` or no suffix, the consolidated prompt below is the first visible response. Ask every applicable question once, then wait. A packet whose recorded loop still matches its contract is resumed before any prompt is shown, so no setup question appears for it.
 
 For `:auto`, show no prompt. Resolve setup from the table below. Ask a targeted question only for a field the table cannot fill.
 
@@ -12,9 +12,11 @@ For `:auto`, show no prompt. Resolve setup from the table below. Ask a targeted 
 
 | Field | Required | Default | Targeted-ask when |
 |-------|----------|---------|-------------------|
-| situation | Yes | none | `$ARGUMENTS` holds nothing besides the mode suffix and flags |
+| situation | Yes, unless the packet resumes | none | `$ARGUMENTS` holds nothing besides the mode suffix and flags, or names only things the agent cannot find or read in the workspace |
 | spec_folder | Yes | the `--spec-folder` value, else the Gate 3 answer | neither is present |
 | execution_mode | Yes | the attached suffix | never in `:auto` |
+
+A situation that names a missing report, decision, finding, file path or prior result asks for that reference by name. Never fill it from conversation history, open files or a guess.
 
 ### Consolidated Prompt Template
 
@@ -44,6 +46,10 @@ In `:confirm`, show the drafted `Loop:` row from `goal.md`, then the complete `l
 ```text
 Start round one of this loop? A) approve  B) edit the loop first  C) cancel
 ```
+
+### Resume
+
+A packet that still matches its recorded contract resumes without the setup prompt and without the approval display. Print the round line from the first `next` call and continue, and say once that the run resumed the recorded loop instead of drafting a new one.
 
 ### Round Line
 
@@ -82,16 +88,32 @@ No-progress exit taken: <the action the goal.md Loop row declares>
 STATUS=FAIL ERROR="stopped at <stop> with open findings"
 ```
 
-### Failure
+### Contract Refused
 
-Use this when a runner command exits 1 or `stop` is `blocked`.
+Use this when a runner command exits 1 because it refused the contract, the state binding or the stop state. No row was written and no item ran.
 
 ```text
-Deep loop blocked
-Refusal: <errors array, or the failed item and its note>
-Repair: <the contract or binding to fix; after the operator approves an edited contract, loop.cjs rebind>
+Deep loop refused the contract
+Contract refused: <errors array>
+Rows written: none
+Repair: <the contract or binding to fix. After the operator approves an edited goal.md or loop.md, loop.cjs rebind>
 STATUS=FAIL ERROR="<first error>"
 ```
+
+### Item Failed
+
+Use this when a row exists for an item whose verify did not pass. The runner ran the verify itself, so the exit code and the output tail are the ones it observed.
+
+```text
+Deep loop item failed
+Item failed: <item id>  Verify exit: <observed exit code>
+Output tail: <the tail the runner stored>
+Open items: <open_items>
+Repair: <fix what the verify checks, then record the same item with record --run again. The runner accepts that record because the item's latest row is failed or repaired>
+STATUS=FAIL ERROR="item <item id> failed with exit <observed exit code>"
+```
+
+Never merge the two. A refused contract leaves the state log untouched, while a failed item adds one row and leaves that item unfinished. When the bar itself was wrong, record a repaired row with the new verify and its reason first, then record the item with `--run` so the runner runs the new command.
 
 ### Cancelled
 
@@ -114,6 +136,7 @@ STATUS=CANCELLED ACTION=cancelled
 |-----------|-------------------|--------|
 | `stop` is `done` | `/speckit:save` | Record the loop result in the packet's continuity |
 | Stopped with open findings | `/deep:loop:confirm` with the follow-ups as the situation | The open findings need their own bounded loop |
-| The runner refused the contract | `/deep:loop:confirm` | Review the repaired loop before round one |
+| Contract refused | `/deep:loop` after the repair, or `loop.cjs rebind` once the operator approves the edited contract | The recorded state is intact, so a rerun resumes it instead of drafting again |
+| Item failed | `/deep:loop` once `loop.cjs record --item <id> --run` accepts the fixed item | The failed row keeps that item recoverable, and the resume continues with the remaining rounds |
 
 End an interactive run with one next-step prompt.

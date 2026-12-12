@@ -101,6 +101,7 @@ Each child owns its file list. The research phase writes only inside `001-resear
 | 9 | 009-review-remediation/ | Close every finding three read-only checks raised against /deep:loop, so its runner, routing, mirrors and docs agree | Complete |
 | 10 | 010-integration-polish/ | Finish /deep:loop integration: command presentation and input gate, changelogs, loop.md frontmatter and the spec kit docs | Complete |
 | 11 | 011-loop-mode-improvement-research/ | Five-iteration deep research into the /deep:loop runner, integration, automation and UX, returning cited, prioritized improvements | Complete |
+| 12 | 012-loop-runner-hardening/ | Enforce runner verification and contract guards, repair command resume and ask behavior, then validate isolated scenarios with three live runs per conversation | Pending |
 
 ### Phase Transition Rules
 
@@ -123,6 +124,7 @@ Each child owns its file list. The research phase writes only inside `001-resear
 | 008-teachings-build | 009-review-remediation | [Criteria TBD] | [Verification TBD] |
 | 009-review-remediation | 010-integration-polish | [Criteria TBD] | [Verification TBD] |
 | 010-integration-polish | 011-loop-mode-improvement-research | /deep:loop is integrated and its review findings are closed | `010-integration-polish/implementation-summary.md` |
+| 011-loop-mode-improvement-research | 012-loop-runner-hardening | The research phase is strict-valid and its final synthesis supports the selected runner, command and scenario hardening | `bash .skilled/skills/system-spec-kit/runtime/cli/spec/validate.sh specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research --strict` prints `RESULT: PASSED` and `research/research.md` section 9 names A1, U1, F1 and U5 |
 <!-- /ANCHOR:phase-map -->
 
 ---

@@ -8,7 +8,7 @@ trigger_phrases:
   - "loop state JSONL"
 importance_tier: important
 contextType: reference
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # Loop Contract
@@ -48,7 +48,7 @@ contextType: "general"
 
 Each `id` is unique kebab-case and matches `^[a-z0-9][a-z0-9-]*$`. Leave `after` empty or give a comma-separated list of ids in the same table. Those dependencies must not form a cycle. `mutates` is `yes` or `no`. The `executor`, `evidence bar` and `verify` cells must contain text.
 
-The `verify` cell is one shell command that the AI runs exactly as written. It must exit nonzero when the evidence bar is unmet. A test suite that passes whether or not the row's work was done is not a verify for that row. Write the evidence bar as the yes or no question the row answers, and the verify as the command that answers it. An item done by hand gets a verify that checks what the operator left behind, such as `rg -n 'approved' decision-record.md`. Write a pipe inside a cell as `\|`.
+The `verify` cell is one shell command that `record --run` executes exactly as written from the project root. It must exit nonzero when the evidence bar is unmet. A test suite that passes whether or not the row's work was done is not a verify for that row, and a verify that passes on the untouched seed proves nothing about the item. Write the evidence bar as the yes or no question the row answers, and the verify as the command that answers it. An item done by hand gets a verify that checks what the operator left behind, such as `rg -n 'approved' decision-record.md`. Write a pipe inside a cell as `\|`.
 
 An optional single line can name the items that repeat for each area and list the areas in order. Every item id on that line must exist, each item id and each area name must appear once, and the area list must contain at least one non-empty area. The runner counts a duplicated id or area as a separate unit while one row satisfies every copy, so a duplicate can report `done` after one unit ran.
 
@@ -100,11 +100,15 @@ Place `loop-state.jsonl` beside `goal.md`. The file is append-only and only `loo
 | `item` | Loop item id |
 | `area` | Area name or `null` |
 | `status` | `verified`, `failed` or `repaired` |
-| `verify` | An object with `cmd` and `exit` |
+| `verify` | An object with `cmd` and `exit`. A `record --run` row also carries `timed_out` and `output_tail`, the last 2000 characters of the command's output |
 | `findings` | An object with `p0`, `p1` and `fixed` when a count flag was passed, or `null` when none was. A verified rotation repeat-item record always carries the object |
 | `repair` | An object with `old_cmd`, `reason` and `new_cmd`, or `null` |
 | `note` | Note text or `null` |
 | `contract` | An object with `goal_sha256` and `loop_sha256`, the sha256 of each file |
+
+### What the counts mean
+
+`p0` and `p1` are the open findings an item reports at the level it names. `fixed` counts distinct findings a run demonstrably resolved, and each finding counts once. A score, a rubric point, a work unit, a file touched and a test added are not findings, so none of them can be counted as fixed. When a later record resolves a finding an earlier record did not, count it in the record that resolved it. A row with no counts reads as zero everywhere the counts are summed.
 
 ---
 
@@ -120,15 +124,21 @@ An item is complete when its latest row is `verified`. Repeat items complete sep
 
 ### Record work
 
-Run `node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet <dir> --item <id> --status <verified|failed|repaired> [--area <name>] [--verify-cmd <command> --exit <number>] [--p0 <n> --p1 <n> --fixed <n>] [--old-cmd <command> --reason <text> --new-cmd <command>] [--note <text>]`. It appends one JSON line to `loop-state.jsonl` and prints that row. The runner supplies the timestamp and round. A verified record's `--verify-cmd` must equal the item's declared verify or the `new_cmd` of an earlier repaired row for it. Every record row carries `contract`, the sha256 of `goal.md` and `loop.md`. For verified repeat-item rotation records, `record` refuses a row missing any of `--p0`, `--p1` or `--fixed`, and older rows with missing counts still read as zero and can make `status` report `done` while findings remain open.
+Run `node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet <dir> --item <id> --run [--area <name>] [--p0 <n> --p1 <n> --fixed <n>] [--note <text>]` from the project root. The runner reads the item's declared `verify`, or the `new_cmd` of the unit's latest `repaired` row, runs it in the project root under a 120-second timeout, and appends one JSON line holding the exit code it observed plus `timed_out` and `output_tail`. Exit zero appends a `verified` row. Any other exit appends a `failed` row. A timeout appends a `failed` row with `exit` set to `null` and `timed_out` set to `true`, and a command killed by a signal appends a `failed` row with `exit` set to `null`. The command exits `0` whenever it appended a row, so read the printed row's `status` for the outcome. A refusal exits `1` without changing the state file, and a usage error exits `2`.
 
-A repeat item requires an area from the declared list. A non-repeat item does not accept an area. `verified` requires `--verify-cmd` and `--exit 0`. `repaired` requires `--old-cmd`, `--reason` and `--new-cmd`. A refusal exits `1` without changing the state file.
+The project root is the Git top level of the packet. Outside a Git repository it is the directory `record` is invoked from. `LOOP_VERIFY_TIMEOUT_MS` lowers the 120-second ceiling for a test run and cannot raise it. A timeout stops the command the runner started, so a verify that launches a background process has to stop it itself.
+
+Every record is refused at a `done`, `capped` or `no_progress` stop, which keeps a cap and a no-progress exit in force at the write. Every record is also refused for a unit that is not ready, so an item waits for its `after` items to be verified. A `blocked` stop still accepts records, because that is how the loop is recovered. The unit whose latest row is `failed` or `repaired` remains recordable, which is the way back out of `blocked`. A mutating unit is refused while another ready mutating unit is still open, so a second writer cannot be closed before the first. The log has no dispatch row, so a dispatched writer shows up as a ready unit with no row. That readiness is what the writer guard reads.
+
+Every record row carries `contract`, the sha256 of `goal.md` and `loop.md`, which is what a later edit is checked against.
+
+`verified` is recorded only by `--run`. A `record --status verified --verify-cmd <command> --exit 0` call is refused with a message that names `--run`, because a caller-supplied exit code cannot establish that the work is done. A supplied `--exit` is never read, and `--status verified` alongside `--run` changes nothing, so a run record rests only on the run. `--status failed` and `--status repaired` keep their flags. `repaired` requires `--old-cmd`, `--reason` and `--new-cmd`, and that `new_cmd` becomes the command `--run` executes for the unit next. A verified repeat-item rotation record requires `--p0`, `--p1` and `--fixed`. A repeat item requires an area from the declared list, and a non-repeat item does not accept one.
 
 The runner binds every row to its checkout. `packet_path` is relative to the Git top level and `worktree` is that absolute top level. If Git cannot provide a top level, both values use the real packet directory, with symlinks resolved. A symlinked `loop-state.jsonl` is refused.
 
 ### Check loop status
 
-Run `node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs status --packet <dir>`. It prints `shape`, `cap`, `round`, `items_done`, `items_total`, `open_items`, `findings`, `stop` and `reason`. `open_items` lists each unfinished unit as `id` and `area`. `findings` holds the last completed round's counts for a rotation and `null` otherwise. For a rotation, `round` is completed rounds plus one. Progress counts each non-repeat item once and each repeated item once per area.
+Run `node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs status --packet <dir>`. It prints `shape`, `cap`, `round`, `items_done`, `items_total`, `open_items`, `findings`, `stop` and `reason`. `open_items` lists each unfinished unit as `id` and `area`. `findings` holds the last completed round's counts for a rotation. For a list or graph it sums the counts on the latest row of every item, so a review verdict shows up in status. Only the latest row of an item counts, so a correcting record replaces the counts an earlier row carried. For a rotation, `round` is completed rounds plus one. Progress counts each non-repeat item once and each repeated item once per area.
 
 `stop` is chosen in this order:
 
@@ -142,7 +152,11 @@ When one item hides its own repeated cycle, such as a review that repeats over s
 
 ### Rebind
 
-Run `node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs rebind --packet <dir>`. It appends one row with `kind` set to `"rebind"`, the current binding and the digests of `goal.md` and `loop.md`, then prints that row. Use it after the operator approves an edited `goal.md` or `loop.md`, or after the packet moves. Without that row, `next`, `record` and `status` refuse a changed contract or a different binding.
+Run `node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs rebind --packet <dir>`. It appends one row with `kind` set to `"rebind"`, the current binding and the digests of `goal.md` and `loop.md`, then prints that row.
+
+Run it once straight after the operator approves the loop, or straight after `:auto` checks it, before the first `record`. Until a row carries a contract digest, the first record stamps whatever `goal.md` and `loop.md` hold at that moment, so an edit made between the check and the first record would become the approved contract. The pin closes that window.
+
+Use it again after the operator approves an edited `goal.md` or `loop.md`, or after the packet moves. Without that row, `next`, `record` and `status` refuse a changed contract or a different binding, and the refusal names `rebind` as the repair.
 
 ---
 

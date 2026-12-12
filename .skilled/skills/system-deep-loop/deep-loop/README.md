@@ -6,7 +6,7 @@ trigger_phrases:
   - "dynamic loop mode"
   - "bounded verified loop"
   - "/deep:loop"
-version: 1.0.1.0
+version: 1.0.2.0
 ---
 
 # deep-loop
@@ -28,7 +28,7 @@ version: 1.0.1.0
 
 ### What It Does
 
-The `loop` mode builds a bounded work plan in the packet, phase child or goal that owns it. The orchestrator dispatches ready items, verifies outcomes and records each result through `loop.cjs`.
+The `loop` mode builds a bounded work plan in the packet, phase child or goal that owns it. The orchestrator dispatches ready items, and `loop.cjs record --run` verifies and records each result.
 
 ---
 
@@ -42,7 +42,7 @@ The `loop` mode builds a bounded work plan in the packet, phase child or goal th
 node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs check --packet <packet-dir>
 ```
 
-4. Repeat `next`, assistant dispatch, verification, `record` and `status` until a stop status is returned.
+4. Repeat `next`, assistant dispatch, `record --run` and `status` until a stop status is returned.
 
 ---
 
@@ -53,8 +53,7 @@ node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs check --packet 
 | **Setup** | Declare a list, rotation or graph shape, cap and no-progress exit. |
 | **Check** | Validate the goal decision and loop table before work begins. |
 | **Dispatch** | The orchestrator assigns ready items. The script never spawns assistants. |
-| **Verify** | Run each item's `verify` command and inspect the evidence. |
-| **Record** | Append the actual result with `loop.cjs record`. Verified status requires a command and exit 0. |
+| **Verify and record** | `loop.cjs record --run` executes the item's `verify` from the project root under a 120-second timeout. It appends `verified` on exit zero, or `failed` with the observed exit code and a short output tail. |
 | **Status** | Continue on `continue`; stop on `done`, `blocked`, `no_progress` or `capped`. |
 
 The runner returns at most one ready item that mutates files. Read-only ready items may be dispatched together. Keep one mutating writer active per worktree.
@@ -92,17 +91,17 @@ Use it when the current work needs a small, explicit loop with bounded retries a
 
 ### Does the runner dispatch assistants?
 
-No. The orchestrator dispatches the ready items. The runner only checks the plan, selects work, records outcomes and reports status.
+No. The orchestrator dispatches the ready items. The runner checks the plan, selects work, runs the verify it records and reports status.
 
 ### What counts as verified?
 
-The declared verification command ran and returned exit code `0`. The record must include that command and exit status.
+The runner executed the declared verification command, or the new command of the item's latest repair, and observed exit code `0`. A caller cannot state the outcome, and a failed run or a timeout is recorded as `failed`.
 
 ---
 
 ## 7. VERIFICATION
 
-The packet check prints JSON with `ok: true` for a valid contract. Each verified item must also have a recorded verification command that exited `0`.
+The packet check prints JSON with `ok: true` for a valid contract. Each verified item must also carry the exit code the runner observed and the output tail it kept.
 
 ---
 

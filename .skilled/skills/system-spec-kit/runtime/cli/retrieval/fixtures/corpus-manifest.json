@@ -1,5 +1,5 @@
 {
-  "corpusHash": "6dda2ff6b0e186941aea2c2f0178abe11e3970b83c31e268d5ff9423dba55ac5",
+  "corpusHash": "3913ff3f58ccd954873b732a8276c1129d894a7718a8f6a4bca428a08e13c3c0",
   "corpusHashRecipe": "sha256 over, for each included path in code-unit order: utf8(path) + 0x00 + file bytes + 0x0a",
   "exclusions": [
     "**/z_archive/**",
@@ -20,7 +20,7 @@
       "reason": "captured model transcript whose leading rule pair is not frontmatter"
     }
   ],
-  "includedPathCount": 30923,
+  "includedPathCount": 30928,
   "includedPaths": [
     ".skilled/changelog/skilled/README.md",
     ".skilled/changelog/skilled/v1+/v1.0.0.0.md",
@@ -19281,6 +19281,11 @@
     "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research/research/research.md",
     "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research/spec.md",
     "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research/tasks.md",
+    "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/012-loop-runner-hardening/acceptance-criteria.md",
+    "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/012-loop-runner-hardening/implementation-summary.md",
+    "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/012-loop-runner-hardening/plan.md",
+    "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/012-loop-runner-hardening/spec.md",
+    "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/012-loop-runner-hardening/tasks.md",
     "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/decision-record.md",
     "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/goal.md",
     "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/review/deep-review-dashboard.md",
@@ -30947,7 +30952,7 @@
     "specs/system-speckit/spec-folder-tooling/007-nested-subtracks/tasks.md"
   ],
   "indexSchemaVersion": 2,
-  "manifestHash": "788ed1808ba8f90aa09f5f966c6805aa36c43b01b916f3e287e6c0579f647093",
+  "manifestHash": "fb464312a41104a299fa15c1049eb8b0d5a4beeda50a5982ac763c3d2d978c42",
   "parserVersion": "1.0.0",
   "promptSetHash": null,
   "roots": [
@@ -38815,6 +38820,10 @@
     },
     {
       "path": "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research/scratch",
+      "reason": "excluded directory"
+    },
+    {
+      "path": "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/012-loop-runner-hardening/scratch",
       "reason": "excluded directory"
     },
     {

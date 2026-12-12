@@ -2,10 +2,10 @@
   "counts": {
     "duplicate-phrase": 50,
     "missing-frontmatter": 7848,
-    "ok": 21443,
+    "ok": 21448,
     "valid-empty-list": 1582
   },
-  "documentsScanned": 30923,
+  "documentsScanned": 30928,
   "ignoredMalformedDocuments": 0,
   "ignoredPaths": [
     {
@@ -17,7 +17,7 @@
     "specs/sk-doc/016-create-diff-mode/014-skill-readme-standardization/012-mcp-chrome-devtools-readme/context/seats/iter-002/deepseek.extracted.md"
   ],
   "malformedDocuments": 0,
-  "manifestHash": "788ed1808ba8f90aa09f5f966c6805aa36c43b01b916f3e287e6c0579f647093",
+  "manifestHash": "fb464312a41104a299fa15c1049eb8b0d5a4beeda50a5982ac763c3d2d978c42",
   "parserVersion": "1.0.0",
   "phraseQuality": {
     "documents": {
@@ -35,7 +35,7 @@
       "folder-token-fallback": 31,
       "generic-workflow-word": 3,
       "numeric-only": 27,
-      "ok": 47504,
+      "ok": 47518,
       "prose-sentence": 23,
       "single-token": 154,
       "stop-word-only": 1,
@@ -66415,6 +66415,10 @@
     },
     {
       "path": "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/011-loop-mode-improvement-research/scratch",
+      "reason": "excluded directory"
+    },
+    {
+      "path": "specs/system-deep-loop/loop-architecture/002-graph-engineering/008-dynamic-loop-mode/012-loop-runner-hardening/scratch",
       "reason": "excluded directory"
     },
     {

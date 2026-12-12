@@ -407,17 +407,23 @@ function parseRunnerArgs(command, argv) {
   const allowed = new Set(['--packet']);
   const required = ['packet'];
   if (command === 'record') {
-    for (const flag of ['--item', '--status', '--area', '--verify-cmd', '--exit', '--p0', '--p1', '--fixed', '--old-cmd', '--reason', '--new-cmd', '--note']) {
+    for (const flag of ['--item', '--status', '--run', '--area', '--verify-cmd', '--exit', '--p0', '--p1', '--fixed', '--old-cmd', '--reason', '--new-cmd', '--note']) {
       allowed.add(flag);
     }
-    required.push('item', 'status');
+    required.push('item');
   }
 
   const values = {};
+  const switches = new Set();
   for (let index = 0; index < argv.length; index += 1) {
     const flag = argv[index];
-    if (!allowed.has(flag) || Object.prototype.hasOwnProperty.call(values, flag)) {
-      throw new UsageError('usage: ' + command + ' --packet <dir>' + (command === 'record' ? ' --item <id> --status <verified|failed|repaired> [options]' : ''));
+    const repeated = flag === '--run' ? switches.has(flag) : Object.prototype.hasOwnProperty.call(values, flag);
+    if (!allowed.has(flag) || repeated) {
+      throw new UsageError('usage: ' + command + ' --packet <dir>' + (command === 'record' ? ' --item <id> (--run | --status <failed|repaired>) [options]' : ''));
+    }
+    if (flag === '--run') {
+      switches.add(flag);
+      continue;
     }
     if (index + 1 >= argv.length || argv[index + 1].startsWith('--')) {
       throw new UsageError('missing value for ' + flag);
@@ -429,6 +435,7 @@ function parseRunnerArgs(command, argv) {
   const options = {
     packet: values['--packet'] || null,
     item: values['--item'] || null,
+    run: switches.has('--run'),
     status: values['--status'] || null,
     area: values['--area'],
     verifyCmd: values['--verify-cmd'],
@@ -447,8 +454,20 @@ function parseRunnerArgs(command, argv) {
       throw new UsageError('missing --' + name + (name === 'packet' ? ' directory' : ' value'));
     }
   }
-  if (command === 'record' && !['verified', 'failed', 'repaired'].includes(options.status)) {
-    throw new UsageError('--status must be verified, failed or repaired');
+  if (command === 'record') {
+    if (options.status === null && !options.run) {
+      throw new UsageError('missing --status: pass --run to run the item verify, or --status failed or repaired');
+    }
+    if (options.status !== null && !['verified', 'failed', 'repaired'].includes(options.status)) {
+      throw new UsageError('--status must be verified, failed or repaired');
+    }
+    if (options.run && options.status !== null && options.status !== 'verified') {
+      throw new UsageError('--run records verified or failed from the observed exit, so it takes no --status ' + options.status);
+    }
+    if (options.run && (options.oldCmd !== undefined || options.reason !== undefined || options.newCmd !== undefined)) {
+      throw new UsageError('--run executes the item verify, so it takes no repair flags; record a repair with --status repaired');
+    }
+    options.status = options.run ? null : options.status;
   }
 
   for (const [flag, key] of [['--exit', 'exit'], ['--p0', 'p0'], ['--p1', 'p1'], ['--fixed', 'fixed']]) {
@@ -479,6 +498,7 @@ function resolveBinding(packetDir) {
     return {
       packet_path: relativeDir || '.',
       worktree: repositoryRoot,
+      project_root: repositoryRoot,
     };
   } catch (error) {
     // When Git lookup fails, both binding values use the real packet directory so a
@@ -487,6 +507,7 @@ function resolveBinding(packetDir) {
     return {
       packet_path: realDir,
       worktree: realDir,
+      project_root: path.resolve(process.cwd()),
     };
   }
 }
@@ -652,6 +673,24 @@ function roundIsClean(contract, rows, round) {
   return findings.p0 + findings.p1 === 0;
 }
 
+// A graph or list loop has no rounds to compare, so status reports the counts
+// its latest row per item carries. Only the latest row of an item counts, so a
+// corrected or repeated record replaces the earlier one instead of adding to it.
+function sumFindings(contract, rows) {
+  const latestByItem = latestRowsByItem(rows);
+  let p0 = 0;
+  let p1 = 0;
+  let fixed = 0;
+  for (const item of contract.items) {
+    const row = latestByItem.get(item.id);
+    const findings = row && row.findings;
+    p0 += countValue(findings && findings.p0);
+    p1 += countValue(findings && findings.p1);
+    fixed += countValue(findings && findings.fixed);
+  }
+  return { p0, p1, fixed };
+}
+
 function isNonRepeatDone(latestByItem, itemId) {
   const row = latestByItem.get(itemId);
   return Boolean(row && row.status === 'verified');
@@ -673,6 +712,7 @@ function getStatus(contract, rows) {
   const completed = completedRounds(contract, rows);
   const round = contract.shape === 'rotation' ? completed + 1 : 1;
   const completedFindings = contract.shape === 'rotation' && completed > 0 ? roundFindings(contract, rows, completed) : null;
+  const reportedFindings = contract.shape === 'rotation' ? completedFindings : sumFindings(contract, rows);
   const cleanCompletedRound = completedFindings !== null && completedFindings.p0 + completedFindings.p1 === 0;
   let stop = 'continue';
   let reason = 'work remains';
@@ -730,7 +770,7 @@ function getStatus(contract, rows) {
     items_done: doneUnits,
     items_total: totalUnits,
     open_items: openItems,
-    findings: completedFindings,
+    findings: reportedFindings,
     stop,
     reason,
     completedRounds: completed,
@@ -745,7 +785,9 @@ function dependencyIsDone(contract, rows, dependencyId, round, area) {
   return isRepeatUnitDone(rows, dependencyId, area, round);
 }
 
-function getReadyItems(contract, rows, status) {
+// The ready set before the single-writer narrowing, so a record guard can tell a
+// read-only unit apart from a writer that has to wait its turn.
+function collectReadyItems(contract, rows, status) {
   if (status.stop !== 'continue') return [];
   const latestByItem = latestRowsByItem(rows);
   const repeatSet = repeatItemSet(contract);
@@ -785,8 +827,116 @@ function getReadyItems(contract, rows, status) {
     });
   }
 
+  return ready;
+}
+
+function getReadyItems(contract, rows, status) {
+  const ready = collectReadyItems(contract, rows, status);
   const firstWriter = ready.find((item) => item.mutates);
   return firstWriter ? [firstWriter] : ready;
+}
+
+const DEFAULT_VERIFY_TIMEOUT_MS = 120000;
+const OUTPUT_TAIL_LIMIT = 2000;
+
+// The ceiling is fixed so a verify cannot hang a loop. The environment can only
+// lower it, which keeps the suite able to prove the timeout path quickly.
+function verifyTimeoutMs() {
+  const override = Number(process.env.LOOP_VERIFY_TIMEOUT_MS);
+  return Number.isSafeInteger(override) && override > 0 && override < DEFAULT_VERIFY_TIMEOUT_MS
+    ? override
+    : DEFAULT_VERIFY_TIMEOUT_MS;
+}
+
+function outputTail(text) {
+  const trimmed = String(text || '').replace(/\s+$/, '');
+  return trimmed.length > OUTPUT_TAIL_LIMIT ? trimmed.slice(trimmed.length - OUTPUT_TAIL_LIMIT) : trimmed;
+}
+
+// The verify runs in the project root rather than the packet, because loop
+// commands address the work the project owns. A killed or timed out command has
+// no exit code, so the row stores null and marks the timeout.
+function runVerify(command, projectRoot) {
+  const result = childProcess.spawnSync(command, {
+    cwd: projectRoot,
+    shell: true,
+    encoding: 'utf8',
+    timeout: verifyTimeoutMs(),
+    killSignal: 'SIGTERM',
+    maxBuffer: 8 * 1024 * 1024,
+    stdio: ['ignore', 'pipe', 'pipe'],
+  });
+  const timedOut = Boolean(result.error && (result.error.code === 'ETIMEDOUT' || result.signal));
+  return {
+    exit: timedOut || !Number.isInteger(result.status) ? null : result.status,
+    timed_out: timedOut,
+    output_tail: outputTail([result.stdout, result.stderr].filter(Boolean).join('')),
+  };
+}
+
+function unitArea(row) {
+  return row.area === undefined ? null : row.area;
+}
+
+function latestUnitRowFor(rows, itemId, area) {
+  let latest = null;
+  for (const row of rows) {
+    if (row.kind === 'rebind') continue;
+    if (row.item !== itemId || unitArea(row) !== area) continue;
+    latest = row;
+  }
+  return latest;
+}
+
+function unitLabel(itemId, area) {
+  return area === null ? itemId : itemId + ' in ' + area;
+}
+
+// A failed or repaired latest row keeps its unit recoverable, which is the only
+// way out of blocked. Nothing else may be recorded while the loop is stopped.
+function isRecoverable(row) {
+  return Boolean(row && (row.status === 'failed' || row.status === 'repaired'));
+}
+
+function effectiveVerifyCommand(item, rows, area) {
+  let command = item.verify.trim();
+  for (const row of rows) {
+    if (row.item !== item.id || row.status !== 'repaired' || !row.repair) continue;
+    if (unitArea(row) !== area) continue;
+    if (typeof row.repair.new_cmd === 'string' && row.repair.new_cmd.trim() !== '') {
+      command = row.repair.new_cmd.trim();
+    }
+  }
+  return command;
+}
+
+// A record is accepted only for work the runner offers now, or for the unit whose
+// latest row is failed or repaired. A ready item that has not been recorded is
+// the state model's form of a dispatched writer, so a mutating item is refused
+// while an earlier ready writer is still open.
+function assertRecordAllowed(contract, rows, status, item, area) {
+  if (['done', 'capped', 'no_progress'].includes(status.stop)) {
+    throw new RefusalError('record is refused while the loop stop is ' + status.stop + ' (' + status.reason + ')');
+  }
+
+  const ready = collectReadyItems(contract, rows, status);
+  const offered = ready.some((unit) => unit.id === item.id && unit.area === area);
+  if (offered) {
+    const firstWriter = ready.find((unit) => unit.mutates);
+    if (item.mutates && firstWriter && (firstWriter.id !== item.id || firstWriter.area !== area)) {
+      throw new RefusalError(
+        'record is refused for mutating item ' + unitLabel(item.id, area)
+        + ' while ' + unitLabel(firstWriter.id, firstWriter.area) + ' is the open writer',
+      );
+    }
+    return;
+  }
+  if (isRecoverable(latestUnitRowFor(rows, item.id, area))) return;
+
+  const offeredNow = ready.length > 0
+    ? 'ready now: ' + ready.map((unit) => unitLabel(unit.id, unit.area)).join(', ')
+    : 'nothing is ready now';
+  throw new RefusalError('record requires a ready item; ' + unitLabel(item.id, area) + ' is not ready, ' + offeredNow);
 }
 
 function validateRecordOptions(contract, rows, options) {
@@ -807,31 +957,17 @@ function validateRecordOptions(contract, rows, options) {
     throw new RefusalError('non-repeat item does not accept --area');
   }
 
-  if (options.status === 'verified' && contract.shape === 'rotation' && isRepeat && (
-    options.p0 === undefined || options.p1 === undefined || options.fixed === undefined
-  )) {
-    throw new RefusalError('verified rotation record requires --p0, --p1 and --fixed');
-  }
-  if (options.status === 'verified' && (!options.verifyCmd || options.exit !== 0)) {
-    throw new RefusalError('verified status requires --verify-cmd and --exit 0');
-  }
+  // A caller-supplied exit code cannot establish that the item is verified.
   if (options.status === 'verified') {
-    const accepted = new Set([item.verify.trim()]);
-    for (const row of rows) {
-      if (row.item !== item.id || row.status !== 'repaired' || !row.repair) continue;
-      if (isRepeat && row.area !== options.area) continue;
-      if (typeof row.repair.new_cmd === 'string') {
-        accepted.add(row.repair.new_cmd.trim());
-      }
-    }
-    if (!accepted.has(options.verifyCmd.trim())) {
-      throw new RefusalError('verified record --verify-cmd must be the item\'s declared verify or its repaired verify');
-    }
+    throw new RefusalError('verified is recorded only by --run, which executes the item verify itself; rerun with record --packet <dir> --item ' + item.id + ' --run');
   }
   if (options.status === 'repaired' && (!options.oldCmd || !options.reason || !options.newCmd)) {
     throw new RefusalError('repaired status requires --old-cmd, --reason and --new-cmd');
   }
-  return item;
+  if (options.run && options.verifyCmd !== undefined && options.verifyCmd.trim() !== effectiveVerifyCommand(item, rows, options.area === undefined ? null : options.area)) {
+    throw new RefusalError('record --run verifies the item\'s declared verify or its repaired verify; drop --verify-cmd');
+  }
+  return { item, isRepeat };
 }
 
 function runRunner(command, argv) {
@@ -885,8 +1021,34 @@ function runRunner(command, argv) {
       return 0;
     }
 
-    const item = validateRecordOptions(contract, rows, options);
+    const { item, isRepeat } = validateRecordOptions(contract, rows, options);
     const status = getStatus(contract, rows);
+    const area = options.area === undefined ? null : options.area;
+    assertRecordAllowed(contract, rows, status, item, area);
+
+    let recordedStatus = options.status;
+    let verify = {
+      cmd: options.verifyCmd === undefined ? null : options.verifyCmd,
+      exit: options.exit === undefined ? null : options.exit,
+    };
+    if (options.run) {
+      const command = effectiveVerifyCommand(item, rows, area);
+      const observed = runVerify(command, binding.project_root);
+      recordedStatus = observed.exit === 0 && !observed.timed_out ? 'verified' : 'failed';
+      verify = {
+        cmd: command,
+        exit: observed.exit,
+        timed_out: observed.timed_out,
+        output_tail: observed.output_tail,
+      };
+    }
+
+    if (recordedStatus === 'verified' && contract.shape === 'rotation' && isRepeat && (
+      options.p0 === undefined || options.p1 === undefined || options.fixed === undefined
+    )) {
+      throw new RefusalError('verified rotation record requires --p0, --p1 and --fixed');
+    }
+
     const repairProvided = options.oldCmd !== undefined && options.reason !== undefined && options.newCmd !== undefined;
     const findingsProvided = options.p0 !== undefined || options.p1 !== undefined || options.fixed !== undefined;
     const row = {
@@ -895,12 +1057,9 @@ function runRunner(command, argv) {
       worktree: binding.worktree,
       round: status.round,
       item: item.id,
-      area: options.area === undefined ? null : options.area,
-      status: options.status,
-      verify: {
-        cmd: options.verifyCmd === undefined ? null : options.verifyCmd,
-        exit: options.exit === undefined ? null : options.exit,
-      },
+      area,
+      status: recordedStatus,
+      verify,
       findings: findingsProvided ? {
         p0: options.p0 === undefined ? 0 : options.p0,
         p1: options.p1 === undefined ? 0 : options.p1,

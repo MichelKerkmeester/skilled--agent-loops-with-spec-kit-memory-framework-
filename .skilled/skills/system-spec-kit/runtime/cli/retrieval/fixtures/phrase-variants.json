@@ -1,5 +1,5 @@
 {
-  "manifestHash": "788ed1808ba8f90aa09f5f966c6805aa36c43b01b916f3e287e6c0579f647093",
+  "manifestHash": "fb464312a41104a299fa15c1049eb8b0d5a4beeda50a5982ac763c3d2d978c42",
   "parserVersion": "1.0.0",
   "variants": {
     "0 05 ambiguity window": [
@@ -38915,6 +38915,9 @@
     "deep loop results display": [
       "deep loop results display"
     ],
+    "deep loop resume path": [
+      "deep loop resume path"
+    ],
     "deep loop revalidation plan": [
       "deep-loop revalidation plan"
     ],
@@ -39168,8 +39171,20 @@
     "deep loop save full auto docs": [
       "deep loop save full-auto docs"
     ],
+    "deep loop scenario closure": [
+      "deep loop scenario closure"
+    ],
     "deep loop scenario contract": [
       "deep-loop scenario contract"
+    ],
+    "deep loop scenario hardening": [
+      "deep loop scenario hardening"
+    ],
+    "deep loop scenario tasks": [
+      "deep loop scenario tasks"
+    ],
+    "deep loop scenario validation": [
+      "deep loop scenario validation"
     ],
     "deep loop setup prompt": [
       "deep loop setup prompt"
@@ -48493,6 +48508,12 @@
     ],
     "dynamic loop runner tasks": [
       "dynamic loop runner tasks"
+    ],
+    "dynamic loop verification": [
+      "dynamic loop verification"
+    ],
+    "dynamic loop verification tasks": [
+      "dynamic loop verification tasks"
     ],
     "dynamic loop wiring": [
       "dynamic loop wiring"
@@ -69830,6 +69851,21 @@
     ],
     "loop repeat state": [
       "loop repeat state"
+    ],
+    "loop runner hardening": [
+      "loop runner hardening"
+    ],
+    "loop runner hardening acceptance criteria": [
+      "loop runner hardening acceptance criteria"
+    ],
+    "loop runner hardening implementation summary": [
+      "loop runner hardening implementation summary"
+    ],
+    "loop runner hardening plan": [
+      "loop runner hardening plan"
+    ],
+    "loop runner hardening tasks": [
+      "loop runner hardening tasks"
     ],
     "loop shapes": [
       "Loop shapes"
@@ -139916,6 +139952,12 @@
     ],
     "verified record": [
       "verified record"
+    ],
+    "verified record acceptance": [
+      "verified record acceptance"
+    ],
+    "verified record enforcement": [
+      "verified record enforcement"
     ],
     "verified record guard": [
       "Verified record guard"
