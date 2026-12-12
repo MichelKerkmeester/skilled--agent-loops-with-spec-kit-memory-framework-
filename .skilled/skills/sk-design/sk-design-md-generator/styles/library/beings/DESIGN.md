@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/398a603a-9ecd-47b2-b25c-26456a0383d0)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Beings combines oversized, almost poster-like black typography with sharp-edged editorial portraiture and warm skin-tone section fields. The white opening canvas is interrupted by deep brown and peach editorial panels, where compact uppercase navigation sits far quieter than the imagery and type. The system gives visual authority to representation-led photography: faces are cropped close, media blocks are large and unrounded, and thin circular linework creates a recurring gallery-layout gesture.

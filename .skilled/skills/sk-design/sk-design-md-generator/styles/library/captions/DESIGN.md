@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/196dc658-219f-4ea0-b150-f9af17cd4c3f)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Captions — sunlit editing desk beneath frosted glass. The page is a white, lightly grain-textured canvas where charcoal editorial headlines sit above soft blue editor surfaces and human video thumbnails. Exposure headlines use a serif-like, slightly compressed voice at 48px, while DenimINK keeps navigation, controls, FAQs, and supporting copy compact and conversational. Color is withheld from public conversion controls: white outlined actions and dark ink buttons carry navigation, while electric cyan is reserved for selected in-product editing tools.

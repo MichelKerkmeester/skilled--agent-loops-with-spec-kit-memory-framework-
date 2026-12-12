@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/9929101b-90d4-4306-bc4a-4d8f65b527f5)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 FORA presents as a Swiss editorial mosaic: a strict white grid broken by full-bleed panels of terracotta and lilac, each tile a self-contained statement. Typography carries the brand's authority — Theinhardt at generous sizes with consistently positive letter-spacing, giving headlines room to breathe and creating an anti-Silicon-Valley attitude where space signals confidence. Black is absolute and unsoftened; chromatic color never decorates, it claims entire zones. The interface feels like a printed design annual translated to web — bold rules, quiet type, and the conviction that two colors plus white can carry an entire brand system.

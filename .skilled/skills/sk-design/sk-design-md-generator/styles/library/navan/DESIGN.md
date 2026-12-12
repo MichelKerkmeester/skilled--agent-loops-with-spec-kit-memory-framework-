@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/a5089389-4220-4fc2-82d9-973203d2e2f5)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Navan operates a premium travel-portal visual language: a near-black violet (#15002c) anchors dark surfaces and text, while a single vivid violet (#6307f8) punctuates primary actions and brand moments. White and off-white surfaces dominate, giving the interface the airy feel of a business-class lounge, with editorial Sanomat serifs for headlines and neutral Neue Hass Grotesk for everything else. Components are light-touch: 14px radii on cards and buttons, pill-shaped CTAs, soft violet-tinted highlight cards, and atmospheric gradient washes that introduce the brand violet without flooding the page. The footer flips to a full-bleed deep-violet band, creating a bookend effect that reinforces the brand color as a destination rather than a decoration.

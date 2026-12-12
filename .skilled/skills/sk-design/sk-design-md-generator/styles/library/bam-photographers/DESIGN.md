@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/ff475028-7044-43b0-b4da-b84c4b77246f)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 BAM Photographers frames editorial automotive and lifestyle imagery against an uninterrupted black field, with white type behaving as a sparse navigational layer rather than a content block. The opening uses a monumental, high-contrast serif BAM Selected wordmark over a blurred grayscale atmosphere; portfolio content then cuts to edge-led photography with only small all-caps identifiers. Helveesti at 14px with unusually open 0.84px tracking gives navigation, captions, and labels a consistent art-book index quality.

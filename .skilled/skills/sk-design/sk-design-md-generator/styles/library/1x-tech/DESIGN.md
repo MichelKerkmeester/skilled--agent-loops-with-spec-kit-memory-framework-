@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/7aa1dbff-f5f1-4a64-9dba-f4caad7f1ebf)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 1X Tech frames robotics as an intimate household presence through full-bleed, filmic photography rather than technical diagrams. The interface alternates an almost-white editorial canvas with occasional charcoal scenes; centered 56px medium-weight statements sit above oversized rounded image windows. Typography is restrained and human, while compact uppercase navigation and pill controls supply the product-system precision around warm, lived-in imagery.

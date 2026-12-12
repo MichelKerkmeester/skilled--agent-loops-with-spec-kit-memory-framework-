@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/3a331157-f5a5-4640-ada8-8a3ad262ee6a)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Aspelin Reitan treats the website as a curated architectural gallery: warm cream canvases, full-bleed dark photography as section anchors, and a single custom sans-serif that stays small and editorial. The interface is deliberately quiet — no filled CTAs, no bright accent colors, no shadow stacks — letting the buildings and interiors carry the brand voice. Warmth is structural, not decorative: cream parchment for surfaces, deep walnut for dark sections, amber for the few interactive moments. Every UI element is a hairline outline or a small caption; the photograph does the heavy lifting.

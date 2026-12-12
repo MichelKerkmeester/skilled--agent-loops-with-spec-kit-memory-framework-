@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/beba80a3-8f10-48fd-9e6c-a3436112f45b)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Zelt is a warm, editorial HR platform rendered in the register of a sunlit reading room rather than a cold enterprise dashboard. Its entire visual system rests on a cream-and-charcoal monochrome — page canvas, cards, dividers, and typography all live in desaturated warm neutrals — while a single honey-amber accent (#ffcd6d) punctuates the interface at decision points: the demo button, the get-started button, the webinar banner. Components are pill-shaped and weightless, surfaces are flat with hairline borders, and display type is set in a confident geometric sans with aggressively tight tracking. The result feels closer to a magazine spread or a design studio's landing page than to typical HR/IT software, and that warmth is the entire brand.

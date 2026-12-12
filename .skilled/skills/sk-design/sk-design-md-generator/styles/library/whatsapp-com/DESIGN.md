@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/a643f3a0-6c99-4076-b03f-6f0691c21bd0)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 WhatsApp's site reads like a warm, human messaging app brought to a marketing canvas: a soft cream backdrop (#fcf5eb) carries the entire page, letting large full-bleed photography and oversized typography do the talking while a single vivid green (#25d366) punctuates every action. The type system is deliberately dramatic — a custom display face scales to 80px hero headlines — balanced by a quiet 16px body that stays out of the way. Components are generous and soft: pill-shaped buttons at 50px radius, generously rounded image cards at 25px, and minimal use of borders or shadows. The color palette is ruthlessly restrained — one chromatic brand color, one link blue, and a near-black text color over cream — making every green CTA feel like a deliberate act of invitation rather than noise. The overall feel is less 'SaaS product page' and more 'sunlit conversation' — warm tones, organic photo crops, chat bubbles floating freely, and nothing chrome-like or angular.

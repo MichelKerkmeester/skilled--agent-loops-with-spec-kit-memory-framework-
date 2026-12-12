@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/ac86af87-6f60-42a2-b805-87a168792e55)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 First+Foremost is a monochrome canvas charged by a single vivid orange — a design system that treats one color as a loudhailer rather than a decoration. The aesthetic is editorial and protest-poster: vast white paper, giant thin sans-serif type that bleeds past the viewport, botanical line-art illustrations in the same orange, and pill-shaped controls with 80px radii. Layout is centered and breathing; content sections are either full-white statements or full-orange broadcasts with no middle ground. Photography is limited to circular black-and-white portrait crops on the orange field. The rhythm alternates between silence (white space, thin weight) and shouting (200px display, solid orange band).

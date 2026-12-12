@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/a88fa835-1d5e-4b8e-b3d5-602597870563)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Koto is a creative agency site that feels like an empty gallery at midnight: a near-totally achromatic canvas where custom condensed type carries all the personality. The sole chromatic moment is the yellow logo mark — everything else is a disciplined gradient of grays against near-black, structured as sparse typographic waypoints rather than information-dense blocks. Navigation is whisper-quiet, whitespace is architectural, and components sit flat on the canvas with no shadows or gradients. The density is compact at the micro-level (tight padding, small type) but breathes generously between sections, creating a rhythm of typographic statements separated by void.

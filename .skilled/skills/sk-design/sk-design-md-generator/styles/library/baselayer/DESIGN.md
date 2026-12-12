@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/0c55e725-e933-41b6-9fb7-2505a6659ee5)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Baselayer pairs a white editorial site canvas with deep-navy product worlds, using electric blue as a concentrated systems signal rather than a universal decoration. Large Season VF serif statements sit in generous blank space, while Uncut Sans carries compact navigation and Modern Era Mono turns labels, actions, and data language into operational notation. Product visuals are framed as flat verification consoles: sharp divisions, 1px rules, small 4px corners, grid fields, status rows, and plus-sign registration marks.

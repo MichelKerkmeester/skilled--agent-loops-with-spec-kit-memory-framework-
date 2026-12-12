@@ -7,7 +7,7 @@ trigger_phrases:
   - "refero sitemap crawler"
 importance_tier: normal
 contextType: general
-version: 1.0.3.0
+version: 1.0.4.0
 ---
 
 # Refero style-library extractor
@@ -70,7 +70,7 @@ scripts/
 
 ```text
 ../library/<slug>/
-  DESIGN.md  css-variables.css  tailwind-v4.css  design-tokens.json   # the four Extended tabs
+  DESIGN.md  css-variables.css  tailwind-v4.css  design-tokens.json   # the four Extended tabs; DESIGN.md gains a Source link to its Refero page
   <slug>-canonical.json                                               # raw provenance
   source.md                                                           # link back to the Refero style + original site + preview
 ```

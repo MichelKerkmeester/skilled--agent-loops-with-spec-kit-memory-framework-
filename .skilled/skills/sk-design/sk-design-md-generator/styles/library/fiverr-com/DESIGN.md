@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+**Source:** [Refero style](https://styles.refero.design/style/c3b34927-0638-463e-bf85-180d73bfc367)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Fiverr operates as a marketplace stage where bright white product surfaces meet dark theatrical backdrops, bound by one vivid signature green that signals trust and transaction. The custom Macan typeface carries an unusually wide weight range — from ultra-light 280 display headlines to bold 700 callouts — with aggressive negative tracking at large sizes pulling the type tight against itself. Pill-shaped controls, 16px-radius cards, and a single soft shadow create a tactile marketplace UI that feels approachable rather than corporate. The dark green (#003912) service category cards function as a secondary brand surface — categories literally sit on green-tinted stages, reinforcing identity through repetition.

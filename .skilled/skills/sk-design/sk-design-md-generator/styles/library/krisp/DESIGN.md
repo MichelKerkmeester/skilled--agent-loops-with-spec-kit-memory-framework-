@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/3b3fa99e-cee4-41f3-ac26-777b4b6a8b12)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Krisp uses a warm-cream-and-violet language built on a single geometric humanist sans (Plus Jakarta Sans). The canvas is a soft warm beige rather than sterile white, giving the entire surface a paper-like, approachable quality. Deep indigo violet (#131032) doubles as both the primary text color and a dramatic dark section background — the same hue reading as authoritative copy on light surfaces and as immersive night-mode on dark. Vivid violet (#614efa) is the lone saturated accent, used sparingly on filled buttons and link emphasis, while a violet-to-cyan gradient sweeps through hero display text to make 'Voice AI' feel like it is lit from within. The system stays calm: soft cards, pill-shaped tabs, thin hairlines, no heavy shadows, and color restricted to small functional moments rather than broad washes.

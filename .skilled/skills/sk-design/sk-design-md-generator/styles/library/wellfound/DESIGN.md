@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/f8286b32-cc41-43e3-8b43-067333bb2e32)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Wellfound speaks in the language of opportunity constellations: a crisp white editorial canvas where job-title pills float freely like sticky notes on a research wall. The brand is almost achromatic at its core — near-black ink text, generous white space, and whisper-thin borders — but punctuates this restraint with two signature chromatic notes: a signal-red used as accent punctuation (the colon in the wordmark, dot ornaments, border highlights) and a deep aubergine that turns the stats band into a velvet curtain of dark authority. Type is the workhorse: Graphik at every weight and size, with aggressive negative tracking on display sizes that pulls headlines into tight, confident shapes. Components stay flat and honest — pill-shaped tags, 12px-radius buttons, hairline borders, a single soft shadow reserved for elevation moments. The mood is 'startup-editorial': more The Information than SaaS dashboard.

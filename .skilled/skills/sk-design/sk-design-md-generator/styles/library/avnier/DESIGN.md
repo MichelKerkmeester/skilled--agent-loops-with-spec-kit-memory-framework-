@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/29bde513-4351-4279-b4e9-7e94eb0605b6)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 AVNIER treats the storefront like a production call sheet: an almost binary black-and-white system, technical monospace utility text, and oversized custom-display category labels. Photography is deliberately dark, grainy, and equipment-focused, while purple product color remains inside imagery rather than escaping into the interface palette. Full-bleed black product and footer zones alternate with large, empty white editorial fields; every control stays square, outlined, and mechanically precise.

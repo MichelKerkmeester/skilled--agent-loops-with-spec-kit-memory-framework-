@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/7e03ab3b-1344-43d7-a7c4-2f31395758ae)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Favorit Studio is an editorial gallery in browser form: pure white canvas, near-absolute monochrome ink, and photography that does the emotional work. Two custom typefaces carry the entire visual language — a sharp serif (Favorit Times) reserved for monumental display, and a quiet grotesk (TWKLausanne) for everything utilitarian. Spacing breathes like a printed magazine spread; no shadows, no borders, no color, no gradients. Every element either sets type or shows an image, nothing else is allowed to exist.

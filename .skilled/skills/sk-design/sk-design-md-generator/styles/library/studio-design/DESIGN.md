@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/bb2e29c9-d20a-4b8d-8959-5b506f517ec4)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Studio.Design frames web creation as an art-board collage: a pale gray canvas, oversized near-black type, and an irregular stack of vivid portfolio previews that interrupts the grid. The interface itself stays achromatic and materially light, reserving black panels and #222222 controls for decisive navigation moments while allowing creator work to supply the color. Inter headlines use tightly tracked, heavy-but-not-maximal weights; enormous 80px statements sit beside compact utility navigation and small rounded controls.

@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/48fa5bef-d910-40e1-b9b0-c0fcad055c6f)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Google's Holiday 100 is a dark-mode seasonal shopping showcase that reads like a midnight editorial spread rather than a product catalog. The defining move is pairing a dramatic display serif (Crimson Pro, used at up to 220px with -0.04em tracking) against Google Sans for UI, creating a magazine-cover gravity on what could otherwise be a utilitarian product grid. Saturated color blocks — crimson, royal blue, forest green, butter yellow, mint — serve as backgrounds for category tiles, each framing a single product photograph like a gallery spotlight against the near-black canvas (#333438). Surfaces stay flat and dark; the warmth comes from photography and accent color, not from elevation or gradients.

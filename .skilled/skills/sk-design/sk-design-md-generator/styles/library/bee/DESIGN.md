@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/84a0fc5e-3610-4c10-a922-7848daa68b92)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Bee pairs warm, close-cropped lifestyle photography with blocks of saturated honey yellow, pale lavender, putty gray, and near-black. Oversized Acidgrotesk headlines are heavy and tightly tracked, while Inter carries longer explanations with unusually loose leading. Surfaces are large rounded rectangles with no shadow hierarchy; the physical wearable, human hands, and color-blocked panels supply the page’s depth.

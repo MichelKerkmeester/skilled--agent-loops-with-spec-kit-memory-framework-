@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/41e65213-1c4a-41c4-b715-50427fa8926e)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Resume.io is a confident, document-first utility: a near-pure white canvas where a single vivid blue is the only voice allowed to interrupt the page. The system is built on a restricted chromatic diet — one near-black ink, one primary blue, one violet — with every other surface expressed as the faintest wash of color (mint, peach, lavender) to separate content blocks without adding noise. Typography is geometric and tightly set: a custom sans (TT Commons) carries the entire hierarchy from 14px helper text to a 67px display, and the lack of drop shadows or gradients keeps everything feeling like a productivity tool rather than a marketing site. The result reads like a fresh worksheet — clean paper, blue ballpoint annotations, the occasional green check.

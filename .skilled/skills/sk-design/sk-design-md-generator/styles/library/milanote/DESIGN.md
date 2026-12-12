@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+**Source:** [Refero style](https://styles.refero.design/style/bea59438-bb4f-47ea-9484-f41caf6eb685)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Milanote alternates a deep slate workspace backdrop with broad white editorial sections, treating product boards as tangible pinned canvases rather than abstract software diagrams. Large, high-contrast Tiempos headlines anchor each scene, while Inter keeps navigation, actions, and explanatory copy compact and direct. The orange #f4511c action color appears sparingly against slate and white; its restraint lets photographic moodboards and layered board screenshots carry the visual energy.

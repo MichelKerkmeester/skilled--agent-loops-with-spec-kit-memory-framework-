@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/2e9b3dcb-f937-488d-891c-351c7366188f)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Modern Treasury — treasury ledger on graph paper. The interface is a white financial canvas structured by faint grid lines, thin rules, and technical connector diagrams, with dark ink carrying almost all hierarchy. Large, softly weighted display headlines sit above compact operational UI; pale blue and muted plum blocks isolate product narratives, while deep forest green anchors the footer. Color is restrained to mint subscription controls, green network lines, and brown monospace labels, so the system reads as a payment infrastructure diagram rather than a colorful dashboard.

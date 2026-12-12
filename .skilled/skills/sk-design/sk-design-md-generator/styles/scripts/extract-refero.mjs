@@ -297,6 +297,16 @@ function buildSourceMd(slug, canonical, meta) {
   ].filter((l) => l !== null).join('\n');
 }
 
+// Every DESIGN.md names its Refero page under the Theme line, so a reader who
+// holds only that file can still reach the source. Idempotent on a rewrite.
+function withSourceLink(designMd, url) {
+  if (!url || designMd.includes(url)) return designMd;
+  const lines = designMd.split('\n');
+  const theme = lines.findIndex((line) => line.startsWith('**Theme:**'));
+  lines.splice(theme === -1 ? 1 : theme + 1, 0, '', `**Source:** [Refero style](${url})`);
+  return lines.join('\n');
+}
+
 async function writeStyle(slug, tabsByLabel, canonical, meta, dryRun) {
   const dir = join(STYLES_DIR, slug);
   if (dryRun) return dir;
@@ -304,7 +314,8 @@ async function writeStyle(slug, tabsByLabel, canonical, meta, dryRun) {
   for (const [file, label] of TABS) {
     const ext = tabsByLabel[`${label}::Extended`];
     if (!ext || !ext.text) throw new Error(`empty Extended capture for ${label}`);
-    await writeFile(join(dir, file), ext.text.endsWith('\n') ? ext.text : ext.text + '\n');
+    const text = file === 'DESIGN.md' ? withSourceLink(ext.text, meta.url) : ext.text;
+    await writeFile(join(dir, file), text.endsWith('\n') ? text : text + '\n');
   }
   await writeFile(join(dir, `${slug}-canonical.json`), JSON.stringify(canonical, null, 2) + '\n');
   await writeFile(join(dir, 'source.md'), buildSourceMd(slug, canonical, meta));

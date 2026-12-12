@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/9f9a4a4f-1a27-47ca-a65b-68b9850a84e4)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Antimetal operates in a quiet editorial register: warm cream paper, a distinctive contemporary serif (Test Signifier) at weight 400 for every headline, and an almost entirely achromatic palette where color appears only as a small constellation of decorative dots and a single muted chartreuse accent. The visual grammar borrows from print design — drop caps, pull quotes, section numbering in tracked monospace, dashed hairline dividers — rather than from typical SaaS dashboards. Components are flat and pill-shaped; the navigation is a liquid-glass capsule; borders are dashed 1px at 10% black opacity. Everything whispers, even the CTA. The serif at regular weight doing the work of bold is the single most defining choice: Antimetal does not shout authority, it earns it through typographic restraint and generous breathing room.

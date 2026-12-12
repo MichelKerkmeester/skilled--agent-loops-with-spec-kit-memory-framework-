@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/2d78835a-fffe-4416-8e3d-ac37207fbd6b)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 AWE stages an autonomous-systems portal as a near-black field punctuated by porcelain-white robot imagery and luminous cyan details inside the visual content. Oversized Office Times Round headlines create an editorial, almost ceremonial pause against compact Messina Sans explanations, while mono, letter-spaced utility labels make navigation feel like an instrument panel. Surfaces remain nearly flat: charcoal pills, hairline dividers, translucent dark media wells, and rounded image containers carry structure without lifting from the black canvas.

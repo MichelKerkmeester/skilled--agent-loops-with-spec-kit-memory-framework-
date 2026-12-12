@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/b8c2e033-3846-47cf-a52d-2bb39e493d3b)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Bauhaus Clock builds its page as a pale-gray gallery interrupted by deep black clock footage, white testimonial tiles, and occasional aqua dial surfaces. The visual signature is oversized, tightly tracked system type set in near-black, with enormous headline scale balanced by compact rounded controls. Soft 30px containers make product media and review modules feel like physical display cards, while a floating frosted purchase bar stays above the content like a hardware control strip.

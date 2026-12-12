@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/dcd215e5-3511-4e40-87ff-95c095f44ad6)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Instrument runs a stark monochrome editorial system: white canvas, near-black surfaces, a single mid-gray for secondary voice. Two custom type families carry the entire identity — a geometric sans for everything functional and a refined serif for emotional statements. The page rhythm is built on contrast: edge-to-edge massive wordmark, then a solid black cinematic hero, then breathing white space with serif-led editorial moments. Interactive elements are pill-shaped; content containers use a generous 24px radius. Color is never decorative here — it only signals hierarchy through value, not hue.

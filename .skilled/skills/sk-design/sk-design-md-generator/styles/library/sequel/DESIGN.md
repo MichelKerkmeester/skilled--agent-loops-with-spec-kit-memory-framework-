@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/1bd3b2ba-9ad9-44ed-9130-03f9d94de821)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Sequel is a private screening after dark — a pitch-black canvas hosting cinematic, warm-toned portraiture and a single warm off-white accent that acts like lamplight in an otherwise unlit room. The system is strictly achromatic (0% colorfulness): pure black, warm cream, and three neutral grays carry the entire visual language, and the absence of chromatic color is itself the brand position — money this old doesn't need to shout. Typography is editorial and restrained, pairing a custom geometric sans (VisueltPro) with a display serif (Bradford) reserved for the aspirational word "legacy" set in italic. Weight 300 headlines whisper instead of declare; uppercase tracked labels (0.05–0.08em) do the typographic work most sites assign to color. Components are glassy and precise — pill controls, frosted chips with an inner top highlight, flat #202020 cards that sit one step above the void — and the only shadows in the system are functional: a soft drop under the cream button and a rim-lit glass effect on badges.

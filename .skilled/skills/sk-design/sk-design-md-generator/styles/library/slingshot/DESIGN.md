@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/e683efcd-b005-4a35-a5ea-d25bcf3de5c0)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Slingshot runs on a confident B2B SaaS language: a near-white canvas, one saturated cobalt blue doing all the talking, and a display serif-like sans (Gopher) that hits hard at large sizes with 1.0 line-height. The interface is sparse and editorial — lots of breathing room, thin hairline borders, pill-shaped CTAs, and a single cool-blue wash (#ecf2ff) that gently segregates surface layers. Color is rationed: 95%+ of the page is neutral, and the blue appears as functional punctuation on buttons, announcement bars, and feature blocks. Product photography (swag items on white) carries the visual weight that illustration or gradients don't, so the system feels like a catalog more than a marketing page.

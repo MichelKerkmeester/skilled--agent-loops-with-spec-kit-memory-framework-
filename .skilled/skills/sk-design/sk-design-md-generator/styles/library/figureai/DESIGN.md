@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/2997507c-ba60-4653-b217-3eca4858dec8)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 FigureAI treats the website as a product dossier: expansive white fields, exact black type, and full-bleed humanoid photography carry nearly all of the visual weight. The mechanical PP Neue Machina display face appears in large uppercase declarations and technical specifications, while Neue Haas Grotesk keeps descriptions, forms, and controls human-scaled. Dark photographic chapters interrupt the white canvas with white overlay copy; color is withheld so the robot’s black visor, pale body, and textured materials remain the visual event.

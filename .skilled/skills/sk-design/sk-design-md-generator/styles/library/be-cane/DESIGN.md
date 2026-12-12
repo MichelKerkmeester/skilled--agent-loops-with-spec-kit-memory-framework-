@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/d5017f8f-fa0f-4241-9319-527b0751f66f)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Bécane operates as a gallery wall rather than a storefront: a vast off-white canvas where models stand at human scale, type sits at whisper-small sizes, and the only chromatic punctuation is a single cycling red signal. Every element is reduced to its barest line — borders under 1px, zero radius, uppercase tracked labels — so that the photography itself becomes the architecture. The system rejects decorative UI entirely; navigation, counts, and category markers read like gallery placards rather than e-commerce chrome.

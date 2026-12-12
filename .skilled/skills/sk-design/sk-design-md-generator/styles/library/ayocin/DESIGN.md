@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/46d6be77-af40-4ddc-aad5-665bc98c35a3)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 AYOCIN stages wellness technology as a large, sculptural home object under soft natural light. Full-bleed cream, clay, and pale-yellow surfaces carry dark espresso typography, while the illuminated product becomes the visual center rather than a supporting image. Oversized compressed-looking display type and tiny utility labels create a deliberate scale contrast; pill controls, hairline dividers, and unshadowed cards keep the interface tactile but planar.

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/d56508d7-c307-47f7-ad30-052e5a69f01f)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Spring/Summer is an editorial agency annual printed on celadon paper: a single pale sage canvas, massive compressed display type in deep plum, and a near-monochrome palette where the only color decisions are paper, ink, and image. The design is calm and confident — pages breathe with generous whitespace, navigation stays in a whisper-thin top bar, and the display face does all the heavy lifting by being absurdly large rather than by adding weight, gradient, or decoration. Projects are presented as oversized image cards with small white overlay labels, like spreads in a printed portfolio. Color never decorates; it only separates ink from paper.

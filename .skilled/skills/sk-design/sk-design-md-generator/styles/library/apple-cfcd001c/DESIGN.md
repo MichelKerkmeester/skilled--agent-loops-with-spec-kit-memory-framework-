@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/cfcd001c-e812-4126-9bdf-1f16b68d182e)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Apple AirPods pages pair an almost clinical white editorial canvas with immersive full-bleed films that shift from amber performance art to electric blue soundscapes. Product navigation is exceptionally thin and quiet, while the product itself is introduced through oversized SF Pro Display headlines, restrained 600 weight, and large cinematic media panels rather than decorative UI. Bright blue appears only as concise purchase and text-link punctuation; large rounded controls, translucent media overlays, and near-shadowless surfaces keep attention on the film frame.

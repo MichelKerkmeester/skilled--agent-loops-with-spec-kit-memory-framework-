@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/ed492f55-eddf-40ed-81cb-550b013787c8)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Rally speaks in the language of deep space: a near-black canvas scattered with faint starfield noise, a single elevated navy card carrying the message, and a solitary colorful planet anchoring the bottom. The palette is monastic — only three tones do all the work: a near-black ground, a slightly lifted midnight blue for the message surface, and white for type. Black appears not as ink but as a hairline material — thin dividers and card borders that subdivide the void into readable zones. Typography is quiet and even: a single variable grotesque carries both the farewell headline and the body copy at restrained sizes, with a touch of positive tracking that lets the words breathe against the dark. Everything curves softly (24px card radius) and everything is spaced generously, giving the page the feel of a quiet observatory rather than a product.

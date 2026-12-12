@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/deccaba1-8d53-4a82-b4c7-e2b99a3dc326)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Yinka Ilori Studio operates on a single dramatic rule: alternate between maximalist pattern explosions and vast, silent pink fields. The pale blush canvas (#f5e5e5) is the breath between visual shouts — full-bleed SVG compositions of wavy vertical stripes and grid-aligned circles in saturated magenta, orange, and green act as gallery walls for the wordmark. Typography is binary and extreme: a tiny 14px Haas Grotesk for navigation and body, then a sudden 120px custom display face (Yinka Sans Ultra) for the wordmark. The system refuses gradients, shadows, and rounded corners — everything is flat, editorial, and printed. The contrast between dense pattern and empty pink IS the brand voice.

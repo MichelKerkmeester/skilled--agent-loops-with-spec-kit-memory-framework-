@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/0057e55a-8a66-4ffc-9c21-f0b757e580b3)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Haus Otto operates as a typographic monolith: a single ultra-condensed wordmark stretches across a vast white void, treating the brand name as both logo and content. The entire interface is two-tone — near-black on paper-white — with no shadows, no gradients, no borders, and no decorative geometry. Typography is the only material; Monument at 216px dominates with weight 400 and aggressive negative tracking, while smaller sizes at 13–23px handle navigation and metadata at near-whisper volumes. The layout is radically spacious, using emptiness as the primary compositional tool rather than fills, cards, or dividers. Every screen should feel like walking into a gallery where one object occupies the room.

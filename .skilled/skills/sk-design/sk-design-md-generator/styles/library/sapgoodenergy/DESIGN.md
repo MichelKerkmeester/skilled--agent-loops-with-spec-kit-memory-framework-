@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/0cead5f0-0a56-401f-b637-81d1fe457259)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 SAP Good Energy operates on a brutalist split personality: a full-bleed race-day video hero crashes into a clinical white product stage where a single silver packet floats alone in negative space. The palette is essentially monochrome — warm white canvas, near-black ink, and one vivid orange that appears only as functional punctuation (a vertical side tab, isolated CTA fills). Typography pairs a compressed neo-grotesque display face with aggressive negative tracking for headlines against a precise utility sans for body and navigation copy, both set tight and never shouting. Components are almost invisible — the product IS the hero on white screens, the race atmosphere IS the hero above the fold, and almost everything in between is empty air with hairline rules.

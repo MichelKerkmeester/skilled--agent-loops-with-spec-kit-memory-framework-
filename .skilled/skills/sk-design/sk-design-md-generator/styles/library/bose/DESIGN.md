@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/ac53627e-5738-4121-8f5d-05e4d8475a5b)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Bose — coastal soundstage pairs commanding, condensed display type with expansive fashion-editorial photography and quiet white retail surfaces. Near-black #131317 carries nearly all interface weight, while white and #f8f8f8 keep product cards, navigation, and purchase controls deliberately spare. Large 900-weight Bose Headline titles sit low over immersive imagery; compact Bose Text and hairline rules handle the dense commerce layer without competing with the product.

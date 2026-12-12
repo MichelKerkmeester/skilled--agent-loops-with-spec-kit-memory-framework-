@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/36e7c3f9-b7cb-48a2-9695-db726e3dccdb)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Infringe operates as a brutalist editorial zine: pure white canvas interrupted by solid black and highlighter-yellow bands, with a single typeface (Archivo Black) that fills entire viewports at 252px or shrinks to 12px captions — nothing in between. The system commits to extremes rather than modulation: every surface is either #ffffff, #000000, or #ffff01, every corner is square, every shadow is absent, every gradient is forbidden. Layouts read as full-bleed magazine spreads — split-screen photography meets type-as-image, with a persistent rotated vertical sidebar anchoring the left edge like a photocopied zine masthead. Color does no decorative work; yellow is a highlighter pen dragged across the page to call out names and sections, never an aesthetic wash.

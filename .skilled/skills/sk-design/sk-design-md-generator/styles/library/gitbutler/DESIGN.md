@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/92f92f04-d3a7-4e5b-9a1d-f23c9a4d16dc)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 GitButler — teal terminal on paper. The page is built on a warm off-white canvas with dense black editorial display type, compact Inter utility text, and terminal-like demonstrations that make version control feel tangible. Teal appears as controlled punctuation: a compact login fill, a broad conversion panel, code highlights, and pale aqua washes, while hairline gray borders and dotted technical textures organize the otherwise open page.

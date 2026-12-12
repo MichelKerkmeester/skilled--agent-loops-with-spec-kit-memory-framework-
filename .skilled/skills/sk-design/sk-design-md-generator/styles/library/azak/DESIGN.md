@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/5f128a23-f60e-4d2d-a845-c35c16d0534b)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 AZAK — expedition vehicle in twilight. The interface alternates between near-black field sections and an almost-paper-white product stage, using full-bleed engineering imagery as the main visual material rather than decorative UI. FT Aktual at weight 300 keeps large statements quiet and technical, while hairline rules, flush edges, and borderless controls make the page feel like a product dossier rather than a sales landing page. Color is nearly absent from the interface; the ochre wheel hardware and muted blue-green image environments carry the visual warmth.

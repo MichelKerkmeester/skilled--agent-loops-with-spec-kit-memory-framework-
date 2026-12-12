@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/a44424b2-2f87-47f4-b6a5-28b556ed7497)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Linearity — luminous creation console. The page is an almost uninterrupted black field where compact white type, hairline outlines, and pill-shaped controls seem to float without conventional card elevation. AcidGrotesk headlines stay light at weight 400, while a hot orange conversion color and occasional spectral green-to-violet marks puncture the monochrome restraint. Sections use expansive empty space and isolated product demonstrations rather than dense content blocks.

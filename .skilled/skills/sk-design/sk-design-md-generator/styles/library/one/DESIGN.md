@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/71745af1-2e53-4925-992e-82773e55ccd6)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 ONE is an editorial gallery: warm paper-white canvas, hairline-thin type, and black ink that does all the work. The interface disappears so that dark cinematic video plates and a slowly cycling manifesto can carry the page. Almost everything is monochrome — a single warm off-white background, true black for text and rules, and one soft gray for muted states. Pill-shaped ghost controls float at the edges, the wordmark sits top-left as a quiet signature, and the right edge holds a single contact affordance. Components are thin: 1px borders, generous padding, 999px buttons, and no shadows or gradients. The mood is curated, unhurried, book-like — the type does not shout, it annotates.

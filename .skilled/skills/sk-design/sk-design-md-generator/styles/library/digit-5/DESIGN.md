@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/e31435dd-d4fc-4534-8a40-35a1e38ebae5)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Agility frames industrial robotics as a sequence of cinematic machine studies and precise technical diagrams. A warm-white canvas carries near-black typography, while the opening hero drops into a black, low-key robot film with oversized white type; color is deliberately almost absent so material, motion, and engineering forms hold attention. The custom Diatype family alternates tightly tracked display text with uppercase monospace labels, and rounded 12px panels organize explanatory content without shadows.

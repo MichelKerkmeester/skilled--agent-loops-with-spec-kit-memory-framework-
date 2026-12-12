@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/40e4d3ef-cd28-483b-8c8a-b9cf44281b03)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 June uses a soft editorial language: warm off-white canvas, generous spacing, and SF Pro Rounded giving every line of text a gentle, book-like friendliness. The signature is a deep midnight violet (#2a2a63) that carries headlines, body text, and border accents — never shouting, always present, like ink on cream paper. A single vivid periwinkle (#6868f7) is reserved for the rare accent surface, creating punctuation against the otherwise monochrome body. Components are flat and rounded (12–20px radii), elevated by hairline borders rather than drop shadows, giving the interface a notebook-page weight. Layouts breathe: centered single-column articles, comfortable line-height, and vertical rhythm that treats reading as the primary interaction.

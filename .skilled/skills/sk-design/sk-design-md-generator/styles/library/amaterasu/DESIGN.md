@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/01b3bfc1-95df-425f-9b7a-15cff09adc5f)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Amaterasu lives inside a cinematic dark photograph: a full-bleed teal-lit profile portrait washes the viewport in deep cyan atmosphere, and a single deep cosmic violet (#1b2978) is the only structural ink in the system. Typography splits into two contrasting registers — a whisper-weight display face (TWKLausanne-200) locks headlines tight against the dark at 50–80px with aggressive negative tracking (-0.040em to -0.025em), while a wide-tracked all-caps label face (NeoSansPro-Medium) floats small nav and scroll cues at 10–12px with extreme +0.16em to +0.32em letter-spacing. Components stay deliberately thin: 20px-radius pill controls with violet hairline outlines instead of heavy filled blocks, white text floating in 40–60px negative space, and zero box-shadow elevation. The palette is a disciplined two-ink system (Polar White + Cosmic Violet) with teal appearing only as atmospheric photographic light and gradient washes — never as a UI surface, button, or text color.

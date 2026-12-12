@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/8acf6400-f43f-4b0c-b455-e92fa134d2a4)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Baba pairs an expansive red advocacy field with a warm cream information canvas. Söhne display type is large, tightly tracked, and weighty; Atkinson Hyperlegible Next keeps navigation, answers, and care details unusually legible at small sizes. White and blush panels interrupt the red field, while rounded photographic crops, translucent status pills, and deep wine-tinted shadows turn care coordination into a visible, human scene.

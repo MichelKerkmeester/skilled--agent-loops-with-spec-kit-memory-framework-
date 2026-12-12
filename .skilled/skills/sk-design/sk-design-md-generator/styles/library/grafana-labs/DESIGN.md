@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/03e0e30c-4c0f-4879-948a-9b501e530207)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Grafana Labs — observability control room under a sunrise signal. The interface holds a predominantly #f4f4f6 canvas beneath a soft peach-to-aqua hero wash, then uses black Poppins headlines as large, decisive anchors. Product proof arrives in oversized dark dashboard captures framed by pastel 24px cards, while #1b55f5 supplies the precise electric-blue punctuation for links, arrows, and filled conversion controls. Spacious stacked sections alternate centered statements, split product narratives, and diagrammatic integration fields rather than dense application-style panels.

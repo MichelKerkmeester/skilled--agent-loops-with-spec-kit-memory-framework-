@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/80a282fa-4fb5-48ce-a9c7-bb3df5ddbc43)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Bejamas pairs a pale gray editorial canvas with black, image-led hero bands and a single acid-lime conversion color. Neue Montreal carries nearly everything: oversized light-weight display copy feels direct and spacious, while medium-weight supporting copy and navigation keep the interface grounded. Content moves between large, dark photographic panels, restrained white and gray work grids, hairline divisions, and rounded project tiles rather than shadowed containers.

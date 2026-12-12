@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/679f08af-741f-4b04-bb44-0a9b97e96ad3)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 CleanShot X — blue-lit Mac utility. The interface is a white, spacious product canvas where near-black Google Sans Flex carries almost all information and Electric Capture Blue appears as concentrated purchase and exploration punctuation. Product media supplies the visual drama: layered macOS windows, dark interface panels, and blue atmospheric fields sit inside soft 20px containers, while testimonial cards remain nearly weightless against the canvas. Headlines use a compact, tightly tracked 600 weight; the page earns its Mac-native character through rounded controls, blurred floating surfaces, and shadows that read like subtle hardware lift rather than deep elevation.

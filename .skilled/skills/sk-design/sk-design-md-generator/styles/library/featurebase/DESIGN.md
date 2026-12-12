@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/506f983d-e4ed-4e7a-a3b3-851a18f5b402)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Featurebase is a near-black product stage where dense support-software screenshots sit beneath restrained white typography. The interface uses flat charcoal surface layers, hairline blue-gray borders, and white filled conversion controls; saturated violet is reserved for logo marks, product-state icons, and the glow framing demos. Inter at medium weights keeps navigation and controls compact, while 48px and 36px headings use slight negative tracking to make the page feel composed rather than oversized.

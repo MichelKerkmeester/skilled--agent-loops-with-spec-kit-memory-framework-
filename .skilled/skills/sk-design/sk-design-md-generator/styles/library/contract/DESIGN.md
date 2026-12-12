@@ -3,6 +3,8 @@
 
 **Theme:** mixed
 
+**Source:** [Refero style](https://styles.refero.design/style/76faeb42-b43d-4cc7-ac03-1e4bd74f04b7)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 MDF Italia Contract uses an editorial Swiss-grid language: a pure white canvas interrupted by full-bleed photographic plates and stark black bands, with the only ornament coming from the type itself. Typography is the primary design material — a geometric sans (Plain) pushed to display sizes of 100px with aggressive negative tracking, creating a confident architectural voice that reads more like a design monograph than a product site. The palette is almost entirely achromatic: hairline #e5e7eb rules do all the structural work, replacing cards, boxes, and dividers with single-pixel lines; solid #000000 anchors headlines, nav text, and inverted panels. The sole chromatic accent is a single vivid blue used sparingly for link and active states, never for fills. Components are flat, borderless in the traditional sense, and almost shadowless — depth is communicated by alternating white-to-black bands rather than elevation. The result is a portfolio-grade editorial surface that treats furniture as fine art and lets the product photography carry all the warmth and color the chrome refuses to.

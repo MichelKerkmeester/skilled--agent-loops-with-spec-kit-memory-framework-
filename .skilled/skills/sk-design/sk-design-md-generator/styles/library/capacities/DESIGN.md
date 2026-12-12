@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/586b97ac-f687-46ba-bbf7-31031cfcc110)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Capacities is a white knowledge-work canvas animated by small, paper-like object cards, faint pastel category tints, and a warm yellow halo behind the opening statement. Nearly black type carries the page; color stays peripheral in the announcement strip, floating note labels, tiny icon tiles, and lightly tinted product surfaces. Large Inter display headlines use tight negative tracking and stacked line breaks, while the remaining interface stays compact in system sans typography, thin warm-gray rules, restrained shadows, and generously rounded cards.

@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/3a4d1008-0bd1-4ebb-9efe-0c146c45a99b)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Kagi — private reading room. The interface uses an expansive white canvas, near-black type, and centered editorial compositions that make search feel like a quiet utility rather than an advertising surface. Lufga’s rounded geometric forms carry large, weight-600 headlines and compact navigation, while purple links and pastel product panels introduce color only at ecosystem touchpoints. Dark graphite bands invert the system for FAQs and the footer, with restrained shadows reserved for the search field and framed product screens.

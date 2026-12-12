@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/b63cc4ca-52c6-4b70-9a5a-cb04bae15edb)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 LogoArchive uses a midnight-gallery language: a near-black canvas, hairline white borders, and Swiss-precision typography (Suisse International) that alternates upright and italic weights to mark emphasis. The entire interface is monochromatic — black, three shades of charcoal, and white — with a single vivid yellow (#fde533) used as functional punctuation for primary actions, badges, and the logo book mark. Surfaces are flat with no shadows; depth comes from tonal layering between #18181b, #27272a, and #343538. Components are pill-shaped or generously rounded, compactly spaced, and always low-weight. The aesthetic reads as a curated archive or design museum after hours — quiet, authoritative, slightly editorial.

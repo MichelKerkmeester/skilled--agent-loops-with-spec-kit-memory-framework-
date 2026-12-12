@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/36de4683-cce3-4a01-820b-65ef8815747b)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Bajgart Office — editorial clarity on a white gallery wall. The interface holds nearly everything in black, white, and pale gray, reserving a small green availability signal for real-time scarcity. Oversized Rhymes Text headlines alternate upright and italic phrases, while Saans carries the practical voice in compact, tightly set supporting copy. Pages move between expansive editorial statements, sharp-edged case-study imagery, sparse proof rows, and lightweight pill controls rather than boxed marketing modules.

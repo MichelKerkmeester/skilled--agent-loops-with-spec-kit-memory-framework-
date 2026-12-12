@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/af2e0bc4-ef1c-4365-a25d-00b691218431)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Fictional is a sticker-bombed tabletop for a display typeface: cream canvas, oversized rounded type, and saturated color blocks behaving like die-cut decals. The page refuses grid discipline — speech bubbles, starbursts, pills, and diagonal tags scatter across the hero at free angles, each carrying a short shout in a vivid solid fill. Cards and sections are full-bleed color fields; type sits directly on them with no shadows, no gradients, no neumorphism. The only depth cue is a 2px solid yellow outline wrapping certain controls, which doubles as the system's entire elevation vocabulary. Layout reads as a collage pinned to corkboard, not a dashboard.

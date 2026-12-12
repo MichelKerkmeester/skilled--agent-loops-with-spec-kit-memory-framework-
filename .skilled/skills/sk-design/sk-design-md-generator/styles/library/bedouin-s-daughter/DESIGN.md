@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/3043d3b9-6bcc-472b-b339-1013c37ef4ab)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Bedouin's Daughter - sun flare over black velvet. The system pairs a near-black shop canvas with butter-yellow typography and borders, treating the yellow as a continuous editorial thread rather than a small accent. Large ROM Extended product statements sit beside compact, widely tracked ROM utility labels, while Gaisyr gives section titles and editorial fragments a distinctly literary voice. Product presentation is image-led and edge-to-edge; controls remain spare, outlined, or pill-shaped against the darkness.

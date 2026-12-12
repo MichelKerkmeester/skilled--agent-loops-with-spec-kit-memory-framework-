@@ -3,6 +3,8 @@
 
 **Theme:** dark
 
+**Source:** [Refero style](https://styles.refero.design/style/f1b6a7d6-1ecb-4f1c-95b0-e03323363999)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Limón runs on the visual grammar of an evening brasserie: deep olive-black canvases under warm overhead light, food photographed as editorial still-life, and a single flash of saturated lemon yellow that reads as accent illumination rather than decoration. Typography carries unusually wide positive tracking — almost hand-stenciled — which makes the brand name and display lines feel pressed onto glass or neon. The palette is deliberately minimal: one near-black, one forest-deep green, one electric yellow, and one warm cream for the breathing sections. Cards and images are heavy; chrome (buttons, borders, dividers) is feather-light with essentially zero corner radius, giving the whole site a confident, unsoftened edge.

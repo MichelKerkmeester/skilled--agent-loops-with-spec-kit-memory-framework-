@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/bb961b10-d437-4023-9201-a44349fe591f)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Anacuna runs on a typographic monosystem: a single grotesque weight at three sizes does every job on the page, from 94px project headlines down to 15px nav labels. The canvas is pure white and almost every stroke is pure black — the only chromatic note is a single blush-pink (#ffc8c8) used as a soft brand seal, never as decoration. Layout is an editorial index: full-bleed rows separated by hairlines, oversized titles bleeding past the viewport, client names tucked into small outlined pills at the row's right edge. Everything interactive collapses into one shape — a 27px pill — which makes the page feel like a printed broadsheet that happens to be clickable.

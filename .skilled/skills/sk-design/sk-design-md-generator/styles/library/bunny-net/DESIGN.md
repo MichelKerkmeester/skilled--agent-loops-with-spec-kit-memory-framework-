@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/5ac4d8c4-2994-4d14-b563-0a51332dc7e0)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 bunny.net - Orbital Rabbit Relay. The interface pairs a pale blue content canvas with deep navy campaign panels, making the illustrated bunny-and-rocket world feel embedded in the product rather than ornamental. Rubik at 700 carries oversized, compactly wrapped headings; white cards and restrained shadows keep dense product messaging buoyant around character illustrations. Orange-to-gold gradients are reserved for trial conversion moments and lively illustration details, while #183d6d anchors nearly all light-surface text.

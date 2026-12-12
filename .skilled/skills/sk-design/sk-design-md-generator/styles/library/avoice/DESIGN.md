@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/e0afdaa3-c90a-4ec7-8d0d-f5a72000c4b1)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Avoice pairs a white architectural workspace with near-black operating-system panels and a single electric lime interruption. Large Aspekta headlines are tightly tracked and heavy at weight 650, while the surrounding navigation and product metadata stay unusually light, creating a deliberate shift between decisive statements and technical detail. Product imagery is treated as evidence: drawings, architecture photography, and compact software panels live inside broad rounded modules rather than decorative illustration.

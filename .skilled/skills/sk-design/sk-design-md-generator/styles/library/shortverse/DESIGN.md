@@ -3,6 +3,8 @@
 
 **Theme:** light
 
+**Source:** [Refero style](https://styles.refero.design/style/9e885c21-63ee-42c2-9b85-fd420948e9f4)
+
 Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
 
 Shortverse pairs an editorial film-magazine canvas with a cinema-scale spotlight treatment: stark white content bands, oversized condensed display type, and dark photographic hero frames. CooperHewitt headlines arrive dense and emphatic while JetBrainsMono turns navigation, metadata, and utility controls into technical film-catalog labels. Vivid violet is held back for the wordmark, iconography, and submission affordances; the rest of the interface relies on black, white, pale-gray comment tiles, and unrounded film stills.
