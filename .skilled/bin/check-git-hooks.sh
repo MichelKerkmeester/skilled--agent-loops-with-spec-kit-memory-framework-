@@ -106,6 +106,19 @@ resolved_link_path() {
 # 3. MAIN LOGIC
 # ───────────────────────────────────────────────────────────────
 
+# A linked worktree shares the main checkout's hooks dir, and those links rightly point
+# at the main checkout's scripts (a link into a session tree dies with the tree). Compare
+# against that copy, or every correct link reads as mismatched from inside a worktree.
+EXPECTED_SOURCE_DIR="$HOOK_SOURCE_DIR"
+__git_dir="$(git -C "$REPO_ROOT" rev-parse --absolute-git-dir 2>/dev/null || true)"
+__common_dir="$(cd "$REPO_ROOT" && cd "$(git rev-parse --git-common-dir 2>/dev/null)" 2>/dev/null && pwd -P || true)"
+if [ -n "$__git_dir" ] && [ -n "$__common_dir" ] \
+  && [ "$(cd "$__git_dir" && pwd -P)" != "$__common_dir" ] \
+  && [ "$(basename "$__common_dir")" = ".git" ]; then
+  __main_source_dir="$(dirname "$__common_dir")/$(basename "$SOURCE_ROOT")/scripts/git-hooks"
+  [ -d "$__main_source_dir" ] && EXPECTED_SOURCE_DIR="$__main_source_dir"
+fi
+
 INVALID=()
 for hook in "$HOOK_SOURCE_DIR"/*; do
   [ -f "$hook" ] || continue
@@ -116,7 +129,7 @@ for hook in "$HOOK_SOURCE_DIR"/*; do
     INVALID+=("$name (missing)")
   elif [ ! -e "$target" ]; then
     INVALID+=("$name (broken)")
-  elif [ "$(resolved_link_path "$target" || true)" != "$(canonical_path "$hook" || true)" ]; then
+  elif [ "$(resolved_link_path "$target" || true)" != "$(canonical_path "$EXPECTED_SOURCE_DIR/$name" || true)" ]; then
     INVALID+=("$name (mismatched)")
   elif [ ! -x "$target" ]; then
     INVALID+=("$name (non-executable)")

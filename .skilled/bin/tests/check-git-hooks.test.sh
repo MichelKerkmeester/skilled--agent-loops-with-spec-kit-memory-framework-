@@ -81,6 +81,22 @@ setup_repo
 run_check; RC=$?
 check "a repository without the toolchain stays silent" 0 "$RC" silent
 
+# ── 5. a linked worktree accepts links into the main checkout, not into itself ──
+setup_repo toolchain
+mkdir -p "$TMP/.opencode/scripts/git-hooks"
+printf '#!/usr/bin/env bash\nexit 0\n' > "$TMP/.opencode/scripts/git-hooks/pre-commit"
+chmod +x "$TMP/.opencode/scripts/git-hooks/pre-commit"
+printf 'out.log\nwt/\n' > "$TMP/.gitignore"
+git -C "$TMP" add -A && git -C "$TMP" -c user.name=t -c user.email=t@t commit -qm init
+git -C "$TMP" worktree add -q "$TMP/wt" 2>/dev/null
+ln -s "$TMP/.opencode/scripts/git-hooks/pre-commit" "$TMP/.git/hooks/pre-commit"
+( cd "$TMP/wt" && bash "$CHECK" >"$TMP/out.log" 2>&1 ); RC=$?
+check "a linked worktree accepts links into the main checkout" 0 "$RC" silent
+
+ln -sf "$TMP/wt/.opencode/scripts/git-hooks/pre-commit" "$TMP/.git/hooks/pre-commit"
+( cd "$TMP/wt" && SYSTEM_LIVE_SYNC_DISABLED=1 bash "$CHECK" >"$TMP/out.log" 2>&1 ); RC=$?
+check "a linked worktree flags links into itself" 0 "$RC" present "pre-commit (mismatched)"
+
 echo ""
 echo "check-git-hooks: $PASS passed, $FAIL failed"
 [[ "$FAIL" -eq 0 ]]
