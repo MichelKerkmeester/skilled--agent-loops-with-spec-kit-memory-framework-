@@ -56,7 +56,7 @@ The hook is the only asker. AGENTS.md tells the model to ask the spec-folder que
 - **Detected packet.** Detection runs only in a linked worktree. When the gate is open and its notice undelivered, exactly one changed folder holding a `spec.md` under `specs/` or `.opencode/specs/` binds only if that marker's mtime is earlier than the gate's `askedAtMs`. A marker changed at or after the gate opened never binds. A missing or non-numeric `askedAtMs`, a marker stat error, or zero or several candidates keeps the question. A match returns a notice starting `SPEC GATE: bound` instead of the question, even with enforcement on. The git calls share a 1,500 ms budget and fail open to the question.
 - **Trivial skip.** An edit to one existing file whose changed lines total `SYSTEM_SPEC_GATE_TRIVIAL_MAX_LINES` or fewer in the session passes an open gate as allow and logs a `trivial-skip` row. A second file, a new file or a larger total brings the gate back. Adapters pass the raw tool input as `toolInput` so the core can size the edit, and an edit it cannot size is never trivial.
 
-After a binding or a detected packet, a later turn that names a different spec path rebinds the session, and a skip answer records a skip.
+A later turn that names a full spec path rebinds a satisfied or skipped session, whatever bound it, and in a linked worktree it also rewrites the shared binding, so the latest answer wins for new sessions there. Running sessions keep their own binding. After a worktree binding or a detected packet, a letter answer can rebind too, and a skip answer records a skip. This lets the agent move the record when new work starts mid-session.
 
 ---
 

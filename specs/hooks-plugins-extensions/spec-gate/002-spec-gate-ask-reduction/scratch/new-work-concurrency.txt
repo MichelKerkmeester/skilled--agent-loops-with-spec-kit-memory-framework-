@@ -1,0 +1,12 @@
+== A and B both answer packet 1
+sess-a satisfied specs/demo/001-first
+sess-b satisfied specs/demo/001-first
+shared: specs/demo/001-first
+== A starts new work and names packet 2
+sess-a satisfied specs/demo/002-second
+sess-b satisfied specs/demo/001-first
+shared: specs/demo/002-second
+== B keeps writing
+[B write: empty means allowed silently]
+== New session C
+{"hookSpecificOutput":{"hookEventName":"PreToolUse","additionalContext":"SPEC GATE: bound this session to specs/demo/002-second (this worktree's earli

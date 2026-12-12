@@ -10,8 +10,8 @@ _memory:
     packet_pointer: "hooks-plugins-extensions/spec-gate/002-spec-gate-ask-reduction"
     last_updated_at: "2026-12-12T11:57:40Z"
     last_updated_by: "generate-context"
-    recent_action: "Fixed every deep-review finding in worktree 680, suites green"
-    next_safe_action: "Commit, then land worktree 680 into main once the operator picks the landing method"
+    recent_action: "Restored the re-ask on new work in worktree 681, suites green"
+    next_safe_action: "Commit and merge worktree 681 locally into main, then sync the private CLAUDE.md"
     packet_purpose: "Purpose: A developer is asked for a spec folder at most once per task, and not at all when the packet is already known or the edit is trivial, while every non-trivial change still lands in a documented packet or a recorded skip."
     blockers: []
     key_files:
@@ -84,6 +84,8 @@ The hook is the single asker: the model asks on a `SPEC FOLDER QUESTION` notice 
 Baselines ran first: 178 node hook tests, 31 OpenCode, Vibe and menu-parity tests and 160 vitest cases, all passing. The prose changes were written in the orchestrating session. Three Luna xhigh briefs built the code one behavior at a time: the first ran on cli-pi's openai route because Codex hung at macOS launch, and the second and third ran on cli-codex once it started again. The orchestrator reran every suite after each brief rather than trusting the child's count. Two read-only Luna xhigh review lanes, general and adversarial, ran in parallel on the diff, and four more single-lane rounds followed on cli-codex. Each round's P1s were fixed with a regression test that fails on the old code: edit counting that ignored line order, a `spec.md` marker symlinked outside the spec roots, a Vibe adapter passing normalized input, and three adapters that dropped the bound notice.
 
 After the merge, a three-iteration Opus deep review returned FAIL with one P1 and seven P2 findings, all fixed in worktree 680. Two Luna xhigh briefs on cli-codex did the code: an edit with `replace_all` is never trivial, and patch lines are sized by position, then detection runs only in a linked worktree, never binds a packet whose `spec.md` changed after the gate opened, and a tool write to `worktree-binding.json` is gated. The orchestrator replaced the first brief's adjacent-pair header rule with hunk-count consumption, because a removed `-- x` line followed by an added `++ y` line reads as a header pair; its regression test fails on the adjacent-pair rule. The OpenCode and Pi detected-packet tests moved into linked worktrees with a backdated `spec.md`. The AGENTS.md Gate 3 section went from 17 lines and 2,794 bytes to 14 lines and 2,484 bytes, and acceptance rows now trace SC-001 to SC-003.
+
+A last gap came from the operator's question about new work. The rewritten Gate 3 said never to ask on a quiet turn, and the hook is quiet once a session is bound, so new work started mid-session stayed on the first packet. A fresh Opus high read confirmed the old hook never re-opened either: the old prose had carried the re-ask. In worktree 681 the AGENTS.md and SKILL.md wording now asks once more when new work falls outside the bound packet, and the hook lets a full spec path rebind a session whatever bound it, rewriting a linked worktree's shared binding so the latest answer wins for new sessions. A scripted run with three concurrent sessions in one worktree confirmed running sessions keep their own packet.
 <!-- /ANCHOR:how-delivered -->
 
 ---
@@ -98,6 +100,7 @@ After the merge, a three-iteration Opus deep review returned FAIL with one P1 an
 | Announce a worktree binding once | The operator sees which packet the session is recording to, which the spec first left silent |
 | Trivial skip runs before detection | A tiny edit should not cost git calls, and it still leaves the gate open for real work |
 | Fix the Codex deny fixture, not its assertion | The test exists to prove a deny, so it now uses a patch above the limit |
+| Re-ask on new work by meaning, and rebind on a full spec path only | A keyword trigger would fire on nearly every follow-up, and a letter or the word skip in ordinary work must never move a bound session |
 | Detect only in a linked worktree, and only a packet older than the gate | In the primary checkout a detected binding replaced an enforce deny with another session's packet, and a model could satisfy its own gate by creating a packet after a deny (ADR-003 amendment) |
 <!-- /ANCHOR:decisions -->
 
@@ -108,7 +111,7 @@ After the merge, a three-iteration Opus deep review returned FAIL with one P1 an
 
 | Check | Result |
 |-------|--------|
-| Node hook suites (`spec-gate-*.test.mjs`, DSH) | PASS, 215 of 215, up from the 178 baseline, `scratch/final-suite.txt` |
+| Node hook suites (`spec-gate-*.test.mjs`, DSH) | PASS, 216 of 216, up from the 178 baseline, `scratch/final-suite.txt` |
 | OpenCode, Vibe and menu-parity suites | PASS, 33 of 33, up from 31 |
 | Pi extension and hook path-parity vitest | PASS, 166 of 166, up from 160 |
 | Linked-worktree second session through the real Claude hooks, enforce on | PASS, bound notice then silence, `scratch/sc003-linked-worktree.txt` |

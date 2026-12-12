@@ -65,6 +65,8 @@ Two parties decide today whether to ask the spec-folder question: the hook, whic
 **We chose**: the model asks the spec-folder question only when a spec-gate notice or a denied write reaches it, and asks once before the first write only where no spec-gate hook is live.
 
 **How it works**: the Gate 3 section drops the instruction to self-evaluate before every tool call and states the hook-owned contract in a few lines. The classifier, the stored answer and the once-per-session delivery marker already exist in `spec-gate-core.mjs`, so the hook needs no change for this decision.
+
+**Amended for new work**: "never ask on a quiet turn" also stopped the re-ask when new work starts mid-session, because the hook stays quiet once a session is bound and no code detects a new task. The model now asks once more when new work falls outside the bound packet's scope, judged by meaning and `quick-reference.md` §8, and a full spec path in the reply rebinds a session whatever bound it. Re-opening the gate on every write prompt was rejected: nearly every follow-up carries a write word, which would bring the constant asking back.
 <!-- /ANCHOR:adr-001-decision -->
 
 ---
@@ -436,6 +438,11 @@ AGENTS.md §6 exempts only "a trivial fix of a few characters in one file", so a
 | Q008 | Recorded automatically: Merge locally (Recommended) | The automatic capture of the answer recorded by hand as Q005; same decision | None | `tasks.md` |
 | Q009 | Recorded automatically: Keep, amend checklist (Recommended) | The automatic capture of the answer recorded by hand as Q006; same decision | None | `tasks.md` |
 | Q010 | Run the 3-iteration Opus medium deep review as one headless `claude -p` session with bypassPermissions | The loop's state scripts need Bash, which a `-p` session only gets under bypassPermissions, and a headless run keeps the orchestrating session light | None | `implementation-summary.md` |
+| Q012 | Restore the re-ask on new work with the AGENTS.md wording plus a hook rebind from any satisfied or skipped session | The model judges new work by meaning, and the hook must record the new answer or the session and worktree binding stay on the old packet | None | REQ-009, REQ-006 |
+| Q013 | Make the new-work fix in a new numbered worktree | Same isolation as the deep-review round | None | `tasks.md` |
+| Q014 | Record the new-work fix in packet 002 | The regression comes from this packet's Gate 3 rewrite and ADR-001 | None | `tasks.md` |
+| Q015 | A rebind in a linked worktree rewrites the shared binding: the latest answer wins for new sessions | The most recent answer is the best default, and new sessions announce it with say otherwise; running sessions keep their own binding | None | REQ-009 |
+| Q011 | Recorded automatically: Yes, sync it (Recommended) | The private `~/.claude/CLAUDE.md` should carry the same shortened Gate 3 text as AGENTS.md; it was already byte-identical after the merge, so no copy was needed | None | `implementation-summary.md` |
 <!-- /ANCHOR:operator-decisions -->
 
 ---
@@ -510,6 +517,25 @@ Inline, native agents
 Answer:
 ```text
 Headless, bypass (Recommended)
+```
+
+### Q011
+<!-- source: claude:4b281574-38bc-4b4b-92d5-5281c052dbd1:toolu_0171aPEdFJjBF12yYutzojhD:1 -->
+
+Question:
+```text
+AGENTS.md's Gate 3 section changed again (now 14 lines). Should I overwrite your private ~/.claude/CLAUDE.md with the new AGENTS.md after landing, as you approved for the first sync?
+```
+
+Options:
+```text
+Yes, sync it (Recommended)
+No, leave it
+```
+
+Answer:
+```text
+Yes, sync it (Recommended)
 ```
 
 <!-- /ANCHOR:operator-answers-verbatim -->

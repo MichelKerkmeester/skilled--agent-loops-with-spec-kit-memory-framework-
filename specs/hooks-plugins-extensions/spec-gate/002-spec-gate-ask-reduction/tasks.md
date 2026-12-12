@@ -64,6 +64,7 @@ contextType: "implementation"
 - [x] T015 Validate the packet (`spec.md`). Verify: `validate.sh <packet> --strict` prints `RESULT: PASSED`. [EVIDENCE: validate.sh --strict, Errors: 0 Warnings: 0, RESULT: PASSED, 2026-12-12]
 <!-- /ANCHOR:phase-3 -->
 
+
 ---
 
 ## Phase 4: Deep-Review Remediation
@@ -80,12 +81,24 @@ A three-iteration deep review of the merged change returned FAIL with one P1 and
 
 ---
 
+## Phase 5: Re-Ask On New Work
+
+The Gate 3 rewrite told the model never to ask on a quiet turn, and the hook is quiet once a session is bound, so new work started mid-session stayed on the first packet. These tasks restore the re-ask in worktree 681.
+
+- [x] T023 Let a full spec path rebind any satisfied or skipped session, and tell the question to ask again only for work outside the bound folder (`$C`). Verify: `new work rebinds a typed or skipped session only on a full spec path` passes. [EVIDENCE: passes in node suites 216/0; fails on the previous core, 0 pass 1 fail]
+- [x] T024 Restore the re-ask on new work in AGENTS.md Gate 3 and in system-spec-kit SKILL.md ALWAYS 4 and NEVER 7. Verify: the section stays within 14 lines and under 2,570 bytes and `agents-md-check.cjs` passes. [EVIDENCE: 14 lines, 2,568 bytes; manifest rewritten; STATUS=OK rows=12 findings=0; validate_document 0 issues on SKILL.md]
+- [x] T025 Document the wider rebind and the shared-binding rule in the spec-gate README. Verify: `validate_document.py --type readme` passes. [EVIDENCE: 0 issues]
+- [x] T026 Run concurrent sessions in one linked worktree through the real Claude hooks (`scratch/new-work-concurrency.txt`). Verify: the moving session rebinds, the other keeps its packet, a new session inherits the latest. [EVIDENCE: A on 002-second, B on 001-first, shared binding 002-second, C announced to 002-second]
+- [x] T027 Rerun every suite (`scratch/final-suite.txt`). Verify: all exit 0. [EVIDENCE: node 216/0, menu+Vibe+OpenCode 33/0, vitest 166/0]
+
+---
+
 <!-- ANCHOR:completion -->
 ## Completion Criteria
 
 - [x] All tasks marked `[x]`
 - [x] No `[B]` blocked tasks remaining
-- [x] Every acceptance-criteria row is `Met`, and `scratch/final-suite.txt` holds the passing run [EVIDENCE: every row Met; final-suite.txt node 215/0, menu+Vibe+OpenCode 33/0, vitest 166/0]
+- [x] Every acceptance-criteria row is `Met`, and `scratch/final-suite.txt` holds the passing run [EVIDENCE: every row Met; final-suite.txt node 216/0, menu+Vibe+OpenCode 33/0, vitest 166/0]
 <!-- /ANCHOR:completion -->
 
 ---
@@ -141,7 +154,7 @@ A blocked task is marked `[B]` with its failing command in `scratch/blocked.md`.
 ## Testing Checklist
 
 - [x] CHK-020 [P0] All acceptance criteria met [EVIDENCE: acceptance-criteria.md every row Met; validate AC_CLOSURE closeable]
-- [x] CHK-021 [P0] `$SUITE` passes from the final state [EVIDENCE: scratch/final-suite.txt 215/0; OpenCode+Vibe+menu 33/0; Pi and path-parity vitest 166/0]
+- [x] CHK-021 [P0] `$SUITE` passes from the final state [EVIDENCE: scratch/final-suite.txt 216/0; OpenCode+Vibe+menu 33/0; Pi and path-parity vitest 166/0]
 - [x] CHK-022 [P1] Edge cases tested: zero and two candidates, primary checkout, deleted bound packet, limit 0 [EVIDENCE: spec-gate-core.test.mjs cases for zero and two changed packets, primary checkout, deleted and out-of-spec bindings, trivial line limit zero]
 - [x] CHK-023 [P1] Error scenarios validated: git missing or failing falls back to the question [EVIDENCE: tests `a non-Git project keeps the spec-folder question` and `isLinkedWorktree fails open`; scratch/budget-probe.txt slow-git run returns the question]
 <!-- /ANCHOR:testing -->
@@ -245,7 +258,7 @@ A blocked task is marked `[B]` with its failing command in `scratch/blocked.md`.
 <!-- ANCHOR:docs-verify -->
 ## L3+: Documentation Verification
 
-- [x] CHK-140 [P1] All spec documents synchronized at close [EVIDENCE: tasks, acceptance criteria and implementation summary carry the 215/33/166 counts and the six review rounds]
+- [x] CHK-140 [P1] All spec documents synchronized at close [EVIDENCE: tasks, acceptance criteria and implementation summary carry the 216/33/166 counts, the six review rounds, the deep review and the new-work fix]
 - [x] CHK-141 [P1] The operator's private `~/.claude/CLAUDE.md` difference is named in implementation-summary.md as an operator follow-up [EVIDENCE: implementation-summary.md known limitation 1; the operator approved the copy and it was synced 2026-12-12]
 <!-- /ANCHOR:docs-verify -->
 

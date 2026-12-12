@@ -8,7 +8,7 @@ trigger_phrases:
   - "spec gate enforce"
   - "gate-3 question"
   - "SYSTEM_SPEC_GATE_ENFORCE"
-version: 1.0.2.0
+version: 1.0.3.0
 id: plugins-and-hooks-spec-mutation-gate-enforce
 expected_workflow_mode: UNKNOWN
 expected_leaf_resources: []
@@ -68,7 +68,7 @@ Expected: `tests 13`, `pass 13`, `fail 0` (Node prints them with an `ℹ` prefix
 env -u AI_SESSION_CHILD -u SYSTEM_SPEC_GATE_ENFORCE -u SYSTEM_SPEC_GATE_DISABLED node --experimental-test-module-mocks --test .skilled/skills/system-spec-kit/runtime/tests/hooks/spec-gate-core.test.mjs
 ```
 
-Expected: `tests 146`, `pass 146`, `skipped 0`, `fail 0` (Node prints them with an `ℹ` prefix). The three tests that self-skip without `--experimental-test-module-mocks` are why the flag is required for this count.
+Expected: `tests 147`, `pass 147`, `skipped 0`, `fail 0` (Node prints them with an `ℹ` prefix). The three tests that self-skip without `--experimental-test-module-mocks` are why the flag is required for this count.
 
 3. Build a disposable fixture project. Any location works, `/tmp` included, because the core exempts only paths outside the project, never the project's own location. `mktemp -d` with no path argument resolves to `$TMPDIR`, e.g. `/var/folders/.../T/...` on macOS:
 
