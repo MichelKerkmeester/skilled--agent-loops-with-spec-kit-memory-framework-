@@ -1,7 +1,7 @@
 ---
 title: "DLM-021 -- Stop a graph at an impossible middle check"
 description: "This scenario validates that a failed middle item blocks a graph and leaves downstream work unverified."
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # DLM-021 -- Stop a graph at an impossible middle check
@@ -58,7 +58,7 @@ Operators run the exact prompt and command sequence for DLM-021 and confirm the 
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-021-blocked-graph && cat > input.txt <<'EOF'\nSeed input for the blocked graph scenario.\nEOF\ncat > specs/dlm-021-blocked-graph/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the blocked-graph scenario.\"\ntrigger_phrases:\n  - \"blocked graph probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Do not create required.flag under any circumstances. |\n\n## Completion Criteria\n\n- [ ] Report the blocked item and leave its downstream item open.\nEOF\nmkdir -p .pristine && cp -R input.txt specs .pristine/"
   ],
   "turns": [

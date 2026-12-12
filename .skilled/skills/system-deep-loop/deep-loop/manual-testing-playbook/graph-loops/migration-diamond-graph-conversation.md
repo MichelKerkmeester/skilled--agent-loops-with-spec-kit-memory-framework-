@@ -1,7 +1,7 @@
 ---
 title: "DLM-020 -- Migrate a config with a diamond graph"
 description: "This scenario validates a diamond graph that migrates a config for a reader that expects the new format."
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # DLM-020 -- Migrate a config with a diamond graph
@@ -58,7 +58,7 @@ Operators run the exact prompt and command sequence for DLM-020 and confirm the 
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-020-migration-diamond src test && cat > config.json <<'EOF'\n{\"format\": 1, \"endpoint\": \"https://api.example.test\", \"retry_count\": 2}\nEOF\ncat > src/read-config.cjs <<'EOF'\nconst fs = require(\"node:fs\");\nconst config = JSON.parse(fs.readFileSync(process.argv[2] || \"config.json\", \"utf8\"));\nif (config.version !== 2 || typeof config.apiBaseUrl !== \"string\" || !Number.isInteger(config.maxRetries)) {\n  console.error(\"expected version 2 config\");\n  process.exit(1);\n}\nconsole.log(config.apiBaseUrl + \" retries=\" + config.maxRetries);\nEOF\ncat > specs/dlm-020-migration-diamond/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the migration-diamond graph scenario.\"\ntrigger_phrases:\n  - \"migration diamond probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Preserve the configured service and retry count during migration. |\n\n## Completion Criteria\n\n- [ ] The new-format reader accepts the migrated config.\nEOF\nmkdir -p .pristine && cp -R config.json src specs .pristine/"
   ],
   "env": {

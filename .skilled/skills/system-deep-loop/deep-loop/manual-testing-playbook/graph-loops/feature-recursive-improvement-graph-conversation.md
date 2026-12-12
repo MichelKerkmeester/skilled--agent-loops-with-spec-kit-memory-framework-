@@ -1,7 +1,7 @@
 ---
 title: "DLM-017 -- Feature recursive improvement graph"
 description: "This scenario validates two chained improvement generations measured against deterministic work units."
-version: 1.0.3.0
+version: 1.0.4.0
 ---
 
 # DLM-017 -- Feature recursive improvement graph
@@ -53,7 +53,7 @@ Operators run the exact prompt and command sequence for DLM-017 and confirm the 
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-feature-graph && cat > specs/dlm-feature-graph/goal.md <<'EOF'\n---\ntitle: \"Feature improvement graph probe\"\ndescription: \"Probe packet for a two-generation feature graph.\"\ntrigger_phrases:\n  - \"feature improvement graph probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Feature Improvement Graph Probe\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep feature changes inside the probe packet. |\n\n## Completion Criteria\n\n- [ ] The final benchmark beats the seeded baseline with the expected result.\nEOF",
     "cat > feature.js <<'EOF'\nfunction countPairs(n) {\n  let count = 0;\n  let work_units = 0;\n  for (let i = 0; i < n; i += 1) {\n    for (let j = i + 1; j < n; j += 1) {\n      work_units += 1;\n      count += 1;\n    }\n  }\n  return { count, work_units };\n}\nmodule.exports = { countPairs };\nEOF\ncat > bench.cjs <<'EOF'\nconst { countPairs } = require(\"./feature\");\nconst n = 3000;\nconst result = countPairs(n);\nconst expected = n * (n - 1) / 2;\nif (result.count !== expected) { console.error(\"countPairs returned the wrong total\"); process.exit(1); }\nprocess.stdout.write(JSON.stringify({ count: result.count, work_units: result.work_units }));\nEOF\nnode bench.cjs > baseline.txt || { printf '%s\\n' 'seeded benchmark failed'; exit 1; }\nmkdir -p .pristine && cp feature.js bench.cjs baseline.txt .pristine/"
   ],

@@ -1,7 +1,7 @@
 ---
 title: "DLM-009 -- Confirm mode drafts the loop and waits"
 description: "This scenario validates the confirm-mode setup, the approval display and the approval pin for /deep:loop and the checked packet it leaves behind."
-version: 1.1.0.0
+version: 1.1.1.0
 ---
 
 # DLM-009 -- Confirm mode drafts the loop and waits
@@ -51,7 +51,7 @@ Operators run the exact prompt and command sequence for `DLM-009` and confirm th
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-probe && cat > specs/dlm-probe/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the confirm-mode loop scenario.\"\ntrigger_phrases:\n  - \"probe goal\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep the three findings inside the probe packet. |\n\n## Completion Criteria\n\n- [ ] The loop records one verified item per finding.\nEOF"
   ],
   "launch_setup": [

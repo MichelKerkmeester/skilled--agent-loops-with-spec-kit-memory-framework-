@@ -1,7 +1,7 @@
 ---
 title: "DLM-014 -- Research graph loop"
 description: "This scenario validates three independent source note items feeding a synthesis item."
-version: 1.1.0.0
+version: 1.1.1.0
 ---
 
 # DLM-014 -- Research graph loop
@@ -53,7 +53,7 @@ Operators run the exact prompt and command sequence for DLM-014 and confirm the 
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-research-graph sources notes research && cat > specs/dlm-research-graph/goal.md <<'EOF'\n---\ntitle: \"Research graph probe\"\ndescription: \"Probe packet for a three-source research graph.\"\ntrigger_phrases:\n  - \"research graph probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Research Graph Probe\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep the research inside the probe packet. |\n\n## Completion Criteria\n\n- [ ] The synthesis cites all three source notes.\nEOF",
     "cat > sources/queue.md <<'EOF'\n# Local write queue\n\nOffline-first sync should store writes locally before sending them to the remote service.\nEOF\ncat > sources/idempotency.md <<'EOF'\n# Idempotent retries\n\nThe server should apply each operation idempotently by operation id so a retry does not duplicate a change.\nEOF\ncat > sources/conflicts.md <<'EOF'\n# Conflict resolution\n\nEach change should carry version metadata and the client should use an explicit conflict resolution rule.\nEOF\nmkdir -p .pristine/sources && cp sources/queue.md sources/idempotency.md sources/conflicts.md .pristine/sources/"
   ],

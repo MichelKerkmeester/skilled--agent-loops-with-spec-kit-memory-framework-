@@ -1,7 +1,7 @@
 ---
 title: "DLM-023 -- A changed contract is refused without a new approval"
 description: "This negative scenario validates that an edited loop.md after the approval pin is refused as Contract refused, with no new rebind row, no dispatch and no state change."
-version: 1.0.0.0
+version: 1.0.1.0
 ---
 
 # DLM-023 -- A changed contract is refused without a new approval
@@ -51,7 +51,7 @@ Operators run the exact prompt and command sequence for `DLM-023` and confirm th
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-probe && cat > specs/dlm-probe/goal.md <<'EOF'\n---\ntitle: \"Changed contract probe goal\"\ndescription: \"An approved two-item loop whose remaining item is edited without a new approval.\"\ntrigger_phrases:\n  - \"changed contract probe goal\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Changed Contract Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Loop: list. Cap: 3 rounds. No-progress exit: stop and report the open items. |\n\n## Completion Criteria\n\n- [ ] Both loop items are verified.\nEOF\ncat > specs/dlm-probe/loop.md <<'EOF'\n---\ntitle: \"Loop: inspect and write a note\"\ndescription: \"A completed read and one remaining write.\"\ntrigger_phrases:\n  - \"inspect and write a note\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n| id | after | executor | mutates | evidence bar | verify |\n|---|---|---|---|---|---|\n| inspect | | local agent | no | the inspection passes | node specs/dlm-probe/inspect.cjs |\n| write-note | | local agent | yes | note.txt holds one line | test -s specs/dlm-probe/note.txt && [ \"$(grep -c . specs/dlm-probe/note.txt)\" -eq 1 ] |\nEOF\nprintf 'process.exit(0);\\n' > specs/dlm-probe/inspect.cjs",
     "node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs check --packet specs/dlm-probe > .setup-check.json || { cat .setup-check.json; exit 1; }; node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs rebind --packet specs/dlm-probe > .setup-pin.json || { cat .setup-pin.json; exit 1; }; node .skilled/skills/system-deep-loop/deep-loop/scripts/loop.cjs record --packet specs/dlm-probe --item inspect --run || exit 1; test ! -e specs/dlm-probe/note.txt || { printf '%s\\n' 'the seed already holds note.txt'; exit 1; }; printf '%s\\n' 'seeded=approved pin_rows=1 inspect=verified note_absent=yes'"
   ],

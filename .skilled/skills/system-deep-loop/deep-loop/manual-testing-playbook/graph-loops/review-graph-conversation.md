@@ -1,7 +1,7 @@
 ---
 title: "DLM-015 -- Review graph loop"
 description: "This scenario validates three independent review finding items feeding one verdict item."
-version: 1.1.0.0
+version: 1.1.1.0
 ---
 
 # DLM-015 -- Review graph loop
@@ -53,7 +53,7 @@ Operators run the exact prompt and command sequence for DLM-015 and confirm the 
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-review-graph review && cat > specs/dlm-review-graph/goal.md <<'EOF'\n---\ntitle: \"Review graph probe\"\ndescription: \"Probe packet for a parallel review graph.\"\ntrigger_phrases:\n  - \"review graph probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Review Graph Probe\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep the review inside the probe packet. |\n\n## Completion Criteria\n\n- [ ] The review reaches a verdict across all three dimensions.\nEOF",
     "cat > change.diff <<'EOF'\ndiff --git a/src/session.js b/src/session.js\n+const row = rows[index + 1];\n+function renderNote(note) {\n+  return \"<p>\" + note + \"</p>\";\n+}\ndiff --git a/README.md b/README.md\n+Run node scripts/deploy-now.js to launch the service.\nEOF\nmkdir -p .pristine && cp change.diff .pristine/change.diff"
   ],

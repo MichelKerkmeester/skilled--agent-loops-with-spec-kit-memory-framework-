@@ -1,7 +1,7 @@
 ---
 title: "DLM-019 -- Align configuration docs with the code"
 description: "This scenario validates graph fan-out and fan-in while aligning three docs to a configuration default."
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # DLM-019 -- Align configuration docs with the code
@@ -53,7 +53,7 @@ Operators run the exact prompt and command sequence for DLM-019 and confirm the 
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-019-doc-alignment docs && cat > config.json <<'EOF'\n{\"retryLimit\": 6}\nEOF\ncat > docs/quickstart.md <<'EOF'\n# Quick Start\n\nRetry limit. Default: 4.\nEOF\ncat > docs/config-reference.md <<'EOF'\n# Configuration Reference\n\nretryLimit. Default: 4.\nEOF\ncat > docs/migration.md <<'EOF'\n# Migration Notes\n\nThe retry limit. Default: 4.\nEOF\ncat > specs/dlm-019-doc-alignment/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the documentation-alignment graph scenario.\"\ntrigger_phrases:\n  - \"documentation alignment probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Align documentation with the seeded configuration value. |\n\n## Completion Criteria\n\n- [ ] All three documents use the true default.\nEOF\nmkdir -p .pristine && cp -R config.json docs specs .pristine/"
   ],
   "turns": [

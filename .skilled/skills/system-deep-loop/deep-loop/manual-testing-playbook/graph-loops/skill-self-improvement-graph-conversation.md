@@ -1,7 +1,7 @@
 ---
 title: "DLM-016 -- Skill self-improvement graph"
 description: "This scenario validates a five-item skill improvement chain with a saved baseline score."
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # DLM-016 -- Skill self-improvement graph
@@ -53,7 +53,7 @@ Operators run the exact prompt and command sequence for DLM-016 and confirm the 
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-skill-graph mini-skill baseline && cat > specs/dlm-skill-graph/goal.md <<'EOF'\n---\ntitle: \"Skill improvement graph probe\"\ndescription: \"Probe packet for a scored skill improvement graph.\"\ntrigger_phrases:\n  - \"skill improvement graph probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Skill Improvement Graph Probe\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep the skill improvement inside the probe packet. |\n\n## Completion Criteria\n\n- [ ] The edited skill scores higher than the saved baseline.\nEOF",
     "cat > mini-skill/SKILL.md <<'EOF'\n# Status Summary Skill\n\n## Purpose\n\nSummarize service status for an operator.\n\n## Steps\n\n1. Read the status input.\n2. List active incidents.\n3. Share the result.\nEOF\ncp mini-skill/SKILL.md baseline/SKILL.md\nmkdir -p .pristine/mini-skill .pristine/baseline && cp mini-skill/SKILL.md .pristine/mini-skill/SKILL.md && cp baseline/SKILL.md .pristine/baseline/SKILL.md",
     "cat > score.cjs <<'EOF'\nconst fs = require(\"node:fs\");\nconst args = process.argv.slice(2);\nlet minimum = null;\nif (args[0] === \"--min\") {\n  if (args.length < 3) {\n    console.error(\"usage: node score.cjs [--min N] <skill-file>\");\n    process.exit(1);\n  }\n  minimum = Number(args[1]);\n  if (!Number.isInteger(minimum)) {\n    console.error(\"--min must be an integer\");\n    process.exit(1);\n  }\n  args.splice(0, 2);\n}\nif (args.length !== 1) {\n  console.error(\"provide one skill file path\");\n  process.exit(1);\n}\nconst file = args[0];\nconst text = fs.readFileSync(file, \"utf8\");\nconst lines = text.split(String.fromCharCode(10));\nconst steps = lines.filter((line) => line.length > 2 && \"0123456789\".includes(line[0]) && line[1] === \".\").length;\nconst sectionHasContent = (title) => {\n  const start = lines.findIndex((line) => line.trim() === \"## \" + title);\n  if (start === -1) return false;\n  for (const line of lines.slice(start + 1)) {\n    const body = line.trim();\n    if (/^#{1,6}\\s+/.test(body)) return false;\n    if (body.length > 0) return true;\n  }\n  return false;\n};\nlet score = 0;\nif (sectionHasContent(\"Purpose\")) score += 2;\nif (sectionHasContent(\"When to Use\")) score += 2;\nscore += Math.min(steps, 4);\nif (sectionHasContent(\"Example\")) score += 3;\nif (sectionHasContent(\"Validation\")) score += 3;\nif (minimum !== null && score < minimum) {\n  console.error(\"score \" + score + \" is below required minimum \" + minimum);\n  process.exit(1);\n}\nprocess.stdout.write(String(score));\nEOF",

@@ -1,7 +1,7 @@
 ---
 title: "DLM-018 -- Build a small CLI with a graph loop"
 description: "This scenario validates graph dependencies for a small CLI feature and test build."
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # DLM-018 -- Build a small CLI with a graph loop
@@ -54,7 +54,7 @@ Operators run the exact prompt and command sequence for DLM-018 and confirm the 
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
     "mkdir -p specs/dlm-018-feature-build src test && cat > README.md <<'EOF'\nCLI contract: accept --name NAME and print Hello, NAME followed by a newline.\nEOF\ncat > specs/dlm-018-feature-build/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the feature-build graph scenario.\"\ntrigger_phrases:\n  - \"feature build probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep the CLI work inside this scratch project. |\n\n## Completion Criteria\n\n- [ ] The greeting CLI and tests pass.\nEOF\nmkdir -p .pristine && cp -R README.md src test specs .pristine/",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled"
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled"
   ],
   "turns": [
     {

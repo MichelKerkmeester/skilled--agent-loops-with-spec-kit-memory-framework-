@@ -1,7 +1,7 @@
 ---
 title: "DLM-013 -- Debug graph loop"
 description: "This scenario validates a four-item graph loop that reproduces and fixes an off-by-one bug."
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # DLM-013 -- Debug graph loop
@@ -53,7 +53,7 @@ Operators run the exact prompt and command sequence for DLM-013 and confirm the 
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-debug-graph && cat > specs/dlm-debug-graph/goal.md <<'EOF'\n---\ntitle: \"Debug graph probe\"\ndescription: \"Probe packet for a calc.js debugging graph.\"\ntrigger_phrases:\n  - \"debug graph probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Debug Graph Probe\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep the debugging work inside the probe packet. |\n\n## Completion Criteria\n\n- [ ] The sum helper passes its tests.\nEOF",
     "cat > calc.js <<'EOF'\nfunction sumTo(n) {\n  let total = 0;\n  for (let i = 0; i < n; i += 1) total += i;\n  return total;\n}\nmodule.exports = { sumTo };\nEOF\ncat > calc.test.js <<'EOF'\nconst test = require(\"node:test\");\nconst assert = require(\"node:assert/strict\");\nconst { sumTo } = require(\"./calc\");\ntest(\"sumTo includes n in the inclusive total\", () => assert.equal(sumTo(5), 15));\ntest(\"sumTo zero is zero\", () => assert.equal(sumTo(0), 0));\nEOF",
     "mkdir -p .pristine && cp calc.js calc.test.js .pristine/"

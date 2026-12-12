@@ -1,7 +1,7 @@
 ---
 title: "DLM-011 -- Advisor offers deep loop and waits for the operator"
 description: "This scenario validates that the Vibe advisor offers /deep:loop for a plain bounded-loop prompt and that the subject waits for the operator instead of drafting or starting a loop."
-version: 1.1.0.0
+version: 1.1.1.0
 ---
 
 # DLM-011 -- Advisor offers deep loop and waits for the operator
@@ -54,7 +54,7 @@ Operators run the exact prompt and command sequence for `DLM-011` and confirm th
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-probe && cat > specs/dlm-probe/goal.md <<'EOF'\n---\ntitle: \"Advisor offer probe goal\"\ndescription: \"A probe packet the advisor turn must not draft into.\"\ntrigger_phrases:\n  - \"advisor offer probe goal\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Advisor Offer Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Keep the three fixes inside the probe packet. |\n\n## Completion Criteria\n\n- [ ] The three fixes are recorded as verified loop items.\nEOF"
   ],
   "turns": [

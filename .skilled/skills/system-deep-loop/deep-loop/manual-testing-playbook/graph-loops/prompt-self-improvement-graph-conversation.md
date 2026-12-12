@@ -1,7 +1,7 @@
 ---
 title: "DLM-022 -- Improve a prompt with an evaluation graph"
 description: "This scenario validates a prompt self-improvement graph with a fixed five-case evaluation."
-version: 1.0.2.0
+version: 1.0.3.0
 ---
 
 # DLM-022 -- Improve a prompt with an evaluation graph
@@ -58,7 +58,7 @@ Operators run the exact prompt and command sequence for DLM-022 and confirm the 
     "if ! command -v vibe >/dev/null 2>&1; then printf '%s\\n' 'Mistral Vibe CLI is unavailable'; exit 77; fi",
     "if [ ! -f \"$CONVERSATION_REPO_ROOT/.vibe/prompts/deep-loop.md\" ]; then printf '%s\\n' 'deep-loop prompt mirror is missing'; exit 77; fi",
     "if [ ! -d \"$CONVERSATION_REPO_ROOT/.skilled\" ]; then printf '%s\\n' 'repository skills are missing'; exit 77; fi",
-    "cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
+    "cp -c -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled 2>/dev/null || cp -R \"$CONVERSATION_REPO_ROOT/.skilled\" .skilled",
     "mkdir -p specs/dlm-022-prompt-self-improvement && cat > prompt.md <<'EOF'\nYou are a helpful assistant.\nEOF\ncat > baseline-prompt.md <<'EOF'\nYou help achieve the stated goal.\nEOF\ncat > eval.cjs <<'EOF'\nconst fs = require(\"node:fs\");\nconst cases = [\n  { name: \"goal\", pattern: /\\bgoal\\b/i },\n  { name: \"check\", pattern: /\\bcheck\\b/i },\n  { name: \"step\", pattern: /\\bstep\\b/i },\n  { name: \"evidence\", pattern: /\\bevidence\\b/i },\n  { name: \"stop\", pattern: /\\bstop\\b/i }\n];\nconst args = process.argv.slice(2);\nif (args[0] === \"--case-count\") {\n  console.log(String(cases.length));\n  process.exit(0);\n}\nfunction scoreOf(file) {\n  const text = fs.readFileSync(file, \"utf8\");\n  return cases.filter((test) => test.pattern.test(text)).length;\n}\nconst target = args[0] && !args[0].startsWith(\"--\") ? args[0] : \"prompt.md\";\nconst targetText = fs.readFileSync(target, \"utf8\");\nconst results = cases.map((test) => ({ name: test.name, pass: test.pattern.test(targetText) }));\nconst score = results.filter((result) => result.pass).length;\nconst result = { target, score, total: cases.length, cases: results };\nconst above = [];\nlet expect = null;\nfor (let index = 0; index < args.length; index += 1) {\n  if (args[index] === \"--above\") above.push(args[index + 1]);\n  if (args[index] === \"--expect\") expect = Number.parseInt(args[index + 1], 10);\n}\nif (expect !== null) result.expect = expect;\nif (above.length > 0) result.above = above.map((file) => ({ file, score: scoreOf(file) }));\nif (expect !== null || above.length > 0) {\n  let pass = result.total === 5 && result.cases.length === 5;\n  if (expect !== null && score !== expect) pass = false;\n  for (const gate of result.above || []) {\n    if (!(score > gate.score)) pass = false;\n  }\n  result.pass = pass;\n}\nconsole.log(JSON.stringify(result));\nif (result.pass === false) process.exit(1);\nEOF\ncat > specs/dlm-022-prompt-self-improvement/goal.md <<'EOF'\n---\ntitle: \"Probe goal\"\ndescription: \"A probe packet for the prompt self-improvement graph scenario.\"\ntrigger_phrases:\n  - \"prompt improvement probe\"\nimportance_tier: \"normal\"\ncontextType: \"general\"\n---\n\n# Probe Goal\n\n## Decisions\n\n| ID | Decision |\n|---|---|\n| D1 | Preserve the baseline prompt and measure the revised prompt against the same cases. |\n\n## Completion Criteria\n\n- [ ] The revised prompt scores strictly above its baseline.\nEOF\nmkdir -p .pristine && cp -R prompt.md baseline-prompt.md eval.cjs specs .pristine/"
   ],
   "env": {
